@@ -8,6 +8,30 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 
 ARRESTS = [
     {
+        "date": "2026-11-26",
+        "place": "Tampa",
+        "county": "Hillsborough",
+        "emoji": "🎨",
+        "headline": "Challenger plows through a work zone, splashes a pallet of paint across SR 400, parks on a concrete slab.",
+        "blurb": "FHP says the 31-year-old Melbourne driver hit barrels, a sign, paint and equipment on Thanksgiving night before ending up on top of the slab. Troopers put his BAC at 0.181, and crews cleaned paint until about 3 a.m.",
+        "charge": "DUI with property damage, refusal to submit to testing",
+        "source_name": "FOX 13 Tampa Bay",
+        "source_url": "https://www.fox13news.com/news/florida-man-accused-dui-crash-paint-tampa-construction-zone-fhp",
+        "story": "tampa-dui-driver-paint-pallet-challenger-on-concrete-slab",
+    },
+    {
+        "date": "2026-11-23",
+        "place": "Winter Haven",
+        "county": "Polk",
+        "emoji": "🛻",
+        "headline": "Owner jumps into the bed of his own F-150 as it's stolen, rides it to Lakeland waving for help.",
+        "blurb": "Polk deputies say a 26-year-old woman locked herself in the truck outside a body shop and drove off with him in back, then crashed into a ditch when a deputy lit her up. He got stitches; Sheriff Grady Judd says she admitted trying to fling him out, and she allegedly told deputies she was a deaf 15-year-old.",
+        "charge": "Attempted murder, kidnapping, carjacking, fleeing to elude, meth possession, false ID and more",
+        "source_name": "FOX 13 Tampa Bay",
+        "source_url": "https://www.fox13news.com/news/woman-accused-trying-fling-truck-owner-his-death-during-polk-county-carjacking",
+        "image_prompt": "Photorealistic, over-the-top daytime scene on a Central Florida highway lined with orange groves and palm trees: a white full-size pickup truck speeding along, a wide-eyed fictional man in a work shirt crouched in the truck bed gripping the side rail with one hand and waving frantically at traffic with the other, his hair blown straight back, a startled fictional woman in a passing car pointing and holding a phone to her ear, a sheriff's patrol car with flashing lights appearing in the distance, motion blur and harsh Florida sun, news-photo look, invented fictional people only, driver not clearly visible, no logos, no readable text",
+    },
+    {
         "date": "2026-11-27",
         "place": "Polk County",
         "county": "Polk",
