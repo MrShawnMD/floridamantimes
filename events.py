@@ -7,6 +7,26 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 
 EVENTS = [
     {
+        "start": "2026-12-05", "end": "2026-12-05",
+        "name": "Palm Beach Holiday Boat Parade",
+        "city": "Palm Beach / West Palm Beach",
+        "emoji": "🛥️",
+        "tags": ["Boat Parade", "Holiday"],
+        "blurb": "A fleet of lit-up boats cruises the Intracoastal between Palm Beach and West Palm, with fireworks and prime waterfront viewing. Yachts in tinsel: peak Palm Beach.",
+        "link": "https://www.thepalmbeaches.com/top-event/palm-beach-holiday-boat-parade",
+        "confirmed": True,
+    },
+    {
+        "start": "2026-12-13", "end": "2026-12-13",
+        "name": "Holiday on the Harbor Lighted Boat Parade (40th annual)",
+        "city": "Destin",
+        "emoji": "⚓",
+        "tags": ["Boat Parade", "Holiday"],
+        "blurb": "Decked-out boats light up Destin Harbor for the 40th year of this Emerald Coast tradition. Santa, presumably, gets the captain's chair.",
+        "link": "https://getthecoast.com/annual-lighted-boat-parade-to-celebrate-destins-40th-anniversary/",
+        "confirmed": True,
+    },
+    {
         "start": "2026-11-28", "end": "2026-11-28",
         "name": "Holiday River Fest & Light Boat Parade",
         "city": "Jacksonville",
