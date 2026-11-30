@@ -1526,6 +1526,7 @@ def build_home():
     <div class="grid4">{"".join(card(s) for s in (latest or FL_STORIES[1:]))}</div>
   </div>
 </section>
+<section class="container">{ad_box()}</section>
 
 <section class="container two-up">
   <div>{events_band_inner()}<div style="margin-top:22px">{roach_teaser()}</div></div>
@@ -1553,6 +1554,32 @@ def build_home():
         SITE + "/", body,
         f'<script type="application/ld+json">{json.dumps(jsonld)}</script>',
         og_image=image_for(lead)))
+
+
+# House ads. Labeled "Advertisement" (not "Sponsored", which the site reserves for paid placements).
+HOUSE_ADS = [
+    {"name": "Global Wheel Source",
+     "headline": "Truck & SUV wheel and tire packages",
+     "text": "Fuel, KMC, Black Rhino and more, plus factory takeoff wheels. Search by vehicle and ask for their best price. Based in Sarasota.",
+     "image": "/images/ads/global-wheel-source.jpg",
+     "alt": "Lifted pickup truck on chrome aftermarket wheels and off-road tires",
+     "url": "https://globalwheelsource.com/?utm_source=floridamantimes&utm_medium=display",
+     "cta": "Shop wheels & tires"},
+]
+
+
+def ad_box(i=0):
+    if not HOUSE_ADS:
+        return ""
+    a = HOUSE_ADS[i % len(HOUSE_ADS)]
+    return f"""<aside class="ad-box" aria-label="Advertisement">
+  <span class="ad-tag">Advertisement</span>
+  <a class="ad-link" href="{e(a["url"])}" target="_blank" rel="sponsored noopener">
+    <img src="{a["image"]}" alt="{e(a["alt"])}" loading="lazy" width="800" height="420">
+    <div class="ad-copy"><span class="ad-name">{e(a["name"])}</span><h3>{e(a["headline"])}</h3><p>{e(a["text"])}</p>
+    <span class="cam-btn">{e(a["cta"])} ↗</span></div>
+  </a>
+</aside>"""
 
 
 def share_links(s, url=None):
@@ -1622,6 +1649,7 @@ def build_story(s):
   </div>
   {share_links(s)}
   {cty_link}
+  {ad_box()}
 </article>
 <section class="container">
   <div class="section-head"><h2 class="label">More Stories</h2></div>

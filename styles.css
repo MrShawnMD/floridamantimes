@@ -717,3 +717,15 @@ a:hover .ph-emoji { transform: scale(1.08) rotate(-5deg); }
 .strain-mini{list-style:none;padding:0;margin:6px 0 10px}.strain-mini li{padding:3px 0}
 .past-weeks{padding-left:18px}
 @media(max-width:800px){.strain-grid{grid-template-columns:1fr}}
+
+/* House ad box */
+.ad-box { margin-top: 28px; padding: 12px; border: 1px solid var(--gray-200); border-radius: var(--radius); background: var(--gray-50); }
+.ad-tag { display: block; font-size: 10.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--gray-600); margin: 0 0 8px 2px; }
+.ad-link { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 20px; align-items: center; }
+.ad-link img { width: 100%; height: auto; aspect-ratio: 40 / 21; object-fit: cover; border-radius: 10px; }
+.ad-copy { display: grid; gap: 6px; justify-items: start; }
+.ad-name { font-size: 12.5px; font-weight: 800; color: var(--accent-ink); }
+.ad-copy h3 { margin: 0; font-size: 20px; font-weight: 900; letter-spacing: -.02em; line-height: 1.2; }
+.ad-copy p { margin: 0; color: var(--gray-600); font-size: 14.5px; }
+.ad-link:hover h3 { text-decoration: underline; }
+@media (max-width: 640px) { .ad-link { grid-template-columns: 1fr; gap: 12px; } }
