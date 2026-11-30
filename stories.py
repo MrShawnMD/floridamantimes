@@ -12,6 +12,87 @@ Fields:
 """
 
 STORIES = [
+    {'slug': 'palm-harbor-homeowner-fires-shotgun-near-lake-tarpon-duck-hunters',
+     'title': 'Florida Man Allegedly Fires a Shotgun Toward Duck Hunters to Show Them How Annoying Gunshots Are',
+     'dek': 'He told deputies the shotgun was out for a rat in his trash can. The hunters say the round landed 20 yards away.',
+     'category': 'Florida Man',
+     'location': 'Palm Harbor, Pinellas County',
+     'date': '2026-11-30',
+     'emoji': '🦆',
+     'color': '#0f766e',
+     'image_prompt': 'Photorealistic, over-the-top Thanksgiving-morning scene on a wide, glassy Florida lake ringed with cypress trees and waterfront homes: in the foreground a fictional middle-aged man '
+                     'in a faded fishing shirt and flip-flops stands on a concrete seawall holding a shotgun pointed up at the sky, an overturned trash can and a startled rat scurrying behind him, while '
+                     'out on the water three fictional duck hunters in full camouflage crouch in a small camo boat staring back in total disbelief, a splash rising from the water off to their side, a '
+                     'flock of ducks exploding into the air, golden early light and mist, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+     'quick': "The Pinellas County Sheriff's Office says a 57-year-old Palm Harbor man walked to the seawall behind his Lake Tarpon home on Thanksgiving and fired one shotgun round while three duck "
+              'hunters were out on the lake. The hunters told deputies the round landed about 20 yards to their left; he told deputies he fired into the water to show them how annoying all the gunshots '
+              'were. He was charged with aggravated assault with a deadly weapon.',
+     'body': ['There are many ways to tell your neighbors that their noise is bothering you. A polite note. A tense conversation over the fence. An anonymous complaint to the HOA. Deputies say one Palm '
+              'Harbor homeowner skipped all of those and went with a shotgun.',
+              "According to the Pinellas County Sheriff's Office, a 57-year-old man fired a single round from the seawall behind his Lake Tarpon home on Thanksgiving while three duck hunters were out on "
+              'the water. His stated goal, per the arrest report, was a lesson in irony.',
+              '## The setup',
+              'The homeowner told deputies he had been cleaning his shotgun to deal with a rat trapped in his trash can, WFLA reported. That is, admittedly, a very Florida way to spend Thanksgiving '
+              'morning. Most of us are basting a turkey. He was preparing for battle with a garbage-can rodent.',
+              'Then, according to the report, he walked to the seawall on his property and fired one round. The rat, for the record, was not on the lake.',
+              '## Two versions of one shot',
+              'The three duck hunters told deputies the shotgun was pointed up at about a 45-degree angle and that the round landed roughly 20 yards to their left. They said they believed he fired near '
+              'them on purpose.',
+              'The homeowner told a different story. He said he shot into the water and explained that he did it to "let them know how annoying it was to have a lot of gunshots," according to the arrest '
+              'report. He added that he was not shooting at them.',
+              'So, to recap the logic: the gunshots were too loud, so he made one more. It is the noise-complaint equivalent of honking at someone for honking.',
+              'Deputies were not persuaded. The arrest report says he knowingly fired the gun in a negligent and aggressive manner to prove a point. Nobody was hurt.',
+              '## The charge',
+              'He was charged with aggravated assault with a deadly weapon. In Florida, that is a third-degree felony, which can carry up to five years in prison and a fine of up to $5,000.',
+              'Lake Tarpon is the biggest lake in Pinellas County, a stretch of water usually associated with bass boats, sunset paddles and the occasional gator sunning itself on the bank. Holiday '
+              'standoffs are not part of the brochure.',
+              '## What happens next',
+              'The case now heads into the Pinellas County court system. Like anyone charged with a crime, he is presumed innocent until proven guilty. As for the rat in the trash can, the reports are '
+              'silent on its fate. It may be the only one who had a quiet Thanksgiving.'],
+     'sources': [('WFLA (via Yahoo News)', 'https://www.yahoo.com/news/articles/lake-tarpon-homeowner-fires-shot-155625131.html'),
+                 ('WFLA', 'https://www.wfla.com/news/pinellas-county/lake-tarpon-homeowner-fires-shot-at-duck-hunters-to-let-them-know-how-annoying-the-noise-is-pcso/')]},
+    {'slug': 'virginia-man-claims-to-be-gta-vi-jason-duval-dc-crime-spree',
+     'title': "Virginia Man Allegedly Tells a Woman He's GTA VI's Jason Duval After Breaking Into Her Home",
+     'dek': "Police say the Thanksgiving spree started with a hit-and-run and a stolen Lyft. The game, for the record, isn't out yet.",
+     'state': 'District of Columbia',
+     'category': 'Across America',
+     'location': 'Washington, D.C.',
+     'date': '2026-11-30',
+     'emoji': '🎮',
+     'color': '#7c3aed',
+     'image_prompt': 'Photorealistic, over-the-top pre-dawn scene on a quiet Washington row-house street lined with brick townhomes and bare trees: a plain gray sedan with no markings parked crookedly '
+                     'at the curb with its driver door hanging open, a fictional young man in a hoodie standing on a front stoop holding a green glass bottle and striking a dramatic action-hero pose, '
+                     'two fictional police officers walking up the steps with flashlights and deadpan expressions, a fictional woman in pajamas peeking out an upstairs window, neon-pink and teal '
+                     'video-game-style glow washing over the scene, cinematic lighting, news-photo look, invented fictional people only, no logos, no game branding, no readable text',
+     'quick': 'Police and court documents say a 21-year-old man from Aldie, Virginia, punched a Lyft driver and took his car early on Thanksgiving in Washington, D.C., then forced his way into a home on '
+              'T Street NW, where he told a woman his name was Jason Duval, the main character in Grand Theft Auto VI. Officers arrested him at a second home on the same block. He faces charges '
+              'including carjacking, two counts of burglary and drug and gun counts.',
+     'body': ['Grand Theft Auto VI is one of the most anticipated video games in history. One Virginia man, police say, could not wait for the release date and tried to play it in real life, in '
+              'Northwest D.C., at 3 a.m. on Thanksgiving.',
+              'According to court documents reported by WUSA9, FOX 5 DC and DC News Now, a 21-year-old from Aldie, Virginia, is accused of a carjacking and two home break-ins in a single early morning. '
+              "At the first home, police say, he introduced himself as Jason Duval. That is the name of one of the game's main characters. It is not, according to police, his name.",
+              '## Level one: the crash',
+              'The night started, per WUSA9, with a hit-and-run. The man and three others were in a Mercedes-Benz that collided with a Lincoln, and both cars were totaled. FOX 5 reported the crash '
+              "happened near Vermont Avenue and L Street NW. Police later found an unregistered gun in the Mercedes' glove box, WUSA9 reported.",
+              '## Level two: the Lyft',
+              'Next, the group called a Lyft. The driver told police the man started digging through papers in the glove box, which led to an argument. When the driver pulled over on Rhode Island Avenue '
+              'and told everyone to get out, police say the man punched him in the face, pulled him out of the car and drove off around 3:19 a.m., with the other three back inside.',
+              'In the game, that is called a mission. In D.C., it is called carjacking.',
+              '## Level three: T Street',
+              'Police later found the Lyft car outside a home on T Street NW. Inside, according to the reports, a sleeping woman woke to a man in her bedroom. Ring video reportedly showed the door being '
+              'kicked and rammed. The man began speaking incoherently and said his name was Jason Duval, per the charging documents. Her brother confronted him, and police say he ran, leaving behind a '
+              'backpack, a hoodie, his shoes and two vapes.',
+              'About half an hour later, police say he got into a second home on the same block, where he told a woman his name was something else entirely and that he was looking for his little '
+              'brother. She called police after realizing he was a stranger. Officers arrested him there, with a green beer bottle in his hand, per WUSA9. Police say they found small bags of cocaine in '
+              'his pocket and his sock.',
+              '## Game over',
+              'WUSA9 listed ten charges, including carjacking, two counts of first-degree burglary, leaving after a collision, cocaine possession, carrying a pistol without a license and possessing an '
+              'unregistered gun and ammunition. DC News Now reported he was due in court Monday for a preliminary hearing.',
+              'Like anyone charged with a crime, he is presumed innocent until proven guilty. And for those keeping score at home in Florida, where the game is set: we appreciate the tribute, but the '
+              'character is supposed to stay inside the console.'],
+     'sources': [('WUSA9 (via Yahoo News)', 'https://www.yahoo.com/news/us/articles/virginia-man-called-himself-gta-000102742.html'),
+                 ('FOX 5 DC (via Yahoo News)', 'https://www.yahoo.com/news/us/articles/virginia-man-allegedly-claimed-gta-035215372.html'),
+                 ('DC News Now (via Yahoo News)', 'https://www.yahoo.com/news/us/articles/man-claiming-gta-vi-jason-142650093.html')]},
     {'slug': 'melbourne-beach-police-chief-dui-fleeing-cocoa-beach-construction-site',
      'title': 'Florida Police Chief Allegedly Runs From a Traffic Stop in the Next Town Over, Ends Up in a Construction Site',
      'dek': "Cocoa Beach police say Melbourne Beach's chief was doing 30 over, refused every test and now faces a felony fleeing charge.",

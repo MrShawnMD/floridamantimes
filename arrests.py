@@ -7,6 +7,43 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+    {'date': '2026-11-26',
+     'place': 'Palm Harbor',
+     'county': 'Pinellas',
+     'emoji': '🦆',
+     'headline': 'Homeowner allegedly fires a shotgun toward Lake Tarpon duck hunters to show them how annoying gunshots are.',
+     'blurb': 'Pinellas deputies say the 57-year-old fired one round from his seawall on Thanksgiving; the three hunters say it landed about 20 yards away. He told deputies he shot into the water and '
+              "wasn't aiming at them.",
+     'charge': 'Aggravated assault with a deadly weapon',
+     'source_name': 'WFLA',
+     'source_url': 'https://www.wfla.com/news/pinellas-county/lake-tarpon-homeowner-fires-shot-at-duck-hunters-to-let-them-know-how-annoying-the-noise-is-pcso/',
+     'story': 'palm-harbor-homeowner-fires-shotgun-near-lake-tarpon-duck-hunters'},
+    {'date': '2026-11-30',
+     'place': 'Bushnell',
+     'county': 'Sumter',
+     'emoji': '👕',
+     'headline': 'Car theft suspect gives deputies the slip, dyes his hair, then hides under a pile of laundry.',
+     'blurb': 'Sumter County deputies say the man ran from a trespassing call on Sunday and escaped a drone and K-9 search. When detectives learned he had come back to the same Bushnell home on Monday, '
+              'they found him under a pile of clothes, with a new hair color, WFTV reported.',
+     'charge': 'Grand theft auto; two counts of resisting arrest without violence',
+     'source_name': 'WFTV (via Yahoo News)',
+     'source_url': 'https://www.yahoo.com/news/articles/sumter-county-deputies-arrest-grand-171935775.html',
+     'image_prompt': 'Photorealistic, over-the-top scene in a cluttered small-town Florida bedroom: a towering, messy mountain of laundry with one sneaker and a tuft of freshly dyed bright hair poking '
+                     "out of the top, two fictional sheriff's detectives standing over it with flashlights and deadpan expressions, a K-9 dog sniffing at the pile, afternoon light through blinds, "
+                     'news-photo look, invented fictional people only, no logos, no readable text'},
+    {'date': '2026-11-27',
+     'place': 'Palm Coast',
+     'county': 'Flagler',
+     'emoji': '💍',
+     'headline': 'Man caught leaving a Palm Coast home with its jewelry on Black Friday says he was just "curious."',
+     'blurb': 'Flagler County deputies say the homeowner watched a stranger inside on security cameras. Deputies say the 44-year-old North Carolina man told them he used a card to open the garage door '
+              'and was carrying jewelry from the house, plus a THC vape with no medical card.',
+     'charge': 'Burglary; grand theft; possession of a controlled substance without a prescription',
+     'source_name': "Flagler County Sheriff's Office",
+     'source_url': 'https://flaglersheriff.com/news/holiday-weekend-roundup-november-26-29',
+     'image_prompt': 'Photorealistic, over-the-top Black Friday scene in a tidy Palm Coast, Florida driveway: a fictional man in a polo shirt frozen mid-step with jewelry dangling from his fists and a '
+                     "look of innocent curiosity, the garage door half open behind him, two fictional sheriff's deputies stepping out of a patrol SUV, a doorbell camera glowing on the wall, palm trees "
+                     'and bright sun, news-photo look, invented fictional people only, no logos, no readable text'},
     {'date': '2026-11-29',
      'place': 'Cocoa Beach',
      'county': 'Brevard',
