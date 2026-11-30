@@ -12,6 +12,161 @@ Fields:
 """
 
 STORIES = [
+    {'slug': 'melbourne-beach-police-chief-dui-fleeing-cocoa-beach-construction-site',
+     'title': 'Florida Police Chief Allegedly Runs From a Traffic Stop in the Next Town Over, Ends Up in a Construction Site',
+     'dek': "Cocoa Beach police say Melbourne Beach's chief was doing 30 over, refused every test and now faces a felony fleeing charge.",
+     'category': 'Florida Man',
+     'location': 'Cocoa Beach, Brevard County',
+     'date': '2026-11-30',
+     'emoji': '🚔',
+     'color': '#1e3a8a',
+     'image_prompt': 'Photorealistic, over-the-top Sunday-afternoon scene on a palm-lined Florida beach town street: a plain dark unmarked sedan has plowed nose-first into a beachside construction site, '
+                     'knocking over orange barrels, a portable toilet tipping dramatically, a pile of sand and stacked rebar spilling everywhere, a bright cement mixer looming over it, a marked police '
+                     'cruiser stopped behind it with lights flashing red and blue, a fictional uniformed officer walking up with a clipboard, seagulls scattering into a blue sky, condo towers and the '
+                     'Atlantic glittering in the background, cinematic news-photo look, vivid Florida color, invented fictional people only, no badges with readable text, no logos, no readable text',
+     'quick': 'Cocoa Beach police say Melbourne Beach Police Chief Timothy Zander, 51, drove off when an officer tried to stop him for speeding on Sunday afternoon, Nov. 29, then crashed into a '
+              'construction site on South Atlantic Avenue. Police say he showed signs of impairment and refused field sobriety exercises and a chemical test. He was charged with fleeing and eluding, '
+              'DUI, DUI with property damage and refusal, and was released after posting a $6,500 bond.',
+     'body': ['There is an unwritten rule in law enforcement that when the lights come on behind you, you pull over. Police chiefs are usually the ones who write that rule on the whiteboard. Cocoa Beach '
+              'police say one chief from just down A1A skipped the lesson on Sunday.',
+              'According to the Cocoa Beach Police Department, Melbourne Beach Police Chief Timothy Zander, 51, of Indialantic, was arrested on Nov. 29 after a short pursuit that ended with his vehicle '
+              'in a construction site. Nobody was hurt. The charges, however, piled up fast.',
+              "## The stop that wasn't",
+              'Police say it started around 1:59 p.m., when a Cocoa Beach officer in a marked patrol car saw a vehicle speeding in the 900 block of South Orlando Avenue. The officer turned on the lights '
+              'and siren.',
+              'The vehicle did not stop, police said. Instead it turned east onto Tenth Street South and then headed north on South Atlantic Avenue, which, for those keeping score at home, is not the '
+              'direction of the shoulder.',
+              '## The construction site',
+              'The trip ended at a construction site at 888 South Atlantic Avenue, according to the police release. Space Coast Daily reported the driver lost control. No injuries were reported in the '
+              'crash.',
+              "Construction sites in beach towns are built to withstand a lot: nor'easters, tourists, the constant hum of leaf blowers. They are not, as a rule, designed as a finish line.",
+              '## The tests he skipped',
+              'After the crash, the officer identified the driver as Zander and noticed signs of impairment, police said. According to the release, he refused standard field sobriety exercises and '
+              'refused to provide a breath, blood or urine sample.',
+              'He was charged with fleeing and eluding a law enforcement officer, a third-degree felony; DUI; DUI with property damage; and refusal to submit to testing. He also got a citation for '
+              'driving 30 mph over the speed limit, which comes with a mandatory court date.',
+              'Under Florida law, a third-degree felony can carry up to five years in prison. The DUI-related counts are misdemeanors.',
+              '## Bond and the walk out',
+              'He was booked into the Brevard County Jail at about 4:40 p.m. Sunday, WESH reported, and bond was set at $6,500. He was released later that night after posting it. WESH said he walked out '
+              'to a waiting vehicle, at times covering his face, and did not answer questions.',
+              'None of the reports included a statement from the Town of Melbourne Beach about his job status. It is also not the first Brevard police chief crash story of 2026: News 6 noted that former '
+              'Titusville Police Chief John Lau was fired after a crash in June and was later cited only for careless driving.',
+              '## What happens next',
+              'The case now heads into the Brevard County court system, starting with that mandatory traffic court date. Like anyone charged with a crime, the chief is presumed innocent until proven '
+              'guilty. And somewhere in Cocoa Beach, a construction crew presumably has a brand-new story for the break room.'],
+     'sources': [('News 6 WKMG (ClickOrlando)', 'https://www.clickorlando.com/news/local/2026/11/29/melbourne-police-chief-arrested-on-dui-related-charges-sheriffs-office-says/'),
+                 ('WESH 2', 'https://www.wesh.com/article/melbourne-beach-police-chief-arrested/74558507'),
+                 ('Space Coast Daily', 'https://spacecoastdaily.com/2026/11/melbourne-beach-police-chief-arrested-on-dui-charges-after-fleeing-traffic-stop-crashing-into-cocoa-beach-construction-site/')]},
+    {'slug': 'desoto-county-donkey-sniffs-goldfish-crackers-patrol-car',
+     'title': "Florida Donkey Sniffs Out the Snacks in a Deputy's Patrol Car. The Sheriff's Office Is Impressed.",
+     'dek': 'DeSoto County deputies have K9s for drugs. Now they apparently have a donkey for Goldfish crackers.',
+     'category': 'Wild Florida',
+     'location': 'DeSoto County',
+     'date': '2026-11-30',
+     'emoji': '🫏',
+     'color': '#a16207',
+     'image_prompt': "Photorealistic, over-the-top body-camera-style snapshot on a rural Florida property: a fluffy gray donkey has shoved its entire head through the open door of a sheriff's patrol "
+                     "SUV, nose buried in the back seat, ears straight up in triumph, a bag of little orange fish-shaped crackers spilling across the seat, a fictional female sheriff's sergeant in a "
+                     'green uniform laughing and holding out a handful of crackers, oak trees with Spanish moss, a pasture fence and golden late-afternoon light, slightly wide-angle phone-snapshot look, '
+                     'invented fictional people only, no logos, no brand packaging, no badges, no readable text',
+     'quick': "The DeSoto County Sheriff's Office says Sgt. Bailey met a donkey on a homeowner's property while responding to a recent call and gave it some head scratches. When she went back to her "
+              "patrol car, the donkey stuck its nose inside and found her snacks, and she shared some Goldfish crackers with it. The sheriff's office posted the body camera moment, joking that it is "
+              'happy to accept a donkey to sniff out snacks.',
+     'body': ["Every sheriff's office in Florida has a K9 unit. DeSoto County may now have the state's first D1 unit. That's D for donkey, and 1 for the number of Goldfish crackers it was willing to "
+              'settle for. It was not one.',
+              "According to the DeSoto County Sheriff's Office, Sgt. Bailey was responding to a call when she came upon a donkey on the homeowner's property. Being a reasonable person, she gave it some "
+              'head scratches. Then she got back to work. The donkey, it turns out, was also working.',
+              '## The investigation',
+              "When the sergeant returned to her patrol car, the sheriff's office says, the donkey sniffed into the vehicle and located snacks inside. No warrant. No probable cause. Just a nose, a hunch "
+              'and a deep personal commitment to crackers.',
+              "Sgt. Bailey, according to the sheriff's office, happily handed over some Goldfish crackers. The donkey accepted the evidence and, we assume, destroyed it on the spot.",
+              '## Caught on camera',
+              "The moment was captured on body camera, and the sheriff's office shared the clip online, where Gulf Coast News and other stations picked it up. The office joked that while its K9s handle "
+              'the drug sniffing, "we are happy to accept a donkey to sniff out snacks."',
+              "The sheriff's office did not say exactly when the call happened, only that it was recent, and it did not identify the homeowner or the donkey. The donkey, for its part, has not requested "
+              'an attorney.',
+              '## The Florida of it all',
+              'DeSoto County is cattle-and-citrus country around Arcadia, the kind of place where a deputy can reasonably expect to meet a donkey on any given Tuesday. A patrol car with the door open is '
+              'basically a food truck to a farm animal. Leave a sleeve of anything in the back seat and you have just opened a drive-thru.',
+              'Mock-serious advisory for every deputy in the state: secure your snacks. The suspects are getting smarter, and some of them have extremely large ears.',
+              'Nobody was arrested, no charges were filed and, as far as anyone can tell, the only casualty was half a bag of crackers. Case closed. Donkey: satisfied.'],
+     'sources': [('Gulf Coast News (WBBH)', 'https://www.gulfcoastnewsnow.com/article/desoto-county-donkey-finds-goldfish-crackers/74554501'),
+                 ('KCRA (syndicated)', 'https://www.kcra.com/article/donkey-finds-goldfish-crackers-bodycam-video/74557905')]},
+    {'slug': 'christmas-wonderland-tropical-park-ferris-wheel-sideways-gondola-teens-rescued',
+     'title': "Two Teens Rock a Ferris Wheel Gondola at Miami's Christmas Wonderland Until It Locks Sideways",
+     'dek': 'Nobody was hurt, a sandal fell from the sky, and the state now has to sign off before the wheel turns again.',
+     'category': 'Wild Florida',
+     'location': 'Tropical Park, Miami-Dade County',
+     'date': '2026-11-30',
+     'emoji': '🎡',
+     'color': '#be123c',
+     'image_prompt': 'Photorealistic, over-the-top night scene at a giant South Florida holiday festival: a towering Ferris wheel blazing with red and green Christmas lights against a dark sky, one '
+                     'gondola near the top stuck at a dramatic sideways tilt with two fictional teenagers clinging to the bar, a single flip-flop sandal tumbling through the air toward the crowd below, '
+                     'palm trees wrapped in string lights, a giant inflatable snowman, families pointing up with phones out, ride operators in plain uniforms at the base, cinematic phone-video look, '
+                     'vivid colors, invented fictional people only, no logos, no readable text',
+     'quick': 'Two teenagers were stuck in a tilted gondola on the Ferris wheel at Christmas Wonderland in Tropical Park on Saturday night, Nov. 28. Christmas Wonderland told NBC 6 the teens rocked '
+              'their gondola back and forth, which caused the seating mechanism to lock and tilt; ride operators brought the wheel around, freed it and helped everyone off. No one was hurt, and the ride '
+              'is closed until state inspectors from the Florida Department of Agriculture and Consumer Services allow it to reopen.',
+     'body': ['There are two kinds of people on a Ferris wheel. The ones who sit still and enjoy the view, and the ones who rock the gondola to see what happens. On Saturday night in Miami-Dade, we '
+              'found out what happens.',
+              'Two teenagers ended up stuck in a sideways-tilted seat on the big wheel at Christmas Wonderland in Tropical Park, according to WSVN and NBC 6. Video posted by Only In Dade showed the pair '
+              'waiting in their tipped carrier while the wheel stood still and everyone else waited in theirs.',
+              '## How it happened',
+              'Christmas Wonderland told NBC 6 that the two teens rocked their gondola back and forth, which caused the seating mechanism to lock and tilt. Holiday spirit: strong. Physics: undefeated.',
+              'Ride operators then brought the wheel around, released the locked seat and helped all the riders off, the park said. No injuries were reported by either station.',
+              'WSVN added one small, perfect detail: one of the riders lost a sandal in midair. It was later found. Somewhere a festival worker was minding their own business when footwear rained from '
+              'above, which is a very South Florida way to start the holidays.',
+              '## Closed until the state says so',
+              'The ride was shut down Saturday evening, and Christmas Wonderland reported the incident to the Florida Department of Agriculture and Consumer Services, NBC 6 reported. In Florida, that '
+              "department's fair rides inspectors are the ones who decide when a ride like this can run again.",
+              'A Christmas Wonderland spokesperson told WSVN the ride will stay closed pending inspection and state authorization to reopen. "The safety of our guests and employees remains our highest '
+              'priority," the spokesperson said.',
+              '## The lesson',
+              'No charges were reported, and the teens were not named.',
+              'So the takeaway for anyone planning a holiday night out: ride the wheel, take the photo, hold onto your shoes. And whatever you do up there, do not rock the boat. Or the gondola. Florida '
+              'has enough things tilting sideways already.'],
+     'sources': [('NBC 6 South Florida', 'https://www.nbcmiami.com/news/local/ferris-wheel-at-christmas-wonderland-to-be-closed-after-seating-mechanism-locked/3893764/'),
+                 ('WSVN 7News', 'https://wsvn.com/news/local/miami-dade/2-rescued-after-getting-stuck-on-christmas-wonderland-ferris-wheel-ride-under-inspection/')]},
+    {'slug': 'alaska-man-accused-stealing-anchorage-ambulance-during-thanksgiving-call',
+     'title': 'Alaska Man Allegedly Drives Off in an Ambulance While Its Crew Is Inside on a Thanksgiving Call',
+     'dek': "Prosecutors say he told police he needed it to check on job sites. Police found it with the ambulance's own GPS.",
+     'state': 'Alaska',
+     'category': 'Across America',
+     'location': 'Anchorage, Alaska',
+     'date': '2026-11-30',
+     'emoji': '🚑',
+     'color': '#b91c1c',
+     'image_prompt': 'Photorealistic, over-the-top night scene on a snowy Anchorage street: a boxy red-and-white ambulance with no markings or text parked crookedly in an apartment parking lot, '
+                     'completely boxed in by four police cruisers with flashing lights, steam rising from exhaust, snowbanks and dark mountains in the distance, two fictional paramedics in the '
+                     'foreground standing on an empty curb downtown with a stretcher and arms thrown up in disbelief, warm streetlight glow on fresh snow, cinematic news-photo look, invented fictional '
+                     'people only, no logos, no readable text',
+     'quick': 'Anchorage police say a 33-year-old man drove off in Anchorage Fire Department ambulance Medic-81 around 9:30 p.m. on Thanksgiving while its two-person crew was inside a downtown building '
+              "treating a patient; prosecutors say the keys were inside. Officers tracked it with the rig's GPS and city cameras and boxed it in at an apartment lot near Austin Street and Dowling Road. "
+              'He faces felony vehicle theft and other charges, and a different ambulance took the patient to the hospital.',
+     'body': ['Florida has seen its share of stolen golf carts, school buses and the occasional street sweeper. Alaska would like to enter the competition, and it brought lights and a siren.',
+              'According to Anchorage police and prosecutors, a 33-year-old man drove off in an Anchorage Fire Department ambulance on Thanksgiving night while the crew was inside a building on a '
+              'medical call. No injuries were reported, and police got it back the same night.',
+              '## The call',
+              'The ambulance, Medic-81 out of Station 1, was parked outside the Guest House at Cordova Street and Fifth Avenue in downtown Anchorage around 9:30 p.m. Thursday, Nov. 26, the Anchorage '
+              'Daily News reported. Its two-person crew was inside with a patient.',
+              'The keys, prosecutors said, were in the ambulance. Security camera footage showed a person who appeared to be the suspect walk out of the building and circle the vehicle several times '
+              'before it pulled away, according to the charging document described by the ADN.',
+              'The crew came out to an empty curb. A prosecutor wrote that the theft left them "without transport for the patient during an active medical call." Fire department spokeswoman Megan Peters '
+              'told the ADN a different ambulance took the patient to the hospital.',
+              '## The very slow getaway',
+              "Here's the problem with stealing an ambulance: it has GPS, and it is extremely easy to spot. Police used the rig's tracking and city security cameras, the ADN reported, and officers "
+              'caught up with it on Gambell Street near 15th Avenue.',
+              'Prosecutors say the driver weaved between lanes, drove 15 to 20 mph under the speed limit and honked for no reason. He pulled into an apartment lot on Austin Street just off Dowling Road, '
+              'where officers boxed in the ambulance and arrested him without incident.',
+              '## His explanation',
+              'According to prosecutors, he told police he took the ambulance to check on job sites. Investigators said he showed signs of impairment and failed field sobriety tests; a breath test '
+              'showed zero alcohol, and blood was drawn for testing, the ADN reported.',
+              '## The charges',
+              'He faces felony vehicle theft, operating under the influence and reckless endangerment, according to the ADN; KTUU listed first-degree theft and first-degree vehicle theft among the '
+              'counts. At a Friday hearing, a judge set a $1,000 cash performance bond, and he did not enter a plea. He is presumed innocent until proven guilty.',
+              'So, Florida, consider this a friendly warning from the north: the competition is real. But in fairness, at least ours usually take the getaway vehicle to Wawa.'],
+     'sources': [('Anchorage Daily News (via Yahoo News)', 'https://www.yahoo.com/news/us/articles/man-accused-stealing-anchorage-fire-231100052.html'),
+                 ("Alaska's News Source (KTUU)", 'https://www.alaskasnewssource.com/2026/11/27/man-arrested-allegedly-stealing-ambulance-anchorage-police-say/')]},
     {'slug': 'volusia-uber-driver-wrong-way-i-95-on-ramp-passenger-video', 'title': 'Florida Uber Driver Misses His Exit, Fixes It by Driving Up the I-95 On-Ramp the Wrong Way', 'dek': "His passenger filmed the whole thing. Uber cut him off, but deputies couldn't arrest him because none of them saw it.", 'category': 'Florida Man', 'location': 'Volusia County', 'date': '2026-11-29', 'emoji': '🚗', 'color': '#b45309', 'image_prompt': 'Photorealistic, over-the-top dusk scene on a Florida interstate on-ramp lined with palm trees and pine scrub: a plain silver rideshare sedan driving the wrong way up the ramp, hugging the shoulder, as a wall of oncoming headlights and a huge semi truck blast their horns and swerve, the view partly framed through the back seat of the car where a fictional young woman passenger holds up her phone filming with a look of pure disbelief, the fictional driver gripping the wheel calmly as if nothing is wrong, giant green highway signs glowing overhead but with no readable text, cinematic lighting, vivid orange Florida sunset, phone-snapshot news-photo look, invented fictional people only, no logos, no rideshare branding, no readable text', 'quick': "A Volusia County woman told FOX 35 that her Uber driver missed an exit, turned around through a law-enforcement-only cutout and drove the wrong way up an I-95 on-ramp while traffic came at them. She filmed it, and Uber says it removed the driver from its platform. The Volusia County Sheriff's Office says deputies couldn't arrest him because no officer saw it, but a deputy can send the video to prosecutors to review for a possible reckless driving charge.", 'body': ['Everybody misses an exit. Most of us sigh, take the next one and add four minutes to the trip. One Volusia County Uber driver, according to his passenger, chose a bolder path: the wrong way up an I-95 on-ramp.', "Passenger Alyssa Parnell told FOX 35 Orlando she was riding to a friend's home when the trip went from routine to roller coaster. She pulled out her phone and filmed it, which is the only reason the rest of us know this happened.", '## The missed exit', 'Parnell told the station the ride started out normal. Then the driver missed his exit, and she said his whole demeanor suddenly changed.', 'Instead of rerouting like a GPS with a calm British accent, the driver turned around, FOX 35 reported, using a highway cutout that is reserved for law enforcement. That is the little gap in the median where troopers sit with radar guns. It is not, as a rule, a rideshare shortcut.', '## Up the ramp, the wrong way', 'From there, according to the report, the driver sped the wrong way up the on-ramp, hugging the shoulder while traffic rushed toward the car. On-ramps, for the record, are a one-way experience. They are the waterslide of the highway system: you only go down.', 'In the video, Parnell can be heard gently suggesting they just get back on the interstate the right way. The driver\'s reply, per FOX 35: "No, we don\'t have to." It is the single most relaxed sentence ever spoken while facing oncoming traffic.', "Parnell told the station she didn't call 911 right away because she didn't want to startle the driver and make things more dangerous while she worked on getting out safely. No injuries were reported.", '## Uber pulls the plug', "Uber told FOX 35 that it had removed the driver's access to the platform. In a statement, the company said it couldn't imagine how terrifying the ride must have been, that every driver is responsible for knowing and obeying the rules of the road at all times, and that it has a team of former law enforcement professionals who work with police around the clock.", "So the driver's rating, presumably, is now somewhere below one star. Possibly in the negatives, the way he was driving.", '## Why nobody was arrested', "Here's the twist that surprises a lot of people. The Volusia County Sheriff's Office confirmed to FOX 35 that it received Parnell's report, but deputies could not arrest the driver on the spot because no officer witnessed the traffic violation.", "That doesn't mean the case is closed. The sheriff's office said a deputy can file an affidavit with the State Attorney's Office, which can review the video and decide whether the driving showed a willful or wanton disregard for the safety of people or property. That is the legal test for reckless driving in Florida, and FOX 35 reported the driver could still face charges.", 'Under Florida law, a first reckless driving conviction can bring up to 90 days in jail and a fine of up to $500, with tougher penalties if someone is hurt. The driver was not named and has not been charged, and like anyone accused of anything, he is presumed innocent.', '## The lesson', "Florida drivers have long debated the best way to handle a missed exit on I-95. The answer, it turns out, was never in doubt: take the next one. Your passenger, the people coming up the ramp and the State Attorney's Office will all thank you."], 'sources': [('FOX 35 Orlando', 'https://www.fox35orlando.com/news/passengers-terrifying-video-catches-uber-driver-heading-wrong-way-down-highway-on-ramp')]},
     {
         "slug": 'south-florida-woman-stolen-1992-mercedes-canal-tow-lien-30-years-later',

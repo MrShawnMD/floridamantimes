@@ -9,6 +9,19 @@ kind: "Haunted" | "Mystery" | "Cryptid" | "Strange"
 """
 
 PLACES = [
+    {'slug': 'weeki-wachee-mermaids',
+     'name': 'Weeki Wachee Springs Mermaids',
+     'city': 'Weeki Wachee',
+     'kind': 'Strange',
+     'emoji': '🧜\u200d♀️',
+     'blurb': "A state park where professional mermaids perform The Little Mermaid live, underwater, in a natural spring, while you watch through glass from a submerged 400-seat theater. The park's own "
+              'page warns parts of it may be scary for very young children, which is fair: there is a sea witch.',
+     'visit': "Weeki Wachee Springs State Park, Hernando County. Shows can be delayed or canceled for lightning or if it's below 50 degrees at showtime; check the park's site for the schedule.",
+     'source_name': 'Florida State Parks',
+     'source_url': 'https://www.floridastateparks.org/parks-and-trails/weeki-wachee-springs-state-park/mermaid-shows',
+     'image_prompt': 'Photorealistic, dreamy-but-strange underwater scene: fictional performers in shimmering mermaid tails gliding through crystal-clear blue spring water in front of a curved glass '
+                     'theater window, breathing from thin air hoses, bubbles rising, a turtle and a mullet drifting past, eelgrass swaying, faint silhouettes of an audience behind the glass in a dim '
+                     'submerged auditorium, shafts of sunlight from above, vintage 1950s roadside-attraction feel, invented fictional people only, no logos, no readable text'},
     {
         "slug": "robert-the-doll",
         "name": "Robert the Doll",

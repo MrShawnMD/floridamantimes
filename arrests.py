@@ -7,6 +7,56 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+    {'date': '2026-11-29',
+     'place': 'Cocoa Beach',
+     'county': 'Brevard',
+     'emoji': '🚔',
+     'headline': "Melbourne Beach's police chief allegedly flees a Cocoa Beach traffic stop and parks it in a construction site.",
+     'blurb': "Cocoa Beach police say the 51-year-old chief was speeding on South Orlando Avenue, didn't stop for lights and siren, then crashed at a construction site on South Atlantic Avenue. Police "
+              'say he refused sobriety exercises and a chemical test.',
+     'charge': 'Fleeing and eluding (felony), DUI, DUI with property damage, refusal to submit to testing',
+     'source_name': 'News 6 WKMG',
+     'source_url': 'https://www.clickorlando.com/news/local/2026/11/29/melbourne-police-chief-arrested-on-dui-related-charges-sheriffs-office-says/',
+     'story': 'melbourne-beach-police-chief-dui-fleeing-cocoa-beach-construction-site'},
+    {'date': '2026-11-26',
+     'place': 'Hurlburt Field',
+     'county': 'Okaloosa',
+     'emoji': '🚧',
+     'headline': "Woman drives through the Hurlburt Field main gate on Thanksgiving and says her car has explosives. It didn't.",
+     'blurb': 'Okaloosa County deputies say the 38-year-old went through the gate, stopped just past it, refused to get out and claimed there were explosives inside; her 10-year-old son was in the car. '
+              'Bomb teams found no explosives, WEAR reported, and the child went into protective custody.',
+     'charge': 'False report of planting a bomb; child abuse',
+     'source_name': 'WEAR ABC 3',
+     'source_url': 'https://weartv.com/news/local/deputies-woman-arrested-after-breaching-hurlburt-field-gate-claiming-explosives',
+     'image_prompt': 'Photorealistic, over-the-top scene at a military base main gate under a hot Florida sky: a plain silver minivan stopped awkwardly in a turnaround lane just past the gate arm, '
+                     "surrounded at a safe distance by sheriff's SUVs with flashing lights, a bomb squad robot rolling toward it on tank treads, fictional security officers in plain tactical gear "
+                     'watching from behind barriers, palm trees and pine scrub, heat shimmer, news-photo look, invented fictional people only, no insignia, no logos, no readable text'},
+    {'date': '2026-11-26',
+     'place': 'Bonita Springs',
+     'county': 'Lee',
+     'emoji': '💡',
+     'headline': "Bonita Springs' mayor allegedly meets a light pole at 12:30 a.m. on Thanksgiving.",
+     'blurb': "Lee County deputies say the mayor's vehicle left Old 41 Road at Wilson Street and hit a light pole; nobody was hurt. Per the arrest report cited by Gulf Coast News, he couldn't finish "
+              "field sobriety tests and didn't blow long enough for a valid breath sample.",
+     'charge': 'DUI (refusal to submit to testing); DUI with property damage',
+     'source_name': 'Gulf Coast News (WBBH)',
+     'source_url': 'https://www.gulfcoastnewsnow.com/article/bonita-springs-mayor-mike-gibson-dui-arrest/74550270',
+     'image_prompt': 'Photorealistic, over-the-top late-night scene on a quiet Southwest Florida road: a light pole leaning at a crazy angle with its lamp still glowing, the front bumper of a plain dark '
+                     "SUV pressed against its base, a sheriff's patrol car with flashing blue lights parked behind, a fictional deputy holding a small handheld breath-test device, palm trees and a "
+                     'small-town street sign with no readable text, cinematic night lighting, invented fictional people only, no logos, no readable text'},
+    {'date': '2026-11-10',
+     'place': 'Davenport',
+     'county': 'Polk',
+     'emoji': '🌳',
+     'headline': "Wanted man found hiding in the woods tells deputies his name is 'Jeremy.' It is not Jeremy.",
+     'blurb': 'Polk County deputies say a tipster sent them to the woods behind a U.S. 27 hotel, where the 40-year-old, wanted for failure to appear, gave a fake name. Deputies say he later admitted he '
+              'made it up because he knew about the warrant.',
+     'charge': 'Failure to appear warrant; giving a false name to law enforcement',
+     'source_name': 'Tampa Free Press',
+     'source_url': 'https://www.tampafp.com/davenport-man-wanted-on-warrant-nabbed-in-woods-while-giving-fake-name/',
+     'image_prompt': 'Photorealistic, over-the-top scene in a scrubby Central Florida pine woods behind a highway hotel: a fictional man in a wrinkled T-shirt peeking out from behind a skinny pine tree '
+                     "far too narrow to hide him, two fictional sheriff's deputies standing right in front of him with deadpan expressions and a notepad, a palmetto thicket, the back of a plain hotel "
+                     'building visible through the trees, afternoon light, news-photo look, invented fictional people only, no logos, no readable text'},
     {
         "date": '2026-11-23',
         "place": 'Orlando',
