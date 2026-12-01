@@ -30,7 +30,7 @@ from cams import CAMS  # noqa: E402
 import build  # noqa: E402
 
 KEY = os.environ.get("OPENAI_API_KEY", "").strip()
-MODELS = [m for m in [os.environ.get("OPENAI_IMAGE_MODEL", "gpt-image-2.5-flare"), "gpt-image-1.5"] if m]
+MODELS = [m for m in [os.environ.get("OPENAI_IMAGE_MODEL") or "gpt-image-2.5-flare", "gpt-image-1.5"] if m]
 QUALITY = os.environ.get("IMAGE_QUALITY", "medium")
 MAX = int(os.environ.get("MAX_IMAGES", "12"))
 
