@@ -7,6 +7,30 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-11-20',
+ 'place': 'Hialeah',
+ 'county': 'Miami-Dade',
+ 'emoji': '🐐',
+ 'headline': 'Police say a woman hot-glued cash to a goat and turned it loose in Hialeah traffic.',
+ 'blurb': 'Hialeah police say the 34-year-old glued money to a young goat, tied a rope around its neck and released it near Westland Mall; witnesses said she called it a "cursed goat" on Instagram. '
+          'The goat was hit and killed.',
+ 'charge': 'Aggravated animal cruelty resulting in death (felony)',
+ 'source_name': 'NBC 6 South Florida',
+ 'source_url': 'https://www.nbcmiami.com/news/local/hialeah-arrest-death-goat-viral-video/3891080/',
+ 'story': 'hialeah-woman-accused-hot-gluing-cash-to-goat-traffic'},
+{'date': '2026-11-13',
+ 'place': 'Ocala',
+ 'county': 'Marion',
+ 'emoji': '🧻',
+ 'headline': 'Diner tab: $20.29. Offered payment: credit card numbers handwritten on a napkin.',
+ 'blurb': 'Ocala police say a 61-year-old man ate at a downtown diner, said he could not pay, and handed over a napkin with numbers he called his card information. Police say he admitted the napkin '
+          'method had failed several times before, including in Sebastian.',
+ 'charge': 'Defrauding an innkeeper under $300 (misdemeanor)',
+ 'source_name': 'Ocala-News.com',
+ 'source_url': 'https://www.ocala-news.com/2026/11/29/homeless-man-accused-of-trying-to-pay-ocala-diner-tab-with-card-numbers-on-napkin/',
+ 'image_prompt': 'Photorealistic, over-the-top close-up inside a sunny small-town Florida diner: a crumpled white paper napkin on a Formica counter covered in shaky handwritten numbers, held up '
+                 "hopefully by a fictional older man's weathered hand, a fictional waitress in the background holding a receipt and an unimpressed expression, an empty plate with toast crumbs and a "
+                 'coffee mug, warm morning light through the blinds, news-photo look, invented fictional people only, no logos, no readable text'},
     {'date': '2026-11-27',
      'place': 'Stuart',
      'county': 'Martin',

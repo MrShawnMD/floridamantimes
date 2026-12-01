@@ -12,6 +12,96 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'hialeah-woman-accused-hot-gluing-cash-to-goat-traffic',
+ 'title': 'Florida Woman Accused of Hot-Gluing Cash to a Goat and Turning It Loose in Hialeah Traffic',
+ 'dek': 'Witnesses say she called it a "cursed goat" on Instagram. Police say the only thing truly cursed here was the plan.',
+ 'category': 'Florida Woman',
+ 'location': 'Hialeah, Miami-Dade County',
+ 'date': '2026-12-01',
+ 'emoji': '🐐',
+ 'color': '#65a30d',
+ 'image_prompt': 'Photorealistic, over-the-top dramatic dusk scene at a busy South Florida shopping-center intersection with palm trees, glowing store signs blurred into unreadable color and '
+                 'rush-hour headlights streaking past: a small white goat standing alert on a grassy median with a few green paper bills stuck to its fur, a frayed rope trailing from its neck, two '
+                 'fictional Hialeah police officers in the foreground kneeling and reaching out gently to coax it to safety, humid orange-and-purple sky, cinematic news-photo look, invented '
+                 'fictional people only, no logos, no readable text, no gore',
+ 'quick': 'Hialeah police say a 34-year-old Miami woman used a hot glue gun to stick cash to a young goat, tied a rope around its neck and released it into heavy traffic near Westland Mall around '
+          'Oct. 30. The goat was struck by a pickup and killed. She was arrested Nov. 20 on a felony charge of aggravated animal cruelty and has since been released on $10,000 bond; she says she is '
+          'innocent.',
+ 'body': ['There are a lot of ways to show off money in Miami. Gold chains. Yachts. A Lamborghini idling outside a café that sells $9 cafecitos. According to Hialeah police, one woman went with '
+          'something nobody has tried before: a goat.',
+          'Police say she hot-glued U.S. currency to a young goat, tied a rope around its neck and turned it loose in heavy traffic near Westland Mall. It did not end well for the goat, and on Nov. '
+          '20 it did not end well for her either.',
+          '## The video',
+          'Footage of a goat wandering through Hialeah traffic with dollar bills stuck to its fur started spreading on Oct. 30, NBC 6 reported, picked up by accounts that track the stranger side of '
+          'South Florida life.',
+          'According to the arrest warrant described by WPLG Local 10, witnesses told police the woman had posted Instagram stories showing her using a glue gun on the goat in a backyard, then '
+          'releasing it near the shopping center. Witnesses said she was laughing and called it a "cursed goat." Those posts, and later the account, were reportedly deleted once the videos went '
+          'viral.',
+          'For the record: there is no Florida tradition, folk custom or HOA bylaw that calls for gluing cash to livestock. We checked the vibe. The vibe is no.',
+          '## What happened to the goat',
+          'A witness told police a white pickup truck struck and killed the goat on Oct. 31, and surveillance video from a nearby business backed that up, according to NBC 6. Officers found the '
+          'animal the next morning near a Palmetto Expressway on-ramp, still covered in money with the rope around its neck.',
+          'Investigators said the collision was unavoidable and the driver will not be charged, WSVN reported. Police have not linked the driver to the woman.',
+          'Hialeah police also noted that plenty of people filmed the goat, but nobody called 911. A loose animal in traffic is a call to police or animal control, not just content.',
+          '## The arrest',
+          'Hialeah police arrested the 34-year-old Miami woman on Nov. 20 and charged her with one felony count of aggravated animal cruelty resulting in death. Police thanked the FBI, ICE, the '
+          'Miami-Dade Sheriff\'s Office and the Miami-Dade State Attorney\'s Office for their help, and said in a statement that they "were never going to let this slide."',
+          'She was released on $10,000 bond. When a Univision reporter caught up with her, she declined to talk at length, denied doing anything wrong and said police would have to prove it, '
+          'according to CubaHeadlines.',
+          'Police have not said why anyone would decorate a goat with cash. Investigators were seeking records from the deleted Instagram account.',
+          '## What the charge means',
+          'Under Florida law, aggravated animal cruelty is a third-degree felony, punishable by up to five years in prison and a $10,000 fine. The case now moves through the Miami-Dade courts, and '
+          'Hialeah police describe the investigation as open and active.',
+          'Like anyone accused of a crime, she is presumed innocent until proven guilty. As for the rest of us, a public service announcement: if you see a goat wearing money in rush-hour traffic, '
+          'put the phone down for a second and call it in. Nobody wins in that kind of economy.'],
+ 'sources': [('NBC 6 South Florida', 'https://www.nbcmiami.com/news/local/hialeah-arrest-death-goat-viral-video/3891080/'),
+             ('WPLG Local 10', 'https://www.local10.com/news/local/2026/11/20/woman-hot-glued-cash-to-goat-before-releasing-it-into-hialeah-traffic-causing-its-death-cops-say/'),
+             ('SFL Media', 'https://sfl.media/miami-woman-arrested-after-allegedly-hot-gluing-cash-to-baby-goat-and-releasing-it-into-traffic-where-it-was-killed/'),
+             ('CubaHeadlines', 'https://www.cubaheadlines.com/articles/346370')],
+ 'source_name': 'NBC 6 South Florida',
+ 'source_url': 'https://www.nbcmiami.com/news/local/hialeah-arrest-death-goat-viral-video/3891080/'},
+{'slug': 'maryland-woman-yells-at-power-crews-throws-lunchbox-rogue-and-vagabond',
+ 'title': "Maryland Woman Allegedly Screams at the Crew Fixing Her Power, Throws a Lineman's Lunchbox, Gets Charged as a 'Rogue and Vagabond'",
+ 'dek': "Three days without electricity after a Thanksgiving nor'easter. Police say her solution was to make the repair take longer.",
+ 'state': 'Maryland',
+ 'category': 'Across America',
+ 'location': 'Arnold, Maryland',
+ 'date': '2026-12-01',
+ 'emoji': '⚡',
+ 'color': '#2563eb',
+ 'image_prompt': 'Photorealistic, over-the-top suburban Maryland street scene the afternoon after a storm, downed tree limbs and leaves everywhere, a bucket truck raised high with a fictional '
+                 'lineworker in a hard hat frozen mid-repair at the top of a utility pole, below him a fictional barefoot woman in her sixties in a bathrobe mid-rant with arms flung wide, a metal '
+                 'lunchbox flying through the air with a sandwich and an apple tumbling out in slow motion, two other fictional crew members in hi-vis vests staring in disbelief, gray '
+                 "post-nor'easter sky, viral phone-video snapshot look, invented fictional people only, no logos, no readable text",
+ 'quick': 'Anne Arundel County police say a 62-year-old woman repeatedly yelled at a utility crew restoring power on Skyway Drive in Arnold on Nov. 29, climbed into a work vehicle and threw a '
+          'lunchbox. She was arrested after police say she resisted, and charged with disorderly conduct, resisting arrest and "rogue and vagabond." Her power had been out since a Thanksgiving '
+          "nor'easter.",
+ 'body': ['Everyone has a breaking point. For one Maryland woman, police say it arrived on day three without electricity, and the people who paid for it were the exact people standing on a pole '
+          'trying to turn her lights back on.',
+          "Anne Arundel County police say the 62-year-old yelled in the faces of a utility crew, climbed into one of their work vehicles and chucked a lineman's lunchbox. The internet promptly named "
+          'her "Powerline Patty." Prosecutors went with something more old-fashioned.',
+          '## The storm',
+          "A powerful nor'easter hit Maryland on Thanksgiving, knocking down trees and power lines and leaving tens of thousands of families in the dark, Patch reported. Crews from HTK, an "
+          'Ohio-based utility contractor, were working the 1100 block of Skyway Drive in Arnold when things got loud.',
+          'In the video that went viral on Facebook, the woman complains she had been without power since 8:30 p.m. on Nov. 26 and mocks the person filming, CBS Baltimore reported. Other outlets '
+          "reported she also took shots at the crew members' education, which is a bold move to make toward the only people in the neighborhood who know how to fix the problem.",
+          '## The lunchbox incident',
+          'Police were called around 2:30 p.m. on Sunday, Nov. 29, for a person yelling in the faces of utility workers. Crew members told officers she repeatedly confronted them, got into a work '
+          'vehicle and removed and threw a lunchbox.',
+          'Witnesses, police said, confirmed she was "causing a scene and hindering crews from completing repair work." In other words, the plan to get the power back faster involved stopping the '
+          'people getting the power back. Florida has seen a lot of hurricane-season meltdowns, and even we would call this one a strategic error.',
+          '## The arrest',
+          'Officers found her in a front yard. Police say she refused to follow instructions and physically resisted before being taken into custody. She was charged with disorderly conduct, '
+          'resisting and interfering with an arrest, and "rogue and vagabond," a Maryland charge that sounds like it was written for a pirate, according to Patch.',
+          'She was released on her own recognizance, and a trial hearing is set for Jan. 28, 2027. HTK said it was proud of its crews for staying professional.',
+          '## What happens next',
+          'Like anyone accused of a crime, she is presumed innocent until proven guilty. And to linemen everywhere working storm duty over a holiday weekend: we hope the next lunchbox you open stays '
+          'in your hands, and that the sandwich survived.'],
+ 'sources': [('CBS Baltimore', 'https://www.cbsnews.com/baltimore/news/annapolis-maryland-woman-arrested-viral-utility-crews-lineman/'),
+             ('Patch', 'https://patch.com/maryland/annapolis/annapolis-woman-facing-charges-after-yelling-utility-workers-throwing-lunch-box'),
+             ('International Business Times', 'https://www.ibtimes.co.uk/maryland-woman-arrested-confronting-storm-recovery-linemen-1835883')],
+ 'source_name': 'CBS Baltimore',
+ 'source_url': 'https://www.cbsnews.com/baltimore/news/annapolis-maryland-woman-arrested-viral-utility-crews-lineman/'},
     {'slug': 'stuart-ups-worker-accused-stealing-46000-pokemon-cards',
      'title': 'Florida Man Allegedly Swipes $46,000 in Pokémon Cards at UPS, Sells Some to the Dealer the Buyer Was Already Calling',
      'dek': 'A labeling error parked the shipment at a Stuart UPS facility. The sheriff says he tried to catch them all and got caught instead.',
