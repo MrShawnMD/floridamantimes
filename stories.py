@@ -12,6 +12,173 @@ Fields:
 """
 
 STORIES = [
+    {'slug': 'stuart-ups-worker-accused-stealing-46000-pokemon-cards',
+     'title': 'Florida Man Allegedly Swipes $46,000 in Pokémon Cards at UPS, Sells Some to the Dealer the Buyer Was Already Calling',
+     'dek': 'A labeling error parked the shipment at a Stuart UPS facility. The sheriff says he tried to catch them all and got caught instead.',
+     'category': 'Florida Man',
+     'location': 'Stuart, Martin County',
+     'date': '2026-12-01',
+     'emoji': '🃏',
+     'color': '#ca8a04',
+     'image_prompt': 'Photorealistic, over-the-top scene inside a cavernous Florida package warehouse at night: a fictional middle-aged man in a plain brown work uniform tiptoeing away from a conveyor '
+                     'belt with an enormous, teetering armful of shiny sealed trading-card packs and collector boxes glowing like treasure, a single box with a torn shipping label left behind on the '
+                     "belt, two fictional sheriff's detectives silhouetted in the open loading-bay door with flashlights, palm trees and a humid purple Florida sky outside, dramatic heist-movie "
+                     'lighting, news-photo look, invented fictional people only, no logos, no cartoon characters, no readable text',
+     'quick': "The Martin County Sheriff's Office says a 40-year-old Stuart UPS employee stole 52 packs of Pokémon cards, valued at roughly $46,000 to $48,000, after a labeling error left the shipment "
+              'sitting at the Stuart facility. Detectives say he sold some to a local dealer, who unknowingly offered them to the very collector hunting for his missing order. He was arrested Nov. 27 on '
+              'felony grand theft and dealing in stolen property, and the remaining cards were found at his home.',
+     'body': ["Every Pokémon fan knows the motto: gotta catch 'em all. Martin County detectives say one UPS worker in Stuart took that a little too literally, and it turns out the deputies were the ones "
+              'holding the Poké Ball.',
+              "According to the Martin County Sheriff's Office, a 40-year-old UPS employee walked off with an entire shipment of collectible Pokémon cards worth about $46,000. The scheme unraveled "
+              'thanks to a very small world: the dealer he sold them to was already talking to the man who had ordered them.',
+              '## The missing order',
+              'Per the arrest affidavit described by TCPalm, a collector had ordered 52 packages of cards, due for delivery Nov. 25 to The UPS Store on SW Martin Downs Boulevard in Palm City. Three of '
+              'them were "Legendary Collection" items valued at $8,000 each. The rest were valued between $220 and $900 apiece.',
+              'Then a labeling error sent the shipment back to the UPS facility on SE Miami Avenue in Stuart, where it sat. Detectives say the 40-year-old was the only employee with access to it while '
+              'it was being processed.',
+              'For the record, that is the trading-card equivalent of leaving a pallet of Publix subs unattended at a tailgate.',
+              "## The world's smallest card market",
+              'The collector went to UPS locations in Palm City and Stuart trying to track down his order, the sheriff said. Meanwhile, according to investigators, the employee had taken all 52 packs '
+              'and sold some of them to a local card dealer.',
+              "The dealer had no idea the cards were stolen, the sheriff's office said. He did, however, know a customer was hunting for exactly those cards, so he offered to sell some to him. The "
+              'collector found it more than a little suspicious that a local shop suddenly had his missing order in stock.',
+              "The dealer cooperated with detectives, and investigators found the rest of the packs at the employee's home. Sheriff John Budensiek told TCPalm the man expressed remorse and helped "
+              'retrieve the items.',
+              'Budensiek summed it up the only way a Florida sheriff could: "He was going to catch them all but got himself caught."',
+              '## The charges',
+              'The employee was arrested Nov. 27 and charged with felony grand theft and dealing in stolen property, and he was booked into the Martin County Jail on a $40,000 bond. In Florida, grand '
+              'theft of property worth $20,000 to $100,000 is a second-degree felony, as is dealing in stolen property; each can carry up to 15 years in prison.',
+              'Reports differ slightly on the total, with the sheriff and TCPalm citing $46,000 and other outlets reporting $48,000. Either way, that is a lot of cardboard. Pokémon cards have become '
+              'serious money over the last few years, with sealed packs and rare cards trading like tiny, shiny stocks, and package thefts tied to the hobby have been popping up around the country.',
+              '## What happens next',
+              'The case now moves through the Martin County courts. Like anyone accused of a crime, the employee is presumed innocent until proven guilty. As for the collector, his cards are back, and '
+              'he has learned a lesson every Floridian eventually learns: sometimes the fastest delivery is the one the sheriff makes.'],
+     'sources': [('TCPalm (via Yahoo News)', 'https://yahoo.com/news/articles/florida-man-accused-pokemon-card-182532831.html'),
+                 ('News4JAX', 'https://www.news4jax.com/news/local/2026/11/30/ups-employee-arrested-after-nearly-50k-in-pokemon-cards-stolen-from-florida-facility/'),
+                 ('FOX 13 (via FOX6)', 'https://www.fox6now.com/news/ups-employee-accused-stealing-pokemon-cards-florida')]},
+    {'slug': 'bradenton-pig-low-speed-pursuit-pony-loose-thanksgiving',
+     'title': "Bradenton's Holiday Barnyard Breakout: A Pig Leads Police on a 'Low-Speed Pursuit' Days After a Pony Goes Missing",
+     'dek': "Police said the pig showed no intention of complying. The pony, meanwhile, is living it up on a sheriff's farm while deputies look for his owner.",
+     'category': 'Wild Florida',
+     'location': 'Bradenton, Manatee County',
+     'date': '2026-12-01',
+     'emoji': '🐖',
+     'color': '#db2777',
+     'image_prompt': 'Photorealistic, over-the-top Monday-morning scene on a quiet Bradenton, Florida residential street lined with palms and chain-link fences: a determined pink-and-black pig trotting '
+                     'down the middle of the road with its snout in the air, followed at a crawl by a police patrol car with its lights on and two fictional officers walking behind it with arms '
+                     "outstretched like they're herding, a brown-and-white pony watching from behind a fence in the background, golden morning light, comic action-movie energy, news-photo look, invented "
+                     'fictional people only, no logos, no readable text',
+     'quick': 'Bradenton police say a pig crossed property lines and led officers on what they called a "low-speed pursuit" on Monday morning, Nov. 30. Days earlier, on Thanksgiving, Manatee County '
+              "deputies found a brown-and-white pony loose in Bradenton's Elwood Park area. The pony is being cared for at the sheriff's office LIFE Program farm while deputies look for his owner.",
+     'body': ['Some cities get a Thanksgiving parade. Bradenton got a livestock jailbreak in two acts.',
+              'First, a pony went wandering on Thanksgiving Day. Then, on Monday morning, a pig decided property lines were more of a suggestion and led Bradenton police on what officers described as a '
+              '"low-speed pursuit." As far as we know, no one was ever in serious danger of being outrun.',
+              '## Act one: the pony',
+              "Manatee County deputies found a brown-and-white gelding loose in the Elwood Park area of Bradenton on Thanksgiving, Nov. 26, WWSB reported. Deputies took him to the sheriff's office LIFE "
+              'Program farm, where he is being cared for while they try to find out who he belongs to.',
+              "The reports don't say how he got loose, how long he was out, or what his name is, Parade noted. Which means somewhere in Manatee County, a pony spent Thanksgiving doing exactly what the "
+              'rest of us wanted to do: skip the small talk and leave.',
+              "If he's yours, the sheriff's office asks you to call 941-747-3011, extension 2260, or contact Sgt. Robert Hendrickson.",
+              '## Act two: the pig',
+              'On Monday morning, Nov. 30, the Bradenton Police Department said a pig "crossed property lines and led officers on a \'low-speed pursuit,\'" according to WWSB. The department described '
+              'the whole thing in a social media post, and it clearly had fun writing it.',
+              'Police described the suspect as a pig "with no regard for property lines," and said it had absolutely no intention of complying with officers. The post also worked in the phrase "ham on '
+              'the lam," which we would have stolen if they hadn\'t gotten there first.',
+              'A low-speed pursuit, for those keeping score, is the opposite of the 130-mph Corvette chases that usually make the news around here. Picture a patrol car idling behind a pig while it '
+              'inspects a hedge. Picture the paperwork. Picture the officer trying to explain to the sergeant why the suspect would not respond to verbal commands.',
+              '## Two different agencies, one very busy week',
+              "The two cases were handled by different agencies: the pony by the Manatee County Sheriff's Office, the pig by Bradenton police. Neither animal faces charges, and neither owner has been "
+              'named publicly.',
+              'Florida, of course, has a long tradition of animals making a break for it, from runaway sheep herded by Bradenton officers earlier this fall to goats loitering on busy roads. Manatee '
+              'County is apparently going for a full barnyard set.',
+              '## What happens next',
+              "Deputies are still looking for the pony's owner. The pig's whereabouts after the pursuit weren't detailed. Our advice to both: the holidays are almost over, and someone at home misses "
+              'you. Probably.'],
+     'sources': [('ABC7 WWSB', 'https://www.mysuncoast.com/2026/11/30/bradenton-police-say-pig-led-officers-low-speed-pursuit/'),
+                 ('ABC7 WWSB', 'https://www.mysuncoast.com/2026/11/30/deputies-seek-owner-pony-found-loose-bradenton/'),
+                 ('Parade (via Yahoo News)', 'https://www.yahoo.com/news/articles/florida-pony-found-loose-thanksgiving-220820268.html')]},
+    {'slug': 'hawaii-judge-tosses-felony-case-over-758-in-peanut-butter-cups',
+     'title': 'Hawaii Man Faced Up to Five Years in Prison Over $7.58 in Peanut Butter Cups. A Judge Tossed the Case.',
+     'dek': 'Police found him and the wrappers across the street at Kapiolani Park. The candy did not survive the investigation.',
+     'state': 'Hawaii',
+     'category': 'Across America',
+     'location': 'Honolulu, Hawaii',
+     'date': '2026-12-01',
+     'emoji': '🍫',
+     'color': '#ea580c',
+     'image_prompt': 'Photorealistic, over-the-top scene in a sunny Waikiki park with tall palm trees and Diamond Head in the distance: a fictional man in a faded aloha shirt sitting on a park bench '
+                     'holding a few crumpled orange candy wrappers with no logos or text, looking up in surprise as two fictional Honolulu police officers approach holding a clipboard, and an enormous, '
+                     'comically oversized courtroom gavel looming in the bright blue sky above like a thundercloud, vivid tropical color, cinematic news-photo look, invented fictional people only, no '
+                     'logos, no brand names, no readable text',
+     'quick': "A Honolulu judge has dismissed, with prejudice, a felony case against a man accused of taking three packets of Reese's Peanut Butter Cups from a Waikiki convenience store in January 2025, "
+              'Hawaii News Now reported. Because of prior theft convictions, he had been charged with habitual property crime and faced up to five years in prison. The judge put the value of the candy '
+              'at $7.58.',
+     'body': ['Florida has given the world candy-theft arrests, a sword fight over coffee sugar and a 911 call about a Jell-O shot. Hawaii would like everyone to know it, too, can turn a sweet tooth '
+              "into a courtroom drama. The difference: Hawaii's ended with a judge saying, essentially, enough.",
+              "A Honolulu judge has thrown out a felony case against a man accused of taking three packets of Reese's Peanut Butter Cups from a Waikiki convenience store, Hawaii News Now reported. The "
+              'candy, per the judge, was worth $7.58.',
+              '## The great Waikiki candy caper',
+              'According to the filing described by HNN, the case started in January 2025, when a store manager reported that a man took three packets of peanut butter cups. When he was told to put them '
+              'by the register, the manager said, he handed one back and walked out with the other two.',
+              'Police later found him across the street at Kapiolani Park. They also found the wrappers. The evidence, it is safe to say, had already been eaten.',
+              '## Why candy became a felony',
+              'Normally, a few dollars of chocolate is petty theft. But the man had prior theft convictions, HNN reported, so prosecutors charged him with habitual property crime, a felony. In 2023 he '
+              'had been found guilty of that same charge over a jacket taken from a Waikiki ABC Store and received probation. Earlier petty theft cases involved Vietnamese food and merchandise from a '
+              '7-Eleven.',
+              'If convicted this time, he faced up to five years in prison. For two peanut butter cups. That is roughly two and a half years per cup.',
+              '## The judge weighs in',
+              'The man pleaded not guilty. His attorney, Benjamin Lowenthal, asked the court to dismiss the case and to strike a sentencing enhancement. On Monday, Judge Paul Wong dismissed the case '
+              'with prejudice, which means it cannot be refiled over the same alleged conduct.',
+              'Lowenthal told HNN that "prison for candy is not the solution," adding that the Legislature has found it costs $307 a day to incarcerate a person. Run the math and a five-year sentence '
+              'would cost taxpayers a lot more than $7.58.',
+              '## The takeaway',
+              'The case is over, and the man was not convicted of anything in this one, so in the eyes of the law he remains innocent of the candy charge. Florida, take notes: sometimes the most '
+              'sensible ending to a weird crime story is a judge with a calculator.'],
+     'sources': [('Hawaii News Now', 'https://www.hawaiinewsnow.com/2026/12/01/judge-dismisses-hawaii-felony-case-involving-peanut-butter-cups/')]},
+    {'slug': 'texas-bar-owner-accused-punching-bartender-after-hurricane-shot',
+     'title': "Texas Bar Owner Allegedly Orders a 'Hurricane Shot,' Gets the Slap He Paid For, Then Punches the Bartender",
+     'dek': "The novelty shot comes with a splash of water and a slap to the face. Police say he agreed to the slap, and then didn't take it well.",
+     'state': 'Texas',
+     'category': 'Across America',
+     'location': 'College Station, Texas',
+     'date': '2026-12-01',
+     'emoji': '🌀',
+     'color': '#0369a1',
+     'image_prompt': 'Photorealistic, over-the-top late-night scene inside a dim, jungle-themed college-town nightclub packed with fake palm fronds, vines and green neon: a fictional young bartender '
+                     'perched on the bar mid-motion tossing a glass of water that sprays dramatically through the air toward a fictional startled young man in a button-down shirt, droplets frozen in the '
+                     'neon light, a row of shot glasses on the bar, a crowd of fictional patrons gasping in the background, cinematic freeze-frame lighting, news-photo look, invented fictional people '
+                     'only, no logos, no readable text',
+     'quick': 'College Station police say the 29-year-old owner of a Northgate nightclub ordered a "hurricane shot" at his own bar around 1:25 a.m. Saturday, Nov. 28. The novelty shot includes the '
+              "bartender throwing water in the customer's face and slapping them; police say he agreed to the slap, then punched her in the face. He was charged with assault causing bodily injury and "
+              'released on a $5,000 bond.',
+     'body': ['There are drinks with umbrellas. There are drinks that come on fire. And then there is the "hurricane shot," a novelty order that, per police, comes with a splash of water to the face and '
+              'a slap from your bartender. It is the only cocktail where the garnish is regret.',
+              "In College Station, Texas, police say one customer took his hurricane shot and then made it a whole lot worse. That customer, according to KBTX and the Houston Chronicle, was the bar's "
+              'owner.',
+              '## How the shot is supposed to go',
+              'According to police documents described by KBTX, the hurricane shot is a "slap shot": the bartender throws water in the customer\'s face and slaps them. That is the product. That is what '
+              'you are ordering. It is printed, presumably, somewhere near the menu.',
+              'Around 1:25 a.m. on Saturday, Nov. 28, the 29-year-old owner of a jungle-themed nightclub in the Northgate district near Texas A&M ordered one, police said. The bartender told police she '
+              'asked if he was okay with the slap, and he agreed.',
+              '## How it actually went',
+              "A 22-second surveillance video shared with KBTX shows the bartender sitting on the bar, tossing water on him and slapping him. About six seconds later, according to the station's "
+              'description of the video, he balls up his right hand and punches her in the face.',
+              'A witness pulled him away before staff stepped in, police said. Officers later saw redness on the bartender\'s left cheek. Police wrote that his presence posed a "continuing threat of '
+              'violence" if he stayed at the bar.',
+              'So, to recap: a man ordered a slap, at his own bar, from his own employee, said yes to the slap, received the slap, and then, police say, punched back. That is the bar-owner version of '
+              'ordering the ghost pepper wings and suing the kitchen.',
+              '## The charge',
+              'He was charged with assault causing bodily injury, a Class A misdemeanor in Texas that can carry up to a year in jail and a $4,000 fine, the Chronicle reported. He was released from the '
+              'Brazos County Jail on Saturday on a $5,000 bond.',
+              '## And then there was a fire',
+              'Because one weird weekend was not enough, College Station firefighters were called to a fire in a utility room at the same bar around 4 a.m. Sunday, KBTX reported. Sprinklers controlled '
+              'it before firefighters arrived, and investigators believe an overheated ventilation fan started it. The bar posted that it plans to reopen Thursday.',
+              '## What happens next',
+              'The case heads through the Brazos County courts, and he is presumed innocent until proven guilty. The lesson is universal, from Northgate to Panama City Beach: if you order the slap, take '
+              'the slap.'],
+     'sources': [('KBTX', 'https://www.kbtx.com/2026/11/28/northgate-bar-owner-arrested-after-hurricane-shot-goes-wrong/'),
+                 ('KBTX', 'https://kbtx.com/2026/11/30/college-station-firefighters-respond-fire-inside-bar-same-weekend-owner-is-arrested-assault'),
+                 ('Houston Chronicle (via Yahoo News)', 'https://www.yahoo.com/news/articles/texas-m-area-bar-owner-192910238.html')]},
     {'slug': 'palm-harbor-homeowner-fires-shotgun-near-lake-tarpon-duck-hunters',
      'title': 'Florida Man Allegedly Fires a Shotgun Toward Duck Hunters to Show Them How Annoying Gunshots Are',
      'dek': 'He told deputies the shotgun was out for a rat in his trash can. The hunters say the round landed 20 yards away.',

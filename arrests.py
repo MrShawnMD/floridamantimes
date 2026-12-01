@@ -7,6 +7,43 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+    {'date': '2026-11-27',
+     'place': 'Stuart',
+     'county': 'Martin',
+     'emoji': '🃏',
+     'headline': 'UPS worker allegedly pockets $46,000 in Pokémon cards, sells some to the dealer the buyer was already calling.',
+     'blurb': 'Martin County deputies say the 40-year-old took all 52 packs after a labeling error left the shipment at a Stuart UPS facility. The dealer unknowingly offered some to the collector, and '
+              "the rest turned up at the employee's home.",
+     'charge': 'Grand theft (felony); dealing in stolen property',
+     'source_name': 'TCPalm (via Yahoo News)',
+     'source_url': 'https://yahoo.com/news/articles/florida-man-accused-pokemon-card-182532831.html',
+     'story': 'stuart-ups-worker-accused-stealing-46000-pokemon-cards'},
+    {'date': '2026-11-30',
+     'place': 'Polk County',
+     'county': 'Polk',
+     'emoji': '🩳',
+     'headline': 'Golf cart thief in plaid pajamas gets spooked by porch lights, swipes an ATV instead, then hides in the water.',
+     'blurb': "Polk deputies say neighbors flipped on their lights around 12:30 a.m. and scared off a 21-year-old trying to take a golf cart. The sheriff's helicopter spotted him on a stolen ATV, and he "
+              'ditched it to hide in water. Sheriff Grady Judd: "Now he\'s got soggy pajamas."',
+     'charge': 'Charges not detailed in initial reports',
+     'source_name': 'Tampa Free Press',
+     'source_url': 'https://www.tampafp.com/plaid-pajamas-a-stolen-atv-and-a-dip-in-the-water-polk-county-sheriff-details-late-night-chase/',
+     'image_prompt': 'Photorealistic, over-the-top midnight scene at a Florida mobile home community pond: a fictional young man in soaking-wet red plaid pajamas crouched up to his chest in dark water '
+                     "among lily pads, trying very hard to look like a log, an abandoned four-wheeler parked crookedly on the grass bank, a sheriff's helicopter spotlight blasting down on him from "
+                     'above, porch lights glowing in the background, news-photo look, invented fictional people only, no logos, no readable text'},
+    {'date': '2026-11-27',
+     'place': 'North Fort Myers',
+     'county': 'Lee',
+     'emoji': '🚁',
+     'headline': "Man allegedly aims a green laser at the sheriff's helicopter, forgetting helicopters can follow you.",
+     'blurb': 'Lee County deputies say Aviation Unit pilots watched a 34-year-old point a green laser at their aircraft, kept him in sight until ground units arrived, and found the laser in the grass '
+              'nearby. Deputies say he resisted.',
+     'charge': 'Pointing a laser light at a driver or pilot; obstruction without violence',
+     'source_name': 'WBBH Gulf Coast News',
+     'source_url': 'https://www.gulfcoastnewsnow.com/article/lee-county-man-arrested-laser-at-helicopter/74567379',
+     'image_prompt': "Photorealistic, over-the-top night scene in a North Fort Myers neighborhood: a bright green laser beam slicing up through the humid sky toward a sheriff's helicopter whose powerful "
+                     "spotlight is aimed straight back down at a fictional startled man in shorts and flip-flops standing in a grassy yard, palm silhouettes, deputies' flashlights approaching, cinematic "
+                     'action-movie lighting, news-photo look, invented fictional people only, no logos, no readable text'},
     {'date': '2026-11-26',
      'place': 'Palm Harbor',
      'county': 'Pinellas',
