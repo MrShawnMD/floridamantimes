@@ -7,6 +7,42 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-01',
+ 'place': 'Tampa',
+ 'county': 'Hillsborough',
+ 'emoji': '🏈',
+ 'headline': 'A Hall of Famer asks for public records, gets told to wait, and deputies say it ends with a shoved sergeant.',
+ 'blurb': "The Hillsborough County Sheriff's Office says the former Buccaneers star became combative at the HCSO Records Unit in Ybor City when told his request had to be processed first. After "
+          'about an hour of de-escalation, deputies say he pushed a sergeant while being escorted out.',
+ 'charge': 'Battery on a law enforcement officer, resisting an officer with violence, trespass in an occupied structure',
+ 'source_name': "Hillsborough County Sheriff's Office",
+ 'source_url': 'https://www.teamhcso.com/News/PressRelease/dfa2fd50-98fd-4b05-a803-802d93184421/26-208',
+ 'story': 'warren-sapp-arrested-hillsborough-records-request-pushed-sergeant'},
+{'date': '2026-11-27',
+ 'place': 'New Port Richey',
+ 'county': 'Pasco',
+ 'emoji': '🛒',
+ 'headline': 'Man allegedly flashes his brights at the Black Friday line outside Five Below, then drives onto the sidewalk.',
+ 'blurb': 'Deputies say the 37-year-old shouted profanities at people camped out to be among the first 12 customers, then drove over the curb and into the bushes when a fourth person walked up. All '
+          'four told deputies they feared he would run them over.',
+ 'charge': 'Aggravated assault (multiple counts)',
+ 'source_name': 'WFLA',
+ 'source_url': 'https://www.wfla.com/news/pasco-county/new-port-richey-man-threatened-to-run-over-black-friday-shoppers-deputies-say/',
+ 'story': 'new-port-richey-man-five-below-black-friday-line-drove-onto-sidewalk'},
+{'date': '2026-12-01',
+ 'place': 'St. Petersburg',
+ 'county': 'Pinellas',
+ 'emoji': '🥋',
+ 'headline': 'Driver mad about slow driving allegedly follows two martial arts instructors into a 7-Eleven. Bad pick.',
+ 'blurb': 'St. Petersburg police say a man angry that the instructors were driving too slowly followed them into a 7-Eleven near 30th Avenue North and 16th Street North and reached for a gun. One '
+          'instructor restrained him while the other secured the weapon; nobody was hurt.',
+ 'charge': 'Assault with a deadly weapon',
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/mma-instructors-disarm-man-inside-st-pete-gas-station',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a brightly lit Florida convenience store at lunchtime, slushie machines and snack aisles in the background with unreadable signs, a '
+                 'fictional fit martial arts instructor in a gym t-shirt calmly pinning a fictional angry man to the tile floor in a textbook hold while a second fictional instructor stands nearby '
+                 "holding something away safely at arm's length, a fictional cashier ducking behind the counter with wide eyes, packets of chips scattered across the floor, security-camera still "
+                 'look with slight fisheye, invented fictional people only, no logos, no readable text, no visible gun barrel pointed at anyone'},
 {'date': '2026-11-20',
  'place': 'Hialeah',
  'county': 'Miami-Dade',

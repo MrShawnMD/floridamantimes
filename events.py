@@ -6,6 +6,16 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2026-12-31',
+ 'end': '2026-12-31',
+ 'name': "Key West New Year's Eve Drops: Conch Shell, Red Shoe & Pirate Wench",
+ 'city': 'Key West',
+ 'emoji': '🐚',
+ 'tags': ["New Year's Eve", 'Only in Florida'],
+ 'blurb': "Forget the Times Square ball. At midnight Key West lowers a giant glowing conch shell at Sloppy Joe's (33rd year), a drag queen in a giant glittering red high heel from the Bourbon St. "
+          "Pub balcony, and a pirate wench down a tall ship's mast at Schooner Wharf Bar.",
+ 'link': 'https://visitfloridakeys.com/plan-your-trip/plan-book/insiders-guide/NewYearsEveDrops',
+ 'confirmed': True},
     {'start': '2026-12-05',
      'end': '2026-12-05',
      'name': 'Fort Myers Beach Christmas Boat Parade (38th annual)',

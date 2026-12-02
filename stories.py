@@ -12,6 +12,261 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'warren-sapp-arrested-hillsborough-records-request-pushed-sergeant',
+ 'title': 'Warren Sapp Wanted Public Records. Deputies Say He Shoved a Sergeant Instead.',
+ 'dek': 'The paperwork just needed processing. Deputies say the Hall of Famer did not like waiting, and an hour of de-escalation later, things got physical.',
+ 'category': 'Florida Man',
+ 'location': 'Tampa (Ybor City), Hillsborough County',
+ 'date': '2026-12-02',
+ 'emoji': '🏈',
+ 'color': '#b91c1c',
+ 'image_prompt': 'Photorealistic, over-the-top dramatic scene inside a bright, bland government records office lobby in Tampa with a long service counter, take-a-number machine and rows of plastic '
+                 'chairs: a towering fictional man in a tracksuit leaning over the counter mid-argument with arms spread wide, a stack of paper forms flying into the air like confetti, a calm '
+                 "fictional records clerk behind thick glass holding up one finger, two fictional sheriff's deputies in green uniforms stepping in from the side, a bewildered fictional citizen in "
+                 'the background clutching a number ticket, harsh fluorescent light, bodycam-still look with slight fisheye, invented fictional people only, no logos, no readable text, no badges '
+                 'with text',
+ 'quick': "The Hillsborough County Sheriff's Office says Pro Football Hall of Famer Warren Sapp, 53, made a public records request at the HCSO Records Unit in Ybor City on Tuesday, Dec. 1, then "
+          'became combative when told it had to be processed first. After about an hour of attempts to calm him down, deputies trespassed him, and they say he pushed a sergeant on the way out. He '
+          'was charged with battery on a law enforcement officer, resisting an officer with violence and trespass.',
+ 'body': ['Public records are a beautiful thing in Florida. The Sunshine State lets almost anybody walk into a government office and ask for almost anything. The one catch is the same catch as the '
+          'DMV, the deli counter at Publix and every theme park ride ever built: you have to wait.',
+          "According to the Hillsborough County Sheriff's Office, Warren Sapp did not want to wait. And by the time Tuesday afternoon was over, the former Buccaneers great had a very different set "
+          'of documents with his name on them.',
+          '## The request',
+          "Sapp, 53, went to the HCSO Records Unit at the Sheriff's Operations Center in Ybor City on Tuesday, Dec. 1, the sheriff's office said in a news release. He put in a public records "
+          'request. The records custodian took it and told him the request had to be processed before he could look at anything.',
+          "That, deputies say, is where it went sideways. The sheriff's office says Sapp became angry and confrontational with several staff members, cursed, and caused a disturbance while another "
+          'citizen was trying to do business at the counter. FOX 13 reported that body camera video shows him cursing and making a scene. Officials have not said what records he was asking for.',
+          'A quick reminder for everyone at home: "processing" is not a conspiracy. It is a person finding a file.',
+          '## The hour',
+          'Deputies spent roughly an hour trying to de-escalate, according to the release. That is longer than most first quarters. When it did not work, they decided to trespass him from the '
+          'building.',
+          "While deputies escorted him out, the sheriff's office says, Sapp became confrontational again and pushed an HCSO sergeant who was helping with the escort. He was arrested on the spot "
+          'around 3:55 p.m.',
+          'Sheriff Chad Chronister did not mince words. He said Sapp keeps pushing the limits to stay in the spotlight, and added that putting hands on a deputy "is not a publicity stunt."',
+          '## Not his first records-counter showdown',
+          'This is not the first time in 2026 that a Florida government lobby has hosted a Warren Sapp production. In May, WSVN reported he was charged with interfering with city employees after an '
+          'April confrontation at Hollywood City Hall, where police said he tried to get into areas of the building that are not open to the public. A judge put him on pretrial supervision and '
+          "barred him from the Hollywood Police Department's records division.",
+          'Back in 2024, Okeechobee County deputies detained him after he would not give his name during an investigation. Prosecutors later said that case would not support a conviction, and Sapp '
+          'filed a $20 million claim alleging his civil rights were violated, WPTV reported.',
+          '## What the charges mean',
+          'Sapp faces three charges: battery on a law enforcement officer, resisting an officer with violence, and trespass in an occupied structure or conveyance. Under Florida law, battery on a '
+          'law enforcement officer is bumped up to a third-degree felony, and resisting with violence is also a third-degree felony. Each can carry up to five years in prison. The trespass charge is '
+          'a misdemeanor.',
+          "The sheriff's office called it an active investigation. As of Tuesday evening, reports did not include a statement from Sapp or an attorney.",
+          'So the lesson, for Hall of Famers and regular folks alike: the records will come. The sergeant does not need to be moved to make them come faster. Sapp is presumed innocent, and like '
+          'everyone else in that lobby, he will get his turn in court.'],
+ 'sources': [("Hillsborough County Sheriff's Office", 'https://www.teamhcso.com/News/PressRelease/dfa2fd50-98fd-4b05-a803-802d93184421/26-208'),
+             ('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/warren-sapp-arrested-pro-football-hall-famer-accused-pushing-hcso-sergeant'),
+             ('ESPN / Associated Press', 'https://www.espn.com/nfl/story/_/id/50658525/warren-sapp-arrested-accused-shoving-officer-records-request'),
+             ('WSVN 7News', 'https://wsvn.com/news/local/broward/nfl-hall-of-famer-warren-sapp-charged-with-obstructing-hollywood-city-hall-staff/'),
+             ('Florida Statutes 784.07', 'https://www.flsenate.gov/Laws/Statutes/2026/784.07')],
+ 'source_name': "Hillsborough County Sheriff's Office",
+ 'source_url': 'https://www.teamhcso.com/News/PressRelease/dfa2fd50-98fd-4b05-a803-802d93184421/26-208'},
+{'slug': 'new-port-richey-man-five-below-black-friday-line-drove-onto-sidewalk',
+ 'title': "Florida Man Accused of Driving Onto Sidewalk at Five Below's Black Friday Line",
+ 'dek': 'They were hoping to be among the first 12 customers. Deputies say he was hoping to scare them out of line.',
+ 'category': 'Florida Man',
+ 'location': 'New Port Richey, Pasco County',
+ 'date': '2026-12-02',
+ 'emoji': '🛒',
+ 'color': '#7c3aed',
+ 'image_prompt': 'Photorealistic, over-the-top late-night strip-mall parking lot in Pasco County just before midnight, sodium lights buzzing, a small group of fictional shoppers in hoodies and '
+                 'folding camp chairs bundled in blankets on the sidewalk outside a dark discount store with an unreadable bright sign, an old sedan with its headlights blazing and one front tire up '
+                 "on the curb crushing a row of landscaping bushes, leaves and mulch flying, the campers leaping up in alarm, a Pasco sheriff's cruiser with lights glowing in the distance, "
+                 'phone-snapshot news look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Pasco County deputies say a 37-year-old New Port Richey man flashed his lights and shouted profanities at people camped outside the Five Below on Strength Avenue just before midnight on '
+          'Black Friday, then drove onto the sidewalk when a fourth person walked up, damaging bushes and his own car. All four told deputies they feared he would run them over; one was a minor. He '
+          'was charged with multiple counts of aggravated assault.',
+ 'body': ['Black Friday brings out the best in people. The thermoses. The folding chairs. The quiet sidewalk friendships of strangers united by a single goal: getting through the door before the '
+          'good stuff is gone.',
+          'And then, every so often, it brings out somebody in a car.',
+          '## The line',
+          'Just before midnight on Black Friday, Nov. 27, three people were camped outside the Five Below on Strength Avenue in New Port Richey, WFLA reported. They were hoping to be among the first '
+          '12 customers through the door.',
+          'Twelve. Not a thousand. Not a stampede. A dozen. This was the coziest Black Friday line in Florida, and Pasco County deputies say a 37-year-old New Port Richey man decided it needed some '
+          'excitement.',
+          '## The headlights',
+          'According to deputies, the man sat in his car in the parking lot, flashed his lights at the campers and shouted profanities at them. It is unclear what he hoped to accomplish. You cannot '
+          'honk your way to the front of a line you are not in.',
+          'Then a fourth person walked up to join the group. That is when, deputies say, he drove up onto the sidewalk, flattening bushes and damaging his own vehicle in the process. Then he left. '
+          'Then he came back.',
+          'Deputies found him back in the parking lot with his window down, which is a very relaxed posture for a man who had allegedly just turned a strip-mall sidewalk into a demolition derby.',
+          '## The charges',
+          'All four people told deputies they were afraid of his erratic behavior and feared he would run them over, WFLA reported. One of them was a minor.',
+          'He was charged with multiple counts of aggravated assault. Under Florida law, aggravated assault is a third-degree felony, punishable by up to five years in prison per count. Reports did '
+          'not mention a bond amount.',
+          'Deputies did not say why he was so upset about a line outside a store where most things cost about five dollars.',
+          '## Doorbusters, not door-busting',
+          'Florida has a proud tradition of holiday shopping chaos. But there is a difference between busting doors and busting bushes with a sedan.',
+          'Nobody was hurt, and presumably the 12 lucky shoppers still got their deals. The man in the car got a different kind of receipt. He is presumed innocent until proven guilty, and he will '
+          'not need to camp out for his court date.'],
+ 'sources': [('WFLA', 'https://www.wfla.com/news/pasco-county/new-port-richey-man-threatened-to-run-over-black-friday-shoppers-deputies-say/'),
+             ('Yahoo News / WFLA', 'https://www.yahoo.com/news/articles/port-richey-man-threatened-run-013720080.html'),
+             ('Pasco News Online', 'https://www.pasconewsonline.com/new-port-richey-man-accused-of-driving-toward-black-friday-shoppers-outside-five-below/'),
+             ('Florida Statutes 784.021', 'https://www.flsenate.gov/Laws/Statutes/2026/784.021')],
+ 'source_name': 'WFLA',
+ 'source_url': 'https://www.wfla.com/news/pasco-county/new-port-richey-man-threatened-to-run-over-black-friday-shoppers-deputies-say/'},
+{'slug': 'key-west-burns-rum-soaked-hurricane-flags-quiet-2026-season',
+ 'title': 'Key West Soaks Hurricane Flags in Rum and Sets Them on Fire to End the Season',
+ 'dek': 'The flags never flew once this year. The Conch Republic torched them anyway, with a conch-shell fanfare and a Minister of Rum.',
+ 'category': 'Wild Florida',
+ 'location': 'Key West, Monroe County',
+ 'date': '2026-12-02',
+ 'emoji': '🔥',
+ 'color': '#ea580c',
+ 'image_prompt': 'Photorealistic, over-the-top twilight celebration on a Key West waterfront park, palm trees silhouetted against a pink and orange sunset over the harbor, a red-and-black square '
+                 'storm warning flag with a black center square going up in a huge whoosh of blue and orange flame held aloft on a pole, a fictional man in a tropical shirt pouring a bottle of amber '
+                 "rum onto it, another fictional man in a mock admiral's hat blowing a giant conch shell, a cheering crowd of fictional locals and tourists with drinks raised, string lights, festive "
+                 'smoke, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'On Monday, Nov. 30, Conch Republic officials in Key West soaked hand-sewn red-and-black hurricane warning flags in rum and set them on fire at Truman Waterfront Park to mark the end of '
+          'the 2026 hurricane season. More than 200 people watched. The Keys never needed the flags this year: the season had 10 named storms and just one hurricane, the fewest Atlantic hurricanes '
+          'since 1925.',
+ 'body': ['Most places mark the end of hurricane season by quietly putting the plywood back in the garage. Key West marks it by setting the warning flags on fire. With rum.',
+          'On Monday evening, Nov. 30, more than 200 people gathered at Truman Waterfront Park to watch Conch Republic officials douse red-and-black hurricane warning flags and torch them, Keys '
+          'Weekly reported. Locals and tourists cheered as the rum-soaked flags went up in flames, according to WSVN.',
+          '## The ceremony',
+          "Every great ritual needs a cast. Key West's Mayor Sam Kaufman, who also serves as the Conch Republic's prime minister, presided. Conch Republic Navy Adm. Seth Salzmann blew a conch shell. "
+          'And Paul Menta, the Conch Republic\'s Speaker of the House and self-styled "Ad-Minister of Rum," poured rum from his Key West Legal Rum Distillery onto the hand-sewn flags before they '
+          'were lit, Keys Weekly reported.',
+          'Menta summed it up with the kind of line only Key West can say with a straight face: "It\'s the only time you\'ll ever see a flag burned in the Conch Republic."',
+          "For the record, nobody should try this at home with their HOA's flag. This is a professional island operation.",
+          '## Why they do it',
+          'The tradition started in 2005, after the Keys endured five tropical systems in a single season, Keys Weekly reported. One of them, Hurricane Wilma, flooded 60% of Key West homes. After a '
+          'year like that, you would set something on fire too.',
+          '## The season that barely showed up',
+          'This year, the flags never even got used. The 2026 Atlantic season produced 10 named storms and one hurricane, Isaias, which hit the Florida Panhandle in October, according to Keys '
+          'Weekly. That is the fewest Atlantic hurricanes in a season since 1925. A typical season brings about 14 named storms and seven hurricanes. The Keys saw no hurricane or tropical storm all '
+          'season.',
+          'That does not mean the island stayed dry. Key West set daily rainfall records on June 5, Oct. 1 and Nov. 18, and Marathon got 7.14 inches in a single day about a week later, Keys Weekly '
+          'reported.',
+          '## What happens next',
+          'Forecasters are not handing out umbrellas-optional passes just yet. National Weather Service meteorologist Chip Kasper said the El Niño pattern that held down hurricanes this year tends '
+          'to bring a wet and stormy winter to Florida.',
+          'The 2027 hurricane season starts June 1. Key West will need new flags. And, presumably, more rum.'],
+ 'sources': [('Keys Weekly', 'https://keysweekly.com/42/key-west-torches-hurricane-flags-to-mark-end-to-a-quiet-season/'),
+             ('WSVN 7News', 'https://wsvn.com/news/local/florida/florida-keys-hurricane-season-ends/')],
+ 'source_name': 'Keys Weekly',
+ 'source_url': 'https://keysweekly.com/42/key-west-torches-hurricane-flags-to-mark-end-to-a-quiet-season/'},
+{'slug': 'teen-angler-bread-balls-state-record-tilapia-sumter-county',
+ 'title': 'Teen Angler Lands an 11.86-Pound State Record Tilapia Using Bread Balls',
+ 'dek': 'He had been staking out the same pond for months. The fish finally took the bread.',
+ 'category': 'Wild Florida',
+ 'location': 'Sumter County (Richloam area)',
+ 'date': '2026-12-02',
+ 'emoji': '🐟',
+ 'color': '#0891b2',
+ 'image_prompt': 'Photorealistic, over-the-top golden-hour scene at a quiet Central Florida pond fringed with cypress and tall grass, a fictional proud teenage boy in a ball cap and fishing shirt '
+                 'seen from behind and the side, face mostly turned away, hoisting an absolutely enormous gleaming blue-gray tilapia that looks almost cartoonishly huge with both arms, droplets of '
+                 'water flying, a small bag of bread on the dock beside a simple spinning rod, a fictional dad in the background with arms raised in celebration, a wading heron watching in shock, '
+                 'cinematic outdoor magazine look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A 13-year-old Polk County angler caught an 11.86-pound blue/Nile tilapia on Nov. 21 at Eagle Scout Pond near the Florida Bass Conservation Center in Sumter County, using bread balls as '
+          'bait. The FWC certified it as a new Florida state record, beating the previous 10.09-pound mark set in 2024 at Rodman Reservoir.',
+ 'body': ['Florida anglers spend thousands of dollars chasing records. Fancy rods. Fancy boats. Lures that look like tiny robots. A 13-year-old from Polk County just did it with bread.',
+          'The Florida Fish and Wildlife Conservation Commission certified his 11.86-pound blue/Nile tilapia as a new state record, WFTV reported. It is the largest of its kind ever caught on rod '
+          'and reel in Florida waters.',
+          '## The pond',
+          'The teen caught the fish on Nov. 21 while fishing with his father at Eagle Scout Pond, near the Florida Bass Conservation Center, also known as the Richloam Fish Hatchery, in Sumter '
+          'County.',
+          "This was not beginner's luck. He had been fishing that pond for months, convinced it was hiding a trophy-sized tilapia, according to WFTV. Most of us cannot commit to a gym membership for "
+          'that long.',
+          '## The bait',
+          'His secret weapon: bread balls, cast into a school of fish. That is right. The new state record tilapia fell for roughly the same thing ducks get at the park.',
+          'He told WFTV he "knew it was big," and he started to suspect a record the moment he lifted it out of the water. The fish measured 22.75 inches long.',
+          '## Making it official',
+          "He contacted FWC freshwater fisheries biologist Eric Johnson at the agency's Southwest Regional Office in Lakeland. To count as a state record, a fish has to be caught legally on hook and "
+          'line by an angler with a valid license or exemption, an FWC biologist has to confirm the species, and an FWC employee has to verify the weight on a certified scale.',
+          'It passed. The new record beats the old one by almost two pounds: a 10.09-pound tilapia caught on Nov. 18, 2024, at Rodman Reservoir in Putnam County.',
+          '## Want a certificate of your own?',
+          "The FWC's Big Catch program hands out certificates for 33 freshwater species that hit minimum size or weight marks, and details are at MyFWC.com. Our advice: bring bread. Apparently it "
+          'works.'],
+ 'sources': [('WFTV', 'https://www.wftv.com/news/local/polk-county-angler-sets-florida-state-record-with-1186-pound-tilapia/LHN26RKAMVCQBFK2HRA6XUYA6M/'),
+             ('WFLA', 'https://www.wfla.com/news/polk-county/13-year-old-polk-county-angler-lands-state-record-tilapia/'),
+             ('WTSP 10 Tampa Bay', 'https://www.wtsp.com/article/news/local/polkcounty/polk-teen-record-florida-11-86-pound-tilapia/67-5a0c86c3-99b8-445f-b71b-6540e68f8ad0')],
+ 'source_name': 'WFTV',
+ 'source_url': 'https://www.wftv.com/news/local/polk-county-angler-sets-florida-state-record-with-1186-pound-tilapia/LHN26RKAMVCQBFK2HRA6XUYA6M/'},
+{'slug': 'nevada-flamingo-peachy-snatched-las-vegas-hotel-probation-strip-ban',
+ 'title': 'Nevada Judge Bans Tourist From the Vegas Strip Over a Flamingo Named Peachy',
+ 'dek': 'He carried a live flamingo from a casino habitat to his hotel room. The sentence: probation, community service and no more Strip.',
+ 'state': 'Nevada',
+ 'category': 'Across America',
+ 'location': 'Las Vegas, Nevada',
+ 'date': '2026-12-02',
+ 'emoji': '🦩',
+ 'color': '#ec4899',
+ 'image_prompt': 'Photorealistic, over-the-top late-night scene in a garish Las Vegas hotel hallway with swirling patterned carpet and neon glow, a fictional sheepish tourist in a rumpled party '
+                 'shirt seen from behind tiptoeing toward a room door while cradling a startled bright pink flamingo whose long neck and legs flop everywhere, feathers drifting, a fictional hotel '
+                 'security guard rounding the corner with a flashlight and a look of total disbelief, cinematic surveillance-still look, invented fictional people only, no logos, no readable text, '
+                 'no injuries shown',
+ 'quick': 'A Nevada judge on Dec. 1 sentenced a Canadian tourist to probation, 200 hours of community service, restitution and a two-year ban from the Las Vegas Strip for taking Peachy, a Chilean '
+          'flamingo, from the Flamingo Las Vegas habitat to his hotel room in March. A jury convicted him in October on one felony and one misdemeanor animal cruelty count. Peachy has recovered.',
+ 'body': ['Florida has its share of flamingo moments. Usually they involve plastic lawn ornaments. In Nevada, one tourist went for the real thing.',
+          'On Tuesday, Dec. 1, a judge in Las Vegas sentenced the man who took a live flamingo named Peachy from a casino habitat to probation, community service and a two-year ban from the Las '
+          'Vegas Strip, the Associated Press and FOX5 Las Vegas reported.',
+          '## The night in question',
+          'On March 3, police say, the Canadian tourist took Peachy, a Chilean flamingo, from the wildlife habitat at the Flamingo Las Vegas Hotel and Casino and carried her up to his hotel room. '
+          'Yes, the flamingo was taken from the Flamingo. Somewhere, a pun committee is still celebrating.',
+          'He testified at trial that he did it as a drunken joke and denied meaning to hurt the bird. His defense attorney described it as drunken foolishness with no intent to harm. Prosecutors '
+          'said he hurt and frightened her.',
+          '## The verdict',
+          'In October, a jury found him guilty of one felony and one misdemeanor count of animal cruelty involving Peachy, FOX5 reported. Prosecutors had already trimmed the case from four felony '
+          'counts to two, and at sentencing they asked for the maximum: 48 months in prison.',
+          '## The sentence',
+          'Judge Jacqueline Bluth said no to prison. She ordered up to two years of probation, 200 hours of community service, a restitution payment, a mental health evaluation and a two-year ban '
+          'from the Strip, according to the AP and FOX5. She released him from house arrest and let him return home to Canada. His next hearing is June 1, 2027, and he can appear remotely.',
+          'Bluth called the video disturbing but said she did not believe he meant to hurt Peachy. She noted he had already faced death threats and that his children had to change schools, telling '
+          'him, "Those are more punishments than I could ever give you."',
+          'In court, he apologized and said he knew what he did was wrong.',
+          '## How is Peachy?',
+          "The good news: Peachy has recovered and is reportedly doing well, FOX5 reported. Prosecutors noted Nevada's Reba's Law did not apply because she survived.",
+          'The lesson, which applies equally in Las Vegas and Florida: wildlife exhibits are for looking. If you want a pink bird in your hotel room, the gift shop sells plush ones, and they never '
+          'need a lawyer.'],
+ 'sources': [('ABC News / Associated Press', 'https://abcnews.com/US/wireStory/judge-sentences-canadian-man-probation-snatching-flamingo-named-138578392'),
+             ('FOX5 Las Vegas', 'https://www.fox5vegas.com/2026/12/01/today-man-convicted-las-vegas-flamingo-theft-case-set-be-sentenced/'),
+             ('The Spokesman-Review', 'https://www.spokesman.com/stories/2026/dec/01/judge-orders-probation-for-man-found-guilty-of-cru/')],
+ 'source_name': 'ABC News / Associated Press',
+ 'source_url': 'https://abcnews.com/US/wireStory/judge-sentences-canadian-man-probation-snatching-flamingo-named-138578392'},
+{'slug': 'illinois-man-trapped-chicago-first-self-cleaning-public-toilet-debut-day',
+ 'title': "Illinois Man Gets Trapped in Chicago's New $315,000 Self-Cleaning Toilet on Day One",
+ 'dek': 'The door opens itself after 15 minutes. He reportedly tried kicking it instead, and the robot bathroom went into lockdown.',
+ 'state': 'Illinois',
+ 'category': 'Across America',
+ 'location': 'Chicago, Illinois',
+ 'date': '2026-12-02',
+ 'emoji': '🚽',
+ 'color': '#0f766e',
+ 'image_prompt': 'Photorealistic, over-the-top city street scene on a busy Chicago corner near an elevated train station on a gray November afternoon: a sleek, futuristic standalone public restroom '
+                 'kiosk with a glossy curved metal shell and a sealed automatic sliding door, faint blue lights blinking, two fictional firefighters in turnout gear standing in front of it looking '
+                 'puzzled while one reaches for a small panel, a curious crowd of fictional pedestrians holding coffee cups and phones gathered on the sidewalk, wind blowing leaves, news-photo look, '
+                 'invented fictional people only, no logos, no readable text',
+ 'quick': "Chicago's first self-cleaning public toilet debuted in mid-November in Wicker Park. On Wednesday, Nov. 12, around 3 p.m., a man got stuck inside after he kicked and tried to force the "
+          'door, which put the unit into a safety lockdown, according to the operator, JCDecaux. He was let out unhurt. The toilet cost about $315,000 in ward funds.',
+ 'body': ['Florida would like everyone to know that, for once, the bathroom incident did not happen here.',
+          'Chicago spent about $315,000 in ward funds on its first automated, self-cleaning public toilet, according to the Chicago Sun-Times and the Jefferson City News Tribune. It held a First '
+          'Flush ribbon-cutting ceremony on Nov. 11, FOX 32 reported. Less than a day later, the toilet had its first hostage.',
+          '## The machine',
+          'The standalone restroom sits in Wicker Park, near the CTA Blue Line Division station where Milwaukee, Ashland and Division meet. It is free, touchless, accessible, and it washes and '
+          'disinfects itself after every use, FOX 32 reported.',
+          'It also has rules. Visits are capped at 15 minutes, an announcement warns you as time runs low, and when time is up, the door pops open on its own. Inside, there are two buttons to open '
+          'the door, plus audio prompts.',
+          '## The incident',
+          'Around 3 p.m. on Wednesday, Nov. 12, a man used the restroom and then, instead of pressing a button, kicked the door and tried to force it open, according to JCDecaux spokesperson Paul '
+          'Stewart. That damaged the unit and sent it into a safety lockdown and reset. Once that happens, the door cannot be opened from inside, even with the buttons, until someone outside opens '
+          'it.',
+          'Firefighters from a nearby firehouse came over and flipped the release switch, the Sun-Times reported, and the man walked out. He was not hurt. The fire department was told he was '
+          'agitated, which, honestly, fair.',
+          'Stewart said the unit "worked the way it was designed to," compared the situation to getting stuck in an elevator, and said the man simply did not see the button.',
+          '## Growing pains',
+          'Ald. Daniel La Spata, who paid for the toilet, took it in stride. He said any new technology is bound to have a learning curve and growing pains, and that he was glad the person was safe '
+          'and chose to use the facility.',
+          'There is a lesson in here for all of America, and especially for Florida, where we have plenty of gas station bathrooms that open with a key attached to a hubcap. When a bathroom is '
+          'smarter than you, read the buttons. Do not fight the robot. The robot always wins.'],
+ 'sources': [('Chicago Sun-Times', 'https://chicago.suntimes.com/news/2026/11/12/man-temporarily-trapped-in-citys-new-self-cleaning-bathroom-in-west-town'),
+             ('Jefferson City News Tribune', 'https://www.newstribune.com/news/2026/nov/15/after-launch-of-chicagos-first-self-cleaning/'),
+             ('FOX 32 Chicago', 'https://www.fox32chicago.com/news/chicago-self-cleaning-public-toilet')],
+ 'source_name': 'Chicago Sun-Times',
+ 'source_url': 'https://chicago.suntimes.com/news/2026/11/12/man-temporarily-trapped-in-citys-new-self-cleaning-bathroom-in-west-town'},
 {'slug': 'hialeah-woman-accused-hot-gluing-cash-to-goat-traffic',
  'title': 'Florida Woman Accused of Hot-Gluing Cash to a Goat and Turning It Loose in Hialeah Traffic',
  'dek': 'Witnesses say she called it a "cursed goat" on Instagram. Police say the only thing truly cursed here was the plan.',
