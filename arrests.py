@@ -7,6 +7,29 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-11-30',
+ 'place': 'Sarasota',
+ 'county': 'Sarasota',
+ 'emoji': '🚗',
+ 'headline': 'Former high school coach accused of driving 160 Lyft rides in rental cars billed to the school district.',
+ 'blurb': "Sarasota police say the former Booker High football coach and athletic director billed more than $16,000 in rentals to the district's account, and that Lyft deposits hit his bank account "
+          'on matching dates. He turned himself in and bonded out the next day.',
+ 'charge': 'Scheming to defraud under $20,000',
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/booker-high-football-coach-arrested-billing-16k-rental-cars-sarasota-school-district',
+ 'story': 'booker-high-coach-lyft-rides-school-rental-cars-sarasota-arrest'},
+{'date': '2026-11-29',
+ 'place': 'St. Petersburg',
+ 'county': 'Pinellas',
+ 'emoji': '🏎️',
+ 'headline': "Deputies clock a 2005 Corvette at 122 mph on Gandy Boulevard. The driver's explanation: he just likes cars.",
+ 'blurb': 'Pinellas deputies say the 18-year-old was doing 122 mph in a 55 zone shortly after midnight, admitted speeding and told them he "just likes cars."',
+ 'charge': 'Dangerous excessive speeding over 100 mph (super speeder law)',
+ 'source_name': 'WTSP 10 Tampa Bay',
+ 'source_url': 'https://www.wtsp.com/article/news/local/pinellascounty/i-just-like-cars-st-pete-man-arrested-deputies-clock-corvette-122-mph/67-4a52aa86-2fdc-40fc-93fe-592991851d22',
+ 'image_prompt': 'Photorealistic, over-the-top late-night Florida causeway scene on a long bridge-like boulevard over dark bay water: a gleaming red early-2000s sports car streaking past in a '
+                 'dramatic motion blur with light trails, a fictional deputy in a parked green-and-white cruiser in the foreground holding a radar gun with an astonished expression, palm trees and '
+                 'city lights reflected on the water, cinematic long-exposure news-photo look, invented fictional people only, no logos, no readable text, no badges'},
 {'date': '2026-12-01',
  'place': 'Tampa',
  'county': 'Hillsborough',

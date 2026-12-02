@@ -12,6 +12,132 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'coral-gables-fake-residents-public-hearings-crystal-residences',
+ 'title': "Coral Gables 'Neighbors' Lined Up to Cheer a Development. Their Addresses Didn't Exist.",
+ 'dek': 'Reporters knocked on more than a dozen doors the speakers claimed as home. Nobody had heard of them, and at least five of the doors were imaginary.',
+ 'category': 'Wild Florida',
+ 'location': 'Coral Gables, Miami-Dade County',
+ 'date': '2026-12-02',
+ 'emoji': '🏘️',
+ 'color': '#0f766e',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a packed wood-paneled Florida city commission meeting: a line of eager fictional speakers in matching pastel polo shirts waiting at a lectern, '
+                 'each clutching a speaker card, while behind them a giant translucent cardboard cutout of a front door with a welcome mat floats in the air like a mirage, a fictional bewildered '
+                 'resident in the audience holding up a street map with a magnifying glass, commissioners on the dais leaning forward with raised eyebrows, warm fluorescent light, local-news photo '
+                 'look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A Miami Herald investigation found that about a dozen people who spoke for the Crystal Residences apartment project at Coral Gables meetings gave city addresses where they did not live, '
+          'and at least five of the addresses do not exist. Ten of them also spoke for other developments at Miami-Dade County meetings. Gables police are investigating, a lawsuit seeks to undo the '
+          'zoning approval, and the developer says it never paid anyone or told them to misstate where they live.',
+ 'body': ['Every public hearing in Florida has a familiar cast. The retiree with the binder. The guy who brings his own laser pointer. The neighbor who has been mad about the same stop sign since '
+          '1987.',
+          'In Coral Gables, according to a Miami Herald investigation, the cast also included neighbors who were not neighbors, living at addresses that were not addresses.',
+          '## The project',
+          'The fight is over Crystal Residences, a nine-story building planned for 110 Phoenetia Ave. The Herald reports it would bring 184 apartments and 16 live-work units, replacing a defunct '
+          'church and a beloved green space called the Garden of Our Lord. The developer is linked to Chicago-based Fifield Companies.',
+          'Speakers at public hearings have to state their name and address on the record. A lot of supportive speakers did exactly that, and many said they lived right there in the Gables. That '
+          'carries weight. A resident asking the city to build it sounds a lot better than a stranger from three zip codes away asking the same thing.',
+          '## The door-knocking',
+          'Some longtime Gables residents got suspicious. One of them, Omar Packard, found the testimony oddly uniform and started checking. "I was certain that they were fake," he told the Herald.',
+          'Then the Herald did the legwork. Reporters visited more than a dozen addresses that speakers gave. None of the speakers lived at any of them, and the actual residents had never heard of '
+          'them. At least five of the addresses do not exist at all. One speaker gave three different addresses in four months. Two others listed apartment numbers in a Douglas Road building that '
+          'holds offices, not apartments.',
+          'It gets wider. Ten of the Gables speakers also showed up at Miami-Dade County meetings to support other projects, including homes in the Redland and a golf course redevelopment in '
+          'Kendall, often giving different addresses there. At one county meeting, a man said he overheard two people in line talking about being paid to attend.',
+          '## The vote went ahead anyway',
+          'At an Aug. 25 commission meeting, attorney David Winker played commissioners a video compilation of speakers he says gave fraudulent addresses. Mayor Vince Lago and other commissioners '
+          'called for a police investigation. Then they approved the final zoning changes, 3-1, with Commissioner Melissa Castro voting no.',
+          'Lago says the commission relied on expert testimony, not public comment. The city attorney said comments from regular folks at the lectern don\'t count as competent substantial evidence anyway. Which raises a '
+          'philosophical question every Floridian has wondered during a four-hour meeting: then why are we all still here?',
+          '## What happens next',
+          'Coral Gables police are investigating. Police Chief Ed Hudak said lying about an address likely would not lead to prosecution, a view Winker disputes. Winker and activist Bonnie Bolton '
+          'are suing the city and a Fifield-linked company to overturn the approvals, arguing the speakers committed perjury by giving false addresses under oath.',
+          'Fifield says it hired a community-outreach consultant to find supporters, but that it never paid or compensated speakers or told anyone to misrepresent themselves, and that it is '
+          "cooperating with the investigation. None of the speakers the Herald reached said they were paid. The Herald also reported Fifield gave $10,000 to Lago's political committee days before "
+          'the final vote.',
+          'So the next time someone at the lectern says they live just down the street, Coral Gables may want to ask one follow-up question: which street, exactly? And does it exist?'],
+ 'sources': [('Miami Herald / Tampa Bay Times', 'https://www.yahoo.com/news/politics/articles/people-come-florida-community-meetings-140000186.html'),
+             ('Miami Herald', 'https://www.yahoo.com/news/us/articles/supporters-controversial-project-gave-fake-101500988.html'),
+             ('Local 10 News', 'https://www.local10.com/news/local/2026/08/26/fight-continues-in-coral-gables-over-garden-of-our-lord-development-proposal/')],
+ 'source_name': 'Miami Herald / Tampa Bay Times',
+ 'source_url': 'https://www.yahoo.com/news/politics/articles/people-come-florida-community-meetings-140000186.html'},
+{'slug': 'booker-high-coach-lyft-rides-school-rental-cars-sarasota-arrest',
+ 'title': 'Florida Coach Accused of Driving Lyft in Rental Cars Billed to the School District',
+ 'dek': "Police say the rental dates lined up neatly with 160 Lyft rides. The district's tab: more than $16,000.",
+ 'category': 'Florida Man',
+ 'location': 'Sarasota, Sarasota County',
+ 'date': '2026-12-02',
+ 'emoji': '🚗',
+ 'color': '#1d4ed8',
+ 'image_prompt': 'Photorealistic, over-the-top Florida night scene: a shiny generic white rental sedan parked under a palm tree outside a high school football stadium with glowing field lights, the '
+                 "car absolutely crammed with a whistle, clipboard, orange cones and a coach's cap on the dashboard, while a glowing phone on the dashboard mount shows a map with a pickup pin (no "
+                 'readable text), a fictional confused passenger with a suitcase climbing into the back seat next to a pile of practice footballs, sodium lights, phone-snapshot news look, invented '
+                 'fictional people only, no logos, no readable text, no rideshare branding',
+ 'quick': "Sarasota police say the former head football coach and athletic director at Booker High School billed more than $16,000 in rental cars to Sarasota County Schools' central account, and "
+          'that his bank account received Lyft deposits on dates matching the rentals, with 160 Lyft rides completed in the rental cars. The 46-year-old turned himself in Monday, Nov. 30, on a '
+          'charge of scheming to defraud under $20,000 and bonded out Tuesday.',
+ 'body': ['Every coach knows the importance of transportation. Get the team to the game. Get the team home. Get the equipment there in one piece.',
+          "Sarasota police say one former coach found a fourth use for a rental car: picking up strangers for Lyft, on the school district's dime.",
+          '## The charges',
+          'The former head football coach and athletic director at Booker High School turned himself in at the Sarasota County Jail on Monday, Nov. 30, FOX 13 reported. The 46-year-old Orlando man '
+          'is charged with one count of scheming to defraud under $20,000. He bonded out on Tuesday.',
+          "According to police, between March 2023 and April 2026 he made more than $16,000 in unauthorized or suspicious car rentals, billed to Sarasota County Schools' central billing account. "
+          'Many of them happened during holiday breaks, when there were no school events that would need a rental car.',
+          '## The Lyft part',
+          'Here is where detectives say the receipts got interesting. Police say he had an active Lyft account, and his personal bank account got Lyft deposits on dates that matched the rental '
+          'charges. Over about two years, police say, he completed 160 Lyft rides in the rental vehicles.',
+          'That is a lot of five-star ratings for a car the taxpayers were renting. Somewhere out there, a Sarasota rider is learning that their pickup was technically a school field trip.',
+          '## How it came out',
+          'An interim principal reported concerns to the district in April, and district police investigated before handing the case to Sarasota police. A district investigation found 55 unapproved '
+          'rental-car transactions costing more than $15,000, WWSB reported in September. The coach acknowledged some of the travel was personal, including a trip to Los Angeles for a UCLA '
+          'basketball game during winter break, the station reported.',
+          'He resigned in July. In a statement at the time, he said he had spent his own money supporting Booker athletics and that the rentals were used for athletic transportation and shared by '
+          "coaches and staff. In October, his attorney said the district's findings were only one side of the story.",
+          '## The fallout',
+          'The bill did not just land on the district. FOX 13 reported that many players left the program after his departure, and Booker did not have enough players for a varsity team this season.',
+          'In Florida, organized fraud involving less than $20,000 is a third-degree felony, punishable by up to five years in prison.',
+          'The case is still under investigation. He is presumed innocent, and unlike the rental cars, his day in court will not come with a mileage charge.'],
+ 'sources': [('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/booker-high-football-coach-arrested-billing-16k-rental-cars-sarasota-school-district'),
+             ('WWSB ABC7', 'https://www.mysuncoast.com/2026/09/24/sarasota-schools-investigation-finds-former-booker-coach-misused-rental-vehicles/'),
+             ('WWSB ABC7', 'https://www.mysuncoast.com/2026/10/01/former-booker-high-coachs-attorney-responds-audit-findings-over-rental-car-spending/'),
+             ('Florida Statutes 817.034', 'https://www.flsenate.gov/Laws/Statutes/2026/817.034')],
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/booker-high-football-coach-arrested-billing-16k-rental-cars-sarasota-school-district'},
+{'slug': 'south-dakota-cat-blueberry-amazon-return-box-600-miles-omaha',
+ 'title': 'South Dakota Cat Gets Duct-Taped Into an Amazon Return and Rides 600 Miles to Omaha',
+ 'dek': 'UPS security called the next day with a question nobody wants to hear about a return: are you missing any pets?',
+ 'state': 'South Dakota',
+ 'category': 'Across America',
+ 'location': 'Meadow, South Dakota',
+ 'date': '2026-12-02',
+ 'emoji': '🐈',
+ 'color': '#9333ea',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a huge brightly lit package sorting warehouse: a plain brown cardboard box on a conveyor belt with its duct tape peeled back and a fluffy '
+                 'unbothered gray cat calmly poking its head out like a VIP passenger, two fictional warehouse workers in high-visibility vests frozen mid-step with jaws dropped, one holding a '
+                 'clipboard, towering stacks of boxes in the background, cinematic news-photo look, invented fictional people only, no logos, no readable text, no shipping labels with text',
+ 'quick': 'Rebekah Veal of near Meadow, South Dakota, sealed up an Amazon return with duct tape and dropped it at a UPS store in Belle Fourche, not knowing her cat Blueberry was inside. UPS workers '
+          'found him nearly 600 miles away in Omaha, Nebraska, and a veterinarian driving home for Thanksgiving gave him a ride back. He is home and, by all accounts, completely unbothered.',
+ 'body': ['Florida has a long, proud tradition of animals turning up where they should not be. Gators in pools. Iguanas in toilets. Pigs on the highway.',
+          'But this week, South Dakota sent in a strong entry: a cat who mailed himself to Nebraska.',
+          '## The return',
+          'Rebekah Veal, who lives near Meadow, South Dakota, had an Amazon return to send back, KFYR reported. She packed the box, sealed it with duct tape, slapped on the return label and took it '
+          'to a UPS store in Belle Fourche.',
+          'What she did not know: Blueberry, her calm, gentle and admittedly spoiled cat, loves boxes. And he was in that one.',
+          '## The phone call',
+          'Nearly 24 hours later, a security manager from UPS called Veal and asked whether she was missing any four-legged critters, KFYR reported. Workers had found Blueberry in the package in '
+          'Omaha, Nebraska, nearly 600 miles from home.',
+          'Veal said she was very panicked. Blueberry, from everything reported, was not. Neither station reported any injuries.',
+          'Every Florida snowbird knows 600 miles is a serious trip. That is a little shy of the drive from Pensacola to Miami, minus the gas stations and the tolls, plus a lot of duct tape.',
+          '## The ride home',
+          "Getting him back took a small army of cat people. Veal reached out to Khloe and Kristy Campbell, a daughter and mother who run Khloe's Kat Project in Hettinger, North Dakota. Kristy "
+          'posted about Blueberry on pet pages across the Dakotas, and the post took off, WWSB reported.',
+          'The fix turned out to be a holiday coincidence: an Omaha veterinarian was already driving home to Hettinger for Thanksgiving and gave Blueberry a lift. He made it home in time for the '
+          'holiday.',
+          '## Lessons learned',
+          'Veal says she will be checking boxes much more carefully from now on. That may be wise. "He is so chill. He could very well do it again," she told KFYR.',
+          'So, a public service reminder for all 50 states, Florida included: before you tape up that return, count your cats. Amazon has a very generous return policy, but it does not cover those.'],
+ 'sources': [('KFYR', 'https://kfyrtv.com/2026/12/01/blueberry-cat-travels-600-miles-accidental-delivery'),
+             ('WWSB ABC7', 'https://www.mysuncoast.com/2026/12/02/cat-shipped-600-miles-home-after-getting-sealed-amazon-return-box/')],
+ 'source_name': 'KFYR',
+ 'source_url': 'https://kfyrtv.com/2026/12/01/blueberry-cat-travels-600-miles-accidental-delivery'},
 {'slug': 'warren-sapp-arrested-hillsborough-records-request-pushed-sergeant',
  'title': 'Warren Sapp Wanted Public Records. Deputies Say He Shoved a Sergeant Instead.',
  'dek': 'The paperwork just needed processing. Deputies say the Hall of Famer did not like waiting, and an hour of de-escalation later, things got physical.',
