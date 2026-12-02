@@ -72,10 +72,7 @@ STORIES = [
  'date': '2026-12-02',
  'emoji': '🛒',
  'color': '#7c3aed',
- 'image_prompt': 'Photorealistic, over-the-top late-night strip-mall parking lot in Pasco County just before midnight, sodium lights buzzing, a small group of fictional shoppers in hoodies and '
-                 'folding camp chairs bundled in blankets on the sidewalk outside a dark discount store with an unreadable bright sign, an old sedan with its headlights blazing and one front tire up '
-                 "on the curb crushing a row of landscaping bushes, leaves and mulch flying, the campers leaping up in alarm, a Pasco sheriff's cruiser with lights glowing in the distance, "
-                 'phone-snapshot news look, invented fictional people only, no logos, no readable text',
+ 'image_prompt': 'Photorealistic, over-the-top comedic late-night Florida strip-mall scene on Black Friday eve: a row of empty folding camp chairs, cozy blankets, a thermos and snack bags lined up neatly on the sidewalk outside a dark discount store with an unreadable glowing sign, and an old parked sedan sitting awkwardly with one front tire up on the curb in a squashed row of landscaping bushes, mulch and leaves scattered, headlights glowing, sodium parking-lot lights and palm trees, a distant parked sheriff cruiser with soft blue lights, phone-snapshot news look, no people, no logos, no readable text',
  'quick': 'Pasco County deputies say a 37-year-old New Port Richey man flashed his lights and shouted profanities at people camped outside the Five Below on Strength Avenue just before midnight on '
           'Black Friday, then drove onto the sidewalk when a fourth person walked up, damaging bushes and his own car. All four told deputies they feared he would run them over; one was a minor. He '
           'was charged with multiple counts of aggravated assault.',
