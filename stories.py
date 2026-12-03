@@ -12,6 +12,205 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'sanford-wild-hogs-flooding-sterling-meadows-hoa-lawns',
+ 'title': 'Floodwaters Chase Wild Hogs Into a Sanford HOA, and the Lawns Are Not Up to Code',
+ 'dek': 'Record St. Johns River flooding sent feral pigs uphill into Sterling Meadows, where they are rooting up the one thing an HOA cares about most.',
+ 'category': 'Wild Florida',
+ 'location': 'Sanford, Seminole County',
+ 'date': '2026-12-03',
+ 'emoji': '🐗',
+ 'color': '#65a30d',
+ 'image_prompt': 'Photorealistic, over-the-top suburban Florida scene at dawn: a herd of muddy wild hogs happily rooting up a perfectly manicured front lawn in a tidy beige subdivision, chunks of '
+                 'sod flying through the air, a toppled decorative birdbath, a fictional homeowner in a bathrobe frozen on the front porch holding a coffee mug, a fictional HOA inspector in a polo '
+                 'shirt with a clipboard standing on the sidewalk staring in disbelief, flooded woods and standing water visible behind the houses, golden low sunlight, doorbell-camera and '
+                 'news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Record flooding along the St. Johns River has pushed wild hogs out of the soaked woods and into Sterling Meadows, a Seminole County neighborhood near Sanford, where residents say the '
+          'animals have been tearing up lawns for about a week. County animal services says the hogs should head back as the water drops, the HOA plans to keep trapping, and FWC says fencing is the '
+          'best defense.',
+ 'body': ['In most Florida subdivisions, the scariest thing that can happen to your lawn is a letter from the HOA. In Sterling Meadows, the letter would have to get in line behind the pigs.',
+          'Wild hogs, flushed out of the flooded woods along the St. Johns River, have been wandering into the Seminole County neighborhood near Sanford and digging up yards in search of something '
+          'to eat, according to WKMG News 6 and FOX 35 Orlando.',
+          '## Why the pigs moved in',
+          'The short version: their house flooded. News 6 reports record flooding along the St. Johns River, fed by historic rainfall in Brevard County last month that drained north into the river. '
+          'The woods along the flood plain are saturated, so the hogs went looking for higher, drier ground.',
+          'Higher, drier ground, it turns out, comes with sprinklers and a mailbox. A River Flood Warning covered Brevard, Seminole, Lake and Volusia counties, FOX 35 reported.',
+          '## What the neighbors are seeing',
+          'Residents told News 6 the hogs have been coming out of the flood plain for about a week and keep turning up on home security cameras all over the neighborhood. A News 6 crew watched a '
+          'group of them working over a yard right next to a house.',
+          'The hogs root through the soil looking for food, which is a polite way of saying they plow your St. Augustine grass like they are planting corn. Homeowner Kyle Scarlett told FOX 35 he '
+          'noticed a lot more of them after weeks of heavy rain, and that because the neighborhood has an HOA, a torn-up yard is a real problem. He shared videos of the animals at work.',
+          'His family now checks outside before leaving the house. Lindsey Rimes, a seven-year resident, told News 6 she checks the backyard before letting her dog out, and hopes the hogs move on '
+          'before cold weather arrives. Somewhere, a hog is reading the HOA bylaws and finding no rule against it.',
+          '## The official word',
+          'Alan Harris, who oversees Seminole County\'s Animal Services Division, told FOX 35 the flooding has left wildlife few places to go. "Some of the pigs have gone into neighborhoods," he '
+          'said. He also warned that displaced animals are wandering onto roads and highways, where some have been hit, so drivers near flooded areas should slow down.',
+          'Wild hogs are a non-native invasive species in Florida. The Sterling Meadows HOA has hired trappers with dogs and cages before and plans to keep trapping, News 6 reported. FWC says '
+          'keeping hogs off a property is difficult and recommends fencing as the best option.',
+          '## What happens next',
+          'Officials expect the animals to drift back to their natural habitat as the river recedes. Residents admit that could take a while, since the woods are still soaked.',
+          "Until then, Sterling Meadows has a new set of residents who never pay dues, never mow and dig holes in everybody else's lawn. Which, to be fair, is also how some HOA boards describe the "
+          'neighbors they already have.'],
+ 'sources': [('WKMG News 6 / ClickOrlando', 'https://www.clickorlando.com/news/local/2026/12/02/wild-hogs-invade-seminole-county-neighborhood-as-flooding-forces-wildlife-from-habitat/'),
+             ('FOX 35 Orlando', 'https://www.fox35orlando.com/news/hogs-move-sanford-yards-after-flooding')],
+ 'source_name': 'WKMG News 6 / ClickOrlando',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/02/wild-hogs-invade-seminole-county-neighborhood-as-flooding-forces-wildlife-from-habitat/'},
+{'slug': 'mazzaros-870-pound-provolone-big-cheese-cutting-st-petersburg',
+ 'title': 'St. Pete Market Takes a Knife to an 870-Pound Provolone, and the Line Forms Early',
+ 'dek': "It's 22 months old, it weighs about as much as a grand piano, and Mazzaro's sliced it on the sidewalk for anyone who showed up.",
+ 'category': 'Wild Florida',
+ 'location': 'St. Petersburg, Pinellas County',
+ 'date': '2026-12-03',
+ 'emoji': '🧀',
+ 'color': '#ca8a04',
+ 'image_prompt': 'Photorealistic, over-the-top Florida street scene outside an Italian market under bright morning sun and palm trees: a colossal golden pear-shaped wheel of aged provolone taller '
+                 'than a person, wrapped in rope netting, sitting on a wooden pallet on the sidewalk, a fictional cheesemonger in a white apron and paper hat sawing into it with an enormous wire '
+                 'cheese cutter while crumbs fly, a long line of fictional shoppers in flip-flops and Santa hats holding out paper plates, string lights and red bows on the storefront, local-news '
+                 'photo look, invented fictional people only, no logos, no readable text',
+ 'quick': "Mazzaro's Italian Market in St. Petersburg held its annual free Big Cheese cutting on Wednesday, Dec. 2, slicing into an 870-pound block of 22-month-aged sharp provolone outside the store "
+          'on 22nd Avenue North. Shoppers could buy samples and freshly cut pieces on the spot, no pre-order needed.',
+ 'body': ['Some towns light a tree for the holidays. St. Petersburg cuts a cheese the size of a smart car.',
+          "Mazzaro's Italian Market held its annual Big Cheese cutting on Wednesday morning, Dec. 2, taking a blade to an 870-pound block of aged provolone outside the store at 2909 22nd Ave. N., "
+          'FOX 13 reported. Admission was free. Self-control was optional.',
+          '## The cheese',
+          "This year's giant is an Auricchio Stravecchio sharp provolone that has been aging for 22 months, according to FOX 13. For context, 22 months ago most of us still had a 2025 calendar on "
+          'the fridge. This cheese has been patiently getting sharper the whole time, which is more than can be said for most of us.',
+          'At 870 pounds, it weighs about as much as four grown men, none of whom you would ever try to slice. The cutting started at 10 a.m.',
+          '## How it works',
+          'Shoppers could buy samples and freshly cut pieces right there at the cutting, with no pre-order required, FOX 13 reported. So yes, you could walk up in flip-flops on a Wednesday morning '
+          'and leave with a chunk of the same cheese the whole neighborhood was taking pictures of. That is a very Florida way to do the holidays.',
+          '## A tradition that keeps getting bigger',
+          "Mazzaro's has been doing this for years. Back in 2021, FOX 13 reported the market was cutting an 840-pound, two-year-aged block from Italy, which arrived in October and needed a forklift "
+          "just to get inside. That was the third year of the tradition. This year's block beat it by 30 pounds, which in cheese terms is a full growth spurt.",
+          "Mazzaro's itself is a St. Pete institution, a sprawling Italian market known for its deli cases, bakery and coffee. Locals already treat a trip there in December as a sport. The Big "
+          'Cheese just gives the sport a mascot.',
+          '## What happens next',
+          'The cheese gets eaten. That is the whole plan, and honestly, it is a great plan. Somewhere in Pinellas County, a charcuterie board is about to get the best day of its life.',
+          'And next December, St. Pete will line up again to watch somebody take a knife to something heavier than their car payment. Some traditions are about lights. This one is about provolone, '
+          'and nobody here is complaining.'],
+ 'sources': [('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/st-petersburg-mazzaros-italian-market-free-big-cheese-cutting'),
+             ('FOX 13 Tampa Bay (2021)', 'https://www.fox13news.com/news/cutting-the-cheese-mazzaros-to-slice-820-pound-block-of-aged-provolone-ahead-of-christmas')],
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/st-petersburg-mazzaros-italian-market-free-big-cheese-cutting'},
+{'slug': 'naples-lowdermilk-beach-crocodile-swimmers-dad-runs-two-kids',
+ 'title': 'Crocodile Cruises Past Swimmers at a Naples Beach, Some Stay in the Water Anyway',
+ 'dek': 'One dad scooped up a kid in each hand and ran. A beachgoer said it looked like Jaws. Others just kept floating.',
+ 'category': 'Wild Florida',
+ 'location': 'Naples, Collier County',
+ 'date': '2026-12-03',
+ 'emoji': '🐊',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top Gulf Coast beach scene on a bright sunny day: the long dark snout and armored back of a crocodile gliding through calm turquoise water just off the '
+                 'sand, a fictional young dad sprinting out of the shallows holding a laughing toddler under each arm, a fictional woman on the beach waving both arms to warn swimmers, while two '
+                 'fictional floaters on pool noodles further out sip from cups completely unbothered, beach umbrellas and white sand, phone-video snapshot look, invented fictional people only, no '
+                 'logos, no readable text',
+ 'quick': 'A crocodile swam just off the shoreline at Lowdermilk Beach in Naples, with swimmers on both sides of it, WINK News reported in November. A witness said a young man ran out of the water '
+          'carrying two kids, some people stayed in the water, nobody was hurt, and FWC confirmed it was a crocodile, not an alligator.',
+ 'body': ['Florida beaches come with a few standard warnings. Rip currents. Jellyfish. The guy with the metal detector who will absolutely walk through your towel.',
+          'At Lowdermilk Beach in Naples, add one more: a crocodile doing the backstroke between the tourists.',
+          '## The sighting',
+          'WINK News reported on Nov. 9 that beachgoers spotted the reptile swimming just off the shoreline, and video of it spread online. The story got a second life this week when The Cool Down '
+          'picked it up.',
+          'Beachgoer Ralph Prezioso told WINK that a young man ran out of the water carrying two kids, one in each hand. He said it "looked like the movie Jaws was about to happen all over again."',
+          'The scary part, Prezioso said, was that people were in the water both in front of the animal and beyond it. Meaning the crocodile was not at the edge of the swim zone. It was in the '
+          'middle of the swim zone.',
+          '## The warning crew',
+          'Beachgoers Giselle and Luna Spasojevic tried to get people out, WINK reported, with Luna calling out warnings to swimmers. One of them told WINK it was nerve-wracking and that they were '
+          'shaking.',
+          'And yet, many people stayed in the water. This is the most Florida detail of all. Somewhere in that surf, a man looked at a crocodile, looked at his drink, and decided the drink was the '
+          'bigger priority.',
+          '## Crocodile, not alligator',
+          'Some people first assumed it was a gator. WINK confirmed with FWC that it was a crocodile. The quick way to tell: crocodiles have a narrower, V-shaped snout, and alligators have a wider, '
+          'U-shaped one. South Florida is one of the few places on Earth where you can have this debate in person.',
+          "FWC's advice is the same either way: do not feed them and do not approach them. If a gator or croc has you worried, FWC's nuisance hotline is 866-FWC-GATOR (866-392-4286). Nobody was "
+          'hurt.',
+          '## What happens next',
+          'Prezioso told WINK he went back to the beach but hoped not to see the reptile again. "I\'ll take the manatee," he said.',
+          'Fair enough. Manatees are the golden retrievers of the Gulf. Crocodiles are more like the neighbor who never waves back. Both are Florida, and both were here first.'],
+ 'sources': [('WINK News', 'https://www.winknews.com/news/collier/lowdermilk-beach-crocodile-in-naples-leaves-beachgoers-uneasy/article_2b4871dc-647b-4164-a9a5-303e39e20493.html'),
+             ('The Cool Down', 'https://www.thecooldown.com/outdoors/naples-florida-beach-crocodile-swimmers-flee/')],
+ 'source_name': 'WINK News',
+ 'source_url': 'https://www.winknews.com/news/collier/lowdermilk-beach-crocodile-in-naples-leaves-beachgoers-uneasy/article_2b4871dc-647b-4164-a9a5-303e39e20493.html'},
+{'slug': 'alaska-pilot-plane-seized-six-pack-beer-supreme-court',
+ 'title': 'Alaska Pilot Lost His Plane Over Beer. Now the Supreme Court Is Arguing About the Six-Pack',
+ 'dek': 'Justice Thomas called it the "most dangerous six-pack in history." Justice Kagan was not so sure it was a joke.',
+ 'state': 'Alaska',
+ 'category': 'Across America',
+ 'location': 'Fairbanks, Alaska',
+ 'date': '2026-12-03',
+ 'emoji': '🛩️',
+ 'color': '#1e40af',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a grand marble courtroom with tall columns: a small vintage red-and-white bush plane with floats parked dramatically in the middle of the '
+                 'aisle, a single six-pack of generic unlabeled beer cans resting on a velvet pillow on an evidence table under a spotlight, fictional robed judges leaning forward from the bench '
+                 'with raised eyebrows, fictional lawyers gesturing at the beer, snowy Alaska mountains visible through a tall window, cinematic lighting, invented fictional people only, no logos, '
+                 'no readable text',
+ 'quick': "The U.S. Supreme Court heard arguments Tuesday over whether Alaska could take an 83-year-old pilot's 1969 Cessna because beer was aboard a 2012 flight to Beaver, a village that bans "
+          'alcohol. He was convicted of a misdemeanor, and his lawyers say losing the plane is an unconstitutionally excessive fine. A ruling is expected by the end of June.',
+ 'body': ['Florida has a lot of rules about what you cannot bring on a boat. Alaska, it turns out, will take the whole airplane.',
+          'On Tuesday, the U.S. Supreme Court spent its morning on a question that sounds like a bar argument: should a man lose his plane over beer?',
+          '## The flight',
+          'Back in April 2012, a bush pilot was flying a passenger from Fairbanks to Beaver, an Alaska village that bans the sale, importation and possession of alcohol, CBS News and Reuters '
+          'reported.',
+          "Troopers found beer in the passenger's luggage, three cases, or 72 cans, according to Reuters. Police said at least one six-pack of Budweiser was visible in a plastic grocery bag. The "
+          'pilot says the beer was not his and he did not see it.',
+          '## The punishment',
+          'A jury convicted him and his company of a misdemeanor, knowingly transporting alcohol into a dry village. The passenger pleaded guilty. A judge fined the pilot and his company $3,000 and '
+          'sentenced him to three days in jail, though Reuters reports he never served them.',
+          'Then the state went after the plane, a 1969 Cessna that a lower court valued at $95,000. He says it is now worth about $150,000. A trial judge called the forfeiture unconstitutionally '
+          'excessive. An appeals court reversed that, and the Alaska Supreme Court upheld it.',
+          '## The arguments',
+          "The pilot is now 83, retired and living in Idaho. His lawyers at the Institute for Justice argue the forfeiture violates the Constitution's ban on excessive fines and that Alaska judged "
+          'him by the general harms of alcohol rather than what he actually did. Alaska, backed by the Trump administration, says it is a reasonable way to protect remote villages.',
+          'Justice Neil Gorsuch put the pilot\'s side bluntly: "One beer and you lose your plane and your livelihood forever." Justice Clarence Thomas joked that it was the "most dangerous six-pack '
+          'in history."',
+          'Justice Elena Kagan pushed back, saying in isolated communities "every six-pack can kill somebody," and that taking the instrument of the offense has a kind of rough justice to it. Some '
+          'justices floated sending the case back for more detail, Reuters reported.',
+          '## What happens next',
+          'A ruling is expected by the end of June. Until then, an 83-year-old man is waiting to find out whether one grocery bag of Budweiser cost him an airplane.',
+          'Down here in Florida, we would like to remind everyone that this would never happen with a golf cart. Mostly because nobody would want ours.'],
+ 'sources': [('CBS News', 'https://www.cbsnews.com/news/supreme-court-alaska-pilot-plane-seized-beer-most-dangerous-six-pack-in-history/'),
+             ('Reuters via The Spokesman-Review', 'https://www.spokesman.com/stories/2026/dec/01/us-supreme-court-split-over-alaskas-seizure-of-man/')],
+ 'source_name': 'CBS News',
+ 'source_url': 'https://www.cbsnews.com/news/supreme-court-alaska-pilot-plane-seized-beer-most-dangerous-six-pack-in-history/'},
+{'slug': 'south-carolina-woman-ai-fake-license-70000-ram-port-angeles',
+ 'title': 'South Carolina Woman Accused of Using an AI-Made License to Buy a $70,000 Ram, Then Coming Back for It',
+ 'dek': 'Deputies say the dealership was happy to see her again. So were they.',
+ 'state': 'Washington',
+ 'category': 'Across America',
+ 'location': 'Port Angeles, Washington',
+ 'date': '2026-12-03',
+ 'emoji': '🛻',
+ 'color': '#b91c1c',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a car dealership lot at golden hour in the rainy Pacific Northwest: a gleaming oversized generic pickup truck with a giant red bow on the '
+                 "hood, a fictional woman in sunglasses reaching for the keys held out by a fictional smiling salesman, while two fictional sheriff's deputies in green-and-tan uniforms step out from "
+                 "behind the truck, a giant glowing hologram of a driver's license floating in the air with a glitchy digital texture and no readable text, evergreen trees and mountains behind, "
+                 'cinematic news-photo look, invented fictional people only, no logos, no readable text, no badges',
+ 'quick': "Clallam County deputies in Washington say a 38-year-old South Carolina woman used an altered license with another woman's information and her own photo to apply for financing on a new "
+          '2027 Ram 1500 worth over $70,000 at a Port Angeles dealership. When she returned to finish the purchase, deputies were waiting, and they say she admitted using AI to make the license.',
+ 'body': ['There are two rules for using a fake ID. Rule one: do not. Rule two: if you ignore rule one, do not go back to the same counter the next day.',
+          'Deputies in Clallam County, Washington, say a 38-year-old South Carolina woman broke both rules at a car dealership in Port Angeles.',
+          '## The truck',
+          "The Clallam County Sheriff's Office says someone applied for credit at Wilder Auto Center under another woman's identity to buy a new 2027 Ram 1500 worth more than $70,000, KIRO 7 and the "
+          'Peninsula Daily News reported.',
+          "According to deputies, the suspect handed over an altered South Carolina driver's license with the victim's personal details and her own photo. A pickup that nice deserves a better origin "
+          'story.',
+          '## How it fell apart',
+          "On Nov. 20, the real woman got an alert that her information had been used to apply for vehicle financing, and the sheriff's office started investigating. Deputies contacted the "
+          'dealership, identified a suspect, and then learned she planned to come back to finish the purchase.',
+          'So they arranged a welcome party. Around 3:38 p.m. on Saturday, Nov. 21, she arrived with a man, and two deputies detained them both, the Peninsula Daily News reported. The man was '
+          'released because investigators did not find enough probable cause to arrest him.',
+          '## The AI part',
+          "In an interview, deputies say, she admitted using the victim's information without permission and said she used artificial intelligence to make the license by combining that information "
+          'with her own photo.',
+          'The sheriff\'s office said the case "highlights how artificial intelligence can be used to facilitate identity theft and financial fraud," and warned that fake documents may get harder to '
+          'spot. Fair. But the oldest detection system in the world still works fine: the real person getting a text about a truck she never ordered.',
+          '## What happens next',
+          'She was booked into the Clallam County Jail on investigation of first-degree identity theft and first-degree theft and was due for a first appearance in Clallam County Superior Court. '
+          'Like everyone, she is presumed innocent until proven guilty.',
+          'Florida would like the record to show that when our people go truck shopping with bad paperwork, they at least have the decency not to come back for the floor mats.'],
+ 'sources': [('Peninsula Daily News', 'https://www.peninsuladailynews.com/2026/11/23/south-carolina-woman-arrested-after-attempting-vehicle-purchase/'),
+             ('KIRO 7', 'https://www.kiro7.com/news/local/woman-accused-using-ai-made-fake-id-try-buy-70k-truck-port-angeles/VVTOULTQCJBIVARXAZBY6IXQNI/')],
+ 'source_name': 'Peninsula Daily News',
+ 'source_url': 'https://www.peninsuladailynews.com/2026/11/23/south-carolina-woman-arrested-after-attempting-vehicle-purchase/'},
 {'slug': 'coral-gables-fake-residents-public-hearings-crystal-residences',
  'title': "Coral Gables 'Neighbors' Lined Up to Cheer a Development. Their Addresses Didn't Exist.",
  'dek': 'Reporters knocked on more than a dozen doors the speakers claimed as home. Nobody had heard of them, and at least five of the doors were imaginary.',

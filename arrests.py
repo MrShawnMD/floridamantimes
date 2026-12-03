@@ -7,6 +7,19 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-11-29',
+ 'place': 'Ocala',
+ 'county': 'Marion',
+ 'emoji': '💊',
+ 'headline': "Someone else's $1,652 in prescriptions land on his doorstep. Police say his idea of lost-and-found was the trash can.",
+ 'blurb': "Police say a woman's prescriptions were delivered to an Ocala man's home on Nov. 6, and he texted her to pick them up that day or they would be thrown away. Two days later he said they "
+          'had been tossed; an officer checked the trash and found nothing. He posted a $500 bond.',
+ 'charge': 'Grand theft (third-degree felony)',
+ 'source_name': 'Ocala-News.com (via Wisevoter)',
+ 'source_url': 'https://wisevoter.com/world/us/fl/ocala/2026/11/29/ocala-man-charged-discarding-prescription-medications',
+ 'image_prompt': 'Photorealistic, over-the-top Florida front-porch scene in harsh afternoon sun: a fictional man in a tank top dramatically dropping a pharmacy delivery bag into a green curbside '
+                 'trash bin like it is a basketball dunk, a phone in his other hand glowing with a text bubble with no readable text, a ticking alarm clock perched on the porch railing, palm tree '
+                 'and stucco house behind, doorbell-camera look with slight fisheye, invented fictional people only, no logos, no readable text'},
 {'date': '2026-11-30',
  'place': 'Sarasota',
  'county': 'Sarasota',
