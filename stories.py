@@ -100,7 +100,7 @@ STORIES = [
  'emoji': '🐊',
  'color': '#0e7490',
  'image_prompt': 'Photorealistic, over-the-top Gulf Coast beach scene on a bright sunny day: the long dark snout and armored back of a crocodile gliding through calm turquoise water just off the '
-                 'sand, a fictional young dad sprinting out of the shallows holding a laughing toddler under each arm, a fictional woman on the beach waving both arms to warn swimmers, while two '
+                 'sand, a fictional sunburned man in board shorts high-stepping out of the shallows with a beach ball, a fictional woman on the beach waving both arms to warn swimmers, while two '
                  'fictional floaters on pool noodles further out sip from cups completely unbothered, beach umbrellas and white sand, phone-video snapshot look, invented fictional people only, no '
                  'logos, no readable text',
  'quick': 'A crocodile swam just off the shoreline at Lowdermilk Beach in Naples, with swimmers on both sides of it, WINK News reported in November. A witness said a young man ran out of the water '
