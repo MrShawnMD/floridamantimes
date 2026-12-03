@@ -7,6 +7,30 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-01',
+ 'place': 'Coconut Grove',
+ 'county': 'Miami-Dade',
+ 'emoji': '🛥️',
+ 'headline': 'Fired yacht captain allegedly keeps coming back for dive gear, wine, a defibrillator and finally the $200,000 tender.',
+ 'blurb': 'Miami police say the 50-year-old ex-captain, fired in October, made repeated trips to the 97-foot yacht at Grove Isle Marina, and that the tender was later found adrift in Biscayne Bay on '
+          'an empty tank. He denies taking the cash or gun the owner reported missing.',
+ 'charge': 'Burglary; first-degree grand theft',
+ 'source_name': 'Local 10 News (WPLG)',
+ 'source_url': 'https://www.local10.com/news/local/2026/12/02/fired-miami-yacht-captain-takes-items-causes-damage-totaling-nearly-200k-cops-say/',
+ 'story': 'miami-fired-yacht-captain-tender-adrift-defibrillator-coconut-grove'},
+{'date': '2026-12-02',
+ 'place': 'Tallahassee',
+ 'county': 'Leon',
+ 'emoji': '🚧',
+ 'headline': 'More than 200 FDOT signs, poles and brackets turn up at a Tallahassee home, some of them in a burn pit out front.',
+ 'blurb': 'Deputies say they found $40,124.54 worth of state road signs and hardware at his house, with signs in a burn pit that appeared to be used to strip off the markings. He told them an FDOT '
+          'worker gave him permission, but could not provide details of the contract he described.',
+ 'charge': 'Grand theft',
+ 'source_name': 'WCTV',
+ 'source_url': 'https://www.wctv.tv/2026/12/02/tallahassee-man-accused-stealing-more-than-40k-fdot-signs-other-property/',
+ 'image_prompt': 'Photorealistic, over-the-top North Florida front yard at dusk under tall pines: a towering, teetering pile of more than two hundred green highway signs, orange-and-white road '
+                 'signs, metal poles and brackets stacked higher than the house, a smoky backyard burn pit glowing in front with a few blank sign panels sticking out of it, a fictional man in a '
+                 'reflective vest shrugging innocently beside it, red and blue lights glowing from the street, news-photo look, invented fictional people only, no logos, no readable text on any sign'},
 {'date': '2026-11-29',
  'place': 'Ocala',
  'county': 'Marion',

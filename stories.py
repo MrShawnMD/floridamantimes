@@ -12,6 +12,134 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'miami-fired-yacht-captain-tender-adrift-defibrillator-coconut-grove',
+ 'title': 'Florida Man Gets Fired as Yacht Captain, Allegedly Keeps Coming Back for the Booze, the Defibrillator and the Boat',
+ 'dek': 'Police say the ex-captain of a 97-foot yacht in Coconut Grove treated his old job like a self-serve buffet, then left the $200,000 tender floating in Biscayne Bay on empty.',
+ 'category': 'Florida Man',
+ 'location': 'Coconut Grove, Miami-Dade County',
+ 'date': '2026-12-03',
+ 'emoji': '🛥️',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top Miami marina scene at golden hour: a gleaming white 97-foot luxury yacht at the dock, and out on the turquoise bay a sleek empty tender boat drifting '
+                 "alone and aimlessly, while on the dock a fictional man in a crisp white captain's uniform with an unbuttoned collar tiptoes away carrying an armful of wine bottles, a scuba tank, a "
+                 'red toolbox and a bright orange defibrillator case, a bulging backpack on his shoulders, a security camera on a pole pointed right at him, palm trees and Coconut Grove skyline '
+                 'behind, surveillance-camera and news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Miami police say a 50-year-old yacht captain fired in October kept returning to the 97-foot yacht he used to run at Grove Isle Marina in Coconut Grove, taking dive gear, a toolbox, wine '
+          'and a defibrillator, and later the $200,000 tender, which was found adrift in Biscayne Bay. He was arrested Dec. 1 on burglary and first-degree grand theft charges; he denies taking the '
+          'cash or the gun the owner reported missing.',
+ 'body': ['Most people who get fired clean out their desk once. Police say one Miami yacht captain made it a recurring appointment.',
+          'Miami police arrested a 50-year-old former captain of a 97-foot luxury yacht on Tuesday, Dec. 1, accusing him of returning again and again to the boat after he was let go and leaving with '
+          'everything from dive gear to wine to an emergency defibrillator, Local 10 News reported. The owner puts the missing property and damage at close to $200,000.',
+          '## The breakup',
+          'According to the arrest report as described by Local 10 and Cuba en Miami, the man was hired as captain in May. He was fired on Oct. 9 and told to stay away from both the yacht and Grove '
+          'Isle Marina in Coconut Grove. The firing was confirmed in writing on Oct. 19.',
+          'Most of us, after a letter like that, update the resume. Marina records instead show a car linked to him coming through the gates repeatedly from Oct. 21 to Nov. 5, police say.',
+          '## The alleged return visits',
+          'Investigators lay it out like a very slow heist movie. On Oct. 22, they say, he boarded the yacht, cut the electricity and left the dock with a towing line. On a later trip he allegedly '
+          'took about $9,200 in diving equipment. On Oct. 25, police say, he spent the night aboard. Rent-free, waterfront, Coconut Grove. Bold.',
+          "On Oct. 28, surveillance video allegedly shows him walking off with a backpack that looked heavier than when he arrived. About two days later, investigators say, a toolbox and the yacht's "
+          'emergency defibrillator left with him too. Nobody is quite sure what the plan was for the defibrillator, but you have to admire a man who prepares for every scenario.',
+          '## The grand finale',
+          "On Nov. 5, police say, he took the yacht's tender, the smaller boat that ferries people to and from the big one, valued at $200,000. It was later found drifting in Biscayne Bay with an "
+          "empty fuel tank. The boat's GPS led to it, and it was returned to the marina.",
+          'The owner filed a complaint on Nov. 11. The inventory of what is missing, according to the report, includes about $50,000 in cash, about $25,000 in gold and silver coins, a pistol, dive '
+          'gear, a power cable and nearly $5,000 in wine and other alcohol, roughly $126,000 in all. The owner also estimates about $72,000 in damage to the engines, the electrical connections and '
+          'the camera system.',
+          '## What he says',
+          'He denied taking the cash or the gun and denied damaging the yacht, according to Cuba en Miami. Police caught up with him during a traffic stop in Miami.',
+          'He is charged with burglary and first-degree grand theft. Under Florida law, stealing property worth $100,000 or more is a first-degree felony that can carry up to 30 years in prison.',
+          '## What happens next',
+          'At his bond hearing he said he could not afford a private attorney, and prosecutors asked that he stay in custody. The judge ordered him to stay away from the marina and to have no '
+          'contact with the owner. His bond was listed as pending.',
+          'He is presumed innocent unless proven guilty in court. And if he is cleared, at least nobody can say he left the job without his emergency kit.'],
+ 'sources': [('Local 10 News (WPLG)', 'https://www.local10.com/news/local/2026/12/02/fired-miami-yacht-captain-takes-items-causes-damage-totaling-nearly-200k-cops-say/'),
+             ('Cuba en Miami', 'https://www.cubaenmiami.com/arrestan-a-excapitan-de-un-yate-de-lujo-en-miami-por-el-presunto-robo-de-una-lancha-de-200000-y-otros-bienes-de-valor/'),
+             ('Florida Statutes 812.014 (theft)', 'https://m.flsenate.gov/Statutes/812.014')],
+ 'source_name': 'Local 10 News (WPLG)',
+ 'source_url': 'https://www.local10.com/news/local/2026/12/02/fired-miami-yacht-captain-takes-items-causes-damage-totaling-nearly-200k-cops-say/'},
+{'slug': 'punta-gorda-charter-captain-guilty-boarding-fishermans-boat-viral-video',
+ 'title': "Florida Charter Captain Jumped Onto a Fisherman's Boat. A Jury Says That Makes Him a Burglar",
+ 'dek': 'The viral GoPro clip from Charlotte Harbor ended with a first-degree felony conviction and the guidelines say life. The jury needed about an hour.',
+ 'category': 'Florida Man',
+ 'location': 'Punta Gorda, Charlotte County',
+ 'date': '2026-12-03',
+ 'emoji': '🎣',
+ 'color': '#1d4ed8',
+ 'image_prompt': 'Photorealistic, over-the-top Florida harbor scene under a big concrete bridge at sunset: a furious fictional charter captain in sunglasses and a fishing shirt mid-leap from his big '
+                 'white center-console charter boat onto a small flats boat, one hand grabbing the T-top, while a startled fictional young fisherman with a rod and a chest-mounted action camera '
+                 'leans back, the passengers on the charter boat clutching their heads, pelicans scattering, spray in the air, GoPro wide-angle fisheye look, invented fictional people only, no '
+                 'logos, no readable text',
+ 'quick': "A Charlotte County jury on Dec. 2 found a 41-year-old Punta Gorda charter captain guilty of burglary with assault, a first-degree felony, for boarding a 23-year-old fisherman's boat "
+          'during the April 2025 confrontation in Charlotte Harbor that went viral on GoPro video. The judge revoked his bond and set sentencing for Jan. 19.',
+ 'body': ["In Florida, a boat is not just a boat. Climb aboard someone else's uninvited with bad intentions, and the law can treat it a lot like breaking into their house.",
+          "A 41-year-old Punta Gorda charter captain learned that the hard way Wednesday, when a Charlotte County jury convicted him of burglary with assault for jumping onto a young fisherman's "
+          'boat in a confrontation that went viral around the world, The Charlotte Sun and ABC7 Sarasota reported.',
+          '## The clip',
+          'It happened on April 1, 2025, in Charlotte Harbor near the U.S. 41 bridges. Punta Gorda police said the captain pulled his vessel alongside the other boat, boarded it without permission '
+          'and threatened the man on it, ABC7 reported.',
+          'The fisherman, a 23-year-old from Punta Gorda, was wearing a GoPro. His video hit social media and went global, which is what happens when you combine Florida, boats and yelling.',
+          'The spark, according to the Sun, was not even about him. The captain was upset about another boater he said had been running without navigation lights a few nights earlier, and '
+          'prosecutors argued he believed the young fisherman knew that boater. Wrong guy, wrong boat, very public camera.',
+          '## The trial',
+          'Seven witnesses testified over two days. The fisherman told jurors he feared for his safety. The defense called four passengers from the charter boat. None said they saw the captain touch '
+          "the fisherman, but one said he saw him grab the T-top of the fisherman's boat. On cross-examination, that passenger said people aboard had told the driver not to go.",
+          'The defense argued the captain meant to push the other boat away, not board it. His lawyer acknowledged that law enforcement testified that\'s an unusual way to push a boat. "It doesn\'t '
+          'mean it\'s not possible," he told jurors.',
+          'The jury was not persuaded. It deliberated about an hour, the Sun reported, and returned the verdict at 1:25 p.m.',
+          '## The charges',
+          'He was convicted of burglary with assault or battery, a first-degree felony. The Sun reported the sentencing guidelines allow up to life in prison. Before closing arguments, the judge '
+          'tossed a second count, interfering with the taking of fish or game, for insufficient evidence. The Florida Fish and Wildlife Conservation Commission separately filed misdemeanors and '
+          'infractions tied to the incident.',
+          '## What happens next',
+          'The judge revoked his bond and ordered him held, ABC7 reported. Sentencing is set for Jan. 19 in Charlotte County Circuit Court.',
+          'He can still appeal. In the meantime, a reminder for everyone on the water this winter: when in doubt, stay in your own boat. It is right there. It has cup holders.'],
+ 'sources': [('Charlotte Sun (yoursun.com)',
+              'https://www.yoursun.com/puntagorda/news/brock-horner-found-guilty-of-burglary-with-assault-faces-15-years/article_6c38e498-1cee-47f3-89c5-f63ab009efbe.html'),
+             ('ABC7 Sarasota (mysuncoast.com)', 'https://www.mysuncoast.com/2026/12/02/charter-boat-captain-found-guilty-burglary-with-assault-or-battery-charlotte-harbor-confrontation/')],
+ 'source_name': 'Charlotte Sun (yoursun.com)',
+ 'source_url': 'https://www.yoursun.com/puntagorda/news/brock-horner-found-guilty-of-burglary-with-assault-faces-15-years/article_6c38e498-1cee-47f3-89c5-f63ab009efbe.html'},
+{'slug': 'wyoming-man-wite-out-raise-paychecks-newcastle',
+ 'title': 'Wyoming Man Allegedly Gives Himself a Raise With Wite-Out, Turns $75 Into $750',
+ 'dek': 'Four paychecks, one bottle of correction fluid, and a request for police to come over and talk about it. Up to 50 years now rides on the answer.',
+ 'state': 'Wyoming',
+ 'category': 'Across America',
+ 'location': 'Newcastle, Wyoming',
+ 'date': '2026-12-03',
+ 'emoji': '✏️',
+ 'color': '#475569',
+ 'image_prompt': 'Photorealistic, over-the-top small-town Wyoming scene at a bank ATM at dusk with snowy plains and a grain elevator behind: a fictional young man in a cowboy hat and work jacket '
+                 'hunched over a paycheck on the ATM ledge, carefully painting on it with a tiny brush of white correction fluid, a giant oversized bottle of white correction fluid beside him, a '
+                 'blurred stack of other paychecks in his pocket, a brand-new shiny motorcycle riding suit draped over his arm, a security camera above the ATM pointed at him, security-camera '
+                 'news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A 20-year-old Newcastle, Wyoming, man is accused of using correction fluid to change the amounts on four paychecks, turning $295.50 into $2,760, and depositing them at an ATM, Cowboy '
+          'State Daily reported. He told police it was back pay he believed he was owed; he faces four forgery counts and one count of grand theft, with a combined maximum of 50 years.',
+ 'body': ['Asking the boss for a raise is awkward. According to police in Newcastle, Wyoming, one young man skipped the conversation and went straight to the office supplies.',
+          'A 20-year-old Newcastle man is accused of using correction fluid to give four of his paychecks a little extra, then depositing them through a bank ATM, Cowboy State Daily reported. '
+          'Florida, take notes. This is how the rest of the country tries to keep up.',
+          '## The math',
+          'According to the arrest affidavit, here is how the checks allegedly changed. A $90 check became $210. An $80 check became $800. A $75 check became $750, with what the affidavit describes '
+          'as an extra zero. And a $50.50 check became an even $1,000.',
+          "Add it up and $295.50 in pay turned into $2,760. That's roughly a 900% raise, which beats anything a performance review has ever done for anybody.",
+          '## The phone calls',
+          'On Monday afternoon, both the young man and his employer called Weston County Dispatch, Cowboy State Daily reported. He asked for an officer to come to his house to talk about his '
+          "employer's concerns about his paychecks. A bold move. Most people accused of forgery don't send out the invitation themselves.",
+          "A Newcastle police officer asked him how a $75 check became a $750 check. He said he didn't know, according to the affidavit. Police got copies of all four checks, and he was arrested a "
+          'little before 5 p.m.',
+          '## The explanation',
+          'After his arrest, police say, he admitted changing the amounts with correction fluid. The officer wrote that he said the new numbers "represented what he believed he was owed in back '
+          'pay."',
+          'He also told police some of the money was lost to internet scams. The rest, he said, went to about $970 worth of purchases: a $700 motorcycle riding suit, motorcycle blinkers, a seat bag, '
+          'a magazine holder for his rifle and a wall mount for firearms.',
+          "The bank's president declined to discuss the case, citing privacy.",
+          '## What happens next',
+          'He faces four counts of forgery and one count of grand theft. Together, the five felonies carry a combined maximum of 50 years in prison, Cowboy State Daily reported. He was scheduled for '
+          'his first appearance Wednesday in Weston County Circuit Court.',
+          'He is not the first in Wyoming to try this trick. Cowboy State Daily noted that in 2024 a Thermopolis woman was accused of turning a $400 FFA Alumni check into $1,400. She pleaded guilty '
+          'to six felonies and was sentenced in 2025 to 24 to 30 months in prison.',
+          'He is presumed innocent unless proven guilty. Still, a word of advice for anyone tempted: correction fluid fixes typos. It does not fix payroll.'],
+ 'sources': [('Cowboy State Daily', 'https://cowboystatedaily.com/2026/12/02/wyoming-man-allegedly-gives-himself-a-raise-with-wite-out/')],
+ 'source_name': 'Cowboy State Daily',
+ 'source_url': 'https://cowboystatedaily.com/2026/12/02/wyoming-man-allegedly-gives-himself-a-raise-with-wite-out/'},
 {'slug': 'sanford-wild-hogs-flooding-sterling-meadows-hoa-lawns',
  'title': 'Floodwaters Chase Wild Hogs Into a Sanford HOA, and the Lawns Are Not Up to Code',
  'dek': 'Record St. Johns River flooding sent feral pigs uphill into Sterling Meadows, where they are rooting up the one thing an HOA cares about most.',
