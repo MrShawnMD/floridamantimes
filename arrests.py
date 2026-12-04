@@ -7,6 +7,30 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-03',
+ 'place': 'West Palm Beach',
+ 'county': 'Palm Beach',
+ 'emoji': '🎄',
+ 'headline': "Police say he helped haul $56,825 in light-show gear out of a tent beside the city's sand Christmas tree.",
+ 'blurb': 'West Palm Beach police say surveillance video showed two men making several trips to a pickup early Dec. 2, and the $56,000 lighting console later turned up at his home. He told '
+          'investigators he went to Clematis Street after a kava bar and cannot remember what happened next.',
+ 'charge': 'Burglary of an unoccupied structure; grand theft',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/local/humbug-man-accused-of-stealing-56825-in-equipment-from-sandi-tree-site-downtown-west-palm-beach-waterfront-sculpture-holiday-in-paradise-sand-sculpture',
+ 'story': 'west-palm-beach-sandi-tree-light-show-equipment-stolen-humbug'},
+{'date': '2026-12-03',
+ 'place': 'Miami',
+ 'county': 'Miami-Dade',
+ 'emoji': '⌚',
+ 'headline': 'Woman met a man at a casino blackjack table. Police say she left his apartment with two suitcases and two safes full of Cartier.',
+ 'blurb': 'North Miami Beach police say the safes held about $200,000 in Cartier watches and jewelry, taken in May 2025 after the pair left the Seminole Hard Rock together. The 23-year-old Texas '
+          'woman was arrested Thursday at Miami International Airport, nearly five months after a warrant was issued.',
+ 'charge': 'First-degree grand theft; organized scheme to defraud',
+ 'source_name': 'CBS News Miami',
+ 'source_url': 'https://www.cbsnews.com/miami/news/north-miami-beach-casino-woman-arrested-luxury-jewelry-theft/',
+ 'image_prompt': 'Photorealistic, over-the-top dawn scene in a sleek Miami high-rise apartment hallway: two rolling suitcases and two small metal wall safes stacked on a luggage cart being wheeled '
+                 'toward an elevator by a fictional woman in a sparkly evening dress seen only from behind, a trail of gold watches spilling out of a half-open safe onto the carpet, Biscayne Bay '
+                 'glowing pink through a window at the end of the hall, security-camera still look, invented fictional people only, no logos, no readable text'},
 {'date': '2026-11-12',
  'place': 'Plantation',
  'county': 'Broward',

@@ -12,6 +12,100 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'west-palm-beach-sandi-tree-light-show-equipment-stolen-humbug',
+ 'title': "Humbug: Police Say Florida Man Stole $56,825 in Light-Show Gear From West Palm Beach's Sand Christmas Tree",
+ 'dek': 'The haul allegedly included a $56,000 lighting console. His explanation involves a kava bar, Clematis Street and a memory that goes fuzzy right about there.',
+ 'category': 'Florida Man',
+ 'location': 'West Palm Beach, Palm Beach County',
+ 'date': '2026-12-04',
+ 'emoji': '🎄',
+ 'color': '#b45309',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene on a Florida waterfront: a towering 35-foot Christmas tree sculpted entirely from tan sand glowing under colorful stage lights, palm '
+                 'trees and a dark marina behind it, while in the foreground two fictional men in hoodies sneak out of a white event tent carrying a huge glowing lighting control console between '
+                 'them toward a white pickup truck with a storage box in its bed, cables trailing behind them like tinsel, grainy security-camera still look with a slight fisheye, invented fictional '
+                 'people only, no logos, no readable text',
+ 'quick': 'West Palm Beach police arrested a 23-year-old man on Dec. 3, accusing him of stealing $56,825 in lighting and audio gear, including a $56,000 lighting console, from a tent beside the '
+          "city's Sandi Tree, the 35-foot holiday tree made of sand. Police say surveillance video showed two men making several trips to a pickup early Dec. 2, and that the console turned up at his "
+          'home. He faces burglary and grand theft charges; the tree lit up on schedule.',
+ 'body': ['Every Christmas story needs a Grinch. West Palm Beach just did not expect its Grinch to show up in a white GMC pickup.',
+          "A 23-year-old man was arrested Dec. 3, accused of stealing more than $56,000 in lighting and audio equipment from a tent on the city's waterfront, right next to Sandi, the famous sand "
+          'Christmas tree, CBS12 reported, citing a West Palm Beach police probable cause affidavit.',
+          '## Meet Sandi',
+          "If you are not from Palm Beach County, some background. Sandi is a 35-foot Christmas tree sculpted from about 700 tons of sand, and she anchors the city's Holiday in Paradise celebration "
+          'every year. Snow is hard to come by in South Florida. Sand is not.',
+          'Sandi already had a rough season. According to CBS12, heavy rain in late November damaged the sculpture so badly that the designs were no longer visible, and three professional sand '
+          'sculptors had to scramble to repair and reshape her before her big night. City officials said she would not be completely rebuilt, but she would look her best.',
+          'So: a tree that survived a rainstorm. A crew that reprogrammed her music and light show. And then, allegedly, a guy who walked off with the light show.',
+          '## The heist',
+          'According to the affidavit, the owner of FuseDog Media Group, the company the city hired to produce the light show at the tree, reported that equipment stored in a secured tent near Sandi '
+          'was missing.',
+          "The list of missing items reads like a roadie's worst nightmare: a $56,000 lighting console, plus headphones, SD cards, cables, adapters and other A/V gear. Total estimated value: "
+          '$56,825.',
+          'Investigators pulled surveillance video. Police say it showed two men entering the tent early Dec. 2 and making several trips to a white GMC pickup with a storage box in its bed. First '
+          'they carried out the smaller stuff, police said. Then they came back for the big prize, the lighting console.',
+          'That is a lot of trips. Most people who sneak into a tent at night make one. These two apparently treated it like moving day.',
+          '## The explanation',
+          'According to the affidavit, the man identified himself as the driver in one of the surveillance images and identified the passenger as a friend from high school.',
+          'His account of the night, per police: he had gone to Clematis Street with the friend after visiting a kava bar, but he could not remember what happened after they got there.',
+          'Investigators filled in some blanks for him. Police said they recovered equipment from his vehicle, and found the lighting console, along with clothing they believe he wore that night, at '
+          'his home. The affidavit identifies the second man but does not say whether he has been charged.',
+          '## The charges',
+          'He is accused of burglary of an unoccupied structure and grand theft. Under Florida law, burglary of an unoccupied structure, with no weapon or assault involved, is generally a '
+          'third-degree felony, punishable by up to five years in prison. Grand theft of property worth $20,000 to $100,000 is a second-degree felony, which carries up to 15 years.',
+          'That is a steep price for headphones and SD cards. The console, admittedly, is pricier than most used cars.',
+          '## The show goes on',
+          'The good news for everyone who drove downtown to see a tree made of beach: Sandi lit up as planned on Dec. 3, and nightly music and light shows are scheduled through Dec. 31, CBS12 '
+          "reported. On New Year's Eve, the shows run until midnight.",
+          'He is presumed innocent unless proven guilty in court. And Sandi, who has now survived a flood and an alleged heist in the same week, remains the toughest tree in Florida. You can steal '
+          'her lights. You cannot steal her spirit. Mostly because it is 700 tons of sand.'],
+ 'sources': [('CBS12 News',
+              'https://cbs12.com/news/local/humbug-man-accused-of-stealing-56825-in-equipment-from-sandi-tree-site-downtown-west-palm-beach-waterfront-sculpture-holiday-in-paradise-sand-sculpture'),
+             ('CBS12 News (Sandi rain damage)', 'https://cbs12.com/news/local/rain-damaged-sandi-getting-makeover-ahead-of-west-palm-beach-holiday-tree-lighting'),
+             ('Florida Statutes 812.014 (theft)', 'https://m.flsenate.gov/Statutes/812.014')],
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/local/humbug-man-accused-of-stealing-56825-in-equipment-from-sandi-tree-site-downtown-west-palm-beach-waterfront-sculpture-holiday-in-paradise-sand-sculpture'},
+{'slug': 'massachusetts-woman-elf-costume-low-speed-chase-barnstable-village-stroll',
+ 'title': 'Massachusetts Woman in an Elf Costume Leads Police on a 5 MPH Chase After a Holiday Stroll',
+ 'dek': 'Police say she left the Barnstable Village Stroll with no headlights, nearly hit pedestrians and described herself to officers as "just elf."',
+ 'category': 'Across America',
+ 'state': 'Massachusetts',
+ 'location': 'Barnstable, Massachusetts',
+ 'date': '2026-12-04',
+ 'emoji': '🧝',
+ 'color': '#15803d',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene on a quaint snowy-looking New England village street lined with white Christmas lights and wreaths: a small sedan with its headlights '
+                 'off creeping along at walking pace while a police cruiser with flashing blue and red lights follows right behind it, the fictional driver visible through the window wearing a '
+                 'bright green elf hat with a jingle bell and pointy fake ears, startled fictional holiday strollers in scarves stepping back onto the sidewalk holding hot cocoa, phone-snapshot '
+                 'look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Barnstable police say a 64-year-old Hyannis woman dressed as an elf left the Barnstable Village Stroll on Cape Cod Wednesday night with her headlights off, hit a curb and nearly struck '
+          'pedestrians, then kept driving at about 5 to 30 mph for roughly two miles after officers tried to stop her. She was charged with OUI, negligent operation and failure to stop for police; '
+          'she pleaded not guilty. No one was hurt.',
+ 'body': ['Florida, take notes. Massachusetts just produced a holiday police chase so slow you could have followed it on foot while finishing your cocoa.',
+          'A 64-year-old Hyannis woman dressed as a Christmas elf was arrested Wednesday night after a low-speed pursuit that began at the Barnstable Village Stroll, a holiday event on Cape Cod, '
+          'Barnstable police told WHDH and WCVB.',
+          '## The exit',
+          'According to police, it started around 7:40 p.m. Bystanders flagged down officers and said a car had left the stroll with its headlights off, hit a curb and nearly struck several '
+          'pedestrians.',
+          'A witness told WCVB that people nearby panicked as the car moved through pedestrians on the road. No one was hurt, according to both stations.',
+          '## The "chase"',
+          'Two officers tried to stop the car. It kept going. A cruiser turned on its lights and siren. It still kept going.',
+          'Police said the driver refused to stop and rolled along at speeds they estimated at roughly 5 to 30 mph, according to WHDH. Five miles per hour is a brisk '
+          'walk. Somewhere, a reindeer is embarrassed for everyone involved.',
+          "The car traveled roughly two more miles before finally pulling over on Phinney's Lane near the entrance to Hathaway's Pond, police said.",
+          '## Just elf',
+          'When officers asked where she was coming from, police said she told them she was leaving the stroll and described herself as "just elf." Photos showed other pieces of her elf costume '
+          'inside the car, WHDH reported.',
+          'Officers said she seemed unsteady on her feet, had a blank expression and smelled strongly of alcohol. After field sobriety tests, police determined she was impaired and arrested her.',
+          '## The charges',
+          'She was charged with operating under the influence of liquor, negligent operation of a motor vehicle and failure to stop for police, along with marked lanes and lights violations, '
+          'according to WHDH. WCVB reported that she pleaded not guilty and was released on bail Thursday.',
+          'In Florida, a costumed holiday chase would at least involve a golf cart and an airboat. Cape Cod kept it simple: one car, no headlights, one very committed elf.',
+          'She is presumed innocent unless proven guilty in court. And for the record, the North Pole has a strict policy: elves walk home from the party. Santa has a sleigh for a reason.'],
+ 'sources': [('WHDH 7 News', 'https://whdh.com/news/64-year-old-woman-dressed-as-an-elf-arrested-for-oui-in-barnstable/'),
+             ('WCVB', 'https://www.wcvb.com/article/64-year-old-woman-dressed-as-an-elf-arrested-for-oui-on-cape-cod/74604196'),
+             ('CBS News Miami (video)', 'https://www.cbsnews.com/miami/video/woman-dressed-as-elf-leads-police-on-slow-speed-chase/')],
+ 'source_name': 'WHDH 7 News',
+ 'source_url': 'https://whdh.com/news/64-year-old-woman-dressed-as-an-elf-arrested-for-oui-in-barnstable/'},
 {'slug': 'jacksonville-bamboo-bandit-cat-food-convenience-store-robberies',
  'title': "Florida's 'Bamboo Bandit' Asks for Cat Food, Then Grabs the Cash, Police Say",
  'dek': 'Jacksonville police say a man in a bamboo hat and a medical mask hit two convenience stores in four days. The cat, if there is a cat, is still waiting on dinner.',
