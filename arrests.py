@@ -7,6 +7,19 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-11-12',
+ 'place': 'Plantation',
+ 'county': 'Broward',
+ 'emoji': '🥜',
+ 'headline': 'Police say a man mailed a greeting card coated in peanut butter to a longtime friend with a severe peanut allergy.',
+ 'blurb': 'Investigators say the woman got hives after opening the card in August 2025, and they traced the envelope, sent under a fake name and return address, to stamps bought at a Davie post '
+          'office kiosk. The 68-year-old was arrested at his Plantation home.',
+ 'charge': 'Aggravated battery with a deadly weapon; culpable negligence',
+ 'source_name': 'WEAR',
+ 'source_url': 'https://weartv.com/news/local/florida-man-accused-of-mailing-peanut-butter-smeared-card-to-woman-with-deadly-allergy-11-15-2026',
+ 'image_prompt': 'Photorealistic, over-the-top close-up of a suburban Florida mailbox at sunny midday, its door hanging open with a pastel greeting card envelope poking out, the card inside visibly '
+                 'smeared with thick brown peanut butter, a single whole peanut balanced on top, palm fronds and a pink stucco house blurred behind, dramatic shallow depth of field, news-photo look, '
+                 'no people, no logos, no readable text'},
 {'date': '2026-12-01',
  'place': 'Coconut Grove',
  'county': 'Miami-Dade',

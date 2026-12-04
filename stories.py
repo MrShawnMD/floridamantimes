@@ -12,6 +12,160 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'jacksonville-bamboo-bandit-cat-food-convenience-store-robberies',
+ 'title': "Florida's 'Bamboo Bandit' Asks for Cat Food, Then Grabs the Cash, Police Say",
+ 'dek': 'Jacksonville police say a man in a bamboo hat and a medical mask hit two convenience stores in four days. The cat, if there is a cat, is still waiting on dinner.',
+ 'category': 'Florida Man',
+ 'location': 'Jacksonville, Duval County',
+ 'date': '2026-12-04',
+ 'emoji': '👒',
+ 'color': '#a16207',
+ 'image_prompt': 'Photorealistic, over-the-top Florida convenience store at night under harsh fluorescent light: a fictional man in a wide conical woven bamboo hat and a blue medical mask leaning '
+                 'over the counter holding a single can of cat food while reaching toward an open cash register drawer, a startled fictional clerk stepping back, shelves of snacks and lottery '
+                 'displays blurred behind, the bamboo hat glowing like a lampshade, grainy security-camera still look from a high corner angle, invented fictional people only, no logos, no readable '
+                 'text',
+ 'quick': "The Jacksonville Sheriff's Office is looking for a man in a bamboo hat and a medical mask who robbed two convenience stores in November. Police say he asked to buy cat food at a Lane "
+          'Avenue store on Nov. 14, then shoved the clerk and grabbed cash, and four days later took more money from a store on Soutel Drive. Tips go to JSO at (904) 630-0500 or First Coast Crime '
+          'Stoppers.',
+ 'body': ['Most criminals try to blend in. This one showed up dressed for a rice paddy.',
+          'The Jacksonville Sheriff\'s Office is asking the public to help identify a man it has nicknamed the "bamboo bandit," a robbery suspect caught on camera wearing a wide bamboo hat and a '
+          'medical mask while hitting two convenience stores in November, WFLA reported.',
+          '## Robbery No. 1: the cat food gambit',
+          "According to JSO, the first robbery happened Nov. 14 at a convenience store on Lane Avenue on Jacksonville's Westside. The man walked up and asked to buy cat food with cash.",
+          'Here is where the plan allegedly turned. When the cashier opened the register to make change, police say he pushed the clerk back, grabbed money out of the drawer and ran.',
+          'We do not know whether he left with the cat food. We do know he left with the cash, which suggests the cat was never the priority.',
+          '## Robbery No. 2: the drink order',
+          'Four days later, police say, the same man showed up at a convenience store on Soutel Drive on the Northside. This time he asked for a drink.',
+          'Then, according to JSO, he kept his hand near his waistline and told the clerk to back up before taking more money. Police did not say whether anyone saw a weapon.',
+          '## The hat',
+          'In a city where half the population is in a ball cap and the other half is in a hoodie, a broad conical bamboo hat is not what you would call low profile. It is the kind of thing a '
+          'witness remembers. It is the kind of thing a sheriff\'s office puts on Facebook with the words "Do you recognize this bamboo bandit?"',
+          'Which is exactly what JSO did. The agency added that it wants to find the cash grabber before he tries another store.',
+          '## What the charges could look like',
+          'No one has been arrested, so no one has been charged. But in Florida, taking money from someone by force or by putting them in fear is robbery under state law, and an unarmed robbery is a '
+          'second-degree felony that can carry up to 15 years in prison. A grab-and-run without force can fall under the lesser robbery by sudden snatching law, a third-degree felony.',
+          '## How to help',
+          'Anyone who recognizes the man, or the hat, can call JSO at (904) 630-0500. Tipsters who want to stay anonymous can call First Coast Crime Stoppers at (866) 845-TIPS.',
+          'Nobody has been charged, and anyone eventually arrested is presumed innocent unless proven guilty in court. Until then, Jacksonville clerks have a new rule: if a man in a bamboo hat asks '
+          'for cat food, keep the drawer shut and point him toward the pet aisle.'],
+ 'sources': [('WFLA (via Yahoo News)', 'https://www.yahoo.com/news/articles/police-searching-bamboo-bandit-robbed-181550093.html'),
+             ('WFLA', 'https://www.wfla.com/news/florida/police-searching-for-bamboo-bandit-who-robbed-florida-convenience-stores/'),
+             ('Florida Statutes 812.13 (robbery)', 'https://m.flsenate.gov/Statutes/812.13')],
+ 'source_name': 'WFLA',
+ 'source_url': 'https://www.wfla.com/news/florida/police-searching-for-bamboo-bandit-who-robbed-florida-convenience-stores/'},
+{'slug': 'throwback-royal-palm-beach-alligator-wendys-drive-thru',
+ 'title': 'Throwback: The Florida Man Who Allegedly Paid for His Drink With an Alligator',
+ 'dek': "Throwback: In 2015, police say, a Wendy's drive-thru worker in Royal Palm Beach handed over a drink and got a 3.5-foot gator tossed back through the window.",
+ 'category': 'Florida Man',
+ 'location': 'Royal Palm Beach, Palm Beach County',
+ 'date': '2026-12-04',
+ 'emoji': '🐊',
+ 'color': '#15803d',
+ 'image_prompt': 'Photorealistic, over-the-top Florida fast-food drive-thru at dusk: a small live alligator frozen in midair as it sails through an open drive-thru window, a fictional employee in a '
+                 'generic red visor leaping backward holding a fountain drink, a pickup truck idling outside with an empty truck bed, palm trees and a pink-orange South Florida sky, motion blur and '
+                 'flying napkins, news-photo look, invented fictional people only, no logos, no brand colors, no readable text',
+ 'quick': "Throwback to October 2015: police say a man at a Wendy's drive-thru in Royal Palm Beach took his drink, then reached into the back of his pickup and tossed a 3.5-foot alligator through "
+          'the window. He was charged in February 2016 with aggravated assault and unlawful possession and transportation of an alligator; the gator was released into a nearby canal.',
+ 'body': ['Some people tip with cash. Some people tip with a smile. And in October 2015, according to police, one Royal Palm Beach man tipped with a live alligator.',
+          "This is a Florida Throwback, one of the all-time greats from the files. The incident happened in October 2015 at a Wendy's drive-thru in Royal Palm Beach in Palm Beach County, and the "
+          'arrest came months later, in February 2016.',
+          '## The order',
+          'According to reports from CBS News and Fortune at the time, citing police and a Florida Fish and Wildlife Conservation Commission report, the customer pulled up to the window and was '
+          'handed his drink.',
+          'Then, officials said, he reached into the bed of his pickup truck, picked up a roughly 3.5-foot alligator and tossed it through the drive-thru window into the restaurant.',
+          'Picture the drive-thru headset in that moment. No script on Earth covers a reptile landing next to the fry station.',
+          '## Where the gator came from',
+          'Per those reports, the man admitted he had picked the gator up on the side of Southern Boulevard and brought it along. Not to a canal. Not to FWC. To a fast-food restaurant.',
+          'His parents told WKMG at the time that he was not violent and that he knew a worker at the restaurant and was trying to pull a prank on that employee. Officials did not see it as a joke.',
+          '## The charges',
+          'He was charged with aggravated assault with a deadly weapon, plus unlawful possession and transportation of an alligator, according to Fortune. Yes, in Florida, an alligator can count as '
+          'the deadly weapon. Aggravated assault with a deadly weapon is a third-degree felony under Florida law, punishable by up to five years in prison.',
+          "At his first court appearance, Fortune reported, a judge set bond at $6,000 and ordered him to stay away from Wendy's restaurants, to have no contact with animals other than his mother's "
+          'dog, and to not possess weapons.',
+          '## And the gator?',
+          'The good news: the alligator was reportedly healthy enough to be released into a canal near the restaurant. It came, it saw, it went back to the water. Best customer of the day.',
+          'If you see a gator where it should not be, do not pick it up and do not bring it to lunch. Call the FWC Nuisance Alligator Hotline at 866-392-4286 (866-FWC-GATOR).',
+          'He was presumed innocent at the time unless proven guilty in court. And the lesson holds up a decade later: the only thing that belongs in a drive-thru bag is a Frosty.'],
+ 'sources': [('CBS News', 'https://www.cbsnews.com/amp/news/joshua-james-florida-man-accused-of-throwing-gator-through-drive-thru-window'),
+             ('Fortune', 'https://fortune.com/2016/02/09/wendys-gator-drive-thru/'),
+             ('Florida Statutes 784.021 (aggravated assault)', 'https://m.flsenate.gov/Statutes/784.021')],
+ 'source_name': 'CBS News',
+ 'source_url': 'https://www.cbsnews.com/amp/news/joshua-james-florida-man-accused-of-throwing-gator-through-drive-thru-window'},
+{'slug': 'louisiana-man-nasa-viper-lunar-rover-wheel-facebook-marketplace-guilty',
+ 'title': 'Louisiana Man Admits Stealing a $40,000 Moon Rover Wheel, Then Listing It on Facebook Marketplace for $2,000',
+ 'dek': 'A NASA employee scrolling the listings spotted a piece of the VIPER lunar rover for sale. That is not the kind of thing you find next to a used couch.',
+ 'category': 'Across America',
+ 'state': 'Texas',
+ 'location': 'Houston, Texas',
+ 'date': '2026-12-04',
+ 'emoji': '🌕',
+ 'color': '#475569',
+ 'image_prompt': 'Photorealistic, over-the-top scene of a cluttered suburban garage sale at golden hour: a gleaming high-tech silver lunar rover wheel with futuristic metal spokes propped up on a '
+                 'folding table between a lava lamp, an old toaster and a box of VHS tapes, a fictional man in a hoodie holding a smartphone up to photograph it for an online listing, a tiny '
+                 'hand-drawn price sign with no readable text, a faint moon visible in the evening sky, phone-snapshot look, invented fictional people only, no logos, no readable text',
+ 'quick': "A 28-year-old former NASA contractor from Bossier City, Louisiana, pleaded guilty to theft of government property for stealing a wheel from NASA's VIPER lunar rover, valued at more than "
+          '$40,000, and listing it on Facebook Marketplace for $2,000 in June 2025. A NASA employee spotted the listing and alerted Johnson Space Center in Houston. Sentencing is set for Feb. 25, '
+          '2027.',
+ 'body': ['Facebook Marketplace has everything. Patio sets. Free kittens. A slightly haunted armoire. And, for a brief moment in June 2025, a wheel built for the moon.',
+          "A 28-year-old former NASA contractor and former Air Force reservist from Bossier City, Louisiana, has pleaded guilty to theft of government property for stealing a wheel from NASA's VIPER "
+          'lunar rover and trying to sell it online, FOX 26 Houston and Interesting Engineering reported.',
+          '## The listing',
+          'The wheel belonged to VIPER, short for Volatiles Investigating Polar Exploration Rover, a NASA program to explore the moon. Its estimated value: more than $40,000.',
+          'The asking price on Facebook Marketplace: $2,000. That is a 95 percent discount on a piece of space hardware. Even the clearance rack at your local outlet mall is not that generous.',
+          '## Who spotted it',
+          'As luck would have it, one of the people browsing was a NASA employee, who recognized the wheel and alerted authorities at Johnson Space Center in Houston. You can hide a lot of things '
+          'online. A moon rover part, in front of the people who built the moon rover, is not one of them.',
+          'The seller deleted the listing, according to the reports, but investigators traced it back to him anyway. Authorities have not said publicly exactly how the wheel was taken.',
+          '## The case',
+          "The case was handled by the U.S. Attorney's Office for the Southern District of Texas, with the NASA Office of Inspector General and the Defense Criminal Investigative Service "
+          'investigating. Theft of government property carries up to 10 years in federal prison and a fine of up to $250,000.',
+          'Sentencing is set for Feb. 25, 2027, and he remains on bond until then.',
+          '## A word for Florida',
+          'Here on the Space Coast we have seen plenty of space junk wash up on beaches. We have not, so far, seen anyone try to flip a rover wheel for gas money. Louisiana takes this round.',
+          'He has pleaded guilty, so the only question left for the court is the sentence. And for everyone else, a simple rule: if the item in the listing photo was designed to survive lunar night, '
+          'it is probably not yours to sell.'],
+ 'sources': [('FOX 26 Houston (via Yahoo News)', 'https://www.yahoo.com/news/us/articles/former-nasa-contractor-pleads-guilty-172612791.html'),
+             ('Interesting Engineering', 'https://interestingengineering.com/culture/nasa-viper-rover-wheel-stolen-facebook-marketplace'),
+             ('The Washington Post', 'https://www.washingtonpost.com/nation/2026/12/03/ex-nasa-contractor-posts-lunar-rover-wheel-facebook-marketplace-admits-theft/')],
+ 'source_name': 'FOX 26 Houston',
+ 'source_url': 'https://www.yahoo.com/news/us/articles/former-nasa-contractor-pleads-guilty-172612791.html'},
+{'slug': 'california-man-asleep-chick-fil-a-drive-thru-baby-foxes-snake-tortoise-upland',
+ 'title': 'California Man Falls Asleep in a Chick-fil-A Drive-Thru. Police Find Baby Foxes, a Snake and a Tortoise in the Car',
+ 'dek': 'The line in Upland was longer than usual. Then officers opened the door and found a small, unlicensed zoo.',
+ 'category': 'Across America',
+ 'state': 'California',
+ 'location': 'Upland, California',
+ 'date': '2026-12-04',
+ 'emoji': '🦊',
+ 'color': '#c2410c',
+ 'image_prompt': 'Photorealistic, over-the-top suburban fast-food drive-thru lane at night: a dusty sedan stopped at the window with its doors open, two fluffy baby foxes peeking over the back seat, '
+                 'a long snake curled on the dashboard, a huge tortoise visible in the open trunk, a fictional man slumped asleep in the passenger seat hugging a pet carrier, two fictional police '
+                 'officers leaning in with flashlights and stunned expressions, a long line of headlights behind, body-camera look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Upland, California, police say a man fell asleep behind the wheel in a Chick-fil-A drive-thru on Nov. 12, slid to the passenger seat and fell back asleep. Officers found baby foxes loose '
+          'in the back seat, a snake and a large tortoise in the trunk; a veterinarian found each fox had a broken limb. He was arrested on suspicion of DUI of drugs, possessing ammunition as a '
+          'felon, possessing prohibited animals and animal cruelty.',
+ 'body': ['The drive-thru line at a Chick-fil-A in Upland, California, was longer than usual on Nov. 12. Longer, police said, than even Chick-fil-A is used to. That is saying something.',
+          'The holdup, according to the Upland Police Department, was a man who had fallen asleep behind the wheel in the lane, KTLA and WCVB reported. Then things got stranger.',
+          '## The nap',
+          "Employees went out to check on the car and found the man passed out, police said. He woke up, climbed over into the passenger seat and promptly fell back asleep, as if the driver's seat "
+          'had been the problem.',
+          'Officers arrived and found him in the passenger seat holding an animal carrier. Police said they believed he was under the influence of drugs.',
+          '## The passengers',
+          'Here is where the body camera earned its keep. Baby foxes were running around the back seat. There was a snake. And in the trunk sat a large tortoise.',
+          'On the video, one officer can be heard asking, "Is that a snake?" Another officer summed up the scene as unbelievable. Police posted the footage this week.',
+          'This part is not funny: a veterinarian caring for the foxes found that each one had a broken limb, according to the reports. Police have not said where the animals came from.',
+          '## The charges',
+          'The man was arrested on suspicion of driving under the influence of drugs, possession of ammunition by a felon, possession of prohibited animals and animal cruelty, police said. His name '
+          'and age were not included in the reports.',
+          '## A Florida perspective',
+          'In Florida we are used to animals turning up in cars. Usually they climbed in on their own. A whole traveling menagerie, napping owner included, at a chicken drive-thru? California is '
+          'officially making a run at our title.',
+          'He is presumed innocent unless proven guilty in court. As for the foxes, here is hoping their next car ride is a gentle one, to somewhere with a real vet and a lot fewer nuggets.'],
+ 'sources': [('WCVB', 'https://www.wcvb.com/article/baby-foxes-tortoise-vehicle-dui-driver-chick-fil-a-drive-thru/74599651'),
+             ('KTLA (via Yahoo News)', 'https://www.yahoo.com/news/articles/napping-dui-suspect-found-foxes-231824815.html'),
+             ('KTLA', 'https://ktla.com/news/california/chick-fil-a-dui-arrest-foxes-tortoise/')],
+ 'source_name': 'WCVB',
+ 'source_url': 'https://www.wcvb.com/article/baby-foxes-tortoise-vehicle-dui-driver-chick-fil-a-drive-thru/74599651'},
 {'slug': 'miami-fired-yacht-captain-tender-adrift-defibrillator-coconut-grove',
  'title': 'Florida Man Gets Fired as Yacht Captain, Allegedly Keeps Coming Back for the Booze, the Defibrillator and the Boat',
  'dek': 'Police say the ex-captain of a 97-foot yacht in Coconut Grove treated his old job like a self-serve buffet, then left the $200,000 tender floating in Biscayne Bay on empty.',
