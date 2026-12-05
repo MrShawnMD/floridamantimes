@@ -12,6 +12,182 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'pilot-dog-leaflets-havana-belly-landing-summerland-key',
+ 'title': 'Pilot and His Dog Drop Leaflets Over Havana, Then Belly-Land Back in the Florida Keys',
+ 'dek': 'Cuba called it a provocation. The Monroe County sheriff says the pilot was questioned and not arrested. The dog has not commented.',
+ 'category': 'Florida Man',
+ 'location': 'Summerland Key, Monroe County',
+ 'date': '2026-12-05',
+ 'emoji': '🛩️',
+ 'color': '#0369a1',
+ 'image_prompt': 'Photorealistic, over-the-top morning scene at a tiny Florida Keys airstrip lined with palm trees and turquoise water: a small white amphibious ultralight plane with a peace symbol '
+                 'and a heart painted under its wingtips sitting flat on its belly on the runway, propeller stopped, a scruffy medium-sized dog wearing tiny aviator goggles hopping out of the open '
+                 'cockpit, a few loose paper leaflets fluttering in the breeze across the tarmac, a fictional sheriff deputy in a tan uniform and a fictional customs officer walking toward the plane '
+                 'with clipboards, bright tropical light, news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A small plane flew over Havana on Friday morning, Dec. 4, and dropped Spanish-language leaflets calling for free elections and free speech, then made a belly landing back at Summerland '
+          'Key with a man and his dog aboard. Cuban President Miguel Díaz-Canel condemned the flight as a violation of Cuban airspace. Monroe County Sheriff Rick Ramsay said the pilot, identified as '
+          '37-year-old Canadian Steven Edwin Mylrea, was questioned by U.S. Customs and Border Protection and was not under arrest.',
+ 'body': ['Most people who leave the Lower Keys on a Friday morning are going fishing. One man went to Havana. With his dog. In an ultralight.',
+          'A small plane carrying a man and a dog flew over central Havana on Dec. 4, dropped leaflets near the Capitol building, and then made a belly landing back at the airport on Summerland Key, '
+          'about 20 miles east of Key West, CBS News Miami and Yahoo News reported.',
+          '## The flight plan',
+          'Authorities identified the pilot as Steven Edwin Mylrea, 37, a Canadian adventurer from Ontario with addresses in Big Pine Key and Groveland, Florida, according to Yahoo News. FAA records '
+          'show he holds a commercial pilot license issued in 2025.',
+          'His aircraft was a single-engine amphibious ultralight, white, with a peace symbol and a heart painted under the wingtips. His co-pilot was a dog named Mexicallo.',
+          'According to Yahoo News, he took off from Summerland Key Friday morning, crossed the Florida Straits, flew over the heart of Havana and came back. That is roughly the distance of a long '
+          'commute on I-4, except I-4 has never caused an international incident. Yet.',
+          '## The payload',
+          'The leaflets were two Spanish-language documents tied to food packages, Yahoo News reported. One was titled "The Declaration of Independence of the Cuban People" and called for free '
+          'elections, independent courts and freedom of expression and religion. The other, "The Cuban Bill of Rights," listed 10 amendments closely modeled on the U.S. Bill of Rights.',
+          'Both were signed, per the report, by "us, the people of the earth." A printed note urged Cubans to protest peacefully.',
+          'He also live-streamed the trip on Facebook, where he had been posting about the plan for weeks under the name "operation meat sticks," according to Yahoo News. The account appeared to be '
+          'deleted Friday afternoon.',
+          '## The landing',
+          'The return trip ended with a belly landing at Summerland Key, CBS News Miami reported. In aviation terms, that means the plane came down without its landing gear doing the usual work. In '
+          'Keys terms, it means he made it home in time for lunch.',
+          'Sheriff Rick Ramsay said the pilot was questioned by U.S. Customs and Border Protection after landing and was not under arrest. No criminal charges have been reported.',
+          '## The reaction',
+          'Havana was not amused. President Miguel Díaz-Canel condemned the flight on social media as a violation of Cuban airspace over densely populated areas and called it a "counterrevolutionary '
+          'provocation." The Cuban Embassy in the U.S. also condemned it.',
+          'The stakes are not a joke. In 1996, Cuban forces shot down two Brothers to the Rescue planes flown out of South Florida, killing four pilots, and in May 2026 U.S. prosecutors charged '
+          'former Cuban president Raúl Castro over that shootdown, Yahoo News noted.',
+          '## The dog',
+          'Which brings us to Mexicallo, who did not ask to be part of any of this. Mexicallo has now flown over a foreign capital, survived a belly landing and been greeted by federal agents, all '
+          'before most Keys dogs finish their morning walk on Duval Street.',
+          'Florida has a long history of people doing wild things in small planes. This is the first time we know of that the most reasonable passenger was the one with four legs.'],
+ 'sources': [('Yahoo News', 'https://www.yahoo.com/news/world/articles/small-plane-flies-over-havana-163811971.html'),
+             ('CBS News Miami', 'https://www.cbsnews.com/miami/news/plane-cuba-havana-leaflets-florida-keys-summerland-key/')],
+ 'source_name': 'Yahoo News',
+ 'source_url': 'https://www.yahoo.com/news/world/articles/small-plane-flies-over-havana-163811971.html'},
+{'slug': 'stuart-woman-pins-rabid-raccoon-sits-on-it-neighbors-trap',
+ 'title': 'Florida Woman Pins a Rabid Raccoon With Her Bare Hands and Sits on It Until the Neighbors Bring a Trap',
+ 'dek': 'It went after her dog, her cat and then her. It picked the wrong backyard in Stuart.',
+ 'category': 'Florida Woman',
+ 'location': 'Stuart, Martin County',
+ 'date': '2026-12-05',
+ 'emoji': '🦝',
+ 'color': '#57534e',
+ 'image_prompt': 'Photorealistic, over-the-top late-afternoon scene in a fenced Florida backyard with a screened lanai, hibiscus hedges and a small doggy door: a determined fictional middle-aged '
+                 'woman in a T-shirt and gardening shorts kneeling on the grass, pinning a large scruffy raccoon to the ground with both hands while a fictional neighbor family runs across the lawn '
+                 'carrying a metal wildlife cage trap, a small rescue dog and a cat watching wide-eyed through the screen, golden sunset light, phone-snapshot look, invented fictional people only, '
+                 'no logos, no readable text',
+ 'quick': 'A Stuart woman says a raccoon grabbed her small dog in her fenced backyard around 5 p.m. on Nov. 29, chased her cat, then bit her calf and fingers when she stepped in. She pinned it to '
+          'the ground, sat on it and yelled for help until neighbors brought a trap. The raccoon tested positive for rabies, she is getting rabies shots, and the Florida Department of Health in '
+          'Martin County issued a 60-day rabies alert for part of Stuart.',
+ 'body': ['Some people see a raccoon and call animal control. Paula Nickologianes saw a raccoon and became animal control.',
+          'The Stuart woman says she wrestled a 15- to 20-pound raccoon off her pets, got bitten, then pinned the animal with her bare hands and sat on it until neighbors could trap it, CBS12 and '
+          'WPBF reported. Two days later, the health department confirmed the raccoon had rabies.',
+          '## Sunday, 5 p.m.',
+          'It happened around 5 p.m. on Sunday, Nov. 29, in her fenced backyard on Quanset Circle, according to CBS12. She heard her dogs barking and one of them screeching, ran outside, and found '
+          'the raccoon with its mouth on Daisy, her small rescue dog.',
+          'She pulled the raccoon off and got the dogs inside through the doggy door. Then Gracie the cat made a run for the same door, bonked her head on it, and got chased into the hedges.',
+          'That is when the raccoon turned its attention to the human.',
+          '## The pin',
+          'According to CBS12, the raccoon charged her, bit her calf and at one point had two of her fingers in its mouth. She responded with a move not found in any wildlife safety pamphlet: she '
+          'forced it onto its stomach, sat on it, held it by the neck and screamed for help.',
+          'Neighbor Danielle Herzog told WPBF she found Nickologianes on her knees on top of the raccoon, covered in blood. Herzog ran home for a wildlife trap, and her husband helped wrestle the '
+          'raccoon inside and lock it. Animal control arrived a few minutes later.',
+          'Experts would like to remind you: do not do this. Florida would like to remind you: she did it anyway.',
+          '## The diagnosis',
+          'Two days later the health department said the raccoon tested positive for rabies. WPBF reported it had two large patches of mange.',
+          'Nickologianes went to the emergency room within hours and got a tetanus shot, antibiotics and rabies shots, CBS12 reported. Her calf is still swollen as she works through the series. '
+          'Daisy was bitten on a hind leg and is doing fine. Gracie lost three toenails, has cuts on her tail and was on pain medication.',
+          '"I am still traumatized," she told WPBF, adding that even a falling leaf takes her back to that moment.',
+          '## The alert',
+          'The Florida Department of Health in Martin County issued a 60-day rabies alert for the part of Stuart bordered by South Kanner Highway, Southeast Federal Highway and Southeast Tressler '
+          'Drive, CBS12 reported. WPBF said the alert also follows a separate case in Hobe Sound, where officials believe a rabid coyote attacked a man.',
+          'Health officials say anyone bitten or scratched by a wild animal should wash the wound, get medical care and call the health department at 772-221-4030. Pet bites go to your vet and to '
+          'Martin County Animal Control at 772-463-3211.',
+          '## The lesson',
+          'Her advice for neighbors is simple: keep pets in and close the doggy doors, especially in Martin County.',
+          'Ours is simpler. In Florida, the wildlife is tough. Some of the residents are tougher. And if you are a raccoon planning a backyard ambush in Stuart, check who lives there first.'],
+ 'sources': [('CBS12 News', 'https://cbs12.com/news/local/stuart-woman-pins-rabid-raccoon-to-the-ground-until-neighbors-trap-it-florida-news'),
+             ('WPBF 25 News', 'https://www.wpbf.com/article/florida-stuart-rabid-raccoon-attack/74617498')],
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/local/stuart-woman-pins-rabid-raccoon-to-the-ground-until-neighbors-trap-it-florida-news'},
+{'slug': 'fort-walton-beach-man-57-charges-venomous-reptile-sting-gila-monsters',
+ 'title': 'Florida Man Faces 57 Charges After FWC Says He Sold Gila Monsters and Venomous Snakes to Undercover Officers',
+ 'dek': 'A two-year sting, a home full of anacondas and tegus, and zero permits, according to wildlife officers.',
+ 'category': 'Florida Man',
+ 'location': 'Fort Walton Beach, Okaloosa County',
+ 'date': '2026-12-05',
+ 'emoji': '🦎',
+ 'color': '#9a3412',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a cluttered Florida Panhandle garage turned reptile room: wall-to-wall glass tanks glowing under orange heat lamps holding a striped '
+                 'orange-and-black Gila monster, a huge green anaconda coiled against the glass, a slender snake with cat-like eyes, and big black-and-white tegu lizards, while two fictional '
+                 'wildlife officers in olive-green uniforms and gloves stand in the doorway holding flashlights with stunned expressions, dramatic cinematic lighting, news-photo look, invented '
+                 'fictional people only, no logos, no readable text',
+ 'quick': 'The Florida Fish and Wildlife Conservation Commission says a 55-year-old Fort Walton Beach man sold venomous and protected reptiles, including Gila monsters, Mexican beaded lizards and '
+          'Eastern indigo snakes, to undercover officers during a two-year investigation that began in April 2024. He faces six felony counts of selling a venomous reptile, five felony counts of '
+          'unlawful use of a two-way communication device and 46 misdemeanors, and was booked into the Okaloosa County Jail.',
+ 'body': ['Somewhere in Fort Walton Beach, a man allegedly ran the kind of pet store your mother warned you about.',
+          'The Florida Fish and Wildlife Conservation Commission says a 55-year-old Fort Walton Beach man spent two years selling venomous and protected reptiles to people who turned out to be '
+          'undercover wildlife officers, WEAR News reported. He now faces 57 charges.',
+          '## The sting',
+          'FWC investigators opened the case in April 2024 after learning he was selling venomous reptiles without a permit, according to WEAR. Undercover officers then bought animals from him.',
+          'Those purchases, per FWC, included nonnative venomous reptiles like Gila monsters, Mexican beaded lizards, cat-eyed snakes and mangrove snakes. They also included protected native '
+          'species, an alligator snapping turtle and federally threatened Eastern indigo snakes, plus prohibited nonnatives such as reticulated pythons and tegus.',
+          'Two years is a long time to run an undercover reptile operation. Some Florida marriages do not last that long. FWC stuck with it.',
+          '## The house',
+          'When investigators searched his home, FWC says they found more animals he was not allowed to have or sell: a green anaconda, a reticulated python, mangrove snakes, a cat-eyed snake, a '
+          'Gila monster, green iguanas, tegus and an Eastern indigo snake.',
+          'That is not a pet collection. That is a nature documentary with a mailing address.',
+          '"Lewis did not have any of the required permits or licenses to possess or sell these animals," FWC said, according to WEAR.',
+          '## The rules he allegedly skipped',
+          'Florida does not just let anyone with a heat lamp keep a venomous reptile. FWC says you need a permit to sell wildlife, and to keep venomous species you need at least 1,000 hours of '
+          'documented experience with the species over at least a year, reference letters, and approved caging and facilities.',
+          'Possessing or selling protected native species or prohibited nonnative species is against state law, the agency said. Tegus and reticulated pythons are on that prohibited list because '
+          'Florida is still trying to undo the last few decades of people letting things like them loose.',
+          '## The charges',
+          'He faces six felony counts of selling a venomous reptile, five felony counts of unlawful use of a two-way communication device and 46 misdemeanors, according to FWC. He was booked into '
+          'the Okaloosa County Jail, and the agency says more charges are possible.',
+          'He is presumed innocent unless proven guilty in court. And to the Gila monsters, wherever they are tonight: you have the right to remain venomous.'],
+ 'sources': [('WEAR News', 'https://weartv.com/news/local/fwc-charges-fort-walton-beach-man-after-investigation-into-illegal-sale-of-reptiles')],
+ 'source_name': 'WEAR News',
+ 'source_url': 'https://weartv.com/news/local/fwc-charges-fort-walton-beach-man-after-investigation-into-illegal-sale-of-reptiles'},
+{'slug': 'michigan-man-stolen-spider-man-tow-truck-rips-doors-off-ford-dealership',
+ 'title': 'Michigan Man Used a Stolen Spider-Man Tow Truck to Rip the Doors Off a Ford Dealership, Police Say',
+ 'dek': 'With great towing power comes great responsibility. Police say he skipped the second part and drove off in a car from the lot.',
+ 'category': 'Across America',
+ 'state': 'Michigan',
+ 'location': 'St. Ignace, Michigan',
+ 'date': '2026-12-05',
+ 'emoji': '🕷️',
+ 'color': '#b91c1c',
+ 'image_prompt': 'Photorealistic, over-the-top pre-dawn scene at a small-town car dealership in snowy northern Michigan: a giant flatbed tow truck wrapped in bright red and blue superhero-style web '
+                 'graphics (no characters, no logos) backing away from the building with the glass front doors still hooked to its chain, shattered glass glittering in the snow, a knocked-over '
+                 'dealership sign, a fictional man in a hoodie running across the lot toward a parked SUV holding a key fob, grainy security-camera still look with timestamp-style lighting but no '
+                 'readable text, invented fictional people only, no logos, no readable text',
+ 'quick': 'Michigan State Police say a 24-year-old Sault Ste. Marie man took a Spider-Man-wrapped tow truck from Anytime Towing late Nov. 27 or early Nov. 28, drove it to St. Ignace, and used it '
+          'around 2:55 a.m. to tear the front doors off Sarah Jones Ford. Police say he grabbed a key fob, drove off in a vehicle from the lot, and was stopped in Sault Ste. Marie around 11 a.m. He '
+          'faces charges including breaking and entering and receiving and concealing a stolen motor vehicle.',
+ 'body': ['Florida has its share of creative car thieves. But even we have to admit: we have never seen anyone recruit Spider-Man for the job.',
+          'Michigan State Police say a 24-year-old Sault Ste. Marie man stole a Spider-Man-themed tow truck, drove it to a Ford dealership in St. Ignace and used it to tear off the front doors so he '
+          'could steal a vehicle, 9&10 News reported.',
+          '## Step one: borrow a superhero',
+          'The tow truck belongs to Anytime Towing in Sault Ste. Marie, according to 9&10 News. It was taken late Friday or early Saturday after Thanksgiving. Owner Mike Piche told the station the '
+          'truck is worth about $180,000 and is one of eight commercial vehicles his company runs.',
+          'He said he was "Blown away" when his staff checked the cameras and the truck was gone.',
+          'Piche also told the station the truck was already scheduled to be traded in for a newer model with a new wrap in a couple of weeks. So the web-slinger was on his farewell tour. Nobody '
+          'expected it to include a felony.',
+          '## Step two: open the door. All of it.',
+          'Police say the man drove the truck south to Sarah Jones Ford in St. Ignace. Around 2:55 a.m. Saturday, surveillance video captured him using the tow truck to tear off the front entrance '
+          'and pull the front doors right off the building, 9&10 News reported.',
+          "On the way, the tow truck also hit the dealership's large Ford sign, damaging the truck, the sign and the entrance.",
+          'Most people use a key to get into a building. Some use a crowbar. This was the first known use of a superhero-wrapped wrecker as a can opener.',
+          '## Step three: leave the hero behind',
+          'Inside, police say he grabbed a key fob for a vehicle on the lot, abandoned the tow truck at the scene and drove off toward Sault Ste. Marie.',
+          'Troopers from the Michigan State Police Sault Ste. Marie Post stopped that vehicle around 11:04 a.m. Saturday in Sault Ste. Marie, arrested him and booked him into the Chippewa County '
+          'Jail.',
+          '## The charges',
+          'He was charged in Chippewa County with receiving and concealing a stolen motor vehicle, and in Mackinac County with breaking and entering with intent, receiving and concealing a stolen '
+          'motor vehicle, larceny in a building, and malicious destruction of property valued at $1,000 to under $20,000, according to 9&10 News. His next court date is Dec. 10.',
+          'Florida, take notes, but please do not take ideas.',
+          'He is presumed innocent unless proven guilty in court. As for the tow truck: your friendly neighborhood wrecker deserved a quieter retirement.'],
+ 'sources': [('9&10 News', 'https://www.9and10news.com/2026/12/01/sault-ste-marie-man-arrested-after-stealing-tow-truck-to-rob-car-dealership/'),
+             ('9&10 News (tow truck owner)', 'https://www.9and10news.com/2026/12/02/owner-of-spider-man-themed-tow-truck-stolen-from-sault-ste-marie-business-speaks-out/')],
+ 'source_name': '9&10 News',
+ 'source_url': 'https://www.9and10news.com/2026/12/01/sault-ste-marie-man-arrested-after-stealing-tow-truck-to-rob-car-dealership/'},
 {'slug': 'west-palm-beach-sandi-tree-light-show-equipment-stolen-humbug',
  'title': "Humbug: Police Say Florida Man Stole $56,825 in Light-Show Gear From West Palm Beach's Sand Christmas Tree",
  'dek': 'The haul allegedly included a $56,000 lighting console. His explanation involves a kava bar, Clematis Street and a memory that goes fuzzy right about there.',

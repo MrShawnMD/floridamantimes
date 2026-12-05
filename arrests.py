@@ -8,6 +8,42 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 
 ARRESTS = [
 {'date': '2026-12-03',
+ 'place': 'Lakeland',
+ 'county': 'Polk',
+ 'emoji': '🧺',
+ 'headline': 'Deputies searched the house for a wanted woman. They found her folded inside a front-load washing machine.',
+ 'blurb': 'Polk County deputies say they got a tip that the 34-year-old, wanted on two warrants tied to meth charges, was at a home on Hicks Road and found her squeezed into the washer in the '
+          'laundry room. Getting her out was difficult, and she allegedly tangled with a police K-9 along the way.',
+ 'charge': 'Outstanding warrants; battery on a police canine; resisting an officer without violence; violation of probation',
+ 'source_name': 'Tampa Free Press',
+ 'source_url': 'https://www.tampafp.com/wanted-lakeland-woman-attempts-spin-cycle-escape-found-hiding-in-washing-machine/',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a cramped Florida laundry room: a white front-load washing machine with its round glass door open and a fictional woman in a hoodie folded '
+                 'impossibly inside the drum, only her sneakers and one hand sticking out, a fictional sheriff deputy in a green uniform crouching with a flashlight and a police German shepherd '
+                 'peering in beside him, a laundry basket knocked over with socks everywhere, harsh flashlight glare, bodycam-still look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-03',
+ 'place': 'Fort Pierce',
+ 'county': 'St. Lucie',
+ 'emoji': '🏍️',
+ 'headline': 'Police say a motorcyclist topped 140 mph fleeing officers through downtown Fort Pierce, then posted his own video of the ride.',
+ 'blurb': 'Fort Pierce police say the September chase started downtown and continued onto U.S. 1, and the 20-year-old Port St. Lucie rider later shared firsthand video on social media. He was '
+          'arrested this week.',
+ 'charge': 'Aggravated fleeing and eluding; reckless driving; super speeder; operating a motorcycle without an endorsement',
+ 'source_name': 'WPBF 25 News',
+ 'source_url': 'https://www.wpbf.com/article/florida-man-accused-140-mph-fort-pierce-arrested/74615281',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a Florida coastal highway lined with palm trees: a sport motorcycle streaking past as a blur of light trails at extreme speed, the '
+                 'fictional rider in a black helmet holding a phone on a selfie mount filming himself, a police cruiser with flashing blue lights far behind, neon storefronts smeared by motion blur, '
+                 'cinematic action-movie lighting, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-03',
+ 'place': 'Fort Walton Beach',
+ 'county': 'Okaloosa',
+ 'emoji': '🦎',
+ 'headline': 'FWC says a man sold Gila monsters, venomous snakes and protected indigo snakes to undercover officers for two years. 57 charges.',
+ 'blurb': 'Wildlife officers say the 55-year-old had no permits, and a search of his home turned up a green anaconda, a reticulated python, tegus and more.',
+ 'charge': 'Six felony counts of selling a venomous reptile; five felony counts of unlawful use of a two-way communication device; 46 misdemeanors',
+ 'source_name': 'WEAR News',
+ 'source_url': 'https://weartv.com/news/local/fwc-charges-fort-walton-beach-man-after-investigation-into-illegal-sale-of-reptiles',
+ 'story': 'fort-walton-beach-man-57-charges-venomous-reptile-sting-gila-monsters'},
+{'date': '2026-12-03',
  'place': 'West Palm Beach',
  'county': 'Palm Beach',
  'emoji': '🎄',
