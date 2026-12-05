@@ -7,6 +7,46 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-04',
+ 'place': 'Stuart',
+ 'county': 'Martin',
+ 'emoji': '🎅',
+ 'headline': 'Deputies say a suspected drunk driver fled toward a packed Christmas parade. Police PIT-maneuvered him moments before the floats.',
+ 'blurb': 'Martin County deputies say a detective heading to the Stuart Christmas Parade spotted the 65-year-old driving erratically a few miles away, and he refused to stop. Stuart police '
+          'spun his vehicle out just before it reached East Ocean Boulevard, where thousands of spectators were lined up. No injuries were reported.',
+ 'charge': 'Driving under the influence; two counts of fleeing and eluding',
+ 'source_name': 'WPTV',
+ 'source_url': 'https://www.wptv.com/news/treasure-coast/region-martin-county/suspected-drunk-driver-stopped-just-before-reaching-crowded-stuart-christmas-parade-route-sheriff-says',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a palm-lined Florida downtown boulevard decorated for Christmas: a lit-up parade float shaped like a giant sleigh and crowds in '
+                 'Santa hats in the background, while in the foreground a dented sedan sits spun sideways across the road after a police PIT maneuver, a police cruiser nosed against its rear '
+                 'bumper, red and blue lights mixing with twinkling holiday lights, a fictional deputy jogging up with a flashlight, cinematic news-photo look, invented fictional people only, '
+                 'no logos, no readable text'},
+{'date': '2026-12-03',
+ 'place': 'Lake Wales',
+ 'county': 'Polk',
+ 'emoji': '📞',
+ 'headline': 'Woman gets a ticket for driving around a roadblock, follows the deputy and calls 911 to complain. It ends with a trafficking charge.',
+ 'blurb': 'Polk County deputies say the 48-year-old was cited after driving around a road closure for utility crews, then trailed the deputy and dialed 911 over the ticket. Deputies '
+          'arrested her for misusing 911, found marijuana in her car, and a jail body scan turned up 28 bags of fentanyl she had hidden on her body, Sheriff Grady Judd said.',
+ 'charge': 'Drug trafficking (fentanyl); misuse of 911; marijuana possession',
+ 'source_name': 'CBS12',
+ 'source_url': 'https://cbs12.com/news/addicted-florida/florida-woman-calls-911-over-ticket-deputies-find-28-bags-of-fentanyl-polk-county-sheriff-fentanyl-fentanyl-trafficking-drug-trafficking-hidden-drugs-body-scan-jail-booking-traffic-ticket',
+ 'image_prompt': 'Photorealistic, over-the-top daytime scene on a rural Florida road lined with pine trees and a utility bucket truck working on power lines: a small sedan with dark tinted '
+                 'windows tailgating a sheriff patrol SUV, the fictional woman driver visibly shouting into her phone held to her ear while waving a paper traffic ticket out the window, '
+                 'orange traffic cones and a road-closed barricade in the rearview, bright harsh Florida sun, dashcam-still look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-03',
+ 'place': 'West Palm Beach',
+ 'county': 'Palm Beach',
+ 'emoji': '🛵',
+ 'headline': "Man on a lightless moped begs deputies not to open his backpack because of 'personal photos.' They found meth instead.",
+ 'blurb': 'Palm Beach County deputies say they stopped the 39-year-old riding an unregistered moped in the dark with no lights and a license suspended for years. He said the backpack held '
+          'private photos of himself; deputies say it held 14 grams of meth, fentanyl capsules and paraphernalia. His dog JoJo briefly delayed things until his mom picked the dog up.',
+ 'charge': 'Trafficking in methamphetamine; delivery of a controlled substance; possession of drug paraphernalia; driving with a suspended license; failure to register a motor vehicle',
+ 'source_name': 'CBS12',
+ 'source_url': 'https://cbs12.com/news/local/naked-photos-excuse-backfires-during-west-palm-beach-drug-bust-west-palm-beach-palm-beach-county-florida-drug-bust-drug-arrest-methamphetamine-crystal-meth-fentanyl-drug-trafficking-controlled-substance-drug-paraphernalia-palm-beach-county',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a dark West Palm Beach street lined with royal palms: a beat-up moped with no headlight parked at the curb, a fictional '
+                 'deputy in a green uniform holding open a black backpack and pulling out a glasses case with a skeptical look, a fictional man on a bus bench nearby looking sheepish, '
+                 'a scruffy dog on a leash barking at the deputy, glow of a patrol car spotlight, bodycam-still look, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-03',
  'place': 'Lakeland',
  'county': 'Polk',

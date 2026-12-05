@@ -12,6 +12,99 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'sanford-alligator-flooded-downtown-street-courthouse-lake-monroe',
+ 'title': 'Floodwaters Deliver an Alligator to Downtown Sanford, and It Keeps Coming Back',
+ 'dek': 'Police walked it back to the water. It walked right back out. The Christmas tree lighting was two blocks away.',
+ 'category': 'Wild Florida',
+ 'location': 'Sanford, Seminole County',
+ 'date': '2026-12-05',
+ 'emoji': '🐊',
+ 'color': '#166534',
+ 'image_prompt': 'Photorealistic, over-the-top morning scene on a flooded brick downtown street in a historic small Florida city: a 5-foot alligator sprawled across the double yellow center lines '
+                 'with its mouth wide open, murky lake water lapping over the curb, a parked pickup truck half in the water beside it, two fictional police officers in navy uniforms crouching '
+                 'with a catch pole and pointing toward the water, a few fictional pedestrians frozen on the sidewalk holding coffee cups, string lights and a giant unlit Christmas tree visible in '
+                 'a square down the block, soft golden light, phone-snapshot news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Sanford police found an alligator on a flooded downtown street near North Hood Avenue and Commercial Street, just behind the civil courthouse, on Friday morning, Dec. 4. Officers '
+          'returned the 4-to-5-foot gator to the water, but it came back onto the street, and wildlife officers eventually removed it with police help. The gator showed up as Lake Monroe flooding '
+          'swamps downtown, less than 12 hours before the city\'s Christmas tree lighting two blocks away.',
+ 'body': ['Downtown Sanford has a lakefront, a courthouse, holiday lights and, as of Friday morning, an alligator who refuses to accept that the lake ends at the curb.',
+          'Sanford police found the gator on a flooded street near North Hood Avenue and Commercial Street on Dec. 4, right behind the civil courthouse, WFTV and WTSP reported. Police '
+          'walked it back to the water. It came back. Florida wildlife has never once respected a road closure.',
+          '## The morning commute',
+          'According to WFTV, a resident flagged down an officer after spotting the alligator next to a truck on Hood Avenue. A DeBary man who saw it told FOX 35 Orlando it was wedged right '
+          'by the curb, between a car and its wheels.',
+          'Photos the police department shared show the gator lying across the double yellow lines, at one point with its mouth wide open while officers worked to move it, WTSP reported. '
+          'Other photos show officers trying to coax it out from behind a parked pickup.',
+          'The Sanford Police Department summed it up on Facebook: "Apparently, this gator didn\'t get the memo about the road closures."',
+          '## Catch and release, then repeat',
+          'Officers wrangled the alligator, which police estimated at about 4 to 5 feet long, and put it back in the water, WFTV reported. The gator then made its way right back onto the '
+          'street. It had clearly found a parking spot it liked, which in any Florida downtown is worth fighting for.',
+          'FOX 35 reported the animal hung around the same area for much of the day, just feet from people walking through downtown. Florida Fish and Wildlife Conservation Commission '
+          'officers eventually removed it with help from Sanford police.',
+          'A visitor told FOX 35 she was about to stroll down the sidewalk when she turned and saw the gator in the street, and decided that was as far as she was going. Reasonable. '
+          'Nobody\'s Friday plans include a run-in with a reptile outside the courthouse.',
+          '## The lake came to town',
+          'The gator did not exactly break in. Lake Monroe came to it. Rising water along the St. Johns River has flooded parts of Sanford and pushed water onto Hood Avenue, according to '
+          'WFTV. The Central Florida Zoo has been closed for nearly two weeks, and the city canceled its annual Parade of Lights, set for Dec. 12, because of flooding along the route, '
+          'WTSP reported.',
+          'A local business owner told WFTV he had been watching the water creep up for about a week and figured a gator would show up sooner or later, since the lake is full of them. '
+          'Still, he said, it was a shock to pull up to his office and park right next to one.',
+          'Police said it was the first time officers had answered an alligator call tied to the flooding. The timing was very Sanford: the encounter came less than 12 hours before '
+          'hundreds of people were expected at the Christmas tree lighting in Magnolia Square, about two blocks away, WFTV reported.',
+          '## What happens next',
+          'River levels are not expected to drop anytime soon, so more wildlife may wander into places people do not expect it, FOX 35 reported. Indian River County deputies recently shared '
+          'video of another gator strolling into a condo driveway.',
+          'Police are asking people to keep their distance and leave the wrangling to professionals. If an alligator is a threat to people, pets or property, call the FWC Nuisance Alligator '
+          'Hotline at 866-392-4286.',
+          'So if you head downtown for the holiday lights, look both ways. Then look down. The gator did not get the memo about the road closures, and it may not have gotten the one about '
+          'the tree lighting, either.'],
+ 'sources': [('WFTV', 'https://www.wftv.com/news/local/alligator-wanders-onto-flooded-sanford-street-near-civil-courthouse/VDPBZNS52ZC7LF6OYPJQCU6W2A/'),
+             ('FOX 35 Orlando', 'https://www.fox35orlando.com/news/alligator-found-under-truck-downtown-sanford-amid-lake-monroe-flooding'),
+             ('WTSP 10 Tampa Bay', 'https://www.wtsp.com/article/news/regional/florida/only-in-florida-alligator-wanders-onto-flooded-street-in-downtown-sanford/67-50ada0b5-6c35-47bd-80fa-5b9fd393931e')],
+ 'source_name': 'WFTV',
+ 'source_url': 'https://www.wftv.com/news/local/alligator-wanders-onto-flooded-sanford-street-near-civil-courthouse/VDPBZNS52ZC7LF6OYPJQCU6W2A/'},
+{'slug': 'oregon-grinch-steals-40-christmas-trees-scout-troop-lot-portland',
+ 'title': 'Oregon Grinch Hauls 40 Christmas Trees Out of a Scout Troop Lot With a Trailer',
+ 'dek': 'The lot had been open less than a day. The neighbors had the last word.',
+ 'category': 'Across America',
+ 'state': 'Oregon',
+ 'location': 'Portland, Oregon',
+ 'date': '2026-12-05',
+ 'emoji': '🎄',
+ 'color': '#15803d',
+ 'image_prompt': 'Photorealistic, over-the-top pre-dawn scene at a small fenced Christmas tree lot in a rainy Pacific Northwest city: a fictional man in a dark hoodie and baseball cap hurriedly '
+                 'stacking dozens of fresh fir trees onto a flatbed utility trailer piled absurdly high, branches sticking out in every direction, a broken section of chain-link fence and a '
+                 'leaning wooden light pole behind him, strings of holiday lights glowing, a security camera on a post pointed right at him, misty blue light, grainy security-camera still look, '
+                 'invented fictional people only, no logos, no readable text',
+ 'quick': 'Security cameras caught a man loading about 40 Christmas trees onto a trailer at Scout Troop 351\'s fundraising lot in Portland, Oregon, early on Saturday, Nov. 28, less than a day '
+          'after the lot opened. The troop says the trees were worth about $4,000 and the thief also damaged a fence and two electrical poles. Portland police are investigating, and '
+          'community donations have nearly covered the loss.',
+ 'body': ['Every December, somebody decides to audition for the role of the Grinch. This year in Portland, Oregon, one man showed up with a trailer.',
+          'Security video shows a man in a hoodie and baseball cap loading Christmas trees onto a trailer at Scout Troop 351\'s tree lot, KPTV reported. By the time he was done, about 40 trees '
+          'were gone, worth roughly $4,000, according to the troop.',
+          '## The heist',
+          'The theft happened Saturday morning, Nov. 28, less than 24 hours after the lot opened for the season, KATU reported, as cited by The Daily Beast. Troop leaders discovered it just '
+          'hours before they were set to open for day two.',
+          'According to KPTV, one clip shows the man stacking trees on the trailer. About five minutes later, another clip shows him hitching the loaded trailer to a vehicle and rolling out. '
+          'Efficient. Festive. Deeply wrong.',
+          'Scoutmaster Michelle Judson told KPTV the thief also damaged the fence and two electrical poles while breaking in. So he took the trees and left the lot with a repair bill, like a '
+          'house guest who eats everything and also breaks the dishwasher.',
+          '## Why it stings',
+          'This is not a big-box garden center. The troop sells trees every year to pay for monthly campouts and summer camp, KPTV and KATU reported. One young volunteer told KATU the lot '
+          'had helped fund his trip to Switzerland this summer.',
+          'Judson told KPTV the kids working the lot were disappointed, and that it is shocking to see that kind of vandalism aimed at a nonprofit trying to help its community. A longtime '
+          'customer put it more simply to the station: "Straight up Grinch behavior."',
+          '## The Whoville ending',
+          'Here is where the story turns. After the theft made the news, donations poured in. The troop said on its website that the community\'s generosity has nearly covered the value '
+          'of the stolen trees, according to The Daily Beast, and local tree farmers have offered discounted or replacement trees.',
+          'The Portland Police Bureau is investigating and is asking anyone with information to call. As of the latest reports, no arrest had been announced.',
+          '## What happens next',
+          'The lot is still open, and the troop is inviting people to come buy a tree. Florida, for the record, would like it noted that this time the Grinch was from somewhere else. In the '
+          'book, the Grinch\'s heart grows three sizes. In Portland, it was everybody else\'s that did.'],
+ 'sources': [('KPTV via Gray News', 'https://www.cleveland19.com/2026/12/01/straight-up-grinch-behavior-dozens-christmas-trees-stolen-lot/'),
+             ('The Daily Beast', 'https://www.thedailybeast.com/portland-grinch-steals-40-christmas-trees-from-devastated-kids')],
+ 'source_name': 'KPTV via Gray News',
+ 'source_url': 'https://www.cleveland19.com/2026/12/01/straight-up-grinch-behavior-dozens-christmas-trees-stolen-lot/'},
 {'slug': 'pilot-dog-leaflets-havana-belly-landing-summerland-key',
  'title': 'Pilot and His Dog Drop Leaflets Over Havana, Then Belly-Land Back in the Florida Keys',
  'dek': 'Cuba called it a provocation. The Monroe County sheriff says the pilot was questioned and not arrested. The dog has not commented.',
