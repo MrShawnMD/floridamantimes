@@ -7,6 +7,20 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-02',
+ 'place': 'Vero Beach',
+ 'county': 'Indian River',
+ 'emoji': '📸',
+ 'headline': 'Investigators say a Vero Beach officer ran about 360 license plate camera searches on his ex and a new girlfriend. Some were labeled "Test."',
+ 'blurb': 'A 30-year-old former Vero Beach police officer resigned and turned himself in Dec. 2, accused of searching four license plates in the Flock camera system about 360 times without case '
+          'numbers, CBS12 reports. Investigators say many searches were made off duty and tagged "Test," "road rage" or "suspicious incident"; his trainees said he never taught them a "test" search.',
+ 'charge': 'Offense against computer users (third-degree felony)',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/local/former-vero-beach-officer-allegedly-used-flock-cameras-to-keep-tabs-on-women-he-dated',
+ 'image_prompt': 'Photorealistic, over-the-top late-night scene inside a dim Florida police substation office: a fictional uniformed officer hunched over a glowing computer monitor in the dark, his '
+                 'face lit blue, surrounded by towering stacks of printed photos of car license plates taped to every wall like a detective conspiracy board, red string connecting them, a cold cup '
+                 'of coffee and a half-eaten Cuban sandwich on the desk, palm trees outside the window under a streetlight, cinematic noir lighting, invented fictional people only, no logos, no '
+                 'readable text, plates shown blank'},
 {'date': '2026-12-01',
  'place': 'Lake Wales',
  'county': 'Polk',

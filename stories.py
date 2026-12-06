@@ -12,6 +12,50 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'florida-backs-up-state-government-data-in-space-lonestar-starvault',
+ 'title': 'Florida Is Backing Up State Government Records in Outer Space. Hurricanes, Meet Orbit.',
+ 'dek': 'The pitch: keep a copy of the state\'s critical files somewhere no storm surge, cyberattack or "rogue AI" can reach. Like, say, a satellite.',
+ 'category': 'Wild Florida',
+ 'location': 'St. Petersburg, Pinellas County',
+ 'date': '2026-12-06',
+ 'emoji': '🛰️',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top cinematic scene: a gleaming satellite orbiting high above a glowing nighttime view of the Florida peninsula from space, a swirling hurricane spinning '
+                 'harmlessly off the Gulf coast below, while a comically large old-fashioned metal filing cabinet with drawers spilling paper folders floats tethered to the satellite, a fictional '
+                 'astronaut in a white suit calmly filing a manila folder into a drawer, tiny palm trees visible along the coastline far below, dramatic sunrise light on the curve of the Earth, '
+                 'movie-still look, invented fictional people only, no logos, no flags, no readable text',
+ 'quick': "Space Florida, the state's aerospace finance and development agency, has picked St. Petersburg-based Lonestar Data Holdings for a pilot program that stores selected state government data "
+          'on satellites in orbit. Lonestar says it is the first government purchase of orbital data storage in the world, and the first agencies in the pilot are FDOT, the Department of Management '
+          'Services and the Department of Corrections. The goal is a backup copy far away from hurricanes, cyberattacks and other Earth-bound disasters.',
+ 'body': ['Every Floridian has a hurricane box. Flashlight, batteries, the deed to the house in a gallon freezer bag. The state of Florida just took that idea and launched it into orbit.',
+          "Space Florida, the state's aerospace finance and development authority, has chosen St. Petersburg-based Lonestar Data Holdings to store critical state government data on satellites "
+          'circling the planet, according to WFTV and FOX 13. Lonestar says Florida is the first government anywhere to buy orbital data storage. Your tax records have never been so well traveled.',
+          '## The cosmic filing cabinet',
+          'FOX 13 described the setup as giant hard drives orbiting Earth. Data goes up from facilities on the ground to satellites carrying storage devices, then comes back down when it is needed.',
+          'The system is called StarVault. According to WFTV, it pairs storage in orbit that cannot be changed once written with secure systems on the ground. It is meant to sit alongside the '
+          "state's existing data centers and cloud services, not replace them. Think of it as the spare key under the mat, if the mat were a few hundred miles up.",
+          'The pilot will test how chosen government data can be protected, kept and recovered, and it will show off secure delivery and retrieval of encryption keys, WFTV reported. The first '
+          'agencies taking part are the Florida Department of Transportation, the Department of Management Services and the Department of Corrections, FOX 13 said.',
+          '## Why put it in space',
+          'Because this is Florida, and Florida has a list. WFTV said hurricanes, cyberattacks, threats powered by artificial intelligence and regional infrastructure failures are all putting '
+          'pressure on the usual ways of protecting data.',
+          'Lonestar founder and chairman Christopher Stott put it more colorfully to FOX 13, saying the company is keeping the state\'s critical data "away from the rogue AIs and hurricanes." He '
+          'also said the system runs on solar power and radiates its heat into space, so it does not need water for cooling. No storm surge. No flooded server room. No guy named Gary who unplugged '
+          'the wrong thing.',
+          "Space Florida President and CEO Rob Long said the state's space industry has entered a new era in which space infrastructure can deliver essential services back on Earth, WFTV reported. "
+          'State Sen. Clay Yarborough added that Floridians count on state services running around the clock.',
+          '## The all-Florida launch crew',
+          "The project leans hard on home-state companies. According to WFTV, Jacksonville's Cecil Spaceport is handling ground infrastructure. Flexential, with sites in Tampa Bay and Fort "
+          'Lauderdale, and EdgeConneX in Jacksonville are supplying data centers on the ground. Sidus Space on the Space Coast will host StarVault aboard its LizzieSat spacecraft.',
+          '## Florida has done this before. On the Moon.',
+          "This is not the state's first trip off the planet with a thumb drive. Florida previously stored data for Space Florida and the state's Geographic Information Office on Lonestar's lunar "
+          'missions in 2024 and 2025, WFTV and FOX 13 reported. So somewhere on or near the Moon, there is already a little piece of Florida paperwork.',
+          'Neither station reported what the pilot costs or exactly when it will start. FOX 13 said Lonestar plans to offer space storage to private businesses in 2027.',
+          'So the next time your county office says the system is down, take comfort. The backup is fine. It is just a little hard to drive to.'],
+ 'sources': [('WFTV Channel 9', 'https://www.wftv.com/news/local/florida-will-back-up-state-data-space/KAGQMD4TQRHNXMBYK7SARH3TZE/'),
+             ('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/why-florida-is-sending-critical-government-records-outer-space')],
+ 'source_name': 'WFTV Channel 9',
+ 'source_url': 'https://www.wftv.com/news/local/florida-will-back-up-state-data-space/KAGQMD4TQRHNXMBYK7SARH3TZE/'},
 {'slug': 'lake-wales-sumica-park-illegal-dumping-dead-peoples-checks-father-son',
  'title': "Florida Man Hauls a Demolition Job to a Polk County Park, Dead People's Checks Included",
  'dek': 'The landfill said no. Deputies say the park did not get a vote. Then he got re-arrested while bonding out.',
