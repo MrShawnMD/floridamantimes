@@ -7,6 +7,55 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-01',
+ 'place': 'Lake Wales',
+ 'county': 'Polk',
+ 'emoji': '🚛',
+ 'headline': "Hired to haul away a demolition job, he dumped it in a county park instead, deputies say. A dead person's checks were in the pile.",
+ 'blurb': 'Polk County deputies say a 38-year-old St. Cloud contractor, who was not licensed, dumped construction debris and household trash at Sumica Park after a landfill turned him away. He and '
+          'his 17-year-old son were arrested Dec. 1, and deputies re-arrested him at the jail two days later as he was bonding out.',
+ 'charge': 'Felony illegal dumping; grand theft; witness tampering; resisting without violence; falsely claiming to be a licensed contractor; and more',
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/st-cloud-man-17-year-old-son-face-felony-charges-lake-wales-park-dumping',
+ 'story': 'lake-wales-sumica-park-illegal-dumping-dead-peoples-checks-father-son'},
+{'date': '2026-12-01',
+ 'place': 'Mulberry',
+ 'county': 'Polk',
+ 'emoji': '💵',
+ 'headline': 'She paid a $96 ride-share fare with a $100 bill and said keep the change. Deputies say the bill was fake.',
+ 'blurb': 'Polk County deputies say a 47-year-old Mulberry woman paid for rides to Tampa and north Lakeland with a counterfeit $100 bill and told the driver to keep the $4. The driver learned the '
+          'bill was fake when he tried to deposit it, and the woman turned herself in on Dec. 1.',
+ 'charge': 'Uttering a false bank note; petit theft',
+ 'source_name': 'Tampa Free Press',
+ 'source_url': 'https://www.tampafp.com/keep-the-change-polk-county-woman-turns-herself-in-after-paying-ride-share-driver-with-fake-100/',
+ 'image_prompt': 'Photorealistic, over-the-top night scene inside a ride-share car parked at a Central Florida curb: a fictional woman in the back seat grandly handing a crisp $100 bill over the '
+                 'front seat with a dismissive wave, while the fictional driver squints at the bill under the dome light and it looks comically fake, slightly the wrong color with a cartoonish face, '
+                 'a phone mount glowing on the dash, palm trees and gas station lights outside, cinematic lighting, invented fictional people only, no logos, no rideshare branding, no readable text'},
+{'date': '2026-11-24',
+ 'place': 'Sarasota',
+ 'county': 'Sarasota',
+ 'emoji': '📱',
+ 'headline': "A city iPhone vanished from the IT director's desk. Police say Apple traced it to Colombia.",
+ 'blurb': "Sarasota police say the city's former IT director, 52, had an employee order an iPhone 17 Pro Max on someone else's upgrade, and the phone disappeared from his desk. Apple records tied it "
+          'to a woman in Valledupar, Colombia, and he was arrested in Bradenton on Nov. 24.',
+ 'charge': 'Grand theft ($750 to $5,000)',
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/former-sarasota-director-arrested-after-missing-city-iphone-traced-colombia',
+ 'story': 'sarasota-former-it-director-city-iphone-traced-colombia-grand-theft'},
+{'date': '2026-11-23',
+ 'place': 'Winter Haven',
+ 'county': 'Polk',
+ 'emoji': '🛻',
+ 'headline': 'He found a stranger in his pickup, climbed into the bed to stop her, and rode through two towns screaming for help, deputies say.',
+ 'blurb': "Polk County deputies say a 26-year-old woman locked herself in a man's F-150 at a Winter Haven body shop and drove off with him in the truck bed, waving at drivers for help, until a "
+          'deputy spotted them near Lakeland and she crashed into a ditch. The man was thrown into the cab and needed stitches; deputies say she claimed to be deaf and 15.',
+ 'charge': 'Attempted murder while engaged in kidnapping; kidnapping; carjacking; fleeing to elude causing serious injury; false ID to law enforcement; and more',
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/woman-accused-trying-fling-truck-owner-his-death-during-polk-county-carjacking',
+ 'image_prompt': 'Photorealistic, over-the-top daytime scene on a Central Florida highway lined with palms and orange groves: a white full-size pickup truck speeding along a two-lane road with a '
+                 'frantic fictional middle-aged man crouched in the truck bed, clinging to the side with one hand and waving wildly at passing cars with the other, mouth open in a shout, a shocked '
+                 'fictional driver in the next lane holding a phone to her ear, a sheriff SUV with lights on appearing far behind, bright harsh sun, dashcam-still look, invented fictional people '
+                 'only, no logos, no readable text'},
 {'date': '2026-12-04',
  'place': 'Stuart',
  'county': 'Martin',

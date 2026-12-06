@@ -12,6 +12,228 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'lake-wales-sumica-park-illegal-dumping-dead-peoples-checks-father-son',
+ 'title': "Florida Man Hauls a Demolition Job to a Polk County Park, Dead People's Checks Included",
+ 'dek': 'The landfill said no. Deputies say the park did not get a vote. Then he got re-arrested while bonding out.',
+ 'category': 'Florida Man',
+ 'location': 'Lake Wales, Polk County',
+ 'date': '2026-12-06',
+ 'emoji': '🚛',
+ 'color': '#78350f',
+ 'image_prompt': 'Photorealistic, over-the-top daytime scene in the sandy parking area of a quiet Central Florida nature park ringed by pine flatwoods and palmettos: a towering, absurd heap of '
+                 'demolition debris, broken drywall, a toilet, a recliner, lumber, roofing shingles and stuffed trash bags piled taller than a pickup truck, a battered work trailer parked beside it, '
+                 'loose envelopes and paper checks fluttering in the breeze, two fictional sheriff deputies in green uniforms standing with clipboards and deeply unimpressed expressions, a wooden '
+                 'park sign with no readable text, bright harsh Florida sun, news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Polk County deputies say a 38-year-old St. Cloud man hired to tear down a structure and haul away the debris dumped it in the parking area of Sumica Park near Lake Wales instead, along '
+          'with mail and checks belonging to a deceased person. He and his 17-year-old son were arrested Dec. 1, and on Dec. 3 deputies re-arrested him at the jail as he was bonding out, adding a '
+          'charge for an earlier dumping trip in March. He faces a long list of charges, including felony illegal dumping, grand theft and falsely claiming to be a licensed contractor.',
+ 'body': ['Every Floridian knows the rule: what goes into the trailer goes to the dump. Apparently that rule has a loophole, and according to Polk County deputies, the loophole is a public park.',
+          "The Polk County Sheriff's Office says a 38-year-old St. Cloud man was hired to demolish a structure and cart off the remains, then unloaded the whole mess in the parking area of Sumica "
+          'Park near Lake Wales. Household trash. Construction materials. And, in a detail nobody asked for, mail and checks belonging to a deceased person.',
+          '## The pile that talked',
+          "Polk County's parks and recreation staff reported a large pile of debris in the park, WWSB reported. Detectives did what detectives do with a giant pile of somebody else's stuff: they "
+          'went through it, and traced it back to a recently sold property.',
+          'At that property, deputies say, they found the man, who told them the new owners had hired him to tear down a structure and dispose of the debris. He said he had taken the waste to two '
+          'disposal sites. He could produce a receipt for one, according to FOX 13.',
+          'Then a co-worker talked. He told detectives that a landfill turned them away because the load had mixed materials in it, and that the man then dumped it at Sumica Park instead. The '
+          'co-worker also said it was not the first time: the man had dumped waste at the same park back in March, deputies say.',
+          "The checks? Deputies have not said how a deceased person's mail and checks ended up in the pile, FOX 13 reported. Somewhere, a probate attorney just felt a chill.",
+          '## The deposit and the license',
+          "According to the sheriff's office, the property owner paid a $1,700 deposit and was scheduled to pay another $3,700 for the demolition and cleanup. The owner believed he had hired a "
+          'licensed contractor and did not know anything about the dumping. Investigators say the man did not have the license required for demolition work.',
+          'That one detail turns a messy job into a much longer charge sheet. Deputies charged him with grand theft, communicating to defraud, falsely identifying himself as a licensed contractor '
+          'and two counts of failing to obtain permits, on top of felony illegal dumping and maintaining a nuisance injurious to health.',
+          '## Father, son and the 25-foot rule',
+          'Deputies arrested the man on Dec. 1. They say he advanced toward them despite commands to stop, told his co-worker not to talk to investigators and resisted arrest. That added two counts '
+          "of resisting without violence, witness tampering and a charge under Florida's HALO law, which makes it a crime to approach first responders after being told to stay back.",
+          "His 17-year-old son, who deputies say had come along on the dumping trip, showed up at the scene with his mother. According to the sheriff's office, the teen shouted profanities, took an "
+          'aggressive stance when told to stay put and resisted when officers arrested him. He faces charges of felony illegal dumping, assault on a law enforcement officer and resisting without '
+          'violence. His father picked up a charge of contributing to the delinquency of a minor.',
+          'Sheriff Grady Judd was not in a forgiving mood about the park. "We will not tolerate individuals who use them as illegal dumping grounds," he said, according to FOX 13.',
+          '## Round two at the jail',
+          'On Dec. 3, deputies learned the man was in the middle of bonding out of jail, WWSB reported. They met him there and arrested him again, this time on a second felony illegal dumping charge '
+          'tied to the March trip. It is the law enforcement version of one more thing before you go.',
+          "Under Florida's litter law, dumping more than 500 pounds of waste, or dumping it for a commercial purpose, is a third-degree felony that can carry up to five years in prison.",
+          'All of these are accusations, and both father and son are presumed innocent until proven otherwise in court. But the lesson for every weekend demolition crew in Polk County is pretty '
+          "simple: if the landfill turns you away, the answer is a different landfill. Not the park. And definitely not with somebody's checks in the pile."],
+ 'sources': [('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/st-cloud-man-17-year-old-son-face-felony-charges-lake-wales-park-dumping'),
+             ('WWSB ABC7 Sarasota', 'https://www.mysuncoast.com/2026/12/04/st-cloud-man-17-year-old-son-arrested-after-debris-dumped-lake-wales-park/')],
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/st-cloud-man-17-year-old-son-face-felony-charges-lake-wales-park-dumping'},
+{'slug': 'sarasota-former-it-director-city-iphone-traced-colombia-grand-theft',
+ 'title': "Sarasota's Former IT Director Charged After a City iPhone Turns Up in Colombia",
+ 'dek': 'A Cosmic Orange iPhone 17 Pro Max vanished from his desk. Apple says it surfaced about 1,500 miles away.',
+ 'category': 'Florida Man',
+ 'location': 'Sarasota, Sarasota County',
+ 'date': '2026-12-06',
+ 'emoji': '📱',
+ 'color': '#ea580c',
+ 'image_prompt': 'Photorealistic, over-the-top split-scene image: on the left, a tidy government office cubicle in a Florida city hall with an empty open phone box sitting on a desk under a single '
+                 'dramatic spotlight, a fictional detective in a blazer holding a magnifying glass over it; on the right, a sunny colorful street in a Caribbean-coast Colombian city with a fictional '
+                 'woman posing proudly with a bright orange smartphone and its box, palm trees and pastel buildings, the two halves joined by a glowing dotted line like a map route, cinematic '
+                 'lighting, vivid color, invented fictional people only, no logos, no Apple logo, no readable text',
+ 'quick': "The City of Sarasota's former longtime IT director, 52, was arrested Nov. 24 on a grand theft charge after police say an orange iPhone 17 Pro Max, ordered using another employee's upgrade "
+          'and left on his desk, vanished. Apple records tied the phone to a woman in Valledupar, Colombia, according to the arrest affidavit. He worked for the city from 2014 until early November '
+          'and was fired after being placed on leave.',
+ 'body': ['Most people who lose a work phone find it in a couch cushion. The City of Sarasota found its missing iPhone in Colombia, police say, and the former IT director who was supposed to have it '
+          'is now facing a felony.',
+          "Sarasota police arrested the city's former longtime IT director, 52, on Nov. 24 on one count of grand theft for property worth between $750 and $5,000, according to WWSB and FOX 13. The "
+          'property in question is a single Cosmic Orange iPhone 17 Pro Max with 256 gigabytes of storage. Retail price: $1,199.99.',
+          '## The upgrade that was not his',
+          "According to a probable cause affidavit described by FOX 13, the director was not eligible for a phone upgrade himself. So, police say, he had a city employee use another employee's "
+          'Verizon upgrade to order the phone and put it on his desk.',
+          'The city\'s interim IT director told investigators he made the request, WWSB reported. FOX 13 says the affidavit quotes the instruction this way: "someone is eligible, find someone who '
+          'is."',
+          'The trade-in math did not work out, either. Because the exchange was not even, the city paid an $800 overage, according to both stations. So taxpayers did not just lose a phone. They paid '
+          'extra for the privilege.',
+          '## Where in the world is the iPhone',
+          'Once it landed on his desk, the phone was never seen at City Hall again, police say. So detectives went to the one company that always knows where an iPhone ended up.',
+          "Police subpoenaed Apple on Nov. 6 using the phone's serial number, FOX 13 reported. Apple's records came back Nov. 23 and tied the device to a woman in Valledupar, Colombia. A detective "
+          'also found social media photos, dated Aug. 11, showing the woman holding an orange iPhone and posing next to its box.',
+          'Police have not explained how the phone got from a Sarasota office to northern Colombia, or what the relationship is, according to both reports. When detectives tried to ask the '
+          "director's ex-wife, the affidavit says she refused to answer questions, FOX 13 reported.",
+          "A circuit judge signed the arrest warrant on Nov. 23, the same day Apple's records came back. He was arrested in Bradenton the next day.",
+          '## From the server room to the courtroom',
+          "City records show he worked as IT director from Nov. 17, 2014, until Nov. 5, 2026, FOX 13 reported. He was placed on administrative leave and then fired. The city's only public comment so "
+          'far is that the investigation is ongoing.',
+          'Grand theft of property worth $750 to $5,000 is a third-degree felony in Florida, which can carry up to five years in prison and a $5,000 fine. Police have not said whether more charges '
+          'are coming or whether anything else is missing, FOX 13 reported.',
+          'He is presumed innocent, and the case will play out in court. But for every city employee eyeing the shiny new phone in the supply closet, a gentle reminder: the phone has a serial '
+          'number, the company keeps records, and those records apparently travel even farther than the phone does.'],
+ 'sources': [('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/former-sarasota-director-arrested-after-missing-city-iphone-traced-colombia'),
+             ('WWSB ABC7 Sarasota', 'https://www.mysuncoast.com/2026/12/02/former-sarasota-it-director-arrested-grand-theft-allegation-involving-iphone/')],
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/former-sarasota-director-arrested-after-missing-city-iphone-traced-colombia'},
+{'slug': 'arcadia-foreclosed-home-cleaning-crew-finds-live-cold-war-riot-grenade',
+ 'title': 'Cleaning Crew Finds a Live Cold War Riot Grenade in a Box of Junk at a DeSoto County Home',
+ 'dek': 'Most foreclosure cleanouts turn up old magazines and a broken lamp. This one needed an X-ray and a call to MacDill.',
+ 'category': 'Wild Florida',
+ 'location': 'Arcadia, DeSoto County',
+ 'date': '2026-12-06',
+ 'emoji': '💣',
+ 'color': '#3f6212',
+ 'image_prompt': 'Photorealistic, over-the-top night scene inside a cluttered, dusty living room of an old rural Florida house being cleaned out: an open cardboard box of random junk, old Christmas '
+                 'lights, a rotary phone, VHS tapes, with a vintage olive-drab military grenade sitting right on top glowing under a flashlight beam, two fictional cleaning crew workers in rubber '
+                 'gloves and face masks frozen mid-step backing toward the door with wide eyes, red and blue sheriff lights flashing through the front window, cinematic dramatic lighting, news-photo '
+                 'look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A cleaning crew working at a foreclosed home in Arcadia opened a box of miscellaneous items Tuesday night, Dec. 1, and found what looked like a grenade. DeSoto County deputies secured it, '
+          "and the Sarasota County Sheriff's Office bomb squad X-rayed it and found a live Cold War or Vietnam War-era riot-control grenade filled with CN, a chemical irritant. Nobody was hurt, and "
+          'officials contacted MacDill Air Force Base to confirm the findings.',
+ 'body': ['Cleaning out a house after the owners are gone is usually a parade of the ordinary. Old receipts. A drawer of mystery keys. Christmas decorations from three presidencies ago.',
+          'In Arcadia this week, a cleaning crew opened a box of odds and ends and found something that does not belong in any junk drawer: a live riot-control grenade from the Cold War era, '
+          "according to the DeSoto County Sheriff's Office.",
+          '## The box',
+          'The home had gone into foreclosure after its owners died, WWSB and FOX 13 reported. On Tuesday night, a crew hired to clean it out was going through a box of miscellaneous items when they '
+          'spotted what appeared to be a grenade.',
+          'They did exactly what you are supposed to do, which is also exactly what every instinct screams: they backed away and called for help. The sheriff\'s office later said the crew "did the '
+          'right thing by backing away and calling authorities."',
+          'DeSoto County deputies responded and placed the device in an explosives containment box. No one was hurt.',
+          '## The X-ray',
+          "This is where a normal week in DeSoto County turned into a bomb squad assignment. The Sarasota County Sheriff's Office Hazardous Devices Unit examined the device with X-ray imaging, WWSB "
+          'reported.',
+          'The verdict: a live riot-control grenade from the Cold War and Vietnam War era. The X-ray showed it contains chloroacetophenone, known as CN, a chemical irritant used to break up crowds, '
+          'according to FOX 13. In plain Florida terms, it is the kind of thing that turns a room into a very bad day for your eyes and lungs.',
+          'Officials contacted MacDill Air Force Base in Tampa to confirm the findings, both stations reported. FOX 13 said it was not clear how long that review would take.',
+          '## The questions nobody can answer',
+          'How a decades-old military riot grenade ended up in a box of household odds and ends in Arcadia is a mystery. Officials have not said how it got into the home, and the address has not '
+          'been released, FOX 13 reported.',
+          "Florida has a long tradition of surprise ordnance. Families clearing out a late relative's garage find old souvenirs. Beachgoers find flares and the occasional rusty shell. Military bases "
+          'and old bombing ranges dot the state. Most of the time the discovery is a story told at Thanksgiving. Occasionally, it is a call to the bomb squad.',
+          '## What to do if it happens to you',
+          'If you find anything that looks like a grenade, shell, flare or other military device, do not pick it up, shake it, X-ray it with your phone flashlight or post it to the neighborhood '
+          'group first. Back away, keep everyone else back and call 911. Law enforcement has the boxes, the robots and the patience.',
+          'The cleaning crew in Arcadia went home with the best possible outcome: no injuries, a wild story and the knowledge that they will never again open a box of junk without a moment of '
+          'hesitation. That is a fair trade for one very old, very live surprise.'],
+ 'sources': [('WWSB ABC7 Sarasota', 'https://www.mysuncoast.com/2026/12/03/desoto-county-deputies-say-live-cold-war-era-riot-grenade-found-foreclosed-home/'),
+             ('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/florida-foreclosed-home-cleanout-uncovers-live-cold-war-era-grenade')],
+ 'source_name': 'WWSB ABC7 Sarasota',
+ 'source_url': 'https://www.mysuncoast.com/2026/12/03/desoto-county-deputies-say-live-cold-war-era-riot-grenade-found-foreclosed-home/'},
+{'slug': 'chicago-man-boards-coast-guard-icebreaker-biscayne-bay-sprinklers-st-ignace',
+ 'title': 'Illinois Man Breaks Into a Coast Guard Icebreaker in Michigan and Sets Off the Sprinklers',
+ 'dek': 'Troopers rushed to a reported fire on the cutter. There was no fire. There was a guy running away.',
+ 'category': 'Across America',
+ 'state': 'Michigan',
+ 'location': 'St. Ignace, Michigan',
+ 'date': '2026-12-06',
+ 'emoji': '🚢',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top late-night scene at a small snowy Great Lakes harbor: a red-and-white 140-foot Coast Guard icebreaking tug docked at a pier, water spraying everywhere '
+                 'from its deck sprinklers and glittering in floodlights, steam rising in the freezing air, a fictional man in a hoodie sprinting down the icy dock away from it, two fictional state '
+                 'troopers in winter jackets with flashlights giving chase, a small government maintenance building nearby with several shattered windows, dark sky and frozen lake, cinematic '
+                 'news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Michigan State Police say a 27-year-old Chicago man broke several windows at a Michigan Department of Transportation building in St. Ignace on the night of Dec. 4, then boarded the Coast '
+          'Guard icebreaking tug Biscayne Bay without permission and set off its sprinkler system. Troopers responding to a reported fire found no fire, but caught him fleeing on foot. He is jailed '
+          'on a felony malicious destruction of property charge, and the Coast Guard Investigative Service is looking at possible federal crimes.',
+ 'body': ['Florida has spent decades as the undisputed home of people boarding things they should not board. Golf carts. Airport ramps. The occasional cruise ship. Michigan would like a word.',
+          'Michigan State Police say a 27-year-old man from Chicago spent Friday night, Dec. 4, in St. Ignace breaking windows at a state transportation building and then climbing aboard a U.S. '
+          "Coast Guard cutter, where he set off the ship's sprinkler system.",
+          '## The building',
+          'According to state police and the Coast Guard, the night started at a Michigan Department of Transportation building near the Coast Guard station, where the man allegedly broke several '
+          'windows, WLUC reported.',
+          'He then went onto Coast Guard property without authorization, police say. Docked there, near Dock 3, was the Biscayne Bay, a 140-foot icebreaking tug that calls St. Ignace home.',
+          '## The ship',
+          "Once aboard, investigators say, he activated the cutter's sprinkler system. At 10:47 p.m., the Coast Guard's Great Lakes command center and state police got the call: a fire on the ship, "
+          'The St. Ignace News reported.',
+          'Troopers from the St. Ignace post headed to the dock and spotted a suspicious person fleeing on foot. With help from local officers, they detained him.',
+          'There was no fire. Emergency responders confirmed it, and Coast Guard public affairs went out of its way to knock down online rumors saying otherwise. No Coast Guard crew members were '
+          "hurt, and security sweeps of the cutter and the man's vehicle turned up no other threats.",
+          '## A very important boat',
+          'The Biscayne Bay is not a pleasure cruiser. Commissioned in 1979, it is one of the tugs that keeps Great Lakes shipping lanes open when they freeze, working mostly in the Straits of '
+          'Mackinac and the St. Marys River, according to The St. Ignace News. In other words, its whole job is ice. It did not need extra water.',
+          'Coast Guard staff are still assessing the damage from the sprinklers. The cutter\'s commanding officer, Lt. Will Erekson, said, "The safety and security of our crew and assets remain our '
+          'top priority," and thanked partner agencies for the quick response.',
+          '## What happens next',
+          'The man is being held in the Mackinac County Jail on a felony charge of malicious destruction of property causing between $1,000 and $20,000 in damage, police said. Under Michigan law, '
+          'that charge can carry up to five years in prison. His name has not been released pending arraignment.',
+          'The Coast Guard Investigative Service is working with state police to decide whether any federal crimes were committed, WLUC reported. Nobody has said why he did any of it.',
+          'He is presumed innocent until proven guilty. And for the record, Florida is not threatened. Breaking into a Coast Guard ship is bold. Doing it in December on the Straits of Mackinac, and '
+          'then making it rain on deck, is a choice even Florida might think twice about.'],
+ 'sources': [("WLUC TV6 Upper Michigan's Source",
+              'https://www.uppermichiganssource.com/2026/12/06/chicago-man-arrested-after-allegedly-damaging-mdot-building-activating-coast-guard-cutters-sprinklers/'),
+             ('The St. Ignace News', 'https://www.stignacenews.com/articles/chicago-man-arrested-for-damaging-uscgc-biscayne-bay-no-fire-onboard/')],
+ 'source_name': "WLUC TV6 Upper Michigan's Source",
+ 'source_url': 'https://www.uppermichiganssource.com/2026/12/06/chicago-man-arrested-after-allegedly-damaging-mdot-building-activating-coast-guard-cutters-sprinklers/'},
+{'slug': 'spartanburg-man-flock-camera-damage-caught-by-flock-camera',
+ 'title': 'South Carolina Man Accused of Wrecking a Plate Camera Gets Caught by a Plate Camera',
+ 'dek': 'Police say he drove past the same kind of camera so often, they just waited for it to ping.',
+ 'category': 'Across America',
+ 'state': 'South Carolina',
+ 'location': 'Spartanburg, South Carolina',
+ 'date': '2026-12-06',
+ 'emoji': '📸',
+ 'color': '#334155',
+ 'image_prompt': 'Photorealistic, over-the-top daytime scene on a busy suburban Southern commercial road: a sleek black license-plate-reader camera on a tall pole with a small solar panel, drawn '
+                 'with a smug, almost knowing tilt, pointed straight at a passing sedan, while in the background a big-box store parking lot shows a fictional police officer calmly walking up to a '
+                 'fictional man heading toward the store entrance, a second broken camera pole lying in the grass nearby, bright sun, wry news-photo look, invented fictional people only, no logos, '
+                 'no readable license plates, no readable text',
+ 'quick': "Spartanburg police say they arrested a 42-year-old man on Wednesday, Dec. 2, on a charge of damaging a Flock license plate camera, after using Flock's own software to learn his car "
+          'regularly passed another Flock camera near East Main Street. An officer waited, the camera spotted the car around 10 a.m., and police found him walking into a Walmart. Police say he is '
+          'also connected to an October incident in which a Flock camera pole was cut down.',
+ 'body': ['There is irony, and then there is getting caught by the exact kind of gadget you are accused of breaking.',
+          'Spartanburg police say they arrested a 42-year-old man last week on a charge of damaging a Flock license plate camera. How did they find him? A Flock license plate camera, FOX Carolina '
+          'reported.',
+          '## The camera that waited',
+          "According to police, an officer used Flock's software to learn that the man's vehicle regularly drove past one of the cameras near East Main Street and Spartan High. So the officer parked "
+          'nearby and waited for the system to do its job.',
+          'Around 10 a.m. Wednesday, the camera picked up the car, police said. Officers then found the vehicle parked at the Walmart on East Main Street and saw the man walking toward the store.',
+          'He was charged with malicious injury to property, booked into the Spartanburg County jail and released later that day, FOX Carolina reported. Police did not say exactly how he is accused '
+          'of damaging the camera.',
+          '## A rough autumn for cameras',
+          "Spartanburg's plate readers have had a tough few months. In September, police reported two Flock cameras destroyed near Burton Street and East Main Street, according to FOX Carolina.",
+          "Then, on the night of Oct. 12, another one went down at Fernwood Glendale Road and Gable Court. Firefighters nearby saw a man walking toward the camera around 8:41 p.m. The camera's last "
+          'signal came at 8:42. By the time officers arrived around 8:50, the camera was gone, the pole appeared to have been cut and its solar panel was damaged, FOX Carolina reported.',
+          'An officer that night spotted a man carrying a long black pole, later identified as part of a Flock camera, police said. He ran before officers could stop him. The camera itself turned up '
+          'later, lying in the road.',
+          'Police say the man arrested this week is connected to that October incident, but they have not explained how, according to FOX Carolina.',
+          '## Why people fight the cameras',
+          'Flock cameras read license plates and log where cars go, and they have become a flash point in towns across the country, with police calling them a crime-solving tool and critics raising '
+          'privacy concerns. Whatever side you land on, smashing one is still property damage, and doing it in a city covered with them comes with an obvious problem.',
+          'He is presumed innocent, and the case will be decided in court. But if the allegations hold up, it may be the most efficient investigation of the year: the suspect drove himself past the '
+          'witness, every single day, until it finally spoke up.'],
+ 'sources': [('FOX Carolina', 'https://www.foxcarolina.com/2026/12/04/police-flock-camera-helps-find-man-accused-damaging-another-spartanburg/'),
+             ('FOX Carolina (October camera damage)', 'https://www.foxcarolina.com/2026/10/13/police-find-another-flock-camera-destroyed-spartanburg/')],
+ 'source_name': 'FOX Carolina',
+ 'source_url': 'https://www.foxcarolina.com/2026/12/04/police-flock-camera-helps-find-man-accused-damaging-another-spartanburg/'},
 {'slug': 'sanford-alligator-flooded-downtown-street-courthouse-lake-monroe',
  'title': 'Floodwaters Deliver an Alligator to Downtown Sanford, and It Keeps Coming Back',
  'dek': 'Police walked it back to the water. It walked right back out. The Christmas tree lighting was two blocks away.',

@@ -6,6 +6,16 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2027-01-16',
+ 'end': '2027-01-17',
+ 'name': 'Space Coast Shell Festival',
+ 'city': 'Melbourne',
+ 'emoji': '🐚',
+ 'tags': ['Shells', 'Free', 'Only in Florida'],
+ 'blurb': 'Two days of seashells from Florida beaches and around the world at the Wickham Park Community Center: shell vendors, scientific and artistic exhibits, raffles and a kids\' corner. '
+          'Free admission, 9:30 a.m. to 4 p.m. Bring your "is this one rare?" shell.',
+ 'link': 'https://visitspacecoast.com/event/space-coast-seashell-festival',
+ 'confirmed': True},
 {'start': '2026-12-31',
  'end': '2026-12-31',
  'name': "Key West New Year's Eve Drops: Conch Shell, Red Shoe & Pirate Wench",
