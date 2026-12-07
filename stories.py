@@ -12,6 +12,52 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'havana-leaflet-pilot-everglades-emergency-landing-evading-contact',
+ 'title': "Havana Leaflet Pilot Goes Down in the Everglades, Then Posts That He's Fine and Please Don't Call the Cops",
+ 'dek': 'Two days after belly-landing in the Keys, the same pilot took off again. The sheriff now says he appears to be dodging everyone looking for him.',
+ 'category': 'Florida Man',
+ 'location': 'Everglades National Park, Monroe County',
+ 'date': '2026-12-07',
+ 'emoji': '🛩️',
+ 'color': '#15803d',
+ 'image_prompt': 'Photorealistic, over-the-top aerial news-helicopter style scene over the Florida Everglades at golden hour: a tiny white ultralight plane skimming just a few feet above an endless '
+                 'river of sawgrass and shallow water, spray kicking up behind it, a confused great blue heron and a sunbathing alligator looking up as it passes, a distant park ranger airboat with '
+                 'a spotlight searching in the wrong direction, a few loose paper leaflets drifting in the wake, dramatic orange clouds, cinematic long-lens news-photo look, invented fictional '
+                 'people only, no logos, no readable text',
+ 'quick': 'Steven Edwin Mylrea, the 37-year-old Canadian pilot who dropped pro-democracy leaflets over Havana on Dec. 4 and then belly-landed at Summerland Key, took off again on Sunday, Dec. 6, and '
+          "made what the Monroe County Sheriff's Office called an emergency landing or crash somewhere in Everglades National Park. He posted online that he was alive and well and asked people not "
+          "to call police, and on Monday the sheriff's office said he remained unaccounted for and appeared to be evading contact while the National Park Service searched.",
+ 'body': ['Most people who survive a belly landing take a few days off. Maybe a nap. Maybe a Cuban sandwich and a long think about life choices.',
+          'Not the Havana leaflet pilot. Two days after his plane slid to a stop on its belly in the Lower Keys, he was back in the air, and by Sunday night the official word from the Monroe County '
+          "Sheriff's Office was that he had made an emergency landing or crashed somewhere in Everglades National Park, according to CBS News Miami.",
+          '## Previously, on Florida Man',
+          "If you missed Friday's episode: a small plane carrying a man and his dog flew over Havana on Dec. 4 and dropped leaflets calling for free elections and free speech in Cuba. It then "
+          'belly-landed at the Summerland Key airport. Cuban President Miguel Díaz-Canel called it a clear counter-revolutionary provocation, CBS12 reported.',
+          'Authorities identified the pilot as Steven Edwin Mylrea, a 37-year-old Canadian, NBC Miami reported. When reporters asked him on Friday why he flew over Havana, the station said, he '
+          'answered with a question of his own, asking who said he did that.',
+          'CBS12, citing CBS News Miami, reported that he used the same aircraft for both flights. Yes, the one that had just landed on its tummy.',
+          "## Sunday's sequel",
+          'On Sunday, Dec. 6, Mylrea was flying again. He livestreamed part of the flight, including stretches of very low flying over water, CBS12 reported. Officials told CBS News Miami he was '
+          'flying below radar, which made it hard to pin down where he ended up.',
+          "U.S. Customs and Border Protection said the aircraft would not be processed as a foreign arrival, CBS News Miami reported. Then the sheriff's office said it had information that he came "
+          'down somewhere in the Everglades.',
+          'The Everglades, for the record, is 1.5 million acres of sawgrass, mangroves and alligators. As places to lose a guy go, it is world class.',
+          '## The status update',
+          'Here is where it gets very Florida. While searchers were looking for him, Mylrea posted on social media that he was alive and well and urged people not to call police, CBS12 reported.',
+          'NBC Miami reported that the sheriff\'s office said he was not believed to be in harm\'s way and had posted online suggesting he was OK. By Monday, the sheriff\'s office said he "remains '
+          'unaccounted for and appears to be evading contact."',
+          'So the search party is looking for a man who has told the internet he is fine and would prefer not to be found. That is less a rescue and more a game of hide-and-seek with a park ranger.',
+          '## What happens next',
+          "The National Park Service was searching for him Monday, according to NBC Miami, and the sheriff's office said it had not been asked to help and is not leading either investigation. CBP "
+          'and Homeland Security Investigations are investigating the circumstances of the flights, CBS News Miami reported. No charges had been announced.',
+          'CBS12 reported that Mylrea has said he plans another mission. Somewhere in Monroe County, a deputy just put his head down on his desk.',
+          'If you are out on an airboat this week and a small white plane buzzes your hat off, maybe wave. Then call the park service anyway. He asked you not to, but he is not the boss of the '
+          'Everglades.'],
+ 'sources': [('CBS News Miami', 'https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-plane-crash-florida-everglades-120626/'),
+             ('NBC Miami', 'https://www.nbcmiami.com/news/local/pilot-who-flew-over-cuba-is-unaccounted-for-in-the-everglades-mcso-says/3897143/'),
+             ('CBS12', 'https://cbs12.com/news/local/canadian-pilot-who-dropped-leaflets-over-cuba-says-he-is-safe-after-everglades-incident-posted-social-media-alive-well-steven-edwin-mylrea')],
+ 'source_name': 'CBS News Miami',
+ 'source_url': 'https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-plane-crash-florida-everglades-120626/'},
 {'slug': 'ole-saint-skip-panama-city-bus-roof-10000-toys-stuff-the-bus',
  'title': "Florida Man Moves Onto a School Bus Roof and Won't Come Down Until Panama City Hands Over 10,000 Toys",
  'dek': 'It is his 15th year doing this. Meanwhile in Gainesville, a radio DJ spent nearly four days living on a scissor lift. December in Florida is a hostage situation, but for toys.',
