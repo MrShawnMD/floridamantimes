@@ -12,6 +12,214 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'ole-saint-skip-panama-city-bus-roof-10000-toys-stuff-the-bus',
+ 'title': "Florida Man Moves Onto a School Bus Roof and Won't Come Down Until Panama City Hands Over 10,000 Toys",
+ 'dek': 'It is his 15th year doing this. Meanwhile in Gainesville, a radio DJ spent nearly four days living on a scissor lift. December in Florida is a hostage situation, but for toys.',
+ 'category': 'Florida Man',
+ 'location': 'Panama City, Bay County',
+ 'date': '2026-12-07',
+ 'emoji': '🚌',
+ 'color': '#ca8a04',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a sunny Florida Panhandle store parking lot: a fictional cheerful middle-aged man in a Santa hat and a bright red flannel shirt standing on '
+                 'the roof of a big yellow school bus with a megaphone raised high, a camping chair, a cooler and a sleeping bag set up beside him on the roof, a towering mountain of new unwrapped '
+                 'toys, bicycles and stuffed animals piled against the side of the bus, palm trees and a blue December sky, families walking up with toys in their arms, cinematic news-photo look, '
+                 'invented fictional people only, no logos, no store signs, no readable text',
+ 'quick': 'For the 15th year, Panama City toy-drive organizer Skip Bondur, known as "Ole Saint Skip," is climbing onto the roof of a school bus for the Stuff the Bus drive, and says he won\'t come '
+          'down until it collects 10,000 toys. The drive kicked off Sunday, Dec. 6, at the Walmart on 23rd Street, and the toys go to local kids through Toys for Tots. In Gainesville the same '
+          'weekend, radio DJ Harley Roxx spent nearly four days living on a scissor lift above a parking lot for a Bikes or Bust drive.',
+ 'body': ['Some people mark the start of the holidays by hanging lights. In Panama City, one man marks it by moving onto the roof of a school bus and refusing to come down.',
+          'His name is Skip Bondur, but around town he goes by "Ole Saint Skip." For the 15th year in a row, he is climbing on top of a school bus for the Stuff the Bus toy drive, and he says he is '
+          'staying up there until the community donates 10,000 toys, WJHG reported. That is not a publicity stunt. Well, it is. But it is a publicity stunt with a very clear exit plan.',
+          '## The terms of the standoff',
+          'Stuff the Bus officially kicked off Sunday, Dec. 6, in the parking lot of the Walmart on 23rd Street, according to WJHG. Organizers want new, unwrapped toys for kids of all ages, and Toys '
+          'for Tots will hand them out through local agencies.',
+          'Bondur told the station he is hoping his part amounts to about 10 days on the roof of a school bus, shouting for toys. His philosophy is simple: "If we all do our little, nobody has to do '
+          'a lot." Ten days on a bus roof is a pretty big little, but nobody is going to argue with a man that committed.',
+          'The track record backs him up. Bondur said Stuff the Bus has collected about 200,000 toys over its first 14 years. He was quick to hand the credit to the people who showed up with the '
+          'toys, not to the guy on the roof.',
+          '## The wrestling connection',
+          "Bondur also organizes Guardians Legacy, which he describes as a family-friendly, faith-based pro-wrestling show, WJHG reported. This month's show doubled as a toy collection, with two "
+          'teams of girls competing to bring in the most toys. The losing team, Bondur said, takes a pie to the face.',
+          'So to recap: wrestling, pie, a man living on a school bus. If you are wondering whether this is the most Panhandle sentence ever written, the answer is yes.',
+          '## Meanwhile, 20 feet over Gainesville',
+          'Bondur is not the only Floridian who decided the best place to spend early December was somewhere up high and uncomfortable. In Gainesville, Rock It 100.5 DJ Harley Roxx lived and '
+          'broadcast from a scissor lift more than 20 feet above a parking lot starting Thursday afternoon, Dec. 3, according to WCJB.',
+          'She was raising awareness for Bikes or Bust, a first-year drive collecting new bicycles, helmets and unwrapped toys for Toys for Tots outside Saucy by KFC on West University Avenue. She '
+          'was expected to come down Sunday between noon and 1 p.m., after nearly four days aloft, WCJB reported.',
+          'How do you survive four days on a lift? Roxx told the station a nearby business, Corduroys, gave her a bean bag style chair that made things a lot better. She also said she played '
+          "Fortnite for seven hours straight and watched her husband's band perform over FaceTime. That is not roughing it. That is a studio apartment with a view.",
+          '## Why Florida does this',
+          'Every December, somebody in Florida climbs onto something tall for charity. It works because you cannot ignore a person living on top of a bus. You drive past, you feel guilty, you go buy '
+          'a remote-control truck. The system is flawless.',
+          'If you are near Panama City, the bus is parked at the 23rd Street Walmart and the man on top would very much like to come home eventually. Bring a new, unwrapped toy. Every one of them '
+          'gets Ole Saint Skip a little closer to the ground.'],
+ 'sources': [('WJHG', 'https://www.wjhg.com/2026/12/06/ole-saint-skip-stay-bus-roof-until-stuff-bus-drive-reaches-10000-toys/'),
+             ('WCJB', 'https://www.wcjb.com/2026/12/06/radio-dj-spends-days-scissor-lift-gainesville-raise-awareness-toys-tots/'),
+             ('WCJB (Dec. 5 report)', 'https://www.wcjb.com/2026/12/06/gainesville-radio-dj-lives-scissor-lift-toys-tots-drive/')],
+ 'source_name': 'WJHG',
+ 'source_url': 'https://www.wjhg.com/2026/12/06/ole-saint-skip-stay-bus-roof-until-stuff-bus-drive-reaches-10000-toys/'},
+{'slug': 'alturas-circle-k-4am-beer-refused-threats-polar-pop-17-counts',
+ 'title': 'Florida Man Denied Beer at 4 a.m. Allegedly Threatens Circle K Clerk, Walks Out With a Polar Pop Instead',
+ 'dek': 'Deputies say the night ended with a Taser, threats against their families and 17 criminal counts. The fountain drink was not paid for.',
+ 'category': 'Florida Man',
+ 'location': 'Alturas, Polk County',
+ 'date': '2026-12-07',
+ 'emoji': '🥤',
+ 'color': '#dc2626',
+ 'image_prompt': 'Photorealistic, over-the-top 4 a.m. scene outside a rural Central Florida convenience store glowing under harsh fluorescent canopy lights: a fictional disheveled man in a tank top '
+                 'and flip-flops storming out the glass doors clutching an absurdly giant foam fountain-drink cup with a straw, a fictional deputy in a green uniform striding toward him, a nervous '
+                 'fictional clerk peeking from behind the counter inside, orange groves and pitch-black sky beyond the parking lot, moths swarming the lights, grainy security-camera still look, '
+                 'invented fictional people only, no logos, no brand colors, no readable text',
+ 'quick': 'Polk County deputies say a 36-year-old man tried to buy beer at the Circle K in Alturas at 4 a.m. Sunday, Dec. 6, and threatened to kill the clerk when he was refused. Deputies say he '
+          'then walked out with an unpaid Polar Pop, shoved and hit the responding deputy, was Tased, and kept threatening deputies and their families after he was handcuffed. He was booked on 17 '
+          'criminal counts, including battery on a law enforcement officer.',
+ 'body': ['Every Floridian has been told no at a convenience store at least once. The machine is down. The hot dogs are gone. It is 4 a.m. and the beer is not for sale. Most of us shrug and buy a '
+          'Gatorade.',
+          "According to the Polk County Sheriff's Office, one Alturas man took it a little harder than that.",
+          '## The 4 a.m. order',
+          'Deputies say the 36-year-old walked into the Circle K in Alturas, a small Polk County community, at 4 a.m. on Sunday, Dec. 6, and tried to buy beer, FOX 13 reported. The clerk refused to '
+          'sell alcohol at that hour.',
+          'That is where, according to deputies, things went sideways. The man got angry, caused a disturbance inside the store and told the clerk he would kill him for refusing the sale, the '
+          "sheriff's office said.",
+          '## The consolation prize',
+          "When someone called the sheriff's office, deputies say the man grabbed a Polar Pop fountain drink and walked out without paying for it.",
+          'Let the record show: he came for beer and left with a soda. That is the convenience store equivalent of storming out of a steakhouse with a dinner roll.',
+          '## The deputy arrives',
+          'A deputy arrived and told the man he was being detained for the investigation, according to FOX 13. Deputies say he refused to comply and announced, "You\'re not going to take me!"',
+          'He was, in fact, taken. Deputies say he pushed the deputy and hit him in the chest, and the deputy used a Taser before taking him into custody.',
+          'Even in handcuffs, deputies say, he kept going, repeatedly telling the deputies on scene that he was going to shoot each of them and kill their families.',
+          '## The tab',
+          'He was booked on 17 criminal counts in all, a mix of felonies and misdemeanors that includes battery on a law enforcement officer and threatening public servants, according to FOX 13. '
+          'Under Florida law, battery on a law enforcement officer doing their job is reclassified from a first-degree misdemeanor to a third-degree felony.',
+          'For those keeping score at home: one fountain drink, zero beers, 17 counts.',
+          'These are allegations, and the man is presumed innocent until proven guilty in court. But the lesson from Alturas is pretty clear: when the clerk says no beer at 4 a.m., the correct '
+          'response is to go home, drink some water and try again at a reasonable hour. The Polar Pop is not worth it.'],
+ 'sources': [('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/man-arrested-accused-threatening-kill-circle-k-store-clerk-alturas-not-selling-him-beer-pcso'),
+             ('Florida Statutes 784.07 (battery on a law enforcement officer)', 'https://www.flsenate.gov/Laws/Statutes/2025/784.07')],
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/man-arrested-accused-threatening-kill-circle-k-store-clerk-alturas-not-selling-him-beer-pcso'},
+{'slug': 'throwback-hurricane-andrew-flamingos-zoo-miami-bathroom',
+ 'title': "Throwback: When Hurricane Andrew Sent Miami's Flamingos to the Bathroom",
+ 'dek': 'Throwback: In August 1992, zookeepers herded a flock of flamingos into the zoo restrooms. The photo became Florida legend.',
+ 'category': 'Wild Florida',
+ 'location': 'Miami, Miami-Dade County',
+ 'date': '2026-12-07',
+ 'emoji': '🦩',
+ 'color': '#db2777',
+ 'image_prompt': 'Photorealistic, over-the-top vintage early-1990s news photo look: a crowd of bright pink flamingos packed into an old black-and-white tiled public restroom, standing next to the '
+                 'sinks and between the stalls, a few peeking out from under a sink, one admiring itself in the mirror, puddles on the floor, a single bare light bulb, storm debris and palm fronds '
+                 'visible through a small high window, slightly grainy film texture, no people, no logos, no readable text',
+ 'quick': 'Throwback to Aug. 24, 1992: after Hurricane Andrew slammed into South Florida with 165 mph winds and flattened the flamingo habitat at what was then Miami Metrozoo, zoo workers rounded up '
+          "the flock and sheltered it in the zoo's restrooms. Zoo Miami's Ron Magill snapped a photo of flamingos standing by the sinks and stalls that became legendary in Florida. The zoo later "
+          'built a storm-proof flamingo habitat so the birds can be herded inside without the bathroom detour.',
+ 'body': ['Every Florida hurricane kit has the basics: water, batteries, canned goods, a bathroom to hide in. In 1992, a whole flock of flamingos got the memo.',
+          'This is a Florida Throwback. Hurricane Andrew made landfall in South Florida on Aug. 24, 1992, with 165 mph winds, according to FOX Weather. And among the many strange images that came '
+          'out of that storm is one Floridians still pass around: a gang of very pink, very confused flamingos standing around a zoo restroom.',
+          '## The house of cards',
+          'Before Andrew, the flamingos at what was then Miami Metrozoo lived out on an open lake near the zoo entrance, FOX Weather reported. When the Category 5 storm hit, it demolished their '
+          'habitat. Zoo Miami communications director Ron Magill recalled that the entire structure "came down like a house of cards."',
+          'That left dozens of long-legged, easily startled birds exposed and zoo staff scrambling for somewhere solid to put them. The answer was the same one every Floridian eventually arrives at: '
+          'the bathroom.',
+          '## Catching flamingos is not easy',
+          'Magill, who has been with the zoo for four decades, told FOX Weather that catching the flamingos and carrying them into the restrooms was "a big thing." Anyone who has tried to get a cat '
+          'into a carrier can imagine doing it with a bird that is mostly legs and neck.',
+          'Once they were inside, Magill grabbed a quick picture. He described flamingos standing next to the sinks and the stalls, some hiding under the sink, all of them giving the humans a look '
+          'that said this was not where they belonged. He also said the improvised shelter did what it needed to do: it saved their lives.',
+          "His black-and-white bathroom photo is, in FOX Weather's words, legendary in Florida. It is the pinkest thing that has ever happened in a public restroom.",
+          '## The flamingos got an upgrade',
+          'Andrew changed how the zoo plans for storms. FOX Weather reported that the zoo later built a new, storm-proof flamingo exhibit, with construction starting in 2013, that is home to more '
+          'than 40 flamingos. Magill said the old aviary was built for $3 million and the new one cost $13 million, with metal center poles built to one of the strictest building codes in the '
+          'country.',
+          'The new design includes a building by the lake, and the flamingos have been trained to walk right into it. No more chasing birds across the grounds before a storm. No more bathroom '
+          'stalls.',
+          '## Why it still makes us smile',
+          "Hurricane Andrew was a devastating storm, and nothing about that is funny. The flamingos are the exception, because they lived, and because the image of a flock of Florida's unofficial "
+          'mascots crammed in next to the paper towel dispenser is exactly how this state handles a crisis: improvise, survive and take a picture.',
+          'So the next time a storm rolls in and you are hunkered down in the hall bathroom with the dog and the good flashlight, remember you are part of a proud Florida tradition. The flamingos '
+          'did it first.'],
+ 'sources': [('FOX Weather', 'https://www.foxweather.com/weather-news/zoo-miami-workers-wrangled-flamingos-into-a-bathroom-after-hurricane-andrew-destroyed-their-habitat'),
+             ('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/zoo-miami-workers-wrangled-flamingos-into-a-bathroom-after-hurricane-andrew-destroyed-their-habitat')],
+ 'source_name': 'FOX Weather',
+ 'source_url': 'https://www.foxweather.com/weather-news/zoo-miami-workers-wrangled-flamingos-into-a-bathroom-after-hurricane-andrew-destroyed-their-habitat'},
+{'slug': 'utah-wild-turkeys-crash-through-window-bountiful-thanksgiving-dinner',
+ 'title': 'Utah Family Sits Down to Thanksgiving Turkey. Three Live Ones Crash Through the Window.',
+ 'dek': 'The birds ran laps around the living room. Dad went back for seconds out of spite.',
+ 'category': 'Across America',
+ 'state': 'Utah',
+ 'location': 'Bountiful, Utah',
+ 'date': '2026-12-07',
+ 'emoji': '🦃',
+ 'color': '#b45309',
+ 'image_prompt': 'Photorealistic, over-the-top Thanksgiving chaos inside a cozy suburban living room: three huge wild turkeys mid-flap bursting through a shattered picture window in an explosion of '
+                 'glass and feathers, a fictional family frozen at a dining table loaded with a golden roasted turkey, mashed potatoes and pie, plates in hand and mouths open, feathers floating in '
+                 'the air, snowy Utah foothills and a mountain view through the broken window, cinematic slow-motion movie-still look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A Bountiful, Utah, family was scooping Thanksgiving dinner onto their plates around 2 p.m. on Nov. 26 when three wild turkeys crashed through a window and ran around the living room, KUTV '
+          'reported. Two escaped through the broken window; the third was stunned after hitting another window, and the family carried it outside, where it revived and flew off. Seven neighbors '
+          'showed up with ladders to board up the window, and nobody was hurt.',
+ 'body': ["Florida gets a lot of grief for its wildlife walking into people's homes. Gators in garages, iguanas in toilets. So it is only fair to report that this Thanksgiving, Utah had a home "
+          'invasion of its own. It was poultry.',
+          'A family in Bountiful, Utah, had just sat down to Thanksgiving dinner when three wild turkeys came through the window, KUTV reported. Not the oven kind. The flapping, very much alive '
+          'kind.',
+          '## The worst possible timing',
+          'Dallin Lundin told the station his family had spent the day running a turkey trot and playing football. Around 2 p.m., the food was ready and they were literally scooping it onto their '
+          'plates when they heard what he called the loudest crashing noise you can imagine.',
+          'Three large birds burst through a window and started running around the living room, leaving feathers and droppings behind, according to KUTV. One tried to leave through another window. '
+          'That window, to its credit, held.',
+          'Lundin described it as a slow-motion experience, watching it unfold while his brain refused to explain why three large birds were in his house.',
+          '## The getaway',
+          'Two of the turkeys eventually found their way back out through the broken window, the station reported. The third was stunned after hitting the window that held. The family carried it '
+          'outside, where it came to and took off. So, for the record, all three turkeys survived Thanksgiving, which is more than you can say for the one on the table.',
+          'The family lives near the Bountiful Temple, where wild turkeys are a familiar sight, KUTV said. Lundin said they often see them in the yard or hear them land on the roof. His theory: the '
+          'birds were gliding down the hill with a lot of speed and, for some reason, made a hard right turn straight into the window.',
+          '## Irony, served hot',
+          'Lundin was very aware of the timing. "We were about to eat turkey," he told KUTV, adding that the irony was not lost on anyone.',
+          'His younger child thought someone was breaking in and ran to hide in a bedroom. But the real heroes showed up fast: within five minutes, Lundin said, at least seven neighbors were up on '
+          '30-foot ladders boarding the window and helping clean up.',
+          '## The power move',
+          'As for dinner, it went on. Lundin told the station he went back for seconds to show the turkeys he was not afraid of them.',
+          'Florida, take notes. When nature crashes the party, you do not call it a night. You board up the window, thank the neighbors and get another plate. Utah may not have gators, but it '
+          'clearly has the right attitude.'],
+ 'sources': [('KUTV', 'https://kutv.com/news/local/three-wild-turkeys-crash-through-bountiful-familys-window-on-thanksgiving')],
+ 'source_name': 'KUTV',
+ 'source_url': 'https://kutv.com/news/local/three-wild-turkeys-crash-through-bountiful-familys-window-on-thanksgiving'},
+{'slug': 'washington-man-suv-hanging-over-klickitat-river-walks-home-search',
+ 'title': 'Washington Man Leaves His SUV Dangling Over a River and Goes Home. Rescuers Search the Water.',
+ 'dek': 'Crews roped down to the wreck and found nobody. Police found him at his house, fine.',
+ 'category': 'Across America',
+ 'state': 'Washington',
+ 'location': 'Klickitat County, Washington',
+ 'date': '2026-12-07',
+ 'emoji': '🚙',
+ 'color': '#0f766e',
+ 'image_prompt': 'Photorealistic, over-the-top morning scene in a rocky Pacific Northwest river canyon: a muddy SUV hanging nose-down over a steep embankment just above a rushing green river, held '
+                 'by a scraggly tree, fictional firefighters in yellow gear rappelling on ropes toward it, a search-and-rescue boat in the water below, and in a small inset-style background on the '
+                 'ridge a cozy house where a fictional man in a bathrobe sips coffee on the porch, totally unbothered, misty evergreen hills, cinematic news-photo look, invented fictional people '
+                 'only, no logos, no readable text, license plate blank',
+ 'quick': 'Firefighters in Klickitat County, Washington, found an SUV down an embankment and hanging near the Klickitat River on Highway 142 just before 9 a.m. Wednesday, Dec. 2, and started '
+          'organizing a search in case anyone had been thrown into the water, KPTV reported. Washington State Patrol troopers instead found the driver at his nearby home, unhurt; he said he was '
+          'alone in the car. He was cited for second-degree negligent driving.',
+ 'body': ['There is an unwritten rule of car crashes: you stay with the car. Exchange insurance. Call somebody. Maybe cry a little. One driver in Washington state went with a different plan. He went '
+          'home.',
+          'Just before 9 a.m. on Wednesday, Dec. 2, firefighters with the Lyle Fire & Rescue District were sent to a crash near milepost 3 on Highway 142, along the Klickitat River, KPTV reported.',
+          '## The scene',
+          'What they found looked bad. An SUV had gone down an embankment and was hanging precariously near the river, according to the fire district. Klickitat County Search & Rescue was called '
+          'too, in case one or more people had been thrown into the water.',
+          'Crews ran a rope line down to the SUV to check for anyone inside or nearby. There was nobody. No driver, no passengers, no note on the dashboard reading "be right back."',
+          '## Meanwhile, at the house',
+          'While the search and rescue effort was getting organized, officers went to the address where the car was registered, KPTV reported. It was nearby.',
+          'There, Washington State Patrol troopers found the driver. He told them he had been the only person in the car and was not hurt. The search was called off, and only officers stayed at the '
+          'scene to finish the investigation, the fire district said.',
+          '## The tab',
+          'According to the State Patrol, the man is cooperating with the investigation. He was cited for second-degree negligent driving.',
+          'To be clear, a citation is not a conviction, and the man is presumed innocent unless a court says otherwise. But it is hard not to picture the timeline: SUV goes over the edge, driver '
+          'climbs out, looks at the river, looks at the car, decides it is a problem for later, and walks home for a sandwich.',
+          '## A friendly reminder from Florida',
+          'Here in Florida, we know a thing or two about vehicles ending up near water. We have canals on every corner. And the one thing every rescuer will tell you is that an empty car near water '
+          'makes them assume the worst, because it usually means somebody might be in it.',
+          'So if you ever leave your car hanging off a riverbank, do the first responders a favor and call 911 before you put the kettle on. They had a whole rope system set up for you.'],
+ 'sources': [('KPTV', 'https://www.kptv.com/2026/12/03/man-crashes-suv-down-embankment-klickitat-county-leaves-car-goes-home/')],
+ 'source_name': 'KPTV',
+ 'source_url': 'https://www.kptv.com/2026/12/03/man-crashes-suv-down-embankment-klickitat-county-leaves-car-goes-home/'},
 {'slug': 'florida-backs-up-state-government-data-in-space-lonestar-starvault',
  'title': 'Florida Is Backing Up State Government Records in Outer Space. Hurricanes, Meet Orbit.',
  'dek': 'The pitch: keep a copy of the state\'s critical files somewhere no storm surge, cyberattack or "rogue AI" can reach. Like, say, a satellite.',

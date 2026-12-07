@@ -9,6 +9,20 @@ kind: "Haunted" | "Mystery" | "Cryptid" | "Strange"
 """
 
 PLACES = [
+{'slug': 'fountain-of-youth-st-augustine',
+ 'name': "Ponce de Leon's Fountain of Youth Archaeological Park",
+ 'city': 'St. Augustine',
+ 'kind': 'Strange',
+ 'emoji': '⛲',
+ 'blurb': 'A 15-acre waterfront park built around what it calls Ponce de Leon\'s "Spring of Eternal Hope," tied to the legend of his search for magical waters in the area he explored in 1513. It is '
+          'also an archaeological site tied to the founding of St. Augustine in 1565. Results on the eternal youth front have not been independently verified.',
+ 'visit': "St. Augustine, St. Johns County. The park's site lists daily hours of 9 a.m. to 6 p.m. with last entry at 5 p.m., and says it's dog friendly; check before you go.",
+ 'source_name': 'Fountain of Youth Archaeological Park',
+ 'source_url': 'https://www.fountainofyouthflorida.com/visit/',
+ 'image_prompt': 'Photorealistic, slightly surreal old-Florida scene: a small stone-walled spring house shaded by giant live oaks dripping with Spanish moss, a glowing pool of crystal water inside '
+                 'catching a beam of golden light, a fictional elderly couple in matching visors cautiously sipping from paper cups and checking their reflections, a peacock strutting across the '
+                 'path, a replica Spanish galleon mast visible over the trees by the bay, warm late-afternoon haze, vintage roadside-attraction mood, invented fictional people only, no logos, no '
+                 'readable text'},
     {'slug': 'weeki-wachee-mermaids',
      'name': 'Weeki Wachee Springs Mermaids',
      'city': 'Weeki Wachee',

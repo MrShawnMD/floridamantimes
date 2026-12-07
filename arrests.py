@@ -7,6 +7,45 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-06',
+ 'place': 'Alturas',
+ 'county': 'Polk',
+ 'emoji': '🥤',
+ 'headline': 'Refused beer at 4 a.m., he allegedly threatened the Circle K clerk and walked out with a Polar Pop instead.',
+ 'blurb': 'Polk County deputies say a 36-year-old man threatened to kill the Alturas clerk who would not sell him beer, then left with an unpaid fountain drink. Deputies say he hit the responding '
+          'deputy, was Tased and kept threatening deputies and their families in handcuffs.',
+ 'charge': '17 counts, including battery on a law enforcement officer and threatening public servants',
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/man-arrested-accused-threatening-kill-circle-k-store-clerk-alturas-not-selling-him-beer-pcso',
+ 'story': 'alturas-circle-k-4am-beer-refused-threats-polar-pop-17-counts'},
+{'date': '2026-12-06',
+ 'place': 'Tampa',
+ 'county': 'Hillsborough',
+ 'emoji': '↩️',
+ 'headline': 'Troopers say she drove the wrong way on I-4, killed her headlights and fled. Her explanation: she missed her exit.',
+ 'blurb': 'FHP says a 21-year-old Bradenton woman drove the wrong way on westbound I-4 near I-275 shortly before 1 a.m. Sunday, passed a trooper with his lights on and nearly hit several cars. The '
+          'FHP helicopter tracked her until a trooper stopped her with a PIT maneuver; she told troopers she turned around because she missed her exit.',
+ 'charge': 'Reckless driving; fleeing and attempting to elude a law enforcement officer',
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/bradenton-woman-driving-wrong-way-i-4-fhp-trooper',
+ 'image_prompt': 'Photorealistic, over-the-top late-night interstate scene in Tampa: a small silver sedan with its headlights switched off driving the wrong way down a wide, empty-ish highway under '
+                 'orange sodium lights, oncoming cars swerving with headlights blazing, a highway patrol car with flashing blue lights giving chase, a police helicopter spotlight beaming down from '
+                 'above, a big green exit sign overhead left blank, city skyline glowing in the distance, cinematic long-exposure light streaks, invented fictional people only, no logos, no readable '
+                 'text'},
+{'date': '2026-12-04',
+ 'place': 'Doral',
+ 'county': 'Miami-Dade',
+ 'emoji': '🏘️',
+ 'headline': "Voted out as HOA president, police say he then helped himself to $76,000 of the neighborhood's money.",
+ 'blurb': 'Doral police say their brand-new HOA task force made its first arrest: a former Doral Woods homeowners association president accused of repeatedly withdrawing $76,000 after he was voted '
+          'out and trying to scam residents. Boca Raton police helped take him into custody.',
+ 'charge': 'Theft from the homeowners association (as reported)',
+ 'source_name': 'NBC 6 South Florida',
+ 'source_url': 'https://www.nbcmiami.com/news/local/former-doral-woods-hoa-president-accused-of-stealing-76k-from-community-police-say/3896542/',
+ 'image_prompt': 'Photorealistic, over-the-top South Florida suburban scene: a tidy gated-community clubhouse with a palm-lined entrance and a perfectly manicured lawn, a fictional man in a polo '
+                 'shirt sprinting away from the clubhouse doors clutching an overstuffed bank bag with cash fluttering out behind him like confetti, a row of fictional neighbors in visors and '
+                 'sunglasses glaring with arms crossed by the mailbox kiosk, a stack of meeting agendas blowing across the parking lot, bright midday sun, cinematic news-photo look, invented '
+                 'fictional people only, no logos, no readable text'},
 {'date': '2026-12-02',
  'place': 'Vero Beach',
  'county': 'Indian River',
