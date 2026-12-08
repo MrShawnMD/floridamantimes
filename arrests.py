@@ -7,6 +7,45 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-08',
+ 'place': 'Indiantown',
+ 'county': 'Martin',
+ 'emoji': '🚿',
+ 'headline': 'A prison guard fired a shotgun at a suspected smuggler. Deputies found him later, rinsing off with a ranch hose.',
+ 'blurb': "Martin County deputies say a 41-year-old man was spotted outside Martin Correctional Institution before dawn with cellphones, AirPods, shoes, toiletries, cigarettes and a "
+          "half-pound of marijuana. A guard fired a shotgun and missed; after a fog-bound K-9 and helicopter search, a ranch worker spotted the man trying to wash himself off with a hose.",
+ 'charge': 'Introducing contraband into a correctional facility, trespassing, possession of cannabis',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/crime/martin-correctional-institution-prison-guard-fires-shotgun-suspect-attempts-smuggle-contraband-into-prison-smuggled-cellphones-airpods-shoes-toiletries-marijuana-crime-florida-news',
+ 'image_prompt': 'Photorealistic, over-the-top foggy dawn scene on a rural Florida cattle ranch: a fictional man in muddy clothes hunched by a fence spraying himself with a green garden '
+                 'hose, a backpack spilling out sneakers, shampoo bottles, earbuds and cellphones onto the wet grass, a curious cow staring at him, a fictional ranch hand in a cowboy hat '
+                 'pointing from a pickup, a sheriff helicopter searchlight cutting through thick fog and a distant prison fence with razor wire, cinematic movie-still lighting, invented '
+                 'fictional people only, no logos, no readable text'},
+{'date': '2026-12-04',
+ 'place': 'Port Orange',
+ 'county': 'Volusia',
+ 'emoji': '🍺',
+ 'headline': "Already facing an October DUI, police say she sped out of a gas station, then told officers she just matched a shoplifter's description.",
+ 'blurb': 'Port Orange police say a Daytona Beach woman with a suspended license was stopped shortly after midnight with an open IPA and a cup of brown liquid in the console, plus a pack '
+          'of cigarettes reportedly taken from the gas station. It is her second DUI arrest in about seven weeks, FOX 35 reported.',
+ 'charge': 'DUI, driving with a suspended license, refusing to submit to testing',
+ 'source_name': 'FOX 35 Orlando',
+ 'source_url': 'https://www.fox35orlando.com/news/florida-woman-arrested-dui-after-release-from-previous-dui-case',
+ 'image_prompt': 'Photorealistic, over-the-top late-night scene outside a closed neon-dark Florida beach-town bar: a fictional woman in a sparkly top gesturing dramatically at two '
+                 'fictional police officers as if explaining a very complicated alibi, her car parked crooked behind her with an oversized beer can and a giant plastic cup glowing in '
+                 'the center console, a fluorescent-lit gas station across the street, palm trees and orange construction barrels, cinematic movie-still lighting, invented fictional '
+                 'people only, no logos, no readable text'},
+{'date': '2026-11-19',
+ 'place': 'Ormond Beach',
+ 'county': 'Volusia',
+ 'emoji': '🛻',
+ 'headline': "Investigators say she flattened the tires on her ex's pickup and on his new girlfriend's orange 'General Lee' Ram.",
+ 'blurb': "A 24-year-old Ormond Beach woman paid her ex $2,000 over Zelle to settle the tire damage, according to an affidavit cited by Men's Journal. His new girlfriend says none of it "
+          'covered her custom orange truck, so she pressed charges.',
+ 'charge': 'Felony criminal mischief ($1,000 or more)',
+ 'source_name': "Men's Journal",
+ 'source_url': 'https://www.mensjournal.com/news/florida-woman-accused-of-vandalizing-exs-new-girlfriends-general-lee',
+ 'story': 'ormond-beach-woman-general-lee-ram-tires-ex-new-girlfriend'},
 {'date': '2026-12-04',
  'place': 'Windermere',
  'county': 'Orange',

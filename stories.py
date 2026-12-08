@@ -12,6 +12,51 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'ormond-beach-woman-general-lee-ram-tires-ex-new-girlfriend',
+ 'title': "Florida Woman Accused of Flattening the Tires on Her Ex's New Girlfriend's 'General Lee' Truck",
+ 'dek': "The orange Ram was built to look like the Dukes of Hazzard car. Investigators say it ended up on two flat tires and a carved-up fender.",
+ 'category': 'Florida Woman',
+ 'location': 'Ormond Beach, Volusia County',
+ 'date': '2026-12-08',
+ 'emoji': '🛻',
+ 'color': '#ea580c',
+ 'image_prompt': 'Photorealistic, over-the-top early-morning scene in a Florida driveway at sunrise: a gleaming custom bright-orange pickup truck styled like a 1970s TV stunt car, '
+                 'sagging dramatically on two completely flat driver-side tires, parked beside an ordinary silver pickup that is also slumped on two flat tires, a fictional '
+                 'woman in a bathrobe and slippers clutching her coffee mug in horror on the porch, a fictional man in a ball cap holding his phone up to take photos, a giant '
+                 'ornate wall mirror leaning against the garage like a forgotten prop, Spanish moss and palm trees, golden cinematic movie-still lighting, invented fictional people '
+                 'only, no logos, no flags, no readable text, no numbers',
+ 'quick': "Prosecutors charged a 24-year-old Ormond Beach woman with felony criminal mischief after the tires on her ex-boyfriend's Ford F-150 and on his new girlfriend's custom "
+          "orange Ram, styled after the General Lee from \"The Dukes of Hazzard,\" were found punctured on Aug. 18, according to an affidavit cited by Men's Journal. The Ram's "
+          "owner says a $2,000 private settlement never covered her truck, so she pushed for charges. The woman was arrested Nov. 19, released on $2,500 bond and has pleaded not guilty.",
+ 'body': ["Some people express heartbreak with a sad playlist. Some write a long text and never send it. And some, investigators say, go straight for the tire valve.",
+          "A 24-year-old Ormond Beach woman is accused of puncturing the tires on her ex-boyfriend's pickup and on a custom orange Ram owned by his new girlfriend, a truck "
+          "dressed up to look like the General Lee, the famous orange stunt car from \"The Dukes of Hazzard,\" Men's Journal reported Dec. 7, citing a police affidavit.",
+          "## It started with a mirror",
+          "According to the report, the woman went to her ex's home on Aug. 17 to pick up a mirror. Instead of a clean handoff, the two argued about his new relationship.",
+          "Around 6 a.m. the next morning, the tires were found punctured. Investigators say the ex's Ford F-150 had two passenger-side tires flattened. The girlfriend's Ram lost "
+          "both driver-side tires, a set of 20-inch Rocky Mountain tires the affidavit describes as ruined.",
+          "The Ram also had a profanity carved into its front driver-side quarter panel, according to the report. Nothing says \"I've moved on\" quite like body work.",
+          "That same day, the woman was arrested in a separate domestic battery case in Holly Hill, Men's Journal reported.",
+          "## The Zelle settlement",
+          "Here is where it gets very modern. The ex offered to settle the whole thing privately for $2,000 to cover replacement tires, according to the report. The woman admitted "
+          "responsibility and paid it over Zelle.",
+          "Case closed? Not quite. The F-150's new tires alone ran more than $1,200, the report says, and the Ram's owner got a repair estimate of about $3,600 for paint, parts "
+          "and labor. She says none of the $2,000 went to her truck, so she pressed for criminal charges even though the ex had agreed not to.",
+          "Investigators gathered photos, witness statements and a recorded conversation from the ex's phone before sending the case to prosecutors, according to Men's Journal.",
+          "## The Dukes would not approve",
+          "For the record, the original General Lee spent most of its TV career jumping creeks and outrunning a county sheriff. It never once got taken down by a tire puncture in a "
+          "Volusia County driveway at dawn. Those were cartoonish car chases. This, allegedly, was a lot more personal.",
+          "## What happens next",
+          "Prosecutors filed a third-degree felony criminal mischief charge on Nov. 16, covering property damage of $1,000 or more. In Florida that level of criminal mischief is "
+          "punishable by up to five years in prison and a $5,000 fine. She was arrested Nov. 19 and released on a $2,500 bond, the report says.",
+          "She has pleaded not guilty, and her attorney has asked the court to dismiss the charge and to throw out her statements. Prosecutors have asked for a no-contact order "
+          "involving the Ram's owner.",
+          "She is presumed innocent until proven otherwise. The General Lee, meanwhile, is presumed to be back on four inflated tires, which is more than anyone in this story can say "
+          "about their love life."],
+ 'sources': [("Men's Journal", 'https://www.mensjournal.com/news/florida-woman-accused-of-vandalizing-exs-new-girlfriends-general-lee'),
+             ('Yahoo News (Men\'s Journal)', 'https://www.yahoo.com/news/us/articles/florida-woman-accused-vandalizing-exs-120600472.html')],
+ 'source_name': "Men's Journal",
+ 'source_url': 'https://www.mensjournal.com/news/florida-woman-accused-of-vandalizing-exs-new-girlfriends-general-lee'},
 {'slug': 'windermere-dine-and-dash-fake-community-service-perjury-forgery',
  'title': 'Florida Woman Skips a $2,341 Dinner Bill for 14, Then Allegedly Fakes Her Community Service Too',
  'dek': "Deputies say the charity she named had never heard of her, and the signature on her paperwork wasn't real either.",
