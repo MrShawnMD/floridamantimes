@@ -12,6 +12,210 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'windermere-dine-and-dash-fake-community-service-perjury-forgery',
+ 'title': 'Florida Woman Skips a $2,341 Dinner Bill for 14, Then Allegedly Fakes Her Community Service Too',
+ 'dek': "Deputies say the charity she named had never heard of her, and the signature on her paperwork wasn't real either.",
+ 'category': 'Florida Woman',
+ 'location': 'Windermere, Orange County',
+ 'date': '2026-12-08',
+ 'emoji': '🍝',
+ 'color': '#b45309',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a warm, candlelit Italian restaurant in a Florida lakeside village at night: a long banquet table for fourteen covered in empty pasta '
+                 'bowls, wine glasses and a single absurdly long paper receipt unrolling off the table and across the tile floor like a red carpet, a fictional well-dressed woman in sunglasses '
+                 'gliding toward the glowing exit while waving cheerfully, a stunned fictional waiter frozen holding an empty check folder, a clipboard with an unsigned community service form '
+                 'sliding off a chair, cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': "In November 2024, a woman hosted a party of 14 at Bella Tuscany in Windermere, ran up a $2,341.06 bill and left saying she'd pay by phone, but never did, according to Orange County "
+          "deputies. She later pleaded no contest and was ordered to do 30 hours of community service. Deputies say she then told a judge under oath she'd done the hours and turned in a form from a "
+          "Haines City charity that says she never worked there and that the director's signature was forged; she was arrested Dec. 4 on five new charges, including perjury and forgery.",
+ 'body': ['Some people dodge a dinner bill. This one, deputies say, dodged the dinner bill and then the punishment for dodging the dinner bill. That is not a dine-and-dash. That is a dine-and-dash '
+          'sequel.',
+          'A 55-year-old woman was arrested Dec. 4 in Orange County on five new charges, including perjury and forgery, WFTV reported. The trouble started two years ago over pasta for 14.',
+          '## The original feast',
+          'On Nov. 16, 2024, according to WFTV, the woman hosted a party of 14 at Bella Tuscany in Windermere. The bill came to $2,341.06.',
+          'A restaurant representative told investigators she said she had left her wallet in another purse and would pay by phone once she got home, News 6 reported. The restaurant let her go. '
+          'According to the affidavit cited by News 6, the representative decided to work with her, giving her a chance to settle up without police.',
+          'Investigators said she kept promising to pay and then stopped answering. As of Dec. 12, 2024, the bill was still unpaid. Somewhere a tiramisu is still waiting.',
+          '## The plea deal',
+          'She pleaded no contest to defrauding an innkeeper, the Florida charge for skipping out on a restaurant or hotel bill, News 6 reported. Adjudication was withheld. She got one year of '
+          'probation, restitution and 30 hours of community service, according to WFTV.',
+          'Thirty hours. That is roughly three Saturdays of picking up litter, or one very long shift at a food bank. Very doable. Allegedly, too doable to actually do.',
+          '## The paperwork problem',
+          'At a Nov. 2, 2026 hearing on an alleged probation violation, she testified under oath that she had finished the hours and sent proof to probation and her attorney, WFTV reported. Her '
+          'probation officer told the court there was no record of it.',
+          'Judge A. James Craner offered her a way out: report to probation within 24 hours and show proof within 72 hours, and he would dismiss the violation, according to WFTV.',
+          'She then emailed a form saying she had served with the Women & Youth Center in Haines City, the station reported. The center said she never did any service there, and that the signature '
+          'of its executive director on the form was forged.',
+          'So, to recap: a fake promise to pay for dinner, followed by an alleged fake promise to pay back society. Consistency is a virtue, just not in this direction.',
+          '## What happens next',
+          'She now faces perjury in an official proceeding, making a false official statement, forgery, uttering a forged instrument and tampering with or fabricating physical evidence, WFTV '
+          'reported. Under Florida law, perjury in an official proceeding, forgery, uttering a forged instrument and evidence tampering are each third-degree felonies, punishable by up to five years '
+          'in prison.',
+          'Total bail was set at $10,250, according to WFTV. Her original probation had already been discharged, so the new charges are a separate case.',
+          'These are allegations, and she is presumed innocent until a court says otherwise. But if she ends up owing community service again, the Women & Youth Center would like everyone to know it '
+          'keeps very good records.'],
+ 'sources': [('WFTV', 'https://www.wftv.com/news/local/florida-woman-accused-perjury-forgery-over-unpaid-restaurant-bill/J6QMFVBCXZHZRCHOGMAU62DQAM/'),
+             ('News 6 WKMG', 'https://www.clickorlando.com/news/local/2026/12/08/florida-woman-faked-community-service-after-2300-dine-and-dash-deputies-say/')],
+ 'source_name': 'WFTV',
+ 'source_url': 'https://www.wftv.com/news/local/florida-woman-accused-perjury-forgery-over-unpaid-restaurant-bill/J6QMFVBCXZHZRCHOGMAU62DQAM/'},
+{'slug': 'nearly-30-waymo-robotaxis-line-up-outside-nw-miami-dade-home-2am',
+ 'title': 'Nearly 30 Waymo Robotaxis Show Up at One Miami-Dade Driveway at 2 a.m. Nobody Ordered a Parade',
+ 'dek': 'The app had her address. The cars had no explanation. Deputies said there was nothing they could do about it.',
+ 'category': 'Wild Florida',
+ 'location': 'Northwest Miami-Dade',
+ 'date': '2026-12-08',
+ 'emoji': '🚕',
+ 'color': '#0f766e',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene on a quiet Miami-Dade residential street at 2 a.m.: a seemingly endless line of identical white driverless SUVs with roof-mounted '
+                 'spinning sensors, headlights glowing, stretching bumper to bumper down the block and blocking every driveway, a fictional woman in a bathrobe and slippers standing on her lawn '
+                 'holding a phone up in disbelief, confused fictional passengers sitting on the curb and sidewalk with luggage, palm trees and a Ring-style doorbell glow on the porch, cinematic '
+                 'long-lens news-photo look, invented fictional people only, no logos, no brand badges, no readable text',
+ 'quick': "Around 2 a.m. on a Monday, roughly 20 to 30 self-driving Waymo SUVs lined up outside one woman's home near Northwest 31st Avenue and 45th Street in Miami-Dade, according to WSVN. "
+          "Passengers showed her the app listing her exact address for pickups and drop-offs, neighbors couldn't get out of their driveways, and deputies said there was nothing they could do. By 7 "
+          'a.m. the cars were gone, and Waymo support told her it would remove her address for future rides.',
+ 'body': ["Most people get woken up at 2 a.m. by a dog, a car alarm or a neighbor's leaf blower with no sense of time. One Northwest Miami-Dade woman got woken up by the future.",
+          'Around 2 a.m. on a Monday, a line of white self-driving Waymo SUVs began forming outside her home near Northwest 31st Avenue and 45th Street, WSVN reported Dec. 7. She estimated there '
+          "were 20 to 30 of them. The station's headline put it at nearly 30. Either way, that is more robots than most people have in their entire family tree.",
+          '## The address that launched a fleet',
+          'She told WSVN the cars were being sent to her house for both pickups and drop-offs, and she had no idea why. Some passengers showed her the Waymo app. It listed her exact address.',
+          'So people who thought they were heading somewhere else were instead deposited on her block, and people who wanted a ride were told to come to her driveway. It was a rideshare hub that '
+          'nobody voted for, opened by a computer at 2 in the morning.',
+          '"You had people sitting on the ground, people sitting on the sidewalk," she told the station.',
+          '## The neighbors try to leave',
+          'Neighbors trying to head to work could not get out of their driveways, according to WSVN. NBC 6 also reported that residents in the area said the Waymos arrived one after another, at '
+          'times blocking access to their properties.',
+          'This is the Miami version of being snowed in. Instead of a plow, you need a software update.',
+          '## Who you gonna call?',
+          "She called police. Miami-Dade Sheriff's Office deputies responded but reportedly said there was nothing they could do, WSVN reported. That is fair. There is no form for arresting a parade "
+          'of polite, empty, perfectly parked SUVs.',
+          'She also reached Waymo support, which told her nothing could be done to move the vehicles at that moment, but that her address would be removed for future rides, according to the station. '
+          'The article did not include an official explanation from Waymo for what went wrong.',
+          'Her Ring camera captured the whole lineup, because of course it did. In Florida, the doorbell camera is the only reliable witness.',
+          '## How it ended',
+          "By 7 a.m., all of the vehicles had left, WSVN reported. No crash, no injuries, just a few hours of a quiet street turned into the world's most confused taxi stand.",
+          'Robotaxis started full service in South Florida earlier this year, and they have already been caught freezing at intersections and stalling at gates. Now they have learned the most '
+          'Florida move of all: show up uninvited at 2 a.m. and refuse to explain yourself.'],
+ 'sources': [('WSVN 7News', 'https://wsvn.com/news/local/miami-dade/waymo-vehicles-block-nw-miami-dade-driveway/'),
+             ('NBC 6 South Florida', 'https://www.nbcmiami.com/news/local/miami-dade-neighbors-say-waymo-self-driving-vehicles-blocked-access-to-homes/3897355/')],
+ 'source_name': 'WSVN 7News',
+ 'source_url': 'https://wsvn.com/news/local/miami-dade/waymo-vehicles-block-nw-miami-dade-driveway/'},
+{'slug': 'alabama-family-new-to-florida-9-foot-gator-on-doormat-viera',
+ 'title': 'Alabama Family Moves to Florida in June. By December, a 9-Foot Gator Is Sleeping on Their Doormat',
+ 'dek': 'The Ring doorbell kept pinging at 2 a.m. The visitor was hissing, mouth open, right next to the Christmas lights.',
+ 'category': 'Wild Florida',
+ 'location': 'Viera West, Brevard County',
+ 'date': '2026-12-08',
+ 'emoji': '🐊',
+ 'color': '#166534',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime doorstep scene at a suburban Florida home: a huge nine-foot alligator curled up on a cozy welcome mat, mouth wide open showing its teeth, lit '
+                 'by colorful holiday string lights wrapped around the porch columns and a glowing wreath on the door, a fictional man in pajamas peeking through a barely cracked front door with '
+                 'wide eyes, a doorbell camera glowing blue, Spanish moss and palm silhouettes in the background, cinematic movie-still lighting, invented fictional people only, no logos, no '
+                 'readable text',
+ 'quick': 'Around 2 a.m. on Saturday, Dec. 5, a family that moved from Alabama to Viera West in June found an alligator the dad estimated at 9 feet curled up on their front doormat, hissing, WFTV '
+          "reported. He shut the door and called the Brevard County Sheriff's Office; deputies contacted FWC, and a trapper secured the gator in the street. Nobody was hurt.",
+ 'body': ['Welcome to Florida. Here is your new house, your HOA handbook and, at no extra charge, a 9-foot alligator for the porch.',
+          'Robert M. Kennedy and his family moved from Alabama to Viera West in Brevard County in June, WFTV reported. Six months later, at about 2 a.m. on Saturday, Dec. 5, the Florida welcome '
+          'committee arrived.',
+          '## The doorbell that would not stop',
+          'His wife woke him up because their Ring doorbell kept sending alerts, according to WFTV. He went to the front door and opened it.',
+          "On the doormat, curled up like the world's least cuddly house cat, was an alligator. Kennedy estimated it at 9 feet long. It was hissing with its mouth open.",
+          'Kennedy wrote that he was shocked to open the door to a mouth full of teeth, according to the station.',
+          'He did what every expert would want: he shut the door. Doors are underrated. They are the original alligator management system.',
+          '## The holiday photo nobody planned',
+          "Doorbell images show the gator resting beside the home's holiday lights, WFTV reported. So the family technically has its Christmas card. It just features a reptile instead of matching "
+          'pajamas.',
+          "Kennedy called the Brevard County Sheriff's Office. Three deputies responded and contacted the Florida Fish and Wildlife Conservation Commission, the station reported.",
+          '## Enter the trapper',
+          'A man wearing an "FWC Trapper" hat secured the alligator in the street and later held it with its jaws restrained, according to photos Kennedy provided to WFTV. Nobody was hurt, and the '
+          'doormat appears to have survived with only emotional damage.',
+          'Kennedy summed up the move with the perfect line for any new Floridian: "We are not used to Florida and living in Jurassic Park," he wrote.',
+          '## Why a gator on the porch in December?',
+          'Brevard and nearby Central Florida counties have been dealing with heavy rain and flooding in recent weeks, and wildlife has been popping up in strange places all over the region. Just '
+          "last week a gator kept wandering through downtown Sanford's floodwaters. The reptiles, it seems, are also looking for higher ground and a nice mat to wipe their feet.",
+          'If an alligator shows up at your door, do what the Kennedys did: close it, keep your distance and let the pros handle it. Call the FWC Nuisance Alligator Hotline at 866-392-4286 '
+          '(866-FWC-GATOR).',
+          'Alabama has its charms. But in Alabama, when someone rings at 2 a.m., it is usually just a neighbor who needs a jump.'],
+ 'sources': [('WFTV', 'https://www.wftv.com/news/local/alabama-family-finds-9-foot-alligator-doorstep-brevard-county/ATYY7TIHMJCYFP7Y4ZLOJHTLNI/')],
+ 'source_name': 'WFTV',
+ 'source_url': 'https://www.wftv.com/news/local/alabama-family-finds-9-foot-alligator-doorstep-brevard-county/ATYY7TIHMJCYFP7Y4ZLOJHTLNI/'},
+{'slug': 'montana-couple-living-in-stolen-rental-car-13-dogs-2-cats-missoula',
+ 'title': 'Montana Couple Allegedly Lived for Weeks in a Stolen Rental Car With 13 Dogs and 2 Cats',
+ 'dek': "A sheriff's captain said in ten years he had never smelled a vehicle quite like it. The rental company would like its car back.",
+ 'category': 'Across America',
+ 'state': 'Montana',
+ 'location': 'Missoula, Montana',
+ 'date': '2026-12-08',
+ 'emoji': '🐕',
+ 'color': '#1d4ed8',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a snowy Montana gas station on a gray winter morning: a small silver compact rental car absolutely packed with dogs of every size, noses '
+                 'pressed to every fogged-up window, two cats perched on the dashboard, a dog bursting out of a half-open door, two sheriff deputies in winter jackets recoiling with hands over their '
+                 'noses, mountains in the background, cinematic news-photo look, invented fictional people only, no logos, no gas station branding, no readable text',
+ 'quick': 'Missoula County deputies responding to a stolen rental car at the Town Pump at the Wye on Dec. 1 found a man inside and a 52-year-old woman who told them the couple had been living in the '
+          "car for weeks with 13 dogs and 2 cats, according to Newstalk KGVO. The car had been rented by the man's former employer, who said it would be reported stolen if it wasn't returned. Both "
+          'now face a felony vehicle theft charge, criminal mischief and 15 counts of animal cruelty; the animals went to animal control.',
+ 'body': ['Florida has seen a lot of things crammed into a car. But Montana has just entered the clown-car competition with a serious contender: two people, 13 dogs and 2 cats, in a rental car that '
+          'was not technically theirs anymore.',
+          "Around 11:19 a.m. on Tuesday, Dec. 1, the Missoula County Sheriff's Department responded to a report of a stolen rental car at the Town Pump at the Wye in Missoula, Newstalk KGVO "
+          'reported.',
+          '## Who was home',
+          'Deputies found a man sitting in the passenger seat, according to the station. Then his 52-year-old girlfriend walked up to the car. She told deputies the couple had been living out of it '
+          'for several weeks.',
+          'She also told them who else lived there: 13 dogs and 2 cats. That is 15 animals and two adults in one car, or roughly the population density of a Miami condo elevator during Art Basel.',
+          'One dog escaped the car covered in feces, KGVO reported. All of the animals were recovered and turned over to animal control.',
+          '## How the car became "stolen"',
+          'According to the report, a former employer had rented the car for the man. After he was fired, the employer told him to return it about three weeks earlier or it would be reported stolen. '
+          'It was reported stolen in the Bozeman area and spotted in Helena before turning up in Missoula.',
+          'The couple was reportedly headed to Whitefish so he could start a new job as a traveling CNA. Points for career ambition. Fewer points for the commute vehicle.',
+          '## The smell report',
+          'Deputies said the car smelled of unbathed dogs, feces and urine, and that they gagged at the odor, KGVO reported. They also found trash, cigarette butts, a feces-covered blue tarp and a '
+          'tub of what appeared to be urine.',
+          'A sheriff\'s captain said that in ten years he had never seen a vehicle with "a fouler odor or dirtier living conditions." When a Montana lawman who has smelled elk camp says that, you '
+          'believe him.',
+          '## What happens next',
+          'Both face one felony count of theft of a light vehicle, one count of criminal mischief and 15 counts of cruelty to animals, according to KGVO. Both are presumed innocent until proven '
+          'guilty.',
+          'The rental company, meanwhile, is about to learn the true meaning of the cleaning fee.'],
+ 'sources': [('Newstalk KGVO', 'https://newstalkkgvo.com/missoula-stolen-rental-car-13-dogs/')],
+ 'source_name': 'Newstalk KGVO',
+ 'source_url': 'https://newstalkkgvo.com/missoula-stolen-rental-car-13-dogs/'},
+{'slug': 'wisconsin-man-bites-inflatable-snowman-burlington-police-search',
+ 'title': 'Wisconsin Man Bites an Inflatable Snowman, and Police Want a Word. Meanwhile, Buddy the Elf Gets Caught Short in Indiana',
+ 'dek': 'The Midwest holiday crime wave of 2026 has two suspects: a man with an appetite for vinyl and a guy in yellow tights on County Road 450 West.',
+ 'category': 'Across America',
+ 'state': 'Wisconsin',
+ 'location': 'Burlington, Wisconsin',
+ 'date': '2026-12-08',
+ 'emoji': '⛄',
+ 'color': '#0369a1',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime front-yard scene in a snowy small Midwestern town: a fictional man in a winter coat and knit hat leaning in and biting the arm of a giant '
+                 'glowing inflatable snowman, which is visibly deflating and slumping sideways, grainy security-camera angle from a porch, holiday lights on a nearby house, a few snowflakes falling, '
+                 'cinematic but slightly absurd, invented fictional people only, no logos, no readable text',
+ 'quick': "Burlington, Wisconsin, police are looking for a man who security video shows biting into the arm of an inflatable snowman in a resident's front yard early Nov. 26, deflating it, according "
+          "to WFRV. In northwest Indiana, the La Porte County Sheriff's Office got a report of a man dressed as Buddy the Elf urinating in the 13000 South block of County Road 450 West; he was last "
+          'seen in a blue Ford F-150, WKVI reported.',
+ 'body': ['Florida, relax. The Midwest is trying, and it is trying hard.',
+          'Exhibit A comes from Burlington, Wisconsin, where police are hunting for a man who, according to WFRV, bit a snowman. Not a real snowman. An inflatable one. Which is somehow worse, '
+          'because a real snowman at least tastes like water.',
+          '## The attack',
+          "Early on the morning of Nov. 26, a man walked up to an inflatable snowman in a resident's front yard and bit into its arm, deflating it, WFRV reported. Security video captured the whole "
+          'thing.',
+          'The Burlington Police Department did not hide its confusion. "We\'re not exactly sure what prompted the attack on this innocent inflatable snowman," police said, according to the station.',
+          'Innocent is the right word. That snowman was just standing there, full of air and holiday spirit, doing its one job. It never saw it coming, mostly because it does not have real eyes.',
+          'Police are asking anyone who recognizes the man to contact Sergeant Wasilevich. No charges or damage estimate had been announced, and the man is presumed innocent until proven guilty. The '
+          "snowman's condition is listed as flat.",
+          '## Exhibit B: The elf',
+          "One state over, in La Porte County, Indiana, the sheriff's office received a report of a man dressed as Buddy the Elf from the Christmas movie, WKVI reported.",
+          'Two people told deputies they saw the costumed man urinating in the 13000 South block of County Road 450 West, according to the station. He was last seen driving a blue Ford F-150. His '
+          'identity was not released, and no charges were reported.',
+          "In a lighthearted social media post, the sheriff's office said Christmas spirit is appreciated but such activities should be kept to appropriate locations, WKVI reported. Translation: the "
+          'North Pole has bathrooms, and so does every gas station on the way there.',
+          '## The scorecard',
+          'So this week the Midwest gave us a snowman biter and a roadside elf. Respectable work. In Florida, of course, the snowman would have been eaten by an actual alligator and the elf would '
+          'have been on a golf cart in a Christmas parade.',
+          'Keep practicing, Wisconsin. You are getting there.'],
+ 'sources': [('WFRV Local 5 (via Yahoo News)', 'https://www.yahoo.com/news/articles/wisconsin-police-seek-man-bit-222355998.html'),
+             ('WKVI', 'https://wkvi.com/2026/12/man-dressed-as-buddy-the-elf-reported-relieving-himself-in-la-porte-county/')],
+ 'source_name': 'WFRV Local 5 (via Yahoo News)',
+ 'source_url': 'https://www.yahoo.com/news/articles/wisconsin-police-seek-man-bit-222355998.html'},
 {'slug': 'havana-leaflet-pilot-everglades-emergency-landing-evading-contact',
  'title': "Havana Leaflet Pilot Goes Down in the Everglades, Then Posts That He's Fine and Please Don't Call the Cops",
  'dek': 'Two days after belly-landing in the Keys, the same pilot took off again. The sheriff now says he appears to be dodging everyone looking for him.',

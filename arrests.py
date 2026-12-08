@@ -7,6 +7,43 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-04',
+ 'place': 'Windermere',
+ 'county': 'Orange',
+ 'emoji': '🍝',
+ 'headline': 'She skipped a $2,341 dinner for 14. Deputies say she then faked the community service she got for it.',
+ 'blurb': "Orange County deputies say a 55-year-old woman told a judge under oath she'd finished 30 hours of court-ordered community service, then turned in a form from a Haines City charity that "
+          "says she never served there and that its director's signature was forged.",
+ 'charge': 'Perjury in an official proceeding, false official statements, forgery, uttering a forged instrument, tampering with evidence',
+ 'source_name': 'WFTV',
+ 'source_url': 'https://www.wftv.com/news/local/florida-woman-accused-perjury-forgery-over-unpaid-restaurant-bill/J6QMFVBCXZHZRCHOGMAU62DQAM/',
+ 'story': 'windermere-dine-and-dash-fake-community-service-perjury-forgery'},
+{'date': '2026-12-06',
+ 'place': 'Clearwater',
+ 'county': 'Pinellas',
+ 'emoji': '🎖️',
+ 'headline': 'Clocked at 110 mph on U.S. 19, the 19-year-old Marine had an excuse: he was late for drill.',
+ 'blurb': 'Deputies say a 19-year-old Marine weaved a gray Infiniti through traffic in a 55 mph zone shortly after 6 a.m. Sunday, then told the deputy he knew he was speeding because he was late for '
+          'drill at MacDill Air Force Base.',
+ 'charge': 'Dangerous excessive speeding (Florida\'s "super speeder" law)',
+ 'source_name': '10 Tampa Bay (WTSP)',
+ 'source_url': 'https://www.wtsp.com/article/news/local/pinellascounty/marine-he-was-late-for-drill-clocked-speed-110mph-clearwater/67-8a3c84a2-75bc-492b-8bf9-7b85a2f20be4',
+ 'image_prompt': 'Photorealistic, over-the-top early-morning highway scene on a wide Florida commercial boulevard at sunrise: a gray sedan streaking past slower cars with motion blur, a fictional '
+                 'young man in a crisp military-style uniform shirt gripping the wheel with a panicked face and a wristwatch held up, a sheriff patrol car with flashing lights in hot pursuit, palm '
+                 'trees and strip-mall silhouettes in pink dawn light, cinematic movie-still look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-04',
+ 'place': 'Lakeland',
+ 'county': 'Polk',
+ 'emoji': '🥤',
+ 'headline': 'The blue cup was in the console. Then the deputy came back and it was in her purse, next to a Twisted Tea.',
+ 'blurb': 'Polk County deputies say a 53-year-old Bradenton woman stopped on I-4 near Lakeland first said the cup held only tea, then said she hid it because it was alcoholic tea and would look bad. '
+          'Deputies say her license was revoked in August over a prior DUI.',
+ 'charge': 'Tampering with evidence; DUI; driving while license revoked; possession of a revoked license',
+ 'source_name': 'Tampa Free Press',
+ 'source_url': 'https://www.tampafp.com/bradenton-woman-arrested-on-i-4-near-lakeland-after-blue-cup-vanishes-from-console/',
+ 'image_prompt': 'Photorealistic, over-the-top roadside traffic-stop scene on a sunny Florida interstate shoulder: an SUV with its driver door open, a giant oversized handbag on the passenger seat '
+                 'with a bright blue plastic cup dramatically peeking out of it like a spy, a fictional sheriff deputy in sunglasses raising one eyebrow while leaning toward the window, semi trucks '
+                 'rushing past in the background, cinematic movie-still lighting, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-06',
  'place': 'Alturas',
  'county': 'Polk',
