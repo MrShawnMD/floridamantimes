@@ -6,6 +6,17 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2027-01-09',
+ 'end': '2027-01-17',
+ 'name': 'Space Coast Renaissance Fair',
+ 'city': 'Viera',
+ 'emoji': '🗡️',
+ 'tags': ['Renaissance', 'Costumes', 'Family'],
+ 'blurb': 'Two weekends of 16th-century chaos a few miles from where they launch rockets: more than 100 costumed performers, tournaments, feasting, music, artisan vendors and a '
+          'life-size battle chess game starring Robin Hood characters. Thou shalt wear sunscreen.',
+ 'link': 'https://www.visitspacecoast.com/event/space-coast-renaissance-fair',
+ 'confirmed': True,
+ 'date_note': 'Weekends only: Jan. 9-10 and 16-17, 10 a.m.-6 p.m. at Space Coast Daily Park. Confirm on the organizer page before you go.'},
 {'start': '2027-01-16',
  'end': '2027-01-17',
  'name': 'Space Coast Shell Festival',

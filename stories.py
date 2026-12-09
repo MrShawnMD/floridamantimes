@@ -12,6 +12,221 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'tampa-jet-ski-bui-bye-fleeing-fwc-courtney-campbell',
+ 'title': "Florida Man on a Jet Ski Tells a Wildlife Officer 'Bye!' and Guns It. He Comes Back 45 Minutes Later.",
+ 'dek': 'A White Claw and a Yeti cup went overboard in the getaway. Officers simply waited by his truck.',
+ 'category': 'Florida Man',
+ 'location': 'Tampa, Hillsborough County',
+ 'date': '2026-12-09',
+ 'emoji': '🚤',
+ 'color': '#0369a1',
+ 'image_prompt': 'Photorealistic, over-the-top dusk scene at a Florida causeway boat ramp: a fictional sunburned man in board shorts and no life jacket blasting away from a '
+                 'wooden dock on a jet ski, giving a cheerful wave over his shoulder, an open can and an insulated tumbler flying through the air behind him in a huge rooster '
+                 'tail of spray, a stunned fictional wildlife officer in a green uniform standing on the dock holding a notepad, a long causeway bridge glowing with streetlights '
+                 'in the background, purple and orange sunset sky over Tampa Bay, cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'A 43-year-old Tampa man stopped by a Florida Fish and Wildlife Conservation Commission officer at the Courtney Campbell Causeway Boat Ramp on Dec. 2 answered a '
+          'question about his name with "Oh, I don\'t know. Bye!" and sped off on his jet ski, according to an arrest report cited by WFLA. About 45 minutes later he returned, '
+          'fell off the jet ski and was arrested walking to his truck. He faces two felonies and three misdemeanors, including boating under the influence.',
+ 'body': ['Every great escape needs a plan. A getaway car. A hideout. A way out of the county. This one, wildlife officers say, had a jet ski, a White Claw and a 45-minute head '
+          'start that ended right back where it began.',
+          'A 43-year-old Tampa man was arrested Dec. 2 at the Courtney Campbell Causeway Boat Ramp after he allegedly told a Florida Fish and Wildlife Conservation Commission '
+          'officer "Bye!" and sped off across Tampa Bay, WFLA reported, citing the arrest report.',
+          '## The stop',
+          'It was about 7:45 p.m., well after sunset, when an FWC officer spotted the man riding a personal watercraft with no life jacket, according to the report. Riding a jet '
+          'ski after dark and riding one without a life jacket are both against the rules, and he was doing both at once. Efficient, in its way.',
+          'The officer stopped him at the boat ramp dock. According to the report, the man swore at the officer when greeted, then appeared confused and smelled of alcohol.',
+          'When the officer asked for his name, the report says, the man answered, "Oh, I don\'t know. Bye!" and took off.',
+          '## The great escape',
+          'The getaway was not clean. As he sped away, a Yeti cup and an open can of White Claw Surge peach fell into the water, the report says. Somewhere in Tampa Bay, a fish '
+          'is now very confused about stone fruit.',
+          "Here is the thing about fleeing on a jet ski: you still have to park it somewhere. Officers found the man's truck and trailer sitting in the boat ramp parking lot, FOX "
+          '13 reported, and they simply waited. It is the law enforcement version of knowing the cat will come home when it gets hungry.',
+          '## The return',
+          'About 45 minutes later, the man rode back to a small beach area near the ramp, fell off the jet ski and struggled to stand and walk, according to FOX 13 and the '
+          'report. Officers detained him as he headed toward his truck.',
+          'He refused field sobriety exercises and a breath test, WFLA reported. During the ride to jail, the report says, he spit on a window, yelled profanities and threatened '
+          "the officer and the officer's family.",
+          '## The charges',
+          'He was booked into the Hillsborough County jail just after midnight on Dec. 3. According to WTSP, the charges are boating under the influence, fleeing or attempting to '
+          'elude in a boat, resisting or interfering with an FWC officer, resisting an officer without violence and corruption by threat against a public servant. WTSP reported '
+          'bond was set at $16,650, and WFLA reported he was released Dec. 7.',
+          'FWC Capt. Matthew Dallarosa put the bigger point plainly: "Boating under the influence can easily become driving under the influence." In other words, the jet ski was '
+          'never the end of the trip. The truck was.',
+          '## The lesson',
+          'Officers have heard plenty of excuses at Florida boat ramps. "I don\'t know my own name" followed by a dramatic exit is a new one, but the ending was very familiar: '
+          'everybody has to come back to the trailer eventually.',
+          'He is presumed innocent until proven otherwise. The White Claw, sadly, was not recovered.'],
+ 'sources': [('WFLA (via Yahoo News)', 'https://www.yahoo.com/news/articles/tampa-man-charged-boating-under-155609691.html'),
+             ('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/jet-skier-arrested-bui-after-fleeing-from-officer-courtney-campbell-causeway-boat-ramp'),
+             ('WTSP (via Yahoo News)', 'https://www.yahoo.com/news/articles/tampa-jet-skier-arrested-boating-135007512.html')],
+ 'source_name': 'WFLA',
+ 'source_url': 'https://www.wfla.com/news/hillsborough-county/tampa-man-charged-with-boating-under-the-influence-after-fleeing-fwc-on-jet-ski-bye/'},
+{'slug': 'florida-sloth-rules-age-18-1000-hours-fwc-st-augustine',
+ 'title': 'Want a Pet Sloth in Florida? Wildlife Officials Want You 18, Inspected and 1,000 Hours Deep',
+ 'dek': 'After the Sloth World disaster, the state is writing sloth homework. Two reference letters are also required.',
+ 'category': 'Wild Florida',
+ 'location': 'St. Augustine, St. Johns County',
+ 'date': '2026-12-09',
+ 'emoji': '🦥',
+ 'color': '#65a30d',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a grand Florida hotel ballroom set up as a government hearing room: a very calm two-toed sloth hanging upside down from a '
+                 'microphone stand at the public comment podium, a row of fictional wildlife commissioners at a long dais staring at it with serious expressions, stacks of thick '
+                 'binders and a giant hourglass on the table, a fictional applicant in a khaki safari outfit waiting in line holding a huge stack of paperwork, palm trees visible '
+                 'through tall windows, warm cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'The Florida Fish and Wildlife Conservation Commission is set to discuss final sloth rules at its Dec. 9 meeting in St. Augustine, WLRN reported. The proposal raises '
+          'the minimum age for a sloth permit from 16 to 18, requires facility inspections before permits are approved, and asks applicants to document 1,000 hours of hands-on '
+          "sloth care plus two reference letters. The changes follow the collapse of Orlando's Sloth World, tied to close to 60 animal deaths.",
+ 'body': ['In most states, the sloth is something you see once at a zoo, say "aww," and move on. In Florida, the sloth needs its own chapter of the state rulebook.',
+          'Florida wildlife commissioners are set to take up proposed final rules for owning, showing and selling sloths at their Wednesday, Dec. 9 meeting in St. Augustine, WLRN '
+          'reported. If they pass, getting a sloth permit is going to look a lot less like adopting a pet and a lot more like applying to grad school.',
+          '## Why the rules are changing',
+          'This is not a joke-first story. The Florida Fish and Wildlife Conservation Commission released the proposed changes in September after public outcry over close to 60 '
+          'animal deaths tied to Sloth World, a planned International Drive attraction in Orlando that never opened, according to WLRN.',
+          "The state revoked the permits held by Sloth World's owners. Eight surviving sloths were moved from a warehouse to the Central Florida Zoo & Botanical Gardens in April, "
+          'WLRN reported.',
+          '## The new homework',
+          'Under the proposal, the minimum age for a sloth permit would rise from 16 to 18, matching what Florida already requires for more dangerous wildlife, WLRN reported. '
+          "Yes, until now a 16-year-old could qualify. Some Florida teens get a learner's permit. Some, apparently, could get a sloth permit.",
+          'Facilities would have to pass an inspection before permits to own, exhibit or sell sloths are approved. And applicants would need to document at least 1,000 hours of '
+          'practical sloth caretaking, plus two reference letters from "qualifying individuals," according to the proposal described by WLRN.',
+          'That is 1,000 hours of watching an animal famous for moving at roughly the speed of a DMV line. Somewhere, a résumé is about to list "Senior Sloth Associate."',
+          '## The monkey club',
+          'Sloths would stay in Class III, the state\'s lower-risk wildlife tier, rather than move up to Class II. FWC says sloths "do not generally pose a threat to public '
+          'safety," WLRN reported, and Class II would require things like land minimums, perimeter fencing and safety entrances.',
+          'Instead, sloths would join capuchin, spider and woolly monkeys as the fourth species in an "enhanced Class III" category. Current and former permit holders would be '
+          'grandfathered in, exempt from the new inspection and experience requirements.',
+          '## Critics want more',
+          "Sloth experts told WLRN they support the direction but say the rules do not go far enough. Imports are another piece: Florida's 60-day import ban expired in July, and "
+          'each import now needs its own permit. FWC records show seven sloths were imported into the state from July through late October, WLRN reported. Most U.S. sloth imports '
+          'come through the Port of Miami, according to the Sloth Institute.',
+          'In Washington, Florida Reps. Laurel Lee and Maxwell Frost have proposed the SLOTHS Act, which would ban most wild sloth imports into the country.',
+          '## What happens next',
+          'The commission meets at 8:30 a.m. at the World Golf Village Renaissance St. Augustine Resort, and the meeting is livestreamed. If you were hoping to surprise someone '
+          "with a sloth this Christmas, the state's message is simple: slow down. The sloth would approve."],
+ 'sources': [('WLRN', 'https://www.wlrn.org/environment/2026-12-07/proposed-updates-to-floridas-sloth-rules-up-for-discussion-this-week'),
+             ('FOX 35 Orlando', 'https://www.fox35orlando.com/news/wildlife-advocates-say-proposed-fwc-sloth-rules-fall-short-after-sloth-world-deaths'),
+             ('Florida Fish and Wildlife Conservation Commission', 'https://myfwc.com/about/commission/commission-meetings/december-2026/')],
+ 'source_name': 'WLRN',
+ 'source_url': 'https://www.wlrn.org/environment/2026-12-07/proposed-updates-to-floridas-sloth-rules-up-for-discussion-this-week'},
+{'slug': 'jacksonville-neighbor-beehives-stings-state-says-compliant',
+ 'title': "Jacksonville Neighbor's Backyard Bees Sting a Homeowner Twice and Her Dogs Nearly Six Times. The State Says He's Following the Rules.",
+ 'dek': "Regulators already made the beekeeper cut from 10 hives to 3. She says the bees didn't get the memo.",
+ 'category': 'Wild Florida',
+ 'location': 'Jacksonville, Duval County',
+ 'date': '2026-12-09',
+ 'emoji': '🐝',
+ 'color': '#ca8a04',
+ 'image_prompt': 'Photorealistic, over-the-top suburban Florida backyard scene: a fictional woman in gardening gloves and sunglasses sprinting across her lawn toward a sliding '
+                 'glass door, two small fluffy dogs racing ahead of her, a single comically huge honeybee chasing them like a tiny fighter jet, just beyond a white vinyl privacy '
+                 'fence a row of white wooden beehive boxes glowing in golden afternoon light, a fictional bearded man in a full beekeeper suit waving calmly from the other side, '
+                 'palm trees and blue sky, cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': "A Jacksonville homeowner told Action News Jax that bees from her next-door neighbor's backyard apiary have stung her twice and her dogs nearly six times since she "
+          'moved in a few months ago. State regulators ordered the beekeeper to cut from 10 hives to 3 in September, but the Florida Department of Agriculture and Consumer '
+          'Services says it has visited several times and found him in full compliance with state rules.',
+ 'body': ['Some people move into a new Florida home and worry about hurricanes. Some worry about the HOA. This Jacksonville homeowner has a more specific concern: the tiny '
+          'neighbors buzzing just over her fence.',
+          'A woman who moved into her house a few months ago told Action News Jax that bees from the beekeeping operation next door have made her yard unsafe. She says she has '
+          'been stung twice. Her dogs, she says, have been stung nearly six times.',
+          '## The buzz',
+          'The neighbor keeps an apiary in his backyard, just beyond her fence, according to Action News Jax. A handyman working at her home was stung in the neck, she said, and '
+          'she shared a video showing a bee chasing her dogs into the house and all the way into their crate.',
+          '"A bee sting takes seconds," she told the station. Which is true. It is also, notably, faster than any government process ever invented.',
+          '## Ten hives down to three',
+          'The state has already stepped in once. In September, regulators required the neighbor to remove seven of his 10 beehives, leaving three, Action News Jax reported.',
+          'The homeowner says that did not stick: she told the station she later saw more hives than allowed, seven instead of three. The neighbor told Action News Jax there were '
+          'six, that the extra hives were on the property for only one day, and that his operation follows state rules.',
+          'So yes, this is now a neighbor dispute where the evidence includes counting boxes of bees over a fence. Very normal. Very Florida.',
+          "## The state's verdict",
+          'The Florida Department of Agriculture and Consumer Services, which regulates beekeeping, said it investigated and visited the property several times, most recently '
+          "Nov. 20, according to Action News Jax. Its finding: the beekeeper is in full compliance with Florida's honeybee colony requirements.",
+          'That leaves the homeowner frustrated. "It\'s just falling on deaf ears at this point," she told the station.',
+          '## Bees are agriculture here',
+          'In Florida, beekeeping falls under the Department of Agriculture and Consumer Services, the same agency that oversees farms and groves. That is why this fight runs '
+          'through state inspectors and colony requirements rather than a simple code complaint.',
+          '## What happens next',
+          'For now, nothing changes: the state says the hives are legal, the beekeeper says he complies, and the homeowner says her dogs are now sprinting for the crate. If you '
+          "have a bee problem of your own, the agriculture department's apiary inspectors are the people to call. And if you are house hunting in Florida, add one more question "
+          'to the list after flood zone and roof age: "So, how do the neighbors feel about honey?"'],
+ 'sources': [('Action News Jax',
+              'https://www.actionnewsjax.com/news/local/bee-sting-takes-seconds-jacksonville-woman-says-neighbors-apiary-has-made-yard-unsafe/LT6GIBCPPBG4DIQ2TDDPVLJO5E/')],
+ 'source_name': 'Action News Jax',
+ 'source_url': 'https://www.actionnewsjax.com/news/local/bee-sting-takes-seconds-jacksonville-woman-says-neighbors-apiary-has-made-yard-unsafe/LT6GIBCPPBG4DIQ2TDDPVLJO5E/'},
+{'slug': 'california-man-stuck-in-chimney-santa-clara-county-burglary',
+ 'title': 'California Man Found Stuck in a Chimney Before Dawn Says an Animal Was Chasing Him',
+ 'dek': 'Deputies say he climbed a gate, pried off the chimney grate and put it back behind him. The presents were untouched.',
+ 'category': 'Across America',
+ 'state': 'California',
+ 'location': 'Santa Clara County, California',
+ 'date': '2026-12-09',
+ 'emoji': '🎅',
+ 'color': '#b91c1c',
+ 'image_prompt': 'Photorealistic, over-the-top pre-dawn scene on the roof of a cozy suburban California house decorated with Christmas lights: a pair of sneakers and legs '
+                 'sticking straight up out of a brick chimney, a metal chimney grate perched on top of the sneakers, fictional firefighters on a ladder with flashlights trying '
+                 'not to laugh, a fictional sheriff deputy below holding a coffee, a single confused raccoon sitting on the roof edge looking innocent, Christmas wreath on the '
+                 'door, blue-hour sky, cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'Santa Clara County deputies found a man stuck inside the chimney of a South Bay home on the morning of Dec. 8; he told them he had been there since about 2 a.m. and '
+          'that an animal had been chasing him, according to CBS News Bay Area and NBC Bay Area. Fire crews freed him and he was taken to a hospital, then arrested on suspicion '
+          'of burglary after deputies found several outstanding warrants.',
+ 'body': ['Every December, millions of children ask the same question: how does Santa fit down the chimney? A man in Santa Clara County has now answered it for the rest of us. He '
+          "doesn't, deputies say.",
+          'Deputies were called to a home in the South Bay on the morning of Tuesday, Dec. 8, and found a man stuck inside the chimney, CBS News Bay Area reported. He told them '
+          'he had been in there since about 2 a.m.',
+          '## The route in',
+          "According to the Santa Clara County Sheriff's Office, the man climbed over a gate, got onto the roof, removed a metal chimney grate and then lowered it back into place "
+          'behind him, CBS reported. Tidy. Considerate, even. Just not great for getting back out.',
+          'His explanation, according to NBC Bay Area: he "claimed he was being chased by an animal." The sheriff\'s office did not identify the animal, so we are left to imagine '
+          'a creature terrifying enough that a brick chimney seemed like the safer option.',
+          '## The rescue',
+          "Santa Clara County Fire crews freed him and he was taken to a hospital, CBS reported. The sheriff's office said the chimney was not damaged and the home's presents "
+          'were untouched, according to NBC Bay Area.',
+          'Then deputies discovered he had several outstanding warrants and arrested him on suspicion of burglary, both stations reported. His name and age were not released.',
+          '## The holiday PSA',
+          'The sheriff\'s office, clearly enjoying itself, offered the public some seasonal advice, according to NBC Bay Area: "If someone is on your roof, dressed in red, and '
+          'coming down the chimney before Christmas Eve…it\'s probably not Santa."',
+          'Florida, for the record, has very few working chimneys, which may be the only reason this did not happen in Florida first. Down here we would have just checked the '
+          'pool screen.',
+          'He is presumed innocent until proven otherwise. The real Santa remains at large and is not a suspect.'],
+ 'sources': [('CBS News Bay Area', 'https://www.cbsnews.com/sanfrancisco/news/man-stuck-santa-clara-county-home-chimney-arrested-suspicion-burglary/'),
+             ('NBC Bay Area', 'https://www.nbcbayarea.com/news/local/man-rescued-chimney-arrest-santa-clara-county/4188016/')],
+ 'source_name': 'CBS News Bay Area',
+ 'source_url': 'https://www.cbsnews.com/sanfrancisco/news/man-stuck-santa-clara-county-home-chimney-arrested-suspicion-burglary/'},
+{'slug': 'colorado-man-skis-12-miles-gridlocked-i-70-winter-storm',
+ 'title': 'Colorado Man Stuck Six Hours in I-70 Gridlock Puts On His Skis and Beats His Buddy Home',
+ 'dek': 'He skied from Floyd Hill toward Golden while the cars sat still. A trooper would like everyone else to stay in the car.',
+ 'category': 'Across America',
+ 'state': 'Colorado',
+ 'location': 'Floyd Hill, Colorado',
+ 'date': '2026-12-09',
+ 'emoji': '⛷️',
+ 'color': '#1e40af',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene on a snowy mountain interstate: miles of stopped cars and semi trucks buried in fresh snow with glowing red '
+                 'taillights stretching into the distance, a lone fictional skier in a bright puffy jacket and goggles gliding happily down the shoulder past them, headlamp '
+                 'shining, drivers staring out of fogged windows in disbelief, heavy snowflakes in the headlights, pine-covered mountains, cinematic movie-still lighting, '
+                 'invented fictional people only, no logos, no readable text, no road signs',
+ 'quick': 'During a Dec. 5 winter storm that froze traffic on Interstate 70 for about 13 hours, Boulder resident Lucas Geerts took his skis out of the car after about six hours '
+          'and skied roughly 12 miles from Floyd Hill toward Golden, Denver7 reported. He got home at 2:30 a.m., about an hour before the friend who drove, and his video passed a '
+          'million views. A State Patrol trooper said staying in your vehicle is the safest choice.',
+ 'body': ['In Florida, when traffic stops on I-4, we sit there and stew. In Colorado, apparently, you get out and ski.',
+          'Lucas Geerts of Boulder had been sitting in a frozen standstill on Interstate 70 for about six hours on Dec. 5 when he decided he had had enough, Denver7 reported. So '
+          "he pulled his skis out of the car's cargo bin and started gliding.",
+          '## The storm',
+          'The storm turned the stretch between Idaho Springs and Golden into a parking lot. Colorado State Patrol said delays ran about 13 hours, from around 3 p.m. Saturday to '
+          'about 4 a.m. Sunday, the Denver Gazette reported. Genesee and Floyd Hill got about 15 inches of snow. Troopers handled eight crashes and helped 19 drivers who slid '
+          'off, got stuck or stalled.',
+          '## The commute',
+          'Geerts set off around 4 p.m. and skied about 12 miles from Floyd Hill toward Golden, recording the trip on his phone, according to Denver7. He made it home to Boulder '
+          'at 2:30 a.m.',
+          'His friend, who stayed with the car, got home about an hour after him. That is right: on a mountain interstate in a blizzard, the skis were faster than the car.',
+          'Law enforcement did stop him on the interstate, Denver7 reported. He said he would have gotten off the road once traffic started moving. His video has topped a million '
+          'views and 30,000 likes.',
+          '## The official advice',
+          'Before anyone gets ideas, Colorado State Patrol Trooper Gabriel Moltrer had a clear message for stranded drivers: "Staying in your vehicle is going to be the safest '
+          'place for you," he told Denver7.',
+          'So, to recap: one man, two skis, 12 miles, one very long Saturday night. Florida Man has the jet ski. Colorado Man has the skis. Same energy, colder.'],
+ 'sources': [('Denver7', 'https://www.denver7.com/news/local-news/stuck-in-a-frozen-i-70-standstill-a-colorado-skier-strapped-on-his-skis-for-a-12-mile-trek-home'),
+             ('Denver Gazette', 'https://www.denvergazette.com/2026/12/07/chaos-unfolds-on-i-70-with-heavy-snow-meaning-13-hours-of-delays/')],
+ 'source_name': 'Denver7',
+ 'source_url': 'https://www.denver7.com/news/local-news/stuck-in-a-frozen-i-70-standstill-a-colorado-skier-strapped-on-his-skis-for-a-12-mile-trek-home'},
 {'slug': 'ormond-beach-woman-general-lee-ram-tires-ex-new-girlfriend',
  'title': "Florida Woman Accused of Flattening the Tires on Her Ex's New Girlfriend's 'General Lee' Truck",
  'dek': "The orange Ram was built to look like the Dukes of Hazzard car. Investigators say it ended up on two flat tires and a carved-up fender.",

@@ -7,6 +7,59 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-02',
+ 'place': 'Tampa',
+ 'county': 'Hillsborough',
+ 'emoji': '🚤',
+ 'headline': "Asked his name by a wildlife officer, he allegedly said 'Oh, I don't know. Bye!' and sped off on a jet ski. He came back 45 minutes later.",
+ 'blurb': 'FWC says the 43-year-old was riding after dark with no life jacket at the Courtney Campbell Causeway Boat Ramp; a White Claw and a Yeti cup went overboard in the '
+          'getaway. Officers waited by his truck, and he fell off the jet ski when he returned, according to the arrest report.',
+ 'charge': 'Boating under the influence, fleeing in a boat, resisting an FWC officer, resisting without violence, corruption by threat',
+ 'source_name': 'WFLA',
+ 'source_url': 'https://www.yahoo.com/news/articles/tampa-man-charged-boating-under-155609691.html',
+ 'story': 'tampa-jet-ski-bui-bye-fleeing-fwc-courtney-campbell'},
+{'date': '2026-12-07',
+ 'place': 'Palm Beach',
+ 'county': 'Palm Beach',
+ 'emoji': '🚀',
+ 'headline': 'Behind on a lease, deputies say he sent his landlords a video threatening to launch missiles at them. He did not, investigators note, own any missiles.',
+ 'blurb': 'A 47-year-old Lake Worth man was arrested after allegedly occupying two Palm Beach apartment units without permission, CBS12 reported. Investigators say the missile '
+          "video appeared to be recorded in 2024 about a different situation, and that he also emailed a death threat aimed at his estranged wife's coworker.",
+ 'charge': 'Burglary, two counts of written or electronic threats, unlawful use of a two-way communication device, trespassing',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/local/florida-man-accused-of-threatening-to-launch-missiles-at-landlords-over-rent-dispute-erick-marcell-tavarez-lake-worth-palm-beach-police-sheriffs-office-burglary-electronic-death-threats-south-florida-news-december-8-2026',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a sunny Palm Beach apartment hallway: a fictional middle-aged landlord couple in matching polo shirts staring in horror at '
+                 'a smartphone screen glowing with a cartoonish toy rocket emoji-style image, behind them a comically small plastic toy rocket lying harmlessly on the tile floor, '
+                 'oceanfront windows with palm trees and turquoise water, fictional deputies in the background, cinematic movie-still lighting, invented fictional people only, no '
+                 'logos, no readable text'},
+{'date': '2026-12-05',
+ 'place': 'Edgewater',
+ 'county': 'Volusia',
+ 'emoji': '🍸',
+ 'headline': 'The New Smyrna Beach police chief worked the Christmas parade, then got hit on the drive home. Police say the other driver had two bottles of vodka.',
+ 'blurb': "Edgewater police say a 34-year-old driver pulled into the path of Chief Christopher Kirk's department vehicle near South Ridgewood Avenue and showed signs of "
+          'impairment. The chief had scratches and bruises and is doing well, WFTV reported; she was released on bond the next day.',
+ 'charge': 'DUI',
+ 'source_name': 'WFTV',
+ 'source_url': 'https://www.wftv.com/news/local/new-smyrna-beach-police-chief-injured-crash-involving-dui-driver/7T53ICVMWZEZPN4IVKKMLUEO2M/',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene on a small Florida coastal town street after a Christmas parade: a police SUV with a gently crumpled fender and a '
+                 'sedan nose to nose under twinkling holiday lights strung between palm trees, parade confetti and a stray Santa hat in the road, two oversized glass bottles '
+                 'glinting on the sedan passenger seat, fictional officers with flashlights, cinematic movie-still lighting, invented fictional people only, no logos, no readable '
+                 'text, no badges'},
+{'date': '2026-12-08',
+ 'place': 'Wildwood',
+ 'county': 'Sumter',
+ 'emoji': '👟',
+ 'headline': "He dodged the Wawa cameras while walking out with two cases of Modelo. Police say his 'Air Jordan' neck tattoo did not dodge anything.",
+ 'blurb': 'Wildwood police say a 42-year-old Ocala man left the Wawa at County Road 466 and U.S. 301 with $67.98 in beer and drove off in a silver Lexus. A detective traced the '
+          'car to a later traffic stop, and bodycam stills showed the same jumping-man tattoo, Villages-News reported.',
+ 'charge': 'Retail petit theft',
+ 'source_name': 'Villages-News.com',
+ 'source_url': 'https://www.villages-news.com/2026/12/08/beer-thiefs-lexus-getaway-from-wawa-foiled-by-air-jordan-neck-tattoo/',
+ 'image_prompt': 'Photorealistic, over-the-top scene outside a bright Florida convenience store at night: a fictional man in a hoodie striding toward a silver sedan carrying two '
+                 'huge cases of beer, his face turned away from a security camera, while a comically giant spotlight from the camera lands perfectly on a stylized '
+                 'basketball-player silhouette tattoo on his neck, palm trees and gas pumps glowing, cinematic movie-still lighting, invented fictional people only, no logos, no '
+                 'brand names, no readable text'},
 {'date': '2026-12-08',
  'place': 'Indiantown',
  'county': 'Martin',
