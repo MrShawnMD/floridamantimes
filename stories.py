@@ -12,6 +12,49 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'miami-pig-pardon-jason-lucia-gta-vi-grand-theft-lechon',
+ 'title': "Miami Pardons Two Pigs Named Jason and Lucia, After the Grand Theft Auto VI Outlaws",
+ 'dek': 'The theme was "Grand Theft Lechón." The sentence: a lifetime of sanctuary living and zero wanted stars.',
+ 'category': 'Wild Florida',
+ 'location': 'Miami (Brickell), Miami-Dade County',
+ 'date': '2026-12-09',
+ 'emoji': '🐷',
+ 'color': '#db2777',
+ 'image_prompt': 'Photorealistic, over-the-top scene outside a sunny Miami Cuban cafe: two small pink piglets wearing tiny flower-print shirts and miniature aviator sunglasses '
+                 'standing on a red-carpeted podium like celebrities, a fictional official in a sash holding up an oversized ceremonial scroll, a wooden roasting box sitting '
+                 'empty and abandoned to the side, a crowd of fictional onlookers holding tiny cafecito cups and cheering, pastel art-deco buildings, palm trees and neon pink and '
+                 'teal Miami glow, confetti in the air, cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'Two pigs named Jason and Lucia, after the two lead characters of the video game Grand Theft Auto VI, were pardoned on Dec. 9 at Latin Cafe 2000 in Brickell, '
+          'sparing them from the Nochebuena table, NBC 6 and WLRN reported. It was the ninth annual Miami pig pardoning, this year themed "Grand Theft Lechón," and '
+          'Miami-Dade Mayor Daniella Levine Cava did the pardoning, according to WLRN. Jason will live at the ranch that donated the pigs, and Lucia is headed to a sanctuary in Westchester.',
+ 'body': ['The White House pardons a turkey. Miami pardons a pig. And this year, the pig had a rap sheet, at least on a PlayStation.',
+          'Two piglets named Jason and Lucia, after the outlaw couple at the center of Grand Theft Auto VI, were officially spared from becoming Christmas Eve dinner on '
+          'Wednesday, Dec. 9, at Latin Cafe 2000 in Brickell, NBC 6 South Florida reported. The event\'s theme, naturally: "Grand Theft Lechón."',
+          '## A very Miami tradition',
+          'This was the ninth year of the pig pardoning, according to NBC 6. It borrows the idea from the presidential turkey pardon and swaps in the star of the Cuban '
+          'Nochebuena feast: lechón, the whole roast pig, often cooked in a "caja china," a wooden roasting box.',
+          'In other words, these two were one box away from becoming the main event. Instead they got a ceremony, cameras and a press release.',
+          'Miami-Dade Mayor Daniella Levine Cava handled the pardon, WLRN reported. Her verdict on the pigs\' future: "they are gonna live happily with zero wanted stars." '
+          'For the non-gamers, wanted stars are how GTA measures how badly the cops want you. Two little pigs, finally off the police radar. Fitting.',
+          '## Why Jason and Lucia',
+          'The names are a nod to Jason Duval and Lucia Caminos, the two leads of Grand Theft Auto VI, a game set in Vice City, its fictional take on Miami. WLRN described '
+          'the pair as a "Bonnie and Clyde" duo and reported the game as the fastest-selling media product in history.',
+          'The pardoned pigs are usually named after whatever pop culture moment is hot that year, according to NBC 6. Past honorees include Taylor and Travis, Glinda and '
+          'Elphaba, and, in a move that will age either beautifully or terribly, Six Seven.',
+          'Vice City has been a touchy subject. Earlier this year the county accepted a marketing deal with Rockstar Games to put Vice City branding on county transit '
+          'vehicles and properties, WLRN reported, and critics worried the game could hurt Miami-Dade\'s image. The mayor, for her part, told WLRN that nobody sees Miami as '
+          'Miami Vice anymore. The pigs declined to comment.',
+          '## Where the pigs go now',
+          'The pigs were donated by Coral Gables firefighter Ricardo Blasco through Blasco Ranch, NBC 6 reported. Jason will live out his days at Blasco Ranch, and Lucia is '
+          'moving to Leo\'s Sanctuary in Westchester\'s Horse Country.',
+          'Latin Cafe co-owner Kali Castellanos told WLRN the pigs could otherwise have ended up as croquetas, which is the most Miami threat ever made against a farm animal.',
+          '## The bottom line',
+          'Somewhere in South Florida, a caja china sits empty this Christmas Eve. Jason and Lucia pulled off the one heist GTA never offered: walking out of a Cuban '
+          'restaurant alive, with a pardon, and with the whole city cheering for the getaway.'],
+ 'sources': [('NBC 6 South Florida', 'https://www.nbcmiami.com/news/local/annual-miami-pig-pardoning-spares-jason-and-lucia-from-nochebuena-table/3897964/'),
+             ('WLRN', 'https://www.wlrn.org/government-politics/2026-12-09/jason-lucia-pigs-pardon-gta-vi-miami')],
+ 'source_name': 'NBC 6 South Florida',
+ 'source_url': 'https://www.nbcmiami.com/news/local/annual-miami-pig-pardoning-spares-jason-and-lucia-from-nochebuena-table/3897964/'},
 {'slug': 'tampa-jet-ski-bui-bye-fleeing-fwc-courtney-campbell',
  'title': "Florida Man on a Jet Ski Tells a Wildlife Officer 'Bye!' and Guns It. He Comes Back 45 Minutes Later.",
  'dek': 'A White Claw and a Yeti cup went overboard in the getaway. Officers simply waited by his truck.',

@@ -7,6 +7,33 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-11-17',
+ 'place': 'DeLand',
+ 'county': 'Volusia',
+ 'emoji': '🐻',
+ 'headline': "A wildlife officer found him trimming the paws off a dead bear on State Road 40. He said they were souvenirs.",
+ 'blurb': 'An FWC officer responding to a report of a dead bear west of Byrd Road says a 47-year-old Sanford man was "harvesting" its paws, with two freshly cut paws on a '
+          'trash bag in his open trunk, the Daytona Beach News-Journal reported. He told the officer they were souvenirs; arraignment is set for Dec. 14.',
+ 'charge': 'Possession of black bear parts (misdemeanor)',
+ 'source_name': 'Daytona Beach News-Journal (via Yahoo News)',
+ 'source_url': 'https://www.yahoo.com/news/us/articles/sanford-man-arrested-found-cutting-162207869.html',
+ 'image_prompt': 'Photorealistic, over-the-top roadside scene on a rural two-lane Florida highway lined with pine woods: a fictional man frozen mid-step beside the open trunk of a '
+                 'small silver sedan, guiltily hiding a black trash bag behind his back, while a fictional wildlife officer in a green uniform stands with hands on hips and one '
+                 'eyebrow raised, a big black bear shape lying peacefully in the tall grass in soft focus, golden afternoon light, cinematic movie-still lighting, invented '
+                 'fictional people only, no gore, no logos, no readable text'},
+{'date': '2026-12-08',
+ 'place': 'Miami-Dade',
+ 'county': 'Miami-Dade',
+ 'emoji': '🛴',
+ 'headline': 'Already arrested for mail theft in October, deputies say he went back to stealing mail. The getaway e-scooter did not cooperate.',
+ 'blurb': 'The Miami-Dade Sheriff\'s Office says a 36-year-old man first arrested in a Homestead mail theft case was caught stealing mail in another South Florida '
+          'neighborhood and fell off his electric scooter while fleeing deputies, Local 10 reported.',
+ 'charge': 'Dozens of new charges tied to mail theft, as reported',
+ 'source_name': 'Local 10 News',
+ 'source_url': 'https://www.local10.com/news/local/2026/12/08/mdso-miami-dade-mail-theft-suspect-arrested-again-after-falling-off-electric-scooter-while-fleeing-deputies/',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a palm-lined South Florida suburban street at dusk: a fictional man in a hoodie tumbling sideways off a zooming electric '
+                 'kick scooter, a huge cloud of envelopes and postcards exploding into the air around him like confetti, a row of open curbside mailboxes behind him, fictional '
+                 'deputies jogging up in the background with flashlights, warm pink sunset sky, cinematic movie-still lighting, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-02',
  'place': 'Tampa',
  'county': 'Hillsborough',
