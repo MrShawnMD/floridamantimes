@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-12-10T00:51:56.575863+00:00",
+  "generated": "2026-12-10T08:18:18.875301+00:00",
   "hours": 72,
-  "count": 2632,
-  "feeds_ok": 133,
+  "count": 2745,
+  "feeds_ok": 134,
   "feeds_total": 135
  },
  "feeds": {
@@ -25,17 +25,17 @@
   "FOX 13 Local": {
    "ok": true,
    "items": 25,
-   "kept": 10
+   "kept": 9
   },
   "FOX 35 Orlando": {
    "ok": true,
    "items": 25,
-   "kept": 18
+   "kept": 19
   },
   "FOX 35 Local": {
    "ok": true,
    "items": 25,
-   "kept": 8
+   "kept": 9
   },
   "WTSP 10 Tampa Bay": {
    "ok": true,
@@ -55,17 +55,17 @@
   "WESH Orlando": {
    "ok": true,
    "items": 20,
-   "kept": 20
+   "kept": 19
   },
   "ClickOrlando WKMG": {
    "ok": true,
    "items": 20,
-   "kept": 18
+   "kept": 20
   },
   "WPBF West Palm": {
    "ok": true,
    "items": 20,
-   "kept": 11
+   "kept": 8
   },
   "WPTV West Palm": {
    "ok": true,
@@ -75,41 +75,42 @@
   "Local 10 Miami": {
    "ok": true,
    "items": 100,
-   "kept": 81
+   "kept": 75
   },
   "CBS Miami": {
-   "ok": false,
-   "error": "HTTP Error 406: Not Acceptable"
+   "ok": true,
+   "items": 30,
+   "kept": 30
   },
   "NBC 6 Miami": {
    "ok": true,
    "items": 52,
-   "kept": 35
+   "kept": 30
   },
   "WSVN 7 Miami": {
    "ok": true,
    "items": 10,
-   "kept": 8
+   "kept": 10
   },
   "News4Jax": {
    "ok": true,
    "items": 20,
-   "kept": 5
+   "kept": 1
   },
   "First Coast News": {
    "ok": true,
    "items": 40,
-   "kept": 14
+   "kept": 15
   },
   "WCJB Gainesville": {
    "ok": true,
    "items": 20,
-   "kept": 10
+   "kept": 12
   },
   "WCTV Tallahassee": {
    "ok": true,
    "items": 20,
-   "kept": 9
+   "kept": 11
   },
   "WTXL Tallahassee": {
    "ok": true,
@@ -119,7 +120,7 @@
   "WJHG Panama City": {
    "ok": true,
    "items": 20,
-   "kept": 9
+   "kept": 11
   },
   "WKRG Pensacola/Mobile": {
    "ok": true,
@@ -129,7 +130,7 @@
   "WEAR Pensacola": {
    "ok": true,
    "items": 41,
-   "kept": 33
+   "kept": 35
   },
   "CBS12 West Palm": {
    "ok": true,
@@ -147,113 +148,114 @@
    "kept": 16
   },
   "Florida Keys Free Press / KeysInfoNet": {
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 50,
+   "kept": 50
   },
   "Google News: Florida deputies": {
    "ok": true,
-   "items": 44,
-   "kept": 34
+   "items": 43,
+   "kept": 35
   },
   "Google News: Florida police said": {
    "ok": true,
    "items": 44,
-   "kept": 35
+   "kept": 36
   },
   "Google News: Florida sheriff's office": {
    "ok": true,
-   "items": 47,
-   "kept": 31
+   "items": 48,
+   "kept": 36
   },
   "Google News: Florida arrested": {
    "ok": true,
    "items": 100,
-   "kept": 60
+   "kept": 68
   },
   "Google News: Florida man": {
    "ok": true,
-   "items": 82,
-   "kept": 49
+   "items": 86,
+   "kept": 53
   },
   "Google News: Florida woman": {
    "ok": true,
    "items": 100,
-   "kept": 64
+   "kept": 65
   },
   "Google News: Florida wildlife": {
    "ok": true,
-   "items": 72,
-   "kept": 51
+   "items": 74,
+   "kept": 56
   },
   "Google News: FWC Florida": {
    "ok": true,
    "items": 68,
-   "kept": 17
+   "kept": 18
   },
   "Google News: Florida county commission": {
    "ok": true,
    "items": 59,
-   "kept": 53
+   "kept": 55
   },
   "Google News: Florida city council": {
    "ok": true,
-   "items": 64,
-   "kept": 57
+   "items": 62,
+   "kept": 58
   },
   "Google News: Florida lawsuit": {
    "ok": true,
-   "items": 26,
+   "items": 28,
    "kept": 25
   },
   "Google News: Sarasota": {
    "ok": true,
    "items": 100,
-   "kept": 83
+   "kept": 84
   },
   "Google News: Bradenton": {
    "ok": true,
    "items": 100,
-   "kept": 91
+   "kept": 94
   },
   "Google News: Tampa": {
    "ok": true,
    "items": 100,
-   "kept": 87
+   "kept": 88
   },
   "Google News: St. Petersburg Florida": {
    "ok": true,
    "items": 100,
-   "kept": 81
+   "kept": 85
   },
   "Google News: Fort Myers": {
    "ok": true,
    "items": 100,
-   "kept": 91
+   "kept": 88
   },
   "Google News: Cape Coral": {
    "ok": true,
-   "items": 56,
-   "kept": 39
+   "items": 65,
+   "kept": 46
   },
   "Google News: Naples Florida": {
    "ok": true,
-   "items": 56,
-   "kept": 46
+   "items": 55,
+   "kept": 45
   },
   "Google News: Orlando": {
    "ok": true,
    "items": 100,
-   "kept": 83
+   "kept": 86
   },
   "Google News: Daytona Beach": {
    "ok": true,
    "items": 100,
-   "kept": 94
+   "kept": 90
   },
   "Google News: Melbourne Florida": {
    "ok": true,
-   "items": 38,
-   "kept": 34
+   "items": 42,
+   "kept": 39
   },
   "Google News: Ocala": {
    "ok": true,
@@ -262,38 +264,38 @@
   },
   "Google News: Gainesville Florida": {
    "ok": true,
-   "items": 54,
-   "kept": 53
+   "items": 57,
+   "kept": 51
   },
   "Google News: Jacksonville": {
    "ok": true,
    "items": 100,
-   "kept": 83
+   "kept": 81
   },
   "Google News: Tallahassee": {
    "ok": true,
    "items": 100,
-   "kept": 84
+   "kept": 85
   },
   "Google News: Pensacola": {
    "ok": true,
    "items": 100,
-   "kept": 76
+   "kept": 75
   },
   "Google News: Panama City Beach": {
    "ok": true,
-   "items": 56,
-   "kept": 49
+   "items": 55,
+   "kept": 48
   },
   "Google News: Key West": {
    "ok": true,
-   "items": 87,
-   "kept": 73
+   "items": 98,
+   "kept": 78
   },
   "Google News: Miami": {
    "ok": true,
    "items": 100,
-   "kept": 83
+   "kept": 76
   },
   "Google News: Fort Lauderdale": {
    "ok": true,
@@ -307,18 +309,18 @@
   },
   "Google News: Port St. Lucie": {
    "ok": true,
-   "items": 61,
-   "kept": 42
+   "items": 66,
+   "kept": 47
   },
   "Google News: Lakeland Florida": {
    "ok": true,
-   "items": 60,
-   "kept": 53
+   "items": 53,
+   "kept": 45
   },
   "Google News: Polk County Florida": {
    "ok": true,
-   "items": 57,
-   "kept": 34
+   "items": 62,
+   "kept": 37
   },
   "UPI Odd News": {
    "ok": true,
@@ -327,143 +329,142 @@
   },
   "Google News: Alabama man": {
    "ok": true,
-   "items": 55,
+   "items": 58,
    "kept": 52
   },
   "Google News: Alaska man": {
    "ok": true,
-   "items": 58,
-   "kept": 55
-  },
-  "Google News: Arizona man": {
-   "ok": true,
    "items": 57,
    "kept": 51
   },
+  "Google News: Arizona man": {
+   "ok": true,
+   "items": 56,
+   "kept": 50
+  },
   "Google News: Arkansas man": {
    "ok": true,
-   "items": 40,
-   "kept": 36
+   "items": 46,
+   "kept": 39
   },
   "Google News: California man": {
    "ok": true,
-   "items": 86,
-   "kept": 73
+   "items": 90,
+   "kept": 80
   },
   "Google News: Colorado man": {
    "ok": true,
-   "items": 43,
-   "kept": 43
+   "items": 44,
+   "kept": 44
   },
   "Google News: Connecticut man": {
    "ok": true,
    "items": 45,
-   "kept": 43
+   "kept": 44
   },
   "Google News: Delaware man": {
    "ok": true,
-   "items": 57,
-   "kept": 56
+   "items": 54,
+   "kept": 52
   },
   "Google News: Georgia man": {
    "ok": true,
-   "items": 47,
-   "kept": 40
+   "items": 43,
+   "kept": 35
   },
   "Google News: Hawaii man": {
    "ok": true,
-   "items": 57,
-   "kept": 38
+   "items": 60,
+   "kept": 44
   },
   "Google News: Idaho man": {
    "ok": true,
-   "items": 43,
-   "kept": 38
+   "items": 48,
+   "kept": 42
   },
   "Google News: Illinois man": {
    "ok": true,
    "items": 54,
-   "kept": 50
+   "kept": 47
   },
   "Google News: Indiana man": {
    "ok": true,
-   "items": 80,
-   "kept": 72
+   "items": 78,
+   "kept": 73
   },
   "Google News: Iowa man": {
    "ok": true,
-   "items": 73,
-   "kept": 53
+   "items": 81,
+   "kept": 62
   },
   "Google News: Kansas man": {
    "ok": true,
-   "items": 91,
-   "kept": 72
+   "items": 86,
+   "kept": 64
   },
   "Google News: Kentucky man": {
    "ok": true,
-   "items": 38,
-   "kept": 35
+   "items": 42,
+   "kept": 38
   },
   "Google News: Louisiana man": {
    "ok": true,
    "items": 62,
-   "kept": 60
+   "kept": 61
   },
   "Google News: Maine man": {
    "ok": true,
-   "items": 54,
-   "kept": 49
+   "items": 50,
+   "kept": 45
   },
   "Google News: Maryland man": {
    "ok": true,
-   "items": 94,
+   "items": 95,
    "kept": 90
   },
   "Google News: Massachusetts man": {
    "ok": true,
-   "items": 61,
-   "kept": 59
+   "items": 59,
+   "kept": 58
   },
   "Google News: Michigan man": {
    "ok": true,
-   "items": 97,
-   "kept": 63
+   "items": 100,
+   "kept": 68
   },
   "Google News: Minnesota man": {
    "ok": true,
-   "items": 49,
-   "kept": 38
+   "items": 55,
+   "kept": 45
   },
   "Google News: Mississippi man": {
    "ok": true,
    "items": 47,
-   "kept": 36
+   "kept": 37
   },
   "Google News: Missouri man": {
    "ok": true,
-   "items": 78,
-   "kept": 39
+   "items": 88,
+   "kept": 44
   },
   "Google News: Montana man": {
    "ok": true,
-   "items": 52,
-   "kept": 46
+   "items": 55,
+   "kept": 52
   },
   "Google News: Nebraska man": {
    "ok": true,
-   "items": 44,
-   "kept": 23
+   "items": 45,
+   "kept": 21
   },
   "Google News: Nevada man": {
    "ok": true,
    "items": 54,
-   "kept": 48
+   "kept": 49
   },
   "Google News: New Hampshire man": {
-   "ok": true,
-   "items": 57,
-   "kept": 42
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: New Jersey man": {
    "ok": true,
@@ -472,18 +473,18 @@
   },
   "Google News: New Mexico man": {
    "ok": true,
-   "items": 62,
-   "kept": 46
+   "items": 57,
+   "kept": 47
   },
   "Google News: New York man": {
    "ok": true,
    "items": 100,
-   "kept": 72
+   "kept": 75
   },
   "Google News: North Carolina man": {
    "ok": true,
-   "items": 55,
-   "kept": 47
+   "items": 52,
+   "kept": 44
   },
   "Google News: North Dakota man": {
    "ok": true,
@@ -493,52 +494,52 @@
   "Google News: Ohio man": {
    "ok": true,
    "items": 100,
-   "kept": 42
+   "kept": 38
   },
   "Google News: Oklahoma man": {
    "ok": true,
-   "items": 42,
-   "kept": 36
+   "items": 46,
+   "kept": 37
   },
   "Google News: Oregon man": {
    "ok": true,
-   "items": 56,
-   "kept": 43
+   "items": 55,
+   "kept": 40
   },
   "Google News: Pennsylvania man": {
    "ok": true,
-   "items": 48,
-   "kept": 42
+   "items": 40,
+   "kept": 33
   },
   "Google News: Rhode Island man": {
    "ok": true,
-   "items": 62,
-   "kept": 58
+   "items": 59,
+   "kept": 56
   },
   "Google News: South Carolina man": {
    "ok": true,
-   "items": 57,
-   "kept": 28
+   "items": 51,
+   "kept": 19
   },
   "Google News: South Dakota man": {
    "ok": true,
-   "items": 58,
-   "kept": 30
+   "items": 59,
+   "kept": 27
   },
   "Google News: Tennessee man": {
    "ok": true,
-   "items": 60,
-   "kept": 48
+   "items": 57,
+   "kept": 47
   },
   "Google News: Texas man": {
    "ok": true,
-   "items": 90,
-   "kept": 70
+   "items": 81,
+   "kept": 62
   },
   "Google News: Utah man": {
    "ok": true,
-   "items": 49,
-   "kept": 24
+   "items": 50,
+   "kept": 25
   },
   "Google News: Vermont man": {
    "ok": true,
@@ -547,23 +548,23 @@
   },
   "Google News: Virginia man": {
    "ok": true,
-   "items": 60,
-   "kept": 48
+   "items": 53,
+   "kept": 43
   },
   "Google News: Washington man": {
    "ok": true,
-   "items": 52,
-   "kept": 39
+   "items": 48,
+   "kept": 41
   },
   "Google News: West Virginia man": {
    "ok": true,
-   "items": 61,
-   "kept": 36
+   "items": 55,
+   "kept": 33
   },
   "Google News: Wisconsin man": {
    "ok": true,
-   "items": 51,
-   "kept": 42
+   "items": 50,
+   "kept": 44
   },
   "Google News: Wyoming man": {
    "ok": true,
@@ -573,147 +574,147 @@
   "Google News: Alabama woman": {
    "ok": true,
    "items": 61,
-   "kept": 55
+   "kept": 54
   },
   "Google News: Arkansas woman": {
    "ok": true,
-   "items": 61,
-   "kept": 53
+   "items": 57,
+   "kept": 50
   },
   "Google News: Connecticut woman": {
    "ok": true,
-   "items": 60,
-   "kept": 56
+   "items": 61,
+   "kept": 57
   },
   "Google News: Hawaii woman": {
    "ok": true,
-   "items": 58,
-   "kept": 50
+   "items": 57,
+   "kept": 51
   },
   "Google News: Indiana woman": {
    "ok": true,
-   "items": 72,
-   "kept": 60
+   "items": 82,
+   "kept": 69
   },
   "Google News: Kentucky woman": {
    "ok": true,
    "items": 62,
-   "kept": 50
+   "kept": 49
   },
   "Google News: Maryland woman": {
    "ok": true,
-   "items": 62,
-   "kept": 58
+   "items": 60,
+   "kept": 56
   },
   "Google News: Minnesota woman": {
    "ok": true,
    "items": 41,
-   "kept": 39
+   "kept": 37
   },
   "Google News: Montana woman": {
    "ok": true,
-   "items": 50,
-   "kept": 45
+   "items": 49,
+   "kept": 43
   },
   "Google News: New Hampshire woman": {
    "ok": true,
-   "items": 43,
-   "kept": 33
+   "items": 52,
+   "kept": 48
   },
   "Google News: New York woman": {
    "ok": true,
-   "items": 88,
-   "kept": 74
+   "items": 92,
+   "kept": 78
   },
   "Google News: Ohio woman": {
    "ok": true,
    "items": 100,
-   "kept": 69
+   "kept": 67
   },
   "Google News: Pennsylvania woman": {
    "ok": true,
    "items": 32,
-   "kept": 23
+   "kept": 22
   },
   "Google News: South Dakota woman": {
    "ok": true,
-   "items": 50,
-   "kept": 38
+   "items": 55,
+   "kept": 45
   },
   "Google News: Utah woman": {
    "ok": true,
-   "items": 42,
-   "kept": 30
+   "items": 43,
+   "kept": 35
   },
   "Google News: Washington woman": {
    "ok": true,
-   "items": 57,
-   "kept": 37
+   "items": 50,
+   "kept": 32
   },
   "Google News: Wyoming woman": {
    "ok": true,
-   "items": 50,
-   "kept": 39
+   "items": 45,
+   "kept": 30
   },
   "Google News: police said man arrested": {
    "ok": true,
    "items": 100,
-   "kept": 71
+   "kept": 74
   },
   "Google News: deputies said woman": {
    "ok": true,
-   "items": 50,
-   "kept": 35
+   "items": 55,
+   "kept": 37
   },
   "Google News: sheriff's office said": {
    "ok": true,
    "items": 100,
-   "kept": 76
+   "kept": 74
   },
   "Google News: odd news": {
    "ok": true,
-   "items": 65,
-   "kept": 55
+   "items": 62,
+   "kept": 51
   },
   "Google News: bizarre arrest": {
    "ok": true,
-   "items": 33,
-   "kept": 32
+   "items": 49,
+   "kept": 48
   },
   "Google News: Florida festival": {
    "ok": true,
    "items": 100,
-   "kept": 92
+   "kept": 91
   },
   "Google News: Florida festival 2027": {
    "ok": true,
-   "items": 63,
-   "kept": 26
+   "items": 61,
+   "kept": 24
   },
   "Google News: Florida fair 2027": {
    "ok": true,
-   "items": 66,
-   "kept": 58
+   "items": 65,
+   "kept": 56
   },
   "Google News: Florida county fair": {
    "ok": true,
    "items": 62,
-   "kept": 54
+   "kept": 53
   },
   "Google News: Florida seafood festival": {
    "ok": true,
-   "items": 9,
-   "kept": 8
+   "items": 7,
+   "kept": 6
   },
   "Google News: Florida food festival": {
    "ok": true,
-   "items": 72,
-   "kept": 49
+   "items": 70,
+   "kept": 48
   },
   "Google News: Florida strawberry festival": {
    "ok": true,
-   "items": 40,
-   "kept": 17
+   "items": 41,
+   "kept": 15
   },
   "Google News: Florida renaissance festival": {
    "ok": true,
@@ -722,23 +723,23 @@
   },
   "Google News: Florida rodeo": {
    "ok": true,
-   "items": 51,
-   "kept": 49
+   "items": 54,
+   "kept": 51
   },
   "Google News: Florida boat parade": {
    "ok": true,
-   "items": 68,
-   "kept": 61
+   "items": 67,
+   "kept": 60
   },
   "Google News: Florida air show": {
    "ok": true,
-   "items": 66,
-   "kept": 63
+   "items": 62,
+   "kept": 59
   },
   "Google News: Florida chili cook-off": {
    "ok": true,
-   "items": 29,
-   "kept": 27
+   "items": 31,
+   "kept": 29
   },
   "Google News: Florida python challenge": {
    "ok": true,
@@ -747,13 +748,13 @@
   },
   "Google News: Florida mullet": {
    "ok": true,
-   "items": 32,
-   "kept": 29
+   "items": 33,
+   "kept": 30
   },
   "Google News: Florida swamp festival": {
    "ok": true,
    "items": 5,
-   "kept": 4
+   "kept": 3
   },
   "Google News: Florida weird festival": {
    "ok": true,
@@ -763,12 +764,12 @@
   "Google News: Florida parade": {
    "ok": true,
    "items": 100,
-   "kept": 74
+   "kept": 77
   },
   "Google News: Florida holiday lights": {
    "ok": true,
-   "items": 70,
-   "kept": 52
+   "items": 72,
+   "kept": 54
   },
   "Google News: Florida pirate festival": {
    "ok": true,
@@ -777,38 +778,38 @@
   },
   "Google News: Sarasota festival": {
    "ok": true,
-   "items": 62,
-   "kept": 55
+   "items": 60,
+   "kept": 51
   },
   "Google News: Tampa festival": {
    "ok": true,
-   "items": 62,
-   "kept": 46
+   "items": 61,
+   "kept": 44
   },
   "Google News: Orlando festival": {
    "ok": true,
-   "items": 96,
-   "kept": 74
+   "items": 88,
+   "kept": 68
   },
   "Google News: Miami festival": {
    "ok": true,
-   "items": 71,
-   "kept": 63
+   "items": 73,
+   "kept": 61
   },
   "Google News: Jacksonville festival": {
    "ok": true,
-   "items": 69,
-   "kept": 58
+   "items": 67,
+   "kept": 57
   },
   "Google News: Key West festival": {
    "ok": true,
-   "items": 70,
+   "items": 68,
    "kept": 62
   },
   "Google News: Panhandle festival": {
    "ok": true,
-   "items": 22,
-   "kept": 18
+   "items": 21,
+   "kept": 17
   }
  }
 }
