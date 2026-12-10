@@ -7,6 +7,43 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-09',
+ 'place': 'Pinellas County',
+ 'county': 'Pinellas',
+ 'emoji': '📍',
+ 'headline': 'Investigators say an election activist mailed tracking chips to voters\' homes "to see where they ended." One ended up in an arrest affidavit.',
+ 'blurb': 'A 54-year-old Pinellas man admitted mailing several trackers to voter addresses, according to an FDLE affidavit cited by the Tampa Bay Times. One couple found out when '
+          'a phone alert said a tracker nearby could see their location.',
+ 'charge': 'Installing or using a tracking device or application (felony)',
+ 'source_name': 'Tampa Bay Times',
+ 'source_url': 'https://www.yahoo.com/news/politics/articles/florida-election-activist-mailed-tracking-165141892.html',
+ 'story': 'pinellas-election-activist-mailed-tracking-devices-voters-arrested'},
+{'date': '2026-12-05',
+ 'place': 'Fort Myers Shores',
+ 'county': 'Lee',
+ 'emoji': '🚙',
+ 'headline': 'Deputies say he followed a Jeep for nearly 10 miles and boxed it in at a RaceTrac. His reason: he thought the driver was having a medical episode.',
+ 'blurb': "The Lee County Sheriff's Office says the Moore Haven man in his 60s struck the Jeep several times near Parkview Drive, then blocked the driver into a parking spot, "
+          'CBS12 reported. The sheriff\'s advice: "Do not take matters into your own hands."',
+ 'charge': 'False imprisonment, reckless driving',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/crime/florida-man-arrested-after-alleged-road-rage-chase-and-parking-lot-blockade-florida-news-florida-crime',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a bright Florida gas station at dusk: a fictional older man in a fishing shirt standing beside his pickup truck, which is '
+                 'parked sideways blocking in a small boxy SUV, waving his arms like a crossing guard, a fictional deputy walking up with an eyebrow raised, palm trees, neon '
+                 'canopy lights, cinematic movie-still lighting, invented fictional people only, no logos, no readable text'},
+{'date': '2026-11-12',
+ 'place': 'Orlando',
+ 'county': 'Orange',
+ 'emoji': '🕓',
+ 'headline': 'Asked if she knew the time at the elementary school pickup line, deputies say she answered "time to pick up my kid," then added "Trump is still president."',
+ 'blurb': 'Orange County deputies responding to a report of an impaired driver at an Orlando elementary school say the 46-year-old had glassy eyes and slurred speech and refused '
+          "a breath test, according to an arrest affidavit reviewed by Men's Journal.",
+ 'charge': 'DUI, refusal to submit to testing',
+ 'source_name': "Men's Journal",
+ 'source_url': 'https://www.mensjournal.com/news/florida-woman-arrested-on-dui-charge-at-school-pickup-says-trump-is-still-president',
+ 'image_prompt': 'Photorealistic, over-the-top afternoon scene in a Florida elementary school car pickup line: a long row of minivans under palm trees, a fictional deputy leaning '
+                 'toward the window of a small gray hatchback holding up a giant wristwatch, the fictional driver inside gesturing confidently, a crossing guard with a stop '
+                 'paddle staring in disbelief, golden light, cinematic movie-still lighting, invented fictional people only, no children visible, no logos, no readable text'},
 {'date': '2026-11-17',
  'place': 'DeLand',
  'county': 'Volusia',

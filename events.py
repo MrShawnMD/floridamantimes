@@ -6,6 +6,26 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2026-12-12',
+ 'end': '2026-12-12',
+ 'name': 'Seminole Hard Rock Winterfest Boat Parade (55th annual)',
+ 'city': 'Fort Lauderdale',
+ 'emoji': '🛥️',
+ 'tags': ['Boat Parade', 'Holiday Lights'],
+ 'blurb': '"The Most Spectacular Show on H2O": a 12-mile parade of lit-up yachts from Stranahan House down the New River and up the Intracoastal to Lake Santa Barbara in Pompano '
+          'Beach. Starts at 6 p.m. (non-motorized pre-show at 5:30). Bring patience; it takes about 2.5 hours to pass one spot.',
+ 'link': 'https://winterfestparade.com/events/the-seminole-hard-rock-winterfest-boat-parade',
+ 'confirmed': True},
+{'start': '2026-12-19',
+ 'end': '2026-12-19',
+ 'name': 'Cape Coral Holiday Boat-a-Long',
+ 'city': 'Cape Coral',
+ 'emoji': '🎄',
+ 'tags': ['Boat Parade', 'Free', 'Family'],
+ 'blurb': 'Free night at Four Freedoms Park on the Bimini Basin, 4-9 p.m.: food trucks, stage shows, crafts, Santa, a lighted boat parade, then a movie on a giant inflatable '
+          'screen. Bring a lawn chair. Boat owners register through Sea Tow.',
+ 'link': 'https://www.capecoral.gov/community/special_events/holiday_boat_a_long.php',
+ 'confirmed': True},
 {'start': '2027-01-09',
  'end': '2027-01-17',
  'name': 'Space Coast Renaissance Fair',

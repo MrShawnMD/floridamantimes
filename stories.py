@@ -12,6 +12,169 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'pinellas-election-activist-mailed-tracking-devices-voters-arrested',
+ 'title': 'Florida Man Mailed Tracking Devices to Voters to See Where They Ended Up. Deputies Say That Part Is a Felony.',
+ 'dek': 'The tracker looked like a poker chip. One couple learned about it when their phone warned them they were being followed.',
+ 'category': 'Florida Man',
+ 'location': 'Pinellas County',
+ 'date': '2026-12-10',
+ 'emoji': '📍',
+ 'color': '#7c3aed',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a sunny Pinellas County Florida kitchen: a fictional retired couple in tropical shirts staring in shock at a smartphone '
+                 'screen glowing with a big red map pin alert, an opened plain envelope on the counter with a small flat round chip the size of a poker chip spilling out of it '
+                 "like a tiny alien artifact, a Sam's-Club-style bulk pack of paper towels beside it, palm trees outside the window, dramatic spotlight on the chip, cinematic "
+                 'movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'A 54-year-old Pinellas County election activist was arrested Dec. 9 and charged with one felony count of installing or using a tracking device, after investigators say '
+          'he mailed small trackers to voter addresses "to see where they ended," the Tampa Bay Times reported. One couple found out when a phone alert told them a tracker was '
+          'nearby and its owner could see their location. Bond was set at $5,000.',
+ 'body': ['Most people who want to know where their mail goes use the tracking number. A Pinellas County man, investigators say, skipped that step and mailed the tracker itself.',
+          "A 54-year-old self-described election integrity activist was arrested by the Pinellas County Sheriff's Office on Wednesday, Dec. 9, accused of mailing tracking devices "
+          "to voters' homes, the Tampa Bay Times reported. He faces one felony count of installing or using a tracking device or tracking application.",
+          '## The envelope',
+          'According to the Times, a Pinellas woman received a letter back in December 2025 with his name as the return address. She had never met him.',
+          "She and her companion took the mail along on a trip to Sam's Club and then back home. That is when his phone spoke up: it alerted him that a tracking device was nearby "
+          'and that its owner could see their location, the Times reported. Nothing ruins a bulk paper towel run quite like that.',
+          'Prosecutor Kendall Davidson of the 6th Judicial Circuit described the gadget to the Times as a small, flat chip that "looked like a round poker chip."',
+          '## The explanation',
+          'According to a Florida Department of Law Enforcement affidavit cited by the Times, the man met with FDLE agents in April 2026 and admitted mailing several trackers to '
+          '"some voter addresses." His stated goal was to "see where they ended," part of what the affidavit calls his own "investigation" into concerns about vote-by-mail '
+          'ballots. He told investigators the trackers worked with both Android and Apple phones.',
+          'Only one recipient reported a tracker to authorities, the Times reported. The rest are, presumably, still wherever they ended.',
+          'He is not a stranger to Pinellas politics. The Times reported he has run for county supervisor of elections, challenged U.S. Sen. Ashley Moody this year, and has sued '
+          'the county elections office several times. His long-running claims about the 2020 election have been repeatedly disputed by election experts, the Times noted.',
+          '## What Florida law says',
+          'Florida law bars installing or using a tracking device or tracking app on someone without their consent. The charge here is a felony, and the Times reported it carries '
+          'up to five years in prison and a $5,000 fine. Bond was set at $5,000, and he was scheduled to see a judge the same day.',
+          'Experts agree: if your research method triggers a "someone is tracking you" alert on a stranger\'s phone, the research method may need work.',
+          '## The bottom line',
+          'Mail ballots in Florida have official tracking, run by the elections office. Poker chips do not. He is presumed innocent until proven guilty, and the one tracker we '
+          'know about finally ended up exactly where everyone could see it: in an arrest affidavit.'],
+ 'sources': [('Tampa Bay Times (via Yahoo News)', 'https://www.yahoo.com/news/politics/articles/florida-election-activist-mailed-tracking-165141892.html')],
+ 'source_name': 'Tampa Bay Times',
+ 'source_url': 'https://www.yahoo.com/news/politics/articles/florida-election-activist-mailed-tracking-165141892.html'},
+{'slug': 'palm-beach-par-3-golf-course-surface-to-air-missiles-g20',
+ 'title': "Palm Beach's Par 3 Golf Course Is Getting Two Surface-to-Air Missile Systems for the Holidays",
+ 'dek': 'The town council said yes unanimously. The mayor called Palm Beach "the safest place on the planet." The golfers were not polled.',
+ 'category': 'Wild Florida',
+ 'location': 'Palm Beach, Palm Beach County',
+ 'date': '2026-12-10',
+ 'emoji': '🚀',
+ 'color': '#0f766e',
+ 'image_prompt': 'Photorealistic, over-the-top sunny scene at a manicured oceanfront Florida par-3 golf course: two hulking olive-drab military air-defense launcher vehicles '
+                 'parked side by side on the sand behind a temporary chain-link fence with a small white tent and a humming generator, a fictional golfer in pastel pants and a '
+                 'visor frozen mid-swing on the green staring at them, golf cart parked nearby, turquoise Atlantic waves and swaying palms, a giant Christmas wreath hung on the '
+                 'fence, cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'The Palm Beach Town Council unanimously approved an agreement on Dec. 9 letting the federal government place up to two air-defense missile systems on the beach at the '
+          'town-owned Par 3 Golf Course from Dec. 12 through Jan. 3, WPBF and WFLX reported. The Defense Department and Secret Service asked for the spot as security for the '
+          "president's holiday stay at Mar-a-Lago and the Dec. 14-15 G20 summit at Trump National Doral.",
+ 'body': ['Some Florida towns put up inflatable Santas on public land for the holidays. Palm Beach is putting up surface-to-air missiles.',
+          'The Palm Beach Town Council voted unanimously on Wednesday, Dec. 9, to let the federal government station up to two air-defense weapon systems on the beach at the '
+          "town's Par 3 Golf Course, 2345 South Ocean Boulevard, WFLX reported. The spot is about 3.5 miles south of Mar-a-Lago.",
+          '## The setup',
+          'According to WFLX, the agreement allows two systems placed side by side, plus temporary fencing, a tent, a generator and a radio antenna. Military personnel will reach '
+          'the site through Phipps Ocean Park. Installation could start as early as Friday night, Dec. 11, and the deal runs through Jan. 3.',
+          'WPBF reported the systems are designed to defend against aerial threats, including aircraft and drones. It is the first placement on town-owned land, the station '
+          'reported. Systems are already parked on a barge in the Lake Worth Lagoon west of Mar-a-Lago, according to WFLX, and others have been positioned near the airport during '
+          'presidential visits.',
+          '## Why now',
+          "The U.S. Department of Defense and the Secret Service requested the placement for the president's roughly three-week holiday stay at Mar-a-Lago and the G20 summit, "
+          'scheduled for Dec. 14-15 at Trump National Doral, WFLX reported.',
+          "The fine print reads like the world's most intense HOA agreement. The systems stay loaded at all times, with personnel on site around the clock and a fence keeping "
+          'people back, according to WFLX. The Army is responsible for any property damage and must report malfunctions to the town. And if weather or beach erosion becomes a '
+          'problem, the systems would not be deployed or would be removed. Even missile launchers in Florida have to respect the tide chart.',
+          '## The town reacts',
+          'Mayor Danielle Moore backed the deal, saying Palm Beach is "now the safest place on the planet," according to WFLX. Council member Julie Araskog raised concerns about '
+          'weapons in the community, the generator and fueling, and whether the arrangement could become permanent. The agreement does not allow a permanent installation, WFLX '
+          'reported.',
+          'At public comment, one man said he supports whatever it takes to protect the president, while a woman worried about safety and about normalizing weapons for children, '
+          'the station reported.',
+          '## The bottom line',
+          'The Par 3 is a short course. It now has the longest range in Florida. Golfers are advised to play through, quickly, and to not, under any circumstances, hook one over '
+          'the fence.'],
+ 'sources': [('WFLX', 'https://www.wflx.com/2026/12/10/palm-beach-approves-up-2-missile-defense-systems-town-property-through-jan-3/'),
+             ('WPBF', 'https://www.wpbf.com/article/florida-palm-beach-missile-systems-g20-trump/74656619'),
+             ('CBS12', 'https://cbs12.com/news/local/missile-launchers-near-mar-a-lago-spark-mixed-reaction-in-palm-beach-florida-news-local-news-mar-a-lago-g20-summit')],
+ 'source_name': 'WFLX',
+ 'source_url': 'https://www.wflx.com/2026/12/10/palm-beach-approves-up-2-missile-defense-systems-town-property-through-jan-3/'},
+{'slug': 'grady-judd-sheriff-on-the-shelf-doll-2026-polk',
+ 'title': "Florida Sheriff Is Selling a $24.95 Doll of Himself So 'Little Grady' Can Watch Your Kids",
+ 'dek': 'It comes with a Santa hat and a cowboy hat. The cabbage shirt is sold separately.',
+ 'category': 'Florida Man',
+ 'location': 'Polk County',
+ 'date': '2026-12-10',
+ 'emoji': '🤠',
+ 'color': '#15803d',
+ 'image_prompt': 'Photorealistic, over-the-top cozy Florida living room at night decorated for Christmas: a small plush doll of a fictional silver-haired sheriff in a green '
+                 'uniform and Santa hat perched on a bookshelf, its eyes seeming to follow two fictional kids in pajamas tiptoeing toward a cookie jar, a tiny cowboy hat resting '
+                 'next to the doll, glowing tree lights and a palm tree visible through the window, dramatic spotlight on the doll like a surveillance camera, cinematic '
+                 'movie-still lighting, invented fictional people only, not a real person, no logos, no readable text',
+ 'quick': 'Polk County Sheriff Grady Judd announced a limited-edition "Sheriff on the Shelf" doll of himself for the 2026 holidays, the Tampa Bay Times reported. It sells for '
+          "$24.95, comes with a Santa hat and a cowboy hat, and all net proceeds go to Polk Sheriff's Charities, which buys Christmas gifts for families in need, among other "
+          'causes.',
+ 'body': ["The Elf on the Shelf reports to Santa. The Sheriff on the Shelf, apparently, reports to the Polk County Sheriff's Office.",
+          'Polk County Sheriff Grady Judd has unveiled this year\'s "Sheriff on the Shelf," a collectible figure of himself, in a video on his social media, the Tampa Bay Times '
+          'reported. His pitch to parents, from the Facebook caption: "We guarantee your kids will behave with little Grady watching over them."',
+          '## What you get',
+          "The doll sells for $24.95 through the sheriff's merch website, made by Bagley Branded Products, according to the Times. It comes with two interchangeable hats: a Santa "
+          'hat for the season and, as Judd put it, "a cowboy hat for the rest of the year."',
+          'That is the key innovation here. The Elf goes back to the North Pole on Dec. 26. Little Grady is a 12-month commitment.',
+          'The same website sells shirts, hats and drinkware, the Times reported, including a shirt showing Judd as a cabbage with the slogan "Did you hear me? I don\'t chew my '
+          'cabbage twice." Polk County residents will recognize the phrase. Everyone else should take it as a warning.',
+          '## Where the money goes',
+          "All net proceeds go to Polk Sheriff's Charities, Judd said, according to the Times. The charity buys Christmas gifts for families in need, provides youth sports "
+          "jerseys, supports domestic violence victim organizations and helps the agency's K-9 unit, another report on the 2026 doll said. The sheriff's office is also asking "
+          'buyers to share photos of the doll "spreading holiday cheer."',
+          '## A Polk County tradition',
+          'This is not little Grady\'s first deployment. The doll first showed up in 2021, when ClickOrlando reported "there\'s a new sheriff in town," and FOX 35 reported a '
+          'previous batch sold out within 24 hours. It has returned for the holidays since.',
+          'Judd is famous for his blunt press conferences and his warnings to would-be criminals. So it is fitting that his holiday merch is essentially a press conference you '
+          'can put on a mantel.',
+          '## The bottom line',
+          'Your kids can try to sneak a cookie at midnight. But somewhere on the bookshelf, under a tiny Santa hat, little Grady has already seen it. And he does not chew his '
+          'cabbage twice.'],
+ 'sources': [('Tampa Bay Times (via Yahoo News)', 'https://www.yahoo.com/lifestyle/family-relationships/articles/grady-judd-debuts-sheriff-shelf-110000454.html'),
+             ('Yahoo News: Grady Judd brings back Sheriff on a Shelf for 2026', 'https://www.yahoo.com/news/articles/grady-judd-brings-back-sheriff-211459547.html'),
+             ('ClickOrlando (2021)', 'https://clickorlando.com/news/local/2021/12/14/move-over-elf-on-the-shelf-theres-a-new-sheriff-in-town')],
+ 'source_name': 'Tampa Bay Times',
+ 'source_url': 'https://www.yahoo.com/lifestyle/family-relationships/articles/grady-judd-debuts-sheriff-shelf-110000454.html'},
+{'slug': 'texas-man-rides-tormenta-roller-coaster-1000-times-six-flags',
+ 'title': 'Texas Man Rides the Same Roller Coaster 1,000 Times in Four Months. Next Goal: 10,000.',
+ 'dek': 'Up to 25 rides a night after work, about 50 hours total. On ride No. 1,000, he had the whole train to himself.',
+ 'category': 'Across America',
+ 'state': 'Texas',
+ 'location': 'Arlington, Texas',
+ 'date': '2026-12-10',
+ 'emoji': '🎢',
+ 'color': '#ea580c',
+ 'image_prompt': 'Photorealistic, over-the-top night scene at a theme park: a giant towering roller coaster with a massive vertical loop lit up against a purple sky, a single '
+                 'fictional young man alone in the front row of an otherwise empty train, arms raised in triumph, hair blown straight back, while a fictional park crew below '
+                 'unrolls a huge celebratory banner and holiday lights twinkle on the midway, cinematic movie-still lighting, invented fictional people only, no logos, no '
+                 'readable text',
+ 'quick': "Braden Crowley, a North Texas season pass holder, rode Six Flags Over Texas' new Tormenta Rampaging Run roller coaster for the 1,000th time this week, about four "
+          'months after it opened in July, WFAA reported. He rode up to 25 times a night after work, about 50 hours in all, and the park president handed him a banner. He says he '
+          'will take a break, then aim for 10,000.',
+ 'body': ['Most people ride a new roller coaster once, scream, buy the photo and go home. Braden Crowley rode one a thousand times.',
+          'Crowley, a season pass holder from North Texas, celebrated his 1,000th ride on Tormenta Rampaging Run at Six Flags Over Texas in Arlington this week, WFAA reported. He '
+          'started in July, when the ride opened, and hit four digits in about four months.',
+          '## How it started',
+          'Like most bad ideas and great stories, it started with friends joking around. According to WFAA, his buddies kidded about riding it 1,000 times. Crowley took that as a '
+          'dare.',
+          'He rode after work, up to 25 times a night, the station reported. All told he spent about 50 hours on the ride itself. MYK104 compared the total distance to driving '
+          'from Dallas-Fort Worth to Denver, which is a long way to go without ever leaving Arlington.',
+          '## The ride',
+          'Tormenta is no kiddie coaster. It stands more than 300 feet tall, tops out near 90 mph, and broke six world records when it opened, WFAA reported. Crowley still thinks '
+          'it holds up: "It\'s still just as fun as it was the first time," he told the station.',
+          'He also admitted it was "one of the most taxing things I\'ve done mentally and physically." Your inner ear agrees.',
+          '## The 1,000th lap',
+          'For the big milestone, he had the whole train to himself, according to WFAA. Park president Pete Carmichael presented him with a banner, the station reported.',
+          "## What's next",
+          'Crowley plans to take a break. Then, he told WFAA, "Ten thousand doesn\'t seem that far."',
+          'Florida, home of the theme park, would like to point out that it has more coasters per square mile than Texas has opinions. But nobody here has done 1,000 laps on one '
+          'yet. Texas, you got this one. For now.'],
+ 'sources': [('WFAA (via Yahoo)', 'https://www.yahoo.com/lifestyle/food-drink/articles/north-texas-man-rides-six-175643570.html'),
+             ('MYK104', 'https://myk104.com/8557/fort-worth-man-rides-six-flags-tormenta-1000-times/')],
+ 'source_name': 'WFAA',
+ 'source_url': 'https://www.yahoo.com/lifestyle/food-drink/articles/north-texas-man-rides-six-175643570.html'},
 {'slug': 'miami-pig-pardon-jason-lucia-gta-vi-grand-theft-lechon',
  'title': "Miami Pardons Two Pigs Named Jason and Lucia, After the Grand Theft Auto VI Outlaws",
  'dek': 'The theme was "Grand Theft Lechón." The sentence: a lifetime of sanctuary living and zero wanted stars.',
