@@ -12,6 +12,102 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'viera-hoa-christmas-light-show-millbrook-manor-obnoxious-to-the-eye',
+ 'title': "HOA Lawyer Calls Viera Family's Christmas Light Show 'Obnoxious to the Eye'",
+ 'dek': 'Five years of Millbrook Manor, one cease-and-desist letter, and a neighbor who says the only thing jammed on that street is the holiday spirit.',
+ 'category': 'Wild Florida',
+ 'location': 'Viera, Brevard County',
+ 'date': '2026-12-10',
+ 'emoji': '🎄',
+ 'color': '#b91c1c',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene in a tidy Florida suburban cul-de-sac with palm trees: one single-story stucco house blazing with an '
+                 'absurd amount of Christmas lights, glowing arches over the driveway, light-up reindeer and a giant inflatable snowman in flip-flops, while a fictional '
+                 'stern man in a suit and reading glasses stands at the edge of the driveway holding up a thick legal envelope like a stop sign, his face lit red and '
+                 'green, a few fictional neighbors in shorts and Santa hats watching from golf carts with cups of cocoa, cinematic movie-still lighting, invented '
+                 'fictional people only, no logos, no readable text',
+ 'quick': 'A lawyer for the Trasona East homeowners association in Viera sent Angelica and Gerardo Garcia a cease-and-desist letter over Millbrook Manor, their '
+          'five-year-old holiday display, calling it a nuisance after advertised public viewings drew visitors and complaints, FOX 35 and Florida Today reported. The '
+          "family says the HOA skipped straight to an attorney, and some neighbors say there is no traffic problem at all. The display's future is still uncertain.",
+ 'body': ['Every Florida neighborhood has one house that goes all in for the holidays. In one Viera subdivision, that house now has a legal file.',
+          'A lawyer representing the Trasona East homeowners association has sent Angelica and Gerardo Garcia a cease-and-desist letter over Millbrook Manor, the '
+          'holiday display the couple has run from their Viera home for five years, FOX 35 Orlando and Florida Today reported. According to FOX 35, the letter calls the '
+          'light show a nuisance and describes it as "obnoxious to the eye."',
+          '## What the letter says',
+          "The HOA's complaint is less about the lights than about the crowds. According to FOX 35, the letter says publicly advertised viewings drew visitors into the "
+          "community, causing overcrowding and complaints from homeowners, and amounted to an unreasonable interference with neighbors' enjoyment of the neighborhood. "
+          'It orders the family to stop any future viewing activity that causes that disruption.',
+          "Florida Today reported that the letter leans on two parts of the neighborhood's covenants. One covers advertising the property for public viewing and asking "
+          'visitors for donations. The other is the nuisance clause, covering the overcrowding and the complaints.',
+          'Here is the twist. The letter says the violation happened around Halloween, when the Garcias run their other big seasonal display, and that it has already '
+          'been corrected, Florida Today reported. Its stated goal is making sure it does not happen again. In other words, the HOA is lawyering up against a crowd it '
+          'says is already gone.',
+          "## The family's side",
+          'Angelica Garcia told FOX 35 the association never tried a friendly conversation first and went straight to an attorney. She said the family is not trying to '
+          'cause problems. According to FOX 35, the Garcias have switched the lights on only a couple of times this December and still worry they could face penalties.',
+          "On social media, the Garcias asked supporters to contact the HOA's management company, sign an online petition open to residents, and share their memories of "
+          'the display, while keeping every message respectful, Florida Today reported. The homeowners are also looking into what recourse they have.',
+          'Mock-serious note to every HOA in the state: when your own residents are drafting petitions to keep the Christmas lights on, you may have lost the room.',
+          '## The neighbors weigh in',
+          "Not every neighbor is on the association's side. Fred Roth told FOX 35 that there is never a traffic jam, that the complaints are unfair, and that the "
+          'neighbors who complained are being Scrooges at Christmas. Vikki Papagno questioned whether the fight is worth it, noting that drivers have other routes '
+          'through the development.',
+          "FOX 35 said neither the HOA's attorney nor the property management team responded before its story ran, and Florida Today said it could not reach the HOA "
+          'either.',
+          '## What happens next',
+          'Neither outlet reported any fines or deadline, and some commenters online have suggested the show could survive with a few tweaks, Florida Today reported. '
+          'For now, Millbrook Manor sits in holiday limbo: decorated, mostly dark, and waiting to see whether the covenant committee has a heart that can grow three '
+          'sizes.',
+          'It is a very Florida standoff. Outside, it is shorts weather and the reindeer are sweating. Inside the mailbox, there is a letter that says a little too much '
+          'Christmas is a violation.'],
+ 'sources': [('FOX 35 Orlando', 'https://www.fox35orlando.com/news/scrooges-christmastime-hoa-tells-viera-family-shut-down-christmas-light-show-yard'),
+             ('Florida Today (via Yahoo News)', 'https://www.yahoo.com/news/articles/viera-holiday-display-limbo-hoa-191209071.html')],
+ 'source_name': 'FOX 35 Orlando',
+ 'source_url': 'https://www.fox35orlando.com/news/scrooges-christmastime-hoa-tells-viera-family-shut-down-christmas-light-show-yard'},
+{'slug': 'mermaid-freedives-ss-united-states-reef-destin-one-breath',
+ 'title': 'Mermaid in a Full Tail Freedives the SS United States Reef Off Destin on One Breath',
+ 'dek': "The ocean liner was sunk as the world's largest artificial reef on Veterans Day. Less than a month later, it got its first mermaid.",
+ 'category': 'Wild Florida',
+ 'location': 'Destin-Fort Walton Beach',
+ 'date': '2026-12-10',
+ 'emoji': '🧜',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top underwater scene in the clear blue-green Gulf of Mexico: a fictional freediver woman in a shimmering teal mermaid tail '
+                 'gliding gracefully above the enormous sunken railings and exterior staircases of a giant 1950s ocean liner lying on the sea floor, its two huge '
+                 'funnels fading into the blue below, schools of silver fish swirling around her, a second fictional safety diver watching from a distance, shafts of '
+                 'sunlight streaming down from the hazy surface, cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'A Fairhope, Alabama, freediver who performs as the Gulf Coast Mermaid became the first mermaid to dive the SS United States artificial reef on Dec. 5, '
+          "swimming down to the sunken liner's upper decks about 60 feet deep in a full tail on a single breath, Get the Coast and The National Desk reported. The "
+          "990-foot ship was sunk about 22 nautical miles southwest of Destin-Fort Walton Beach in November to become the world's largest artificial reef.",
+ 'body': ['Most divers visit a shipwreck with an air tank, fins and a buddy. One Gulf Coast performer brought a buddy and a mermaid tail, and left the air tank at home.',
+          'On Saturday, Dec. 5, a freediver who goes by LaJoy and performs as the Gulf Coast Mermaid became the first mermaid to dive the SS United States artificial '
+          'reef off Destin-Fort Walton Beach, Get the Coast and The National Desk reported. She did it in a full mermaid tail, on one breath.',
+          '## The ship',
+          'This is not just any wreck. The SS United States is a 990-foot ocean liner built in 1952, and it still holds the transatlantic speed record for an ocean '
+          'liner, according to the reports. After final preparations in Mobile, Alabama, it was sunk in November, deployed on Veterans Day about 22 nautical miles '
+          "southwest of Destin-Fort Walton Beach. It is now described as the world's largest artificial reef.",
+          "The ship's uppermost decks sit about 55 to 60 feet below the surface, and the hull rests on the bottom at around 180 feet, Get the Coast reported. It is "
+          'expected to become marine habitat and a landmark for recreational and technical divers.',
+          'Translation for anyone who has only ever been underwater in a hotel pool: 60 feet is roughly a six-story building, straight down, holding your breath.',
+          '## The dive',
+          "According to Get the Coast, LaJoy headed out into the Gulf through dense morning fog. Then she descended to the liner's upper structures, about 60 feet down, "
+          "and glided over its railings and exterior staircases. Underwater footage shows her swimming above the old ship's decks, The National Desk reported.",
+          'The expedition was planned and led by freediving instructor David Cobiella of AquaTrek Expeditions, according to the reports. LaJoy said a wreck dive like '
+          'this in a tail takes advanced breath-hold training, precise buoyancy control and dedicated safety support, Get the Coast reported.',
+          'Mock-serious reminder for the rest of us: do not try this at home, and you do not have a home that is 22 miles offshore anyway.',
+          '## Who is the Gulf Coast Mermaid?',
+          'LaJoy is based in Fairhope, Alabama, and is a PADI freediver and PADI Advanced Mermaid Instructor, according to Get the Coast. Yes, that is a real '
+          'certification. She uses daily breathwork, freedive training and underwater performance to show off natural springs and historic dive sites along the Alabama '
+          'and Florida Gulf Coast.',
+          'Florida, of course, has a long relationship with mermaids, from roadside spring shows to theme-park lagoons. But this is a different job description: no '
+          'glass tank, no audience in folding chairs, just open Gulf water and a 74-year-old ocean liner.',
+          '## What happens next',
+          'The SS United States spent decades carrying passengers across the Atlantic faster than any liner before or since. Now it carries fish, divers and, at least '
+          'once, a woman in a tail who held her breath long enough to say hello.',
+          'Speed record holder above water. Mermaid hangout below it. Some ships just know how to retire in Florida.'],
+ 'sources': [('Get the Coast', 'https://getthecoast.com/freediver-becomes-first-mermaid-to-dive-the-ss-united-states-artificial-reef/'),
+             ('The National Desk', 'https://thenationaldesk.com/news/offbeat/gulf-coast-mermaid-becomes-first-mermaid-to-dive-historic-ss-united-states-reef')],
+ 'source_name': 'Get the Coast',
+ 'source_url': 'https://getthecoast.com/freediver-becomes-first-mermaid-to-dive-the-ss-united-states-artificial-reef/'},
 {'slug': 'pinellas-election-activist-mailed-tracking-devices-voters-arrested',
  'title': 'Florida Man Mailed Tracking Devices to Voters to See Where They Ended Up. Deputies Say That Part Is a Felony.',
  'dek': 'The tracker looked like a poker chip. One couple learned about it when their phone warned them they were being followed.',

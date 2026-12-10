@@ -7,6 +7,20 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-04',
+ 'place': 'Cape Coral',
+ 'county': 'Lee',
+ 'emoji': '🎁',
+ 'headline': "Lowe's staff say he worked the gift card rack with a folder. Police say 79 of the cards had fake barcodes stuck on them.",
+ 'blurb': 'Cape Coral police say the man swapped tampered gift cards, fitted with barcode overlays that send the money to the scammer once activated, onto displays at '
+          "two Lowe's stores. Officers stopped his SUV leaving the Southwest 25th Lane store and recovered 79 cards worth about $15,800, WBBH reported.",
+ 'charge': 'Fraud, grand theft, driving without a valid license',
+ 'source_name': 'WBBH Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/cape-coral-gift-card-fraud-arrest/74654137',
+ 'image_prompt': 'Photorealistic, over-the-top scene in the bright aisle of a big home-improvement store at Christmastime: a fictional man in a polo shirt crouched '
+                 'secretively at a spinning gift card display, a thick binder folder open in his arms bursting with dozens of blank colorful cards, while two fictional '
+                 'store employees in aprons peek around the end of an aisle of paint cans with narrowed eyes, a Florida palm tree poinsettia display nearby, cinematic '
+                 'movie-still lighting, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-09',
  'place': 'Pinellas County',
  'county': 'Pinellas',
