@@ -12,6 +12,103 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'cape-coral-fake-cia-agent-walks-into-police-interview-gold-bar-scam',
+ 'title': "Fake 'CIA Agent' Shows Up to Cape Coral Scam Victim's Home While Real Police Are Inside",
+ 'dek': 'She came with fresh "warrants," a badge on a lanyard and a mobile printer. Cape Coral detectives were already in the living room.',
+ 'category': 'Wild Florida',
+ 'location': 'Cape Coral, Lee County',
+ 'date': '2026-12-11',
+ 'emoji': '🕵️',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top scene at the front door of a tidy Florida ranch house with a palm tree and a screened lanai: a fictional woman in a dark '
+                 'blazer and sunglasses proudly holding up a homemade-looking badge on a lanyard and a stack of official-looking papers, freezing mid-step as the door '
+                 'swings open to reveal two fictional uniformed police officers and a detective with a notepad staring back at her, a small mobile printer tucked under '
+                 'her arm, a gold bar glinting from her tote bag, golden late-afternoon Florida light, cinematic movie-still lighting, invented fictional people only, '
+                 'no logos, no readable text',
+ 'quick': 'Cape Coral police say a 27-year-old woman carrying a badge that called her an "active field agent for the CIA" walked into a scam victim\'s home on '
+          'Wednesday, Dec. 9, while officers were there interviewing the victim about losing more than $1.5 million. She was arrested and charged with impersonating a '
+          'federal officer, WBBH and FOX 13 reported. The victim had handed $550,000 in gold bars to a stranger at a 7-Eleven and sent about $1 million in '
+          'cryptocurrency, police say.',
+ 'body': ['Some criminals case the joint first. Some watch the house for days. And some, police say, ring the doorbell while the cops are sitting on the couch.',
+          "On Wednesday, Dec. 9, Cape Coral officers were at a resident's home doing a follow-up interview about a fraud that had drained more than $1.5 million. Then a "
+          '27-year-old woman showed up with more paperwork for the victim, WBBH reported. She was not expecting the audience.',
+          '## The scam',
+          "According to Cape Coral police, it started with a call from someone claiming to be with American Express. The caller said an account opened in the victim's "
+          'name had been used to buy eight firearms and 10 boxes of ammunition.',
+          'The victim was then handed off to a person posing as an FBI agent, who said there was a money laundering warrant out for them. The fake agent told the victim '
+          "to buy a new cellphone and send photos of their passport, driver's license, home and vehicle, police said.",
+          "Then came the gold. At the fake agent's direction, the victim bought $550,000 in gold bars and handed them to a man at a 7-Eleven on Pine Island Road, "
+          'according to police. WBBH reported he put the bars in a backpack and left.',
+          'The victim was also told several times to turn money into cryptocurrency and send it to a digital wallet they could not access. Police say about $1 million '
+          'more disappeared that way.',
+          'A quick public service announcement, delivered with the straight face it deserves: no real federal agency collects gold bars outside a convenience store. Not '
+          'even one with good Slurpees.',
+          '## The house call',
+          'Officers first went to the home around 7 p.m. Monday, FOX 13 reported. Two days later, with police back for the follow-up, the woman arrived. WBBH reported '
+          'she told them she was delivering more paperwork and claimed the victim would be arrested if they did not comply.',
+          'Officers spotted what looked like fraudulent federal paperwork with an official seal in her vehicle, police said. Detectives brought her in for an interview '
+          'and searched the car.',
+          '## What was in the car',
+          'Inside, police say, they found two cellphones, a laptop, a mobile printer and two documents with New York State insignia referring to a freeze warrant and an '
+          "arrest warrant, both bearing the victim's name and license number.",
+          'There was also a lanyard with a badge carrying her photo. It identified her, under a different name, as an "active field agent for the CIA."',
+          'A mobile printer is a bold piece of spy gear. James Bond had an exploding pen. This operation apparently had a portable inkjet and a dream.',
+          'According to WBBH, she told officers that someone claiming to be a federal agent had contacted her and told her to fly across several states to serve people '
+          'with the papers. She said she had done it several times, was being constantly monitored and had to check in regularly.',
+          '## What happens next',
+          'She was booked into the Lee County Jail on a felony charge of impersonating a federal officer, according to police and FOX 13.',
+          'The investigation is still open. Police have not identified the man who took the gold at the 7-Eleven or the people who made the first calls, and detectives '
+          'say they are following leads.',
+          'A rule of thumb worth taping to the fridge: if a caller claiming to be a federal agent wants gold, gift cards or crypto, hang up and call your local police '
+          'department yourself.',
+          'She is presumed innocent until proven guilty. But as undercover work goes, walking into a room full of real police while wearing a homemade CIA badge is '
+          'about as covert as a golf cart in a Publix fire lane.'],
+ 'sources': [('WBBH Gulf Coast News', 'https://www.gulfcoastnewsnow.com/article/cape-coral-cia-agent-scam-arrest/74666755'),
+             ('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/fake-cia-agent-accused-scamming-florida-woman-out-1-5m-walks-police-interview-victims-home')],
+ 'source_name': 'WBBH Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/cape-coral-cia-agent-scam-arrest/74666755'},
+{'slug': 'jacksonville-winn-dixie-boa-constrictor-checkout-line-shopper',
+ 'title': 'Boa Constrictor Joins Jacksonville Winn-Dixie Checkout Line, Brushes Shopper Mid-Purchase',
+ 'dek': 'She came for groceries. She left for the ER, where staff checked her for venom. Boas do not have any, but try telling that to your heart rate.',
+ 'category': 'Wild Florida',
+ 'location': 'Jacksonville, Duval County',
+ 'date': '2026-12-11',
+ 'emoji': '🐍',
+ 'color': '#4d7c0f',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a bright, ordinary Florida grocery store checkout lane with a conveyor belt full of bread, bananas and a '
+                 'rotisserie chicken: a fictional middle-aged woman shopper leaping backward in shock, crashing into a shopping cart, as a huge patterned boa '
+                 'constrictor drapes over the shoulders of a fictional person standing behind her in line, its head reaching toward her arm, a fictional cashier frozen '
+                 'mid-scan, other fictional shoppers gasping, harsh fluorescent supermarket lighting with cinematic drama, invented fictional people only, no logos, no '
+                 'readable text',
+ 'quick': 'A shopper told News4JAX that a large boa constrictor brushed her arm while she waited to pay at the Winn-Dixie on Moncrief Road in Jacksonville. She said '
+          'people in line were carrying snakes, and she jumped, ran into a cart and later went to an emergency room, where she was tested for venom. Winn-Dixie says '
+          'employees asked for the animal to be removed once they knew it was there.',
+ 'body': ['Florida grocery lines come with hazards. Coupon disputes. The guy with 40 items in the express lane. The price check on a single lime. At one Jacksonville '
+          'Winn-Dixie, the hazard was a boa constrictor.',
+          'A shopper told News4JAX she was getting ready to pay for her groceries at the Winn-Dixie on Moncrief Road when she felt something brush her left forearm. She '
+          'turned around. It was a large constrictor, held by a young person in line behind her, with its head out and very much awake.',
+          '## The checkout',
+          'She jumped, tried to run and slammed into a grocery cart, according to News4JAX. The station reported she said an adult and a teenager were also in the '
+          'checkout line with snakes.',
+          'So to be clear, this was not one snake. This was a snake situation. Somewhere, a cashier was calmly asking, "Paper or plastic?" to a reptile.',
+          '## The ER trip',
+          'She told the station she was not sure whether the snake bit her. She went to an emergency room, where staff tested her for venom. She showed police a bruise '
+          'she said came from the needle marks at the hospital.',
+          'The incident report said a bite mark was not visible because she was wearing clothing, News4JAX reported.',
+          'For the record, boa constrictors are not venomous. They squeeze. Which is excellent news for science and very little comfort for a woman holding a loaf of '
+          'bread.',
+          '## The store responds',
+          "The shopper said signs at the store's entrance say pets are not allowed, and she told the station she holds Winn-Dixie responsible.",
+          'A Winn-Dixie spokesperson told News4JAX the company takes the incident seriously and that employees asked for the animal to be removed as soon as they '
+          'learned it was there.',
+          'News4JAX did not report any charges, and the article does not say who owned the snakes or what kind of snakes the others were.',
+          '## The aftermath',
+          'The shopper told the station she has been afraid of snakes since she was a kid, and this did not help.',
+          'Fair enough. Most of us have a grocery store fear: running out of the good Cuban bread, forgetting the reusable bags, the self-checkout yelling about an '
+          'unexpected item in the bagging area. She now has one the rest of us never considered. Unexpected item in the checkout area: a whole lot of snake.'],
+ 'sources': [('News4JAX', 'https://www.news4jax.com/news/local/2026/12/11/woman-says-boa-constrictor-slithered-onto-her-at-jacksonville-winn-dixie-checkout-line/')],
+ 'source_name': 'News4JAX',
+ 'source_url': 'https://www.news4jax.com/news/local/2026/12/11/woman-says-boa-constrictor-slithered-onto-her-at-jacksonville-winn-dixie-checkout-line/'},
 {'slug': 'gainesville-burrito-famous-rooftop-christmas-inflatables-code-violation',
  'title': 'Gainesville Tells Burrito Shop Its Rooftop Grinch Has to Go by Friday',
  'dek': "City code enforcement says the restaurant's holiday inflatables count as tethered promotional devices. The customers say there is no snow in Florida anyway.",

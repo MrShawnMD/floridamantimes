@@ -8,6 +8,46 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 
 ARRESTS = [
 {'date': '2026-12-09',
+ 'place': 'Cape Coral',
+ 'county': 'Lee',
+ 'emoji': '🕵️',
+ 'headline': 'She brought a "CIA" badge, fake warrants and a mobile printer to a scam victim\'s house. The real police were already inside.',
+ 'blurb': 'Cape Coral police say the 27-year-old woman showed up with more paperwork while officers were interviewing a resident who had lost more than $1.5 million in '
+          'gold bars and crypto to fake federal agents, WBBH reported.',
+ 'charge': 'Impersonating a federal officer (felony)',
+ 'source_name': 'WBBH Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/cape-coral-cia-agent-scam-arrest/74666755',
+ 'story': 'cape-coral-fake-cia-agent-walks-into-police-interview-gold-bar-scam'},
+{'date': '2026-12-11',
+ 'place': 'Pinellas Park',
+ 'county': 'Pinellas',
+ 'emoji': '🎮',
+ 'headline': 'Tased after a pickup truck break-in, he reportedly told officers at the hospital he had been playing Grand Theft Auto VI and wanted to do it in real life.',
+ 'blurb': "According to the arrest account reported by The Smoking Gun, the 29-year-old elbowed the truck's owner in the face and ran when officers arrived. Officers "
+          'noted he was intoxicated and asked whether he was having a bad dream.',
+ 'charge': 'Burglary of an unoccupied conveyance, battery, resisting arrest',
+ 'source_name': 'The Smoking Gun',
+ 'source_url': 'http://www.thesmokinggun.com/documents/bizarre/gta-reenactment-bust-385290',
+ 'image_prompt': 'Photorealistic, over-the-top night scene in a Florida strip-mall parking lot under orange sodium lights: a battered old pickup truck with its door '
+                 'ajar, a fictional young man in a hoodie frozen mid-stride with a dazed, video-game-glazed expression, glowing imaginary heads-up-display style shapes '
+                 'floating around him with no readable text, a fictional police officer approaching with a stun device, palm trees silhouetted against neon-pink sky, '
+                 'cinematic movie-still lighting, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-11',
+ 'place': 'North Port',
+ 'county': 'Sarasota',
+ 'emoji': '🍊',
+ 'headline': 'Police say a pair tried to return stolen citrus trees to the store. Loss prevention noticed, and the trees never made it back to the car.',
+ 'blurb': 'North Port police say store loss prevention caught the 55-year-old man and 56-year-old woman during the attempted return, and officers arrested them in the '
+          'parking lot as they loaded the trees. Police say they found drug paraphernalia in plain view and meth in the vehicle; the man was on probation for felony '
+          'retail theft.',
+ 'charge': 'Not specified by police (retail theft investigation; methamphetamine found)',
+ 'source_name': 'WWSB ABC7 Sarasota',
+ 'source_url': 'https://www.mysuncoast.com/2026/12/11/2-arrested-after-trying-return-stolen-citrus-trees-north-port-police-say/',
+ 'image_prompt': 'Photorealistic, over-the-top daytime scene in a sunny Florida garden-center parking lot: a fictional middle-aged man and woman hurriedly stuffing '
+                 'potted orange and lemon trees heavy with bright fruit into the back of a cramped hatchback, leaves sticking out the windows, a fictional store '
+                 'loss-prevention worker in a vest and a fictional police officer walking up behind them with arms crossed, rows of potted citrus trees and blue sky, '
+                 'cinematic movie-still lighting, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-09',
  'place': 'Orange City',
  'county': 'Volusia',
  'emoji': '💵',
