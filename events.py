@@ -6,6 +6,16 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2027-01-15',
+ 'end': '2027-01-31',
+ 'name': 'South Florida Fair: "Mythical" edition',
+ 'city': 'West Palm Beach',
+ 'emoji': '🐉',
+ 'tags': ['Fair', 'Livestock', 'Family'],
+ 'blurb': 'Seventeen days of midway rides, turkey legs and funnel cakes, plus livestock shows with more than 1,000 participants from 30 counties. The 2027 theme is '
+          'mythical creatures: dragons, mermaids and other legends. Florida already has the swamp monsters covered.',
+ 'link': 'https://www.thepalmbeaches.com/top-event/south-florida-fair',
+ 'confirmed': True},
 {'start': '2026-12-12',
  'end': '2026-12-12',
  'name': 'Seminole Hard Rock Winterfest Boat Parade (55th annual)',

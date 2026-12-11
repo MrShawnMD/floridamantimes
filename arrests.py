@@ -7,6 +7,58 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-09',
+ 'place': 'Orange City',
+ 'county': 'Volusia',
+ 'emoji': '💵',
+ 'headline': 'He showed up to collect a $22,000 cash package. The Uber driver who was supposed to deliver it had called the deputies instead.',
+ 'blurb': "The Volusia County Sheriff's Office says the money came from a woman fooled by a fake antivirus refund scam. The driver got suspicious, called law "
+          'enforcement, and deputies met the 40-year-old Titusville man at the Orange City drop-off, WKMG reported.',
+ 'charge': 'Organized scheme to defraud',
+ 'source_name': 'WKMG News 6',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/11/volusia-uber-driver-picks-up-over-22k-in-cash-thwarts-scam-deputies-say/',
+ 'story': 'uber-driver-22000-cash-scam-package-orange-city-arrest'},
+{'date': '2026-12-09',
+ 'place': 'Palm Beach Gardens',
+ 'county': 'Palm Beach',
+ 'emoji': '💇',
+ 'headline': 'Police say he insisted the salon canceled his wedding-day appointment. The salon had no record of it. Then came the voicemails.',
+ 'blurb': 'According to a police report cited by CBS12, the man left angry voicemails for a Palm Beach Gardens hair salon saying he would come speak to the manager and '
+          'threatening to blow the place up.',
+ 'charge': 'Threatening to bomb or discharge a destructive device',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/local/police-man-threatened-to-blow-up-salon-over-canceled-wedding-appointment-in-palm-beach-gardens-florida-crime-news',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a chic Florida hair salon with palm-frond wallpaper: a fictional stylist at the front desk holding an old '
+                 'answering-machine style phone away from her ear as cartoonish waves of angry noise burst out of it, the open appointment book on the desk completely '
+                 'blank, fictional clients in foil highlights and capes peeking over their magazines in alarm, cinematic movie-still lighting, invented fictional people '
+                 'only, no logos, no readable text'},
+{'date': '2026-12-09',
+ 'place': 'Boca Raton',
+ 'county': 'Palm Beach',
+ 'emoji': '📵',
+ 'headline': 'Her ex says she called him more than 4,000 times in about three months. After the court order, deputies say, she switched to blocked numbers.',
+ 'blurb': 'CBS12 reports the man documented 31 blocked calls, 20 voicemails and 8 texts after a no-contact injunction took effect in August. The 39-year-old Boca Raton '
+          'woman was booked Dec. 9 and held without bond.',
+ 'charge': 'Aggravated stalking, violating a domestic violence injunction (8 counts)',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/crime/boca-raton-woman-charged-with-stalking-after-repeatedly-contacting-ex-despite-injunction-31-blocked-calls-20-voicemails-8-text-messages-changed-numbers-florida-crime-news',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a Florida apartment at night: a fictional man sitting on his couch buried up to his shoulders in a mountain of '
+                 'ringing smartphones and old cordless phones, all screens glowing, more phones tumbling off the coffee table, his cat staring at him from the armrest, '
+                 'palm tree silhouettes outside the window, cinematic movie-still lighting, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-07',
+ 'place': 'Wimauma',
+ 'county': 'Hillsborough',
+ 'emoji': '🛁',
+ 'headline': "Deputies caught him mid-burglary, prying metal off the side of a house. Already in his haul: the homeowner's jacuzzi heater.",
+ 'blurb': 'Hillsborough deputies say the 46-year-old tried to run but was caught quickly on Noda Road. They say he had about $1,000 in property, including the heater he '
+          'pulled off the jacuzzi, a rebuild kit, an AC cooler and a blower, CBS12 reported.',
+ 'charge': 'Burglary of an unoccupied dwelling, burglary of an unoccupied structure',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/florida/man-accused-of-taking-1000-in-items-including-jacuzzi-heater-from-side-of-a-home-florida-news-florida-crime',
+ 'image_prompt': 'Photorealistic, over-the-top morning scene behind a rural Florida home with live oaks and Spanish moss: a fictional man in work gloves frozen '
+                 "mid-tiptoe, hugging a bulky jacuzzi heater unit with dangling wires, a leaf blower slung over his shoulder, while a fictional sheriff's deputy rounds "
+                 'the corner of the house, a bubbling hot tub steaming in the background, cinematic movie-still lighting, invented fictional people only, no logos, no '
+                 'readable text'},
 {'date': '2026-12-04',
  'place': 'Cape Coral',
  'county': 'Lee',

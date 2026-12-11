@@ -12,6 +12,226 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'gainesville-burrito-famous-rooftop-christmas-inflatables-code-violation',
+ 'title': 'Gainesville Tells Burrito Shop Its Rooftop Grinch Has to Go by Friday',
+ 'dek': "City code enforcement says the restaurant's holiday inflatables count as tethered promotional devices. The customers say there is no snow in Florida anyway.",
+ 'category': 'Wild Florida',
+ 'location': 'Gainesville, Alachua County',
+ 'date': '2026-12-11',
+ 'emoji': '🎄',
+ 'color': '#15803d',
+ 'image_prompt': 'Photorealistic, over-the-top late-afternoon scene on a busy Florida commercial road lined with palm trees: the flat roof of a small, cheerful burrito '
+                 'restaurant crowded with giant Christmas inflatables, including a towering green grumpy furry holiday villain figure, a puffy snowman in sunglasses and '
+                 'a wobbling reindeer, all tied down with ropes and swaying in the breeze, while a fictional city code inspector in a polo shirt and clipboard stares up '
+                 'at them from the parking lot, fictional customers holding foil-wrapped burritos watching and laughing, cinematic movie-still lighting, warm Florida '
+                 'sunset colors, invented fictional people only, no logos, no readable text',
+ 'quick': "Gainesville code enforcement told Burrito Famous on West University Avenue that the Christmas inflatables on its roof, including a Grinch, violate the city's "
+          'sign ordinance and must come down by Friday, WCJB TV20 reported. The ordinance bans moving signs and tethered inflatable promotional devices. The manager '
+          'says the restaurant will comply, while regulars told TV20 the city should leave the decorations alone.',
+ 'body': ['In most of America, the thing that ruins Christmas is a green, grumpy guy who hates the holidays. In Gainesville, the green guy is the one getting kicked '
+          'out.',
+          'Burrito Famous, a restaurant on West University Avenue, decorated its roof with Christmas inflatables this season, including a Grinch. On Wednesday, the '
+          "city's code enforcement office told the restaurant to take them down by Friday, WCJB TV20 reported.",
+          '## The violation',
+          'According to TV20, the notice cites Gainesville\'s sign ordinance, which prohibits "moving signs and tethered inflatable promotional devices." City officials '
+          'say the rooftop display falls under that rule.',
+          'In other words, a balloon Grinch tied to a burrito shop is, legally speaking, in the same family as the giant waving tube man at a used car lot. Somewhere a '
+          'wacky inflatable arm-flailing figure is feeling very validated.',
+          "TV20 said it asked Gainesville's Code Enforcement Division for more detail on the violation and how the ordinance applies, but had not heard back.",
+          '## The customers weigh in',
+          'A Facebook post about the order drew extra attention, and some people questioned why the city was spending its energy on holiday decorations, TV20 reported.',
+          'Regular customer Melinda Wilson told the station that if the decorations are tied down well, they should be allowed to stay. Anna Sorento, who says she eats '
+          'there at least once a week, had a simpler argument: there is no snow in Florida. Her advice to the city was to leave people alone.',
+          'It is a fair point. In a state where Santa arrives on a jet ski and the snowmen wear sunglasses, an inflatable on a roof may be the most wintry thing for 200 '
+          'miles.',
+          '## What happens next',
+          "The restaurant's manager told TV20 the business will comply with the city's request. No fines were mentioned.",
+          'This is not the first time a Florida holiday display has run into paperwork this month. In Viera, a homeowners association lawyer recently sent a family a '
+          "cease-and-desist letter over its Christmas light show. The Sunshine State's official holiday tradition appears to be the code citation.",
+          'So the Grinch is coming down. For once, he did not steal Christmas. The sign ordinance did.'],
+ 'sources': [('WCJB TV20', 'https://www.wcjb.com/2026/12/11/gainesville-restaurant-told-remove-rooftop-christmas-inflatables/')],
+ 'source_name': 'WCJB TV20',
+ 'source_url': 'https://www.wcjb.com/2026/12/11/gainesville-restaurant-told-remove-rooftop-christmas-inflatables/'},
+{'slug': 'hernando-beach-dump-truck-crushes-nuclear-density-gauge-hazmat',
+ 'title': 'Dump Truck Runs Over a Nuclear Gauge in Hernando Beach, Pops Out the Radioactive Part',
+ 'dek': 'A 200-foot hazmat perimeter, the state radiation team and a lot of very careful people with meters. Nobody was hurt.',
+ 'category': 'Wild Florida',
+ 'location': 'Hernando Beach, Hernando County',
+ 'date': '2026-12-11',
+ 'emoji': '☢️',
+ 'color': '#ca8a04',
+ 'image_prompt': 'Photorealistic, over-the-top dusk scene on a quiet residential street in a Florida coastal neighborhood with palm trees and canal homes: a big dump '
+                 'truck stopped in the road behind a flattened yellow equipment case, bright yellow caution tape stretched in a wide circle, fictional firefighters in '
+                 "full yellow hazmat suits holding radiation meters at arm's length, a fictional resident in flip-flops watching from a driveway holding a garden hose, "
+                 'flashing red and blue lights reflecting off the wet street, cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'A dump truck ran over a Troxler nuclear soil moisture and density gauge at Calienta Street and Shoal Line Boulevard in Hernando Beach shortly after 5 p.m. on '
+          'Dec. 10, crushing it and knocking its radioactive source out of its protective container, Tampa Bay 28 and the Hernando Sun reported. Hernando County Fire '
+          'Rescue set a 200-foot perimeter and the state health department packed up the source. No one was hurt and follow-up readings showed no remaining elevated '
+          'radiation.',
+ 'body': ['Every Florida neighborhood has its traffic hazards. Speed bumps. Golf carts. Sandhill cranes who believe they own the road. Hernando Beach briefly added one '
+          'more: radiation.',
+          'Shortly after 5 p.m. Thursday, Dec. 10, a dump truck ran over a Troxler nuclear soil moisture and density gauge at the intersection of Calienta Street and '
+          'Shoal Line Boulevard, Tampa Bay 28 reported. The impact crushed the gauge and pushed its radioactive source out of its protective container.',
+          '## Wait, what is a nuclear gauge?',
+          'It is a normal construction tool, despite the name. According to Tampa Bay 28, crews in construction and engineering use these gauges to measure how dense '
+          'and how wet the soil is. A small radioactive source inside does the measuring, tucked safely inside a shielded case.',
+          'The key words there are "inside" and "case." A dump truck tire tends to rearrange both.',
+          '## The response',
+          'Hernando County Fire Rescue arrived first and set up a safety perimeter, Tampa Bay 28 reported. Hazmat technicians took radiation readings, found elevated '
+          'levels, and widened the zone to a 200-foot perimeter, which shut down nearby roads for a while.',
+          "Then the Florida Department of Health's radiation specialists took over. According to the Hernando Sun, the state team took readings and safety-packaged the "
+          'radioactive material into a storage container for transport. Follow-up readings found no elevated radiation once the source was removed.',
+          'Picture the scene: a sleepy canal-front neighborhood at dinnertime, and a ring of professionals in protective gear pointing meters at the asphalt like they '
+          'are looking for a lost contact lens that glows.',
+          '## The good news',
+          'Officials told Tampa Bay 28 there were no injuries, no evacuations and no remaining radiation risk. All affected roads reopened.',
+          'Still unanswered, per Tampa Bay 28: how the gauge ended up in the road in the first place, and whether anyone is investigating. The reports did not say who '
+          'owned the gauge or the truck.',
+          '## What happens next',
+          'For Hernando Beach, life goes back to normal: fishing, boat ramps and the usual traffic hazards. The cranes, at least, are not radioactive.',
+          'Lesson for everyone hauling construction gear around Florida: the dump truck always wins. Strap down the nuclear stuff.'],
+ 'sources': [('Tampa Bay 28', 'https://www.tampabay28.com/news/region-citrus-hernando/dump-truck-crushes-radioactive-device-in-hernando-beach-prompting-hazmat-response'),
+             ('Hernando Sun', 'https://www.hernandosun.com/2026/12/11/dump-truck-runs-over-gauge-causes-hernando-beach-hazmat-situation/'),
+             ('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/firefighters-respond-crushed-radioactive-device-hernando-beach')],
+ 'source_name': 'Tampa Bay 28',
+ 'source_url': 'https://www.tampabay28.com/news/region-citrus-hernando/dump-truck-crushes-radioactive-device-in-hernando-beach-prompting-hazmat-response'},
+{'slug': 'uber-driver-22000-cash-scam-package-orange-city-arrest',
+ 'title': 'Florida Uber Driver Handed a $22,000 Cash Package Smells a Scam, Drives It Straight to the Cops',
+ 'dek': 'She thought the drop-off was Orange Park. It was Orange City, two and a half hours away, and the man waiting there got handcuffs instead of cash.',
+ 'category': 'Florida Man',
+ 'location': 'Orange City, Volusia County',
+ 'date': '2026-12-11',
+ 'emoji': '🚗',
+ 'color': '#1d4ed8',
+ 'image_prompt': 'Photorealistic, over-the-top night scene in a Florida neighborhood under streetlights and palm trees: a fictional woman rideshare driver leaning out '
+                 'of her car window holding up a thick rubber-banded envelope of cash with a sticky note, a knowing smile on her face, while in the background a '
+                 "fictional man in a hoodie freezes mid-step on a driveway as several fictional sheriff's deputies step out of the shadows with flashlights, cinematic "
+                 'movie-still lighting, dramatic blue and amber glow, invented fictional people only, no logos, no readable text',
+ 'quick': 'An Uber driver who picked up a package holding $22,000 in cash in Green Cove Springs grew suspicious and called law enforcement, and deputies arrested a '
+          "40-year-old Titusville man when he showed up at the Orange City drop-off Wednesday night, the Volusia County Sheriff's Office said, according to WKMG and "
+          'Action News Jax. The money came from a woman caught in a fake antivirus refund scam, and it was returned to her.',
+ 'body': ['Most Uber drivers worry about getting a one-star rating. Jessica Riner went for five stars from the sheriff.',
+          'Riner, an Uber driver who had just moved to Middleburg, accepted what looked like a simple package delivery. Inside, it turned out, was $22,000 in cash from '
+          'a scam victim. Instead of delivering it to the scammer, she called law enforcement, Action News Jax reported.',
+          '## The scam',
+          "According to the Volusia County Sheriff's Office, as reported by WKMG, it started with a fake McAfee virus protection renewal email. The victim called a "
+          'number to cancel the supposed subscription, and the scammer who answered asked for access to her computer and bank account.',
+          'Then came the classic twist. The scammer claimed she had been refunded $22,000 too much and needed to pay it back in cash. She withdrew the money from her '
+          'bank, WKMG reported.',
+          'Mock-serious public service announcement: no real company has ever accidentally refunded you $22,000 and then asked you to mail it back in a paper envelope.',
+          '## The red flags',
+          'Riner told Action News Jax that an older woman met her with the package: two bank withdrawal envelopes wrapped in a rubber band, with a sticky note showing '
+          'the amount. The sender was listed as "Larry."',
+          'She also noticed the drop-off was not Orange Park, as she first thought, but Orange City, about two and a half hours away. And she overheard a man on the '
+          'phone coaching the woman on what to do and say. Riner said she quietly asked if it was a scam. The woman replied that he had messed up and she had to send '
+          'the money back.',
+          'Riner drove off with the cash, then called law enforcement before she got far, Action News Jax reported.',
+          '## The arrest',
+          'Deputies set up at the drop-off address in Orange City. On Wednesday night, a 40-year-old Titusville man showed up expecting a package of money and met law '
+          "enforcement instead, WKMG reported. The sheriff's office posted body-camera video of the arrest.",
+          'In the release, the sheriff\'s office summed it up: "Good for her, because it was $22,000 cash from a scam victim."',
+          'He is charged with organized scheme to defraud, which Action News Jax described as a second-degree felony. In Florida, a second-degree felony can bring up to '
+          '15 years in prison and a $10,000 fine.',
+          '## What happens next',
+          'Law enforcement returned the money to the victim, Action News Jax reported. Riner said she is still in touch with the woman and the two plan to meet next '
+          'week for a thank-you.',
+          'Her advice to everyone else: be vigilant and trust your gut.',
+          'As always, the man arrested is presumed innocent until proven guilty in court. The scammers, meanwhile, have learned an expensive lesson about Florida '
+          'rideshare drivers: some of them read the sticky note.'],
+ 'sources': [('WKMG News 6', 'https://www.clickorlando.com/news/local/2026/12/11/volusia-uber-driver-picks-up-over-22k-in-cash-thwarts-scam-deputies-say/'),
+             ('Action News Jax',
+              'https://www.actionnewsjax.com/news/local/doesnt-sound-right-uber-drivers-suspicion-leads-deputies-suspected-scammer-expecting-22000/IQ45ZTIGVFHEBMR26NRJYWCP5U/'),
+             ('WESH 2', 'https://www.wesh.com/article/uber-driver-helps-stop-alleged-scam-in-orange-city/74669329')],
+ 'source_name': 'WKMG News 6',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/11/volusia-uber-driver-picks-up-over-22k-in-cash-thwarts-scam-deputies-say/'},
+{'slug': 'massachusetts-brookline-owl-captured-attacks-second-owl-at-large',
+ 'title': "Massachusetts Owl Arrested in Brookline Attacks. The Swooping Didn't Stop.",
+ 'dek': 'Nearly 40 people reported run-ins. Animal control caught a teenage barred owl, then admitted the real culprit, or its accomplice, may still be out there.',
+ 'category': 'Across America',
+ 'state': 'Massachusetts',
+ 'location': 'Brookline, Massachusetts',
+ 'date': '2026-12-11',
+ 'emoji': '🦉',
+ 'color': '#78350f',
+ 'image_prompt': 'Photorealistic, over-the-top autumn evening scene on a leafy New England suburban street with brick sidewalks and bare trees: a large brown-and-white '
+                 'barred owl swooping down with wings fully spread and talons out toward a startled fictional jogger in a bright running jacket who is ducking and '
+                 'waving both arms overhead, a second owl watching suspiciously from a tree branch, a fictional animal control officer in a uniform jacket holding a '
+                 'large net in the background, cinematic movie-still lighting, golden streetlight glow, invented fictional people only, no logos, no readable text',
+ 'quick': 'Brookline Animal Control captured a 1-year-old male barred owl near Griggs Park on Dec. 8 after nearly 40 people reported owl attacks over recent months, but '
+          "swooping reports kept coming in after the capture, Boston.com and New England Public Media reported. The animal control officer says the owl's mate, or a "
+          'second owl, may still be at large. The captured bird is at the Tufts Wildlife Clinic and will be released somewhere remote.',
+ 'body': ['Florida has gators in the pool. Massachusetts has a bird with a rap sheet.',
+          'For months, people in Brookline, just outside Boston, have reported being dive-bombed by an owl. Nearly 40 people have reported attacks, according to New '
+          'England Public Media. On Tuesday, Dec. 8, Brookline Animal Control announced it had captured a suspect.',
+          '## The suspect',
+          'The bird is a 1-year-old male barred owl, Boston.com reported. MassWildlife said it was found roosting right where the swooping encounters had been reported, '
+          'near Griggs Park. Brookline police had issued an official warning about the attacks in November.',
+          'The local outlet Brookline.News first reported the trend. According to New England Public Media, its reporter Milena Fernsler was scratched on Halloween '
+          'while dressed as a lamp, which may be the most New England sentence ever written.',
+          '## The plot thickens',
+          'Here is the problem. The attacks did not stop. Brookline animal control officer Brian Bridges said there were "reports of swooping since then," including a '
+          'runner who called in about an owl the morning after the capture, New England Public Media reported.',
+          "Bridges said officials are not sure they caught the right bird. He said the owl's mate, or a second owl, could still be out there, at large. He even floated "
+          'the idea of a family of owls working in cahoots, and said the captured bird was a teen, possibly a young "floater" from a mating pair.',
+          'Officials told Boston.com they cannot be 100 percent certain they caught the culprit because mated pairs share hunting areas. Bridges suspects a nest near '
+          'Winthrop and Addington roads, a few streets from the park, and asked residents who know where it is to call animal control.',
+          '## Due process, owl edition',
+          'Nobody is punishing the bird. The captured owl was taken to the Tufts Wildlife Clinic so its breeding-season territorial behavior can calm down, then it will '
+          'be released somewhere more remote, Boston.com reported. It was also banded so MassWildlife can tell if it is involved in future incidents. Animal control '
+          'said the owl was not and will not be harmed.',
+          'MassWildlife said owls rarely make physical contact with people, and encounters are usually defensive.',
+          '## What to do if you are targeted',
+          "Bridges' advice: make yourself big, wave your hands over your head and slowly back away.",
+          'So the investigation continues. One suspect is in custody, one may be on the loose, and Brookline joggers are running with their arms in the air. Florida '
+          'salutes you. We know what it is like when the wildlife wins.'],
+ 'sources': [('Boston.com', 'https://www.boston.com/news/off-beat/2026/12/09/brookline-owl-captured/'),
+             ('New England Public Media via NHPR',
+              'https://www.nhpr.org/new-england-news/2026-12-09/more-brookline-owl-attacks-since-capture-alleged-perpetrator-could-be-innocent-or-in-cahoots'),
+             ('WBUR', 'https://www.wbur.org/news/2026/12/09/brookline-owl-attacks-caught-animal-control')],
+ 'source_name': 'Boston.com',
+ 'source_url': 'https://www.boston.com/news/off-beat/2026/12/09/brookline-owl-captured/'},
+{'slug': 'georgia-man-22-boxes-polo-underwear-blenders-douglasville',
+ 'title': 'Georgia Man Accused of Stealing 22 Boxes of Underwear, Then Throwing Blenders at Shoppers',
+ 'dek': "Police say it was a two-store spree at a Douglasville mall: Polo briefs at Macy's, then flying kitchen appliances at JCPenney.",
+ 'category': 'Across America',
+ 'state': 'Georgia',
+ 'location': 'Douglasville, Georgia',
+ 'date': '2026-12-11',
+ 'emoji': '🩲',
+ 'color': '#7c3aed',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a bright suburban department store: a fictional man sprinting down the aisle hugging an enormous teetering '
+                 'stack of plain boxed underwear packages, three boxed kitchen blenders frozen mid-air flying across the frame, fictional shoppers ducking behind '
+                 'clothing racks with shopping bags raised like shields, a fictional store employee pointing in shock, cinematic action movie-still lighting, invented '
+                 'fictional people only, no logos, no readable text',
+ 'quick': "A man arrested Dec. 3 is accused of stealing 22 boxes of Polo underwear from Macy's at Arbor Place Mall in Douglasville, Georgia, in October 2025, then "
+          'throwing three boxed blenders at people during an attempted shoplifting at a JCPenney about two weeks later, WSB-TV reported. Warrants list nine prior '
+          'shoplifting convictions. He faces felony shoplifting, battery and probation violation charges and was denied bond.',
+ 'body': ['Some people panic-buy at the holidays. Police in Georgia say one man skipped the buying part.',
+          'A man was arrested Dec. 3 on warrants accusing him of a two-store shoplifting spree in Douglasville, a city west of Atlanta, WSB-TV reported. The haul at the '
+          'first stop: 22 boxes of Polo-brand underwear.',
+          '## Stop one: the underwear',
+          "According to arrest warrants cited by WSB-TV, the incidents date back to October 2025. At the Macy's in Arbor Place Mall, the man is accused of walking off "
+          'with 22 boxes of Polo underwear, worth an estimated $500 or more.',
+          'That is not a pair of socks slipped into a pocket. That is a full wardrobe overhaul. Experts agree: no one needs 22 boxes of anything except maybe hurricane '
+          'water, and even that is pushing it.',
+          '## Stop two: the blenders',
+          'Nearly two weeks later, police say, he tried to shoplift at a JCPenney on Douglas Boulevard, this time about $480 worth of merchandise. According to the '
+          'warrants, things escalated when he allegedly threw three boxed blenders at people in the store.',
+          'The reports did not mention any injuries, which is good news. Still, getting hit by a boxed blender is the kind of holiday shopping experience nobody asked '
+          'for. Most people just want a parking spot.',
+          '## The record',
+          'In total, police say, about $1,000 in merchandise was stolen or targeted. WSB Radio reported that the warrants list nine previous shoplifting convictions.',
+          "Douglasville police handled the case, with warrants shared by the Douglas County Sheriff's Office, WSB-TV reported.",
+          '## What happens next',
+          'He faces two felony counts of theft by shoplifting, a misdemeanor simple battery charge tied to the blender incident, and a felony probation violation. He '
+          'was being held without bond in the Douglas County Jail, according to WSB.',
+          'As always, he is presumed innocent until proven guilty in court.',
+          'And for the record, Florida has seen its share of strange shoplifting. But underwear by the case and blenders as projectiles? Georgia, that is a Florida '
+          'move.'],
+ 'sources': [('WSB-TV', 'https://www.wsbtv.com/news/local/douglas-county/man-arrested-stealing-22-boxes-underwear-throwing-blenders-mall/N77PWJLCIFHJZJRHJZLKOFBYBY/'),
+             ('WSB Radio', 'https://www.wsbradio.com/news/local/man-back-jail-after-allegedly-stealing-22-boxes-underwear/5YNMLJM4WZEOFOGIVAXEOXS7YY/')],
+ 'source_name': 'WSB-TV',
+ 'source_url': 'https://www.wsbtv.com/news/local/douglas-county/man-arrested-stealing-22-boxes-underwear-throwing-blenders-mall/N77PWJLCIFHJZJRHJZLKOFBYBY/'},
 {'slug': 'viera-hoa-christmas-light-show-millbrook-manor-obnoxious-to-the-eye',
  'title': "HOA Lawyer Calls Viera Family's Christmas Light Show 'Obnoxious to the Eye'",
  'dek': 'Five years of Millbrook Manor, one cease-and-desist letter, and a neighbor who says the only thing jammed on that street is the holiday spirit.',
