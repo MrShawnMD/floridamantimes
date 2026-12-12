@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-12-12T03:29:25.989704+00:00",
+  "generated": "2026-12-12T10:10:08.044536+00:00",
   "hours": 72,
-  "count": 577,
-  "feeds_ok": 29,
+  "count": 2805,
+  "feeds_ok": 135,
   "feeds_total": 135
  },
  "feeds": {
@@ -30,12 +30,12 @@
   "FOX 35 Orlando": {
    "ok": true,
    "items": 25,
-   "kept": 19
+   "kept": 21
   },
   "FOX 35 Local": {
    "ok": true,
    "items": 25,
-   "kept": 6
+   "kept": 5
   },
   "WTSP 10 Tampa Bay": {
    "ok": true,
@@ -60,12 +60,12 @@
   "ClickOrlando WKMG": {
    "ok": true,
    "items": 20,
-   "kept": 19
+   "kept": 20
   },
   "WPBF West Palm": {
    "ok": true,
    "items": 20,
-   "kept": 10
+   "kept": 8
   },
   "WPTV West Palm": {
    "ok": true,
@@ -75,7 +75,7 @@
   "Local 10 Miami": {
    "ok": true,
    "items": 100,
-   "kept": 82
+   "kept": 85
   },
   "CBS Miami": {
    "ok": true,
@@ -85,12 +85,12 @@
   "NBC 6 Miami": {
    "ok": true,
    "items": 52,
-   "kept": 40
+   "kept": 33
   },
   "WSVN 7 Miami": {
    "ok": true,
    "items": 10,
-   "kept": 9
+   "kept": 8
   },
   "News4Jax": {
    "ok": true,
@@ -105,7 +105,7 @@
   "WCJB Gainesville": {
    "ok": true,
    "items": 20,
-   "kept": 9
+   "kept": 12
   },
   "WCTV Tallahassee": {
    "ok": true,
@@ -120,7 +120,7 @@
   "WJHG Panama City": {
    "ok": true,
    "items": 20,
-   "kept": 9
+   "kept": 13
   },
   "WKRG Pensacola/Mobile": {
    "ok": true,
@@ -148,144 +148,179 @@
    "kept": 32
   },
   "Florida Keys Free Press / KeysInfoNet": {
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 50,
+   "kept": 50
   },
   "Google News: Florida deputies": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 36,
+   "kept": 28
   },
   "Google News: Florida police said": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 56,
+   "kept": 47
   },
   "Google News: Florida sheriff's office": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 36,
+   "kept": 33
   },
   "Google News: Florida arrested": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 36
   },
   "Google News: Florida man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 54
   },
   "Google News: Florida woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 49
   },
   "Google News: Florida wildlife": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 63,
+   "kept": 50
   },
   "Google News: FWC Florida": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 62,
+   "kept": 18
   },
   "Google News: Florida county commission": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 63,
+   "kept": 59
   },
   "Google News: Florida city council": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 64,
+   "kept": 63
   },
   "Google News: Florida lawsuit": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 45,
+   "kept": 43
   },
   "Google News: Sarasota": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 86
   },
   "Google News: Bradenton": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 85
   },
   "Google News: Tampa": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 87
   },
   "Google News: St. Petersburg Florida": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 79
   },
   "Google News: Fort Myers": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 94
   },
   "Google News: Cape Coral": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 66
   },
   "Google News: Naples Florida": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 76,
+   "kept": 65
   },
   "Google News: Orlando": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 84
   },
   "Google News: Daytona Beach": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 87
   },
   "Google News: Melbourne Florida": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 51,
+   "kept": 44
   },
   "Google News: Ocala": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 90
   },
   "Google News: Gainesville Florida": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 76,
+   "kept": 70
   },
   "Google News: Jacksonville": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 91
   },
   "Google News: Tallahassee": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 80
   },
   "Google News: Pensacola": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 81
   },
   "Google News: Panama City Beach": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 56,
+   "kept": 49
   },
   "Google News: Key West": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 95,
+   "kept": 72
   },
   "Google News: Miami": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 83
   },
   "Google News: Fort Lauderdale": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 93
   },
   "Google News: West Palm Beach": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 82
   },
   "Google News: Port St. Lucie": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 72,
+   "kept": 50
   },
   "Google News: Lakeland Florida": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 43,
+   "kept": 38
   },
   "Google News: Polk County Florida": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 57,
+   "kept": 40
   },
   "UPI Odd News": {
    "ok": true,
@@ -293,392 +328,489 @@
    "kept": 16
   },
   "Google News: Alabama man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 52,
+   "kept": 46
   },
   "Google News: Alaska man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 58,
+   "kept": 52
   },
   "Google News: Arizona man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 53,
+   "kept": 48
   },
   "Google News: Arkansas man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 63,
+   "kept": 57
   },
   "Google News: California man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 87
   },
   "Google News: Colorado man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 32,
+   "kept": 30
   },
   "Google News: Connecticut man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 57,
+   "kept": 53
   },
   "Google News: Delaware man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 58,
+   "kept": 55
   },
   "Google News: Georgia man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 68,
+   "kept": 55
   },
   "Google News: Hawaii man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 63,
+   "kept": 53
   },
   "Google News: Idaho man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 47,
+   "kept": 41
   },
   "Google News: Illinois man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 48,
+   "kept": 43
   },
   "Google News: Indiana man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 64,
+   "kept": 58
   },
   "Google News: Iowa man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 69,
+   "kept": 60
   },
   "Google News: Kansas man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 86
   },
   "Google News: Kentucky man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 60,
+   "kept": 53
   },
   "Google News: Louisiana man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 66,
+   "kept": 55
   },
   "Google News: Maine man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 49,
+   "kept": 41
   },
   "Google News: Maryland man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 80,
+   "kept": 69
   },
   "Google News: Massachusetts man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 53,
+   "kept": 52
   },
   "Google News: Michigan man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 57,
+   "kept": 53
   },
   "Google News: Minnesota man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 77,
+   "kept": 60
   },
   "Google News: Mississippi man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 45,
+   "kept": 39
   },
   "Google News: Missouri man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 62,
+   "kept": 48
   },
   "Google News: Montana man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 53,
+   "kept": 47
   },
   "Google News: Nebraska man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 54,
+   "kept": 37
   },
   "Google News: Nevada man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 56,
+   "kept": 52
   },
   "Google News: New Hampshire man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 55,
+   "kept": 46
   },
   "Google News: New Jersey man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 48,
+   "kept": 44
   },
   "Google News: New Mexico man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 65,
+   "kept": 57
   },
   "Google News: New York man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 81
   },
   "Google News: North Carolina man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 96,
+   "kept": 48
   },
   "Google News: North Dakota man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 61,
+   "kept": 51
   },
   "Google News: Ohio man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 95,
+   "kept": 68
   },
   "Google News: Oklahoma man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 38,
+   "kept": 32
   },
   "Google News: Oregon man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 50,
+   "kept": 42
   },
   "Google News: Pennsylvania man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 43,
+   "kept": 33
   },
   "Google News: Rhode Island man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 24,
+   "kept": 16
   },
   "Google News: South Carolina man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 91,
+   "kept": 26
   },
   "Google News: South Dakota man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 58,
+   "kept": 28
   },
   "Google News: Tennessee man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 36,
+   "kept": 27
   },
   "Google News: Texas man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 90,
+   "kept": 69
   },
   "Google News: Utah man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 46,
+   "kept": 36
   },
   "Google News: Vermont man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 68,
+   "kept": 59
   },
   "Google News: Virginia man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 51,
+   "kept": 32
   },
   "Google News: Washington man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 55,
+   "kept": 42
   },
   "Google News: West Virginia man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 35,
+   "kept": 9
   },
   "Google News: Wisconsin man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 59,
+   "kept": 46
   },
   "Google News: Wyoming man": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 60,
+   "kept": 52
   },
   "Google News: Alabama woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 56,
+   "kept": 48
   },
   "Google News: Arkansas woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 56,
+   "kept": 41
   },
   "Google News: Connecticut woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 79,
+   "kept": 77
   },
   "Google News: Hawaii woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 59,
+   "kept": 45
   },
   "Google News: Indiana woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 60,
+   "kept": 47
   },
   "Google News: Kentucky woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 59,
+   "kept": 52
   },
   "Google News: Maryland woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 41,
+   "kept": 35
   },
   "Google News: Minnesota woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 52,
+   "kept": 48
   },
   "Google News: Montana woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 49,
+   "kept": 36
   },
   "Google News: New Hampshire woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 58,
+   "kept": 49
   },
   "Google News: New York woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 93,
+   "kept": 73
   },
   "Google News: Ohio woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 68
   },
   "Google News: Pennsylvania woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 48,
+   "kept": 38
   },
   "Google News: South Dakota woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 60,
+   "kept": 45
   },
   "Google News: Utah woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 41,
+   "kept": 28
   },
   "Google News: Washington woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 59,
+   "kept": 49
   },
   "Google News: Wyoming woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 57,
+   "kept": 47
   },
   "Google News: police said man arrested": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 75
   },
   "Google News: deputies said woman": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 39,
+   "kept": 28
   },
   "Google News: sheriff's office said": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 77
   },
   "Google News: odd news": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 67,
+   "kept": 59
   },
   "Google News: bizarre arrest": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 40,
+   "kept": 37
   },
   "Google News: Florida festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 91
   },
   "Google News: Florida festival 2027": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 67,
+   "kept": 28
   },
   "Google News: Florida fair 2027": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 68,
+   "kept": 59
   },
   "Google News: Florida county fair": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 68,
+   "kept": 55
   },
   "Google News: Florida seafood festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 5,
+   "kept": 5
   },
   "Google News: Florida food festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 69,
+   "kept": 49
   },
   "Google News: Florida strawberry festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 54,
+   "kept": 20
   },
   "Google News: Florida renaissance festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 7,
+   "kept": 4
   },
   "Google News: Florida rodeo": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 54,
+   "kept": 52
   },
   "Google News: Florida boat parade": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 66,
+   "kept": 61
   },
   "Google News: Florida air show": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 62,
+   "kept": 60
   },
   "Google News: Florida chili cook-off": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 23,
+   "kept": 22
   },
   "Google News: Florida python challenge": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 41,
+   "kept": 41
   },
   "Google News: Florida mullet": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 27,
+   "kept": 25
   },
   "Google News: Florida swamp festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 7,
+   "kept": 4
   },
   "Google News: Florida weird festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 6,
+   "kept": 6
   },
   "Google News: Florida parade": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100,
+   "kept": 78
   },
   "Google News: Florida holiday lights": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 81,
+   "kept": 61
   },
   "Google News: Florida pirate festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 5,
+   "kept": 2
   },
   "Google News: Sarasota festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 65,
+   "kept": 57
   },
   "Google News: Tampa festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 66,
+   "kept": 55
   },
   "Google News: Orlando festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 91,
+   "kept": 67
   },
   "Google News: Miami festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 73,
+   "kept": 63
   },
   "Google News: Jacksonville festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 64,
+   "kept": 53
   },
   "Google News: Key West festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 62,
+   "kept": 55
   },
   "Google News: Panhandle festival": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 23,
+   "kept": 16
   }
  }
 }
