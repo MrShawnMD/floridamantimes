@@ -7,6 +7,46 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-08',
+ 'place': 'Davie',
+ 'county': 'Broward',
+ 'emoji': '🚗',
+ 'headline': "Police say she jumped out of her Kia with no pants on and tried to get into a stranger's locked Lexus. Her breath tests: .280 and .285.",
+ 'blurb': 'Davie police say the 31-year-old Hollywood woman banged on the Lexus window and yanked the door handles in the Pine Island Plaza lot, then slipped her '
+          'handcuffs after her DUI arrest.',
+ 'charge': 'Burglary of an occupied conveyance, DUI (BAC over .15), indecent public nudity, resisting without violence, cannabis possession',
+ 'source_name': 'Guessing Headlights via AOL',
+ 'source_url': 'https://www.aol.com/articles/florida-woman-tried-stranger-lexus-200155000.html',
+ 'story': 'davie-pantsless-woman-tries-to-get-into-strangers-lexus-dui-285'},
+{'date': '2026-12-08',
+ 'place': 'Clearwater',
+ 'county': 'Pinellas',
+ 'emoji': '🎄',
+ 'headline': "After an argument on a neighbor's doorstep, police say she lit the neighbor's $50 artificial Christmas tree on fire, then refused to come out of her own "
+             'house.',
+ 'blurb': 'Clearwater police say the 52-year-old threatened to set the house on fire, and within minutes the tree by the front door was burning. She admitted lighting '
+          'it through her front door but would not come out, saying she could not afford bond, FOX 13 reported.',
+ 'charge': 'First-degree arson',
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/clearwater-woman-arrested-after-setting-neighbors-christmas-tree-fire',
+ 'image_prompt': 'Photorealistic, over-the-top daytime scene on the front porch of a small Florida bungalow with a palm tree and a covered overhang: a cheap artificial '
+                 'Christmas tree with tinsel and ornaments going up in dramatic orange flames by the front door, a fictional woman and her teenage daughter staring out '
+                 'from behind a window in shock, a fictional neighbor across the street holding a garden hose with his jaw dropped, a police cruiser pulling up, '
+                 'cinematic movie-still lighting, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-04',
+ 'place': 'Frostproof',
+ 'county': 'Polk',
+ 'emoji': '🛻',
+ 'headline': 'Deputies say a burglar got his pickup stuck in the sand by the house. His ankle monitor did the rest.',
+ 'blurb': "Polk deputies say the victim's son spotted a social media post showing a white pickup stuck near the home after an iPhone and iPad were taken. The truck was "
+          'registered to an 18-year-old Sebring man on probation, and his ankle monitor data placed him at the property.',
+ 'charge': 'Burglary, grand theft',
+ 'source_name': 'Tampa Free Press',
+ 'source_url': 'https://www.tampafp.com/stuck-truck-and-ankle-monitor-link-sebring-man-to-frostproof-burglary/',
+ 'image_prompt': 'Photorealistic, over-the-top daytime scene at a rural Central Florida home surrounded by orange groves and sandy dirt: a white pickup truck sunk to '
+                 'its axles in soft sand, wheels spinning and kicking up a huge sandy spray, a fictional young man in a hoodie pushing on the tailgate with a chunky '
+                 "electronic monitor glowing on his ankle, a fictional sheriff's deputy leaning on a patrol car in the background with a clipboard, cinematic "
+                 'movie-still lighting, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-09',
  'place': 'Cape Coral',
  'county': 'Lee',

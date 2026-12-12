@@ -12,6 +12,231 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'davie-pantsless-woman-tries-to-get-into-strangers-lexus-dui-285',
+ 'title': "Florida Woman With No Pants Tries to Climb Into a Stranger's Lexus. Her Breath Test: .285",
+ 'dek': 'The Lexus driver had locked all four doors. Police say she slipped her handcuffs later, which is more than she managed with the Lexus.',
+ 'category': 'Florida Woman',
+ 'location': 'Davie, Broward County',
+ 'date': '2026-12-12',
+ 'emoji': '🚗',
+ 'color': '#7c2d12',
+ 'image_prompt': 'Photorealistic, over-the-top night scene in a brightly lit Florida strip-plaza parking lot with palm trees and neon storefront glow: a shiny black '
+                 'luxury sedan with all its doors locked and a wide-eyed fictional middle-aged man gripping the steering wheel inside, while a fictional woman wrapped '
+                 'from the waist down in a hastily tied beach towel tugs with both hands on the driver door handle, a small gray hatchback parked crookedly one car '
+                 'length ahead with its headlights on and driver door flung open, police lights beginning to flash in the distance, cinematic movie-still lighting, '
+                 'invented fictional people only, no logos, no readable text',
+ 'quick': 'Davie police say a 31-year-old Hollywood woman, nude from the waist down, jumped out of a gray Kia in the Pine Island Plaza parking lot on the night of Dec. '
+          "8, banged on a stranger's locked Lexus and yanked on its door handles. She later blew .280 and .285 on breath tests, according to an arrest affidavit "
+          'reported by Guessing Headlights and WPLG Local 10. She faces six charges, including burglary of an occupied conveyance and DUI with a blood alcohol level '
+          'above .15.',
+ 'body': ['Every Florida driver knows the parking-lot rules. Watch for runaway carts. Watch for the guy backing out without looking. And, as one Davie man learned this '
+          'week, watch for a woman with no pants trying to get into your car.',
+          'It happened on the night of Tuesday, Dec. 8, in the parking lot of Pine Island Plaza in Davie, according to an arrest affidavit obtained by Guessing '
+          'Headlights and also reported by WPLG Local 10. By the end of it, police had a pantsless driver, a pair of breath tests north of .28 and a set of handcuffs '
+          'that did not stay on.',
+          '## The approach',
+          'The driver of a black Lexus told police that a gray Kia "floored it" toward him in the lot. A woman got out. She was, in the words of the affidavit as '
+          'reported, nude from the waist down.',
+          "She banged on his window, opened and slammed a rear door on that side, then pulled hard on the driver's door handle, police said. The driver had locked all "
+          'four doors.',
+          'Experts agree: in Florida, "lock your doors" is not paranoia. It is a lifestyle.',
+          '## The field sobriety tests',
+          'When officers arrived, the 31-year-old Hollywood woman was back in her 2024 Kia with the ignition on, parked about one car length in front of the Lexus, '
+          'according to the report.',
+          'The officer wrote that she talked at length without answering his questions, smelled strongly of alcohol and leaned on a police vehicle to stay upright. On '
+          'the walk-and-turn test, he said, she missed heel-to-toe on every step and took 17 steps on the way back instead of nine. On the one-leg stand, police said, '
+          'she rose up on her toes, and neither foot ever left the pavement. That is technically a two-leg stand.',
+          '## The handcuffs',
+          'She was arrested for DUI at 12:03 a.m. on Dec. 9 and placed in the back of a police car. Then, police say, she slipped out of her handcuffs. When told to get '
+          'out, she refused and pulled away several times before the officer took her to the ground and cuffed her again after a brief struggle.',
+          'A search of the Kia turned up two brown cigarettes that smelled of burnt cannabis and field-tested positive, weighing 1.60 grams together, according to the '
+          'report.',
+          "At the station, her breath samples came back at .280 and then .285, Davie police said. Florida's legal limit is .08. That is roughly three and a half times "
+          'the limit, or, in Publix terms, the entire deli line ahead of you.',
+          '## The charges',
+          'Jail records list six charges: unarmed burglary of an occupied conveyance (for the Lexus encounter), resisting an officer without violence, indecent public '
+          'nudity, possession of 20 grams or less of cannabis, DUI, and DUI with a blood alcohol level above .15. Under Florida law, burglary of an occupied conveyance '
+          'is a second-degree felony.',
+          'Bond on the burglary charge was listed at $1,000 plus pretrial release; the other charges showed pretrial release with no money bond, according to the '
+          'report.',
+          'She is presumed innocent until proven guilty. The Lexus driver, meanwhile, has earned the right to tell this story at every Thanksgiving for the rest of his '
+          'life, and to never, ever unlock his doors in a plaza parking lot again.'],
+ 'sources': [('Guessing Headlights via AOL', 'https://www.aol.com/articles/florida-woman-tried-stranger-lexus-200155000.html'),
+             ('WPLG Local 10', 'https://www.local10.com/news/local/2026/12/09/davie-driver-encounters-pantsless-woman-trying-to-enter-his-lexus-police-say/')],
+ 'source_name': 'Guessing Headlights via AOL',
+ 'source_url': 'https://www.aol.com/articles/florida-woman-tried-stranger-lexus-200155000.html'},
+{'slug': 'nassau-county-pond-78-pound-blue-catfish-florida-state-record',
+ 'title': 'A 78-Pound Blue Catfish Came Out of a Nassau County Pond. It Broke a Record Set Just 10 Months Ago',
+ 'dek': "Florida's blue catfish record has now fallen twice in one year. The latest giant did not come from a mighty river. It came from a pond near Hilliard.",
+ 'category': 'Wild Florida',
+ 'location': 'Hilliard, Nassau County',
+ 'date': '2026-12-12',
+ 'emoji': '🐟',
+ 'color': '#1e40af',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a quiet North Florida pond ringed with pine trees and Spanish moss at golden hour: a fictional grinning angler '
+                 'in a ball cap and fishing shirt straining to lift an absolutely enormous blue-gray catfish with long whiskers that stretches nearly the length of his '
+                 'body, a bent fishing rod and tackle box on the grassy bank, a small wooden dock and a curious heron watching, water splashing dramatically, cinematic '
+                 'movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'Angler Thomas Etheridge reeled in a 78-pound, 5-ounce blue catfish from a pond near Hilliard in Nassau County on Nov. 20, and the Florida Fish and Wildlife '
+          'Conservation Commission certified it this month as the new state record for the species on rod and reel, Action News Jax and WCTV reported. It beats a '
+          '73.6-pound fish certified in February. Blue catfish are not native to Florida, and the FWC encourages anglers to catch, keep and eat them.',
+ 'body': ['Somewhere near Hilliard, there is a pond. It does not look like a record book. It looks like a place you would take a folding chair and a cooler. And on Nov. '
+          '20, it gave up a catfish roughly the weight of a fourth grader.',
+          'Angler Thomas Etheridge landed a 78-pound, 5-ounce blue catfish on rod and reel from that Nassau County pond, according to Action News Jax. The Florida Fish '
+          'and Wildlife Conservation Commission certified it in December as the new Florida record for the largest blue catfish caught on rod and reel.',
+          '## A record with a short shelf life',
+          'Here is the part that should worry every catfish record holder in the state: the mark he broke was barely 10 months old.',
+          'The previous record, a 73.6-pound blue catfish, came out of the Suwannee River in Dixie County on Feb. 21, 2026, and was certified by the FWC that spring, '
+          'FOX 13 reported at the time. That fish measured 48.5 inches long with a 36.75-inch girth. It had replaced a 69.5-pound blue cat caught in 2015 in the '
+          'Choctawhatchee River in Washington County.',
+          'So in one calendar year, the record went from a famous river to a different famous river to, apparently, a pond. Somebody check the retention ponds at the '
+          'Publix.',
+          '## How a record gets certified',
+          'You cannot just put a fish on the bathroom scale and call Tallahassee. For a state record, the FWC says an agency employee has to witness the official '
+          'weigh-in on a certified scale and take measurements, and for species other than largemouth bass, an FWC fisheries biologist must inspect the fish in person '
+          'to confirm what it is.',
+          '## The catfish that should not be here',
+          'Blue catfish are not native to Florida. The FWC encourages anglers to catch, keep and eat nonnative fish to help keep their numbers in check, and says most '
+          'nonnative fish make excellent table fare, according to Action News Jax.',
+          'The agency also reminds anglers that it is illegal to release aquarium fish into the wild or to move nonnative fish from one water body to another, because '
+          'they can harm native fish and ecosystems.',
+          'In other words, the official state position on a 78-pound invasive catfish is: congratulations, now fire up the fryer.',
+          '## What happens next',
+          "Etheridge's name now sits at the top of the blue catfish list on the FWC's state records page. Given how 2026 went, he may want to enjoy it quickly. At this "
+          'rate, the next record will be pulled out of a birdbath in Yulee.'],
+ 'sources': [('Action News Jax', 'https://www.actionnewsjax.com/news/local/nassau-county-angler-lands-new-florida-state-record-blue-catfish/QOJXHC4YJVEGFKONUMROBDOK3A/'),
+             ('WCTV', 'https://www.wctv.tv/2026/12/11/florida-angler-sets-new-state-record-fwc-says/'),
+             ('FOX 13 Tampa Bay (previous record)', 'https://www.fox13news.com/news/cats-out-bag-record-blue-catfish-makes-florida-history')],
+ 'source_name': 'Action News Jax',
+ 'source_url': 'https://www.actionnewsjax.com/news/local/nassau-county-angler-lands-new-florida-state-record-blue-catfish/QOJXHC4YJVEGFKONUMROBDOK3A/'},
+{'slug': 'jacksonville-beach-cotton-swab-cell-tower-pier',
+ 'title': "A Giant 'Cotton Swab' Just Sprouted Near the Jacksonville Beach Pier. It's a Cell Tower",
+ 'dek': 'Residents guessed alien apartment and drone deterrent. The mayor confirmed it is cell service, and says state law keeps the city from doing anything about it.',
+ 'category': 'Wild Florida',
+ 'location': 'Jacksonville Beach, Duval County',
+ 'date': '2026-12-12',
+ 'emoji': '📡',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top daytime scene on a sunny Florida beach-town street corner near a fishing pier: a tall, skinny white pole with a fat '
+                 'rounded cylinder on top that looks exactly like a giant cotton swab towering over a casual beach bar with surfboards leaning outside, fictional '
+                 'beachgoers in flip-flops and sunglasses stopping to stare up at it, one pointing, one tilting his head in confusion, seagulls circling the top, bright '
+                 'blue sky and ocean in the background, cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'A new cell phone tower shaped like a giant cotton swab popped up this week near the Jacksonville Beach pier, at 1st Street and 5th Avenue North by the Flask '
+          '& Cannon, First Coast News reported. Mayor Chris Hoffman confirmed it is a cell tower and said there has been citizen concern, but state law keeps the city '
+          'from acting on the towers. A similar one has appeared at Hodges Boulevard and Atlantic Boulevard.',
+ 'body': ["Jacksonville Beach has sand, surf, a pier and, as of this week, what appears to be the world's largest Q-tip.",
+          'A tall pole topped with a rounded cylinder went up near the Jacksonville Beach pier, at 1st Street and 5th Avenue North at the base of the Flask & Cannon, '
+          "First Coast News reported. Beachgoers took one look at it and reached the same conclusion: somebody planted a cotton swab big enough to clean a giant's ears.",
+          '## What is it?',
+          'It is a cell phone tower. Jacksonville Beach Mayor Chris Hoffman confirmed it, according to First Coast News.',
+          'That did not stop the theories. Residents floated other possibilities to the station, including an "alien apartment" and a drone deterrent. Passersby called '
+          'it odd, jarring and unusual. One said they were glad they could not see everything that is floating around in the air. Another joked that maybe the tower '
+          'would finally bring the Jaguars a Super Bowl.',
+          'Mock-serious note for the record: there is no evidence the swab has any effect on NFL playoff outcomes. There is also no evidence it does not.',
+          '## Not the only one',
+          'The beach swab has a sibling. First Coast News reported that a similar tower appeared at Hodges Boulevard and Atlantic Boulevard. So if you thought you were '
+          'seeing double on your commute, you were not. Northeast Florida is apparently getting a matching set.',
+          '## Can the city do anything?',
+          'Not much, according to the mayor. Hoffman said there has been "citizen concern," but state laws prevent the city from taking action on the towers, First '
+          'Coast News reported.',
+          'Which leaves Jacksonville Beach in a very Florida position: a beach town that can regulate your umbrella, your dog and your beach bonfire, staring up at a '
+          'two-story swab it cannot touch.',
+          '## The upside',
+          'To be fair to the swab, it has a job, and that job is better cell service near one of the busiest stretches of beach in Duval County. The next time you are '
+          'trying to post a pier sunset and your bars actually show up, you will know who to thank.',
+          'Just do not try to use it. It is not that kind of cotton swab.'],
+ 'sources': [('First Coast News via Yahoo News', 'https://www.yahoo.com/news/articles/cotton-swab-shaped-cell-phone-004308994.html'),
+             ('First Coast News',
+              'https://www.firstcoastnews.com/article/news/community/cell-phone-tower-pops-up-jacksonville-beach/77-029de949-8030-4ffe-a650-e1975b220cfc')],
+ 'source_name': 'First Coast News',
+ 'source_url': 'https://www.firstcoastnews.com/article/news/community/cell-phone-tower-pops-up-jacksonville-beach/77-029de949-8030-4ffe-a650-e1975b220cfc'},
+{'slug': 'new-mexico-man-accused-claiming-federal-judge-wiped-out-car-loan',
+ 'title': 'New Mexico Man Accused of Telling His Credit Union a Federal Judge Wiped Out His Car Loan',
+ 'dek': 'Prosecutors say no judge did. Now the man with a prior counterfeiting conviction faces up to 30 years, which is a lot longer than most car loans.',
+ 'category': 'Across America',
+ 'state': 'New Mexico',
+ 'location': 'Cochiti, New Mexico',
+ 'date': '2026-12-12',
+ 'emoji': '⚖️',
+ 'color': '#334155',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a bright, ordinary credit union branch office with a teller counter and potted plants: a fictional man in a '
+                 "slightly-too-large black judge's robe over a hoodie proudly slapping an official-looking document with a big gold seal on the counter, a gavel "
+                 'sticking out of his back pocket, while a fictional loan officer peers over her reading glasses with deep skepticism, a dusty pickup truck visible '
+                 'through the front window, cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'A 40-year-old Cochiti, New Mexico, man is charged with fraud and identity theft after federal prosecutors say he told Nusenda Federal Credit Union in '
+          'February 2026 that a federal district judge had ordered his auto loan cleared, KRQE and Moneywise reported. Prosecutors say no such order existed and that he '
+          "also used another person's identifying information. He faces up to 30 years in prison if convicted.",
+ 'body': ['Everybody has fantasized about a car payment simply disappearing. A federal indictment says one New Mexico man tried to make it happen by bringing in a '
+          'judge. A judge who, prosecutors say, never actually said anything.',
+          'The U.S. Attorney\'s Office for the District of New Mexico has charged a 40-year-old Cochiti man with fraud and identity theft in what it calls "an alleged '
+          'scheme to eliminate an outstanding auto loan by falsely claiming it had been discharged by court order," Moneywise reported. KRQE first reported the case.',
+          '## The pitch',
+          'According to the indictment, in February 2026 the man told Nusenda Federal Credit Union that a federal district judge had ordered his outstanding auto loan '
+          "debt cleared. Prosecutors say that was false, and that he also used another person's identifying information as part of the scheme.",
+          'For the record, federal judges do have a lot of power. "Personally cancels your truck note" is not usually how it gets used.',
+          '## The charges',
+          'He faces two counts of making false statements to a financial institution and two counts of aggravated identity theft, Moneywise reported. Prosecutors say '
+          'the charges carry up to 30 years in prison plus five years of supervised release. The FBI and the U.S. Marshals Service investigated, according to the '
+          'report.',
+          '## A familiar line of work',
+          'This is not his first federal case involving paperwork that was not what it claimed to be. In 2016, he was convicted of being a felon in possession of '
+          'firearms and of federal counterfeiting offenses and was sentenced to 84 months, according to Moneywise. He later served six months in 2024 and 12 months in '
+          '2025 for supervised release violations.',
+          'The reports did not say how the credit union figured it out, how much was owed on the loan, or which judge was supposedly involved. Neither the U.S. '
+          "Attorney's Office nor the Marshals Service responded to Moneywise's requests for comment.",
+          '## Florida, take notes',
+          "Down here, we usually see people try to beat a car loan the old-fashioned way: by hiding the car in a cousin's garage in Hialeah. Inventing a federal court "
+          'order is a bold, paperwork-forward approach. It is also, prosecutors would like everyone to know, a crime.',
+          'He is presumed innocent until proven guilty. If he wants his debt erased by a federal judge, he will now have the chance to meet a real one.'],
+ 'sources': [('Moneywise', 'https://moneywise.com/news/top-stories/new-mexico-man-impersonating-judge-auto-loan-fraud-prison'),
+             ('KRQE via Yahoo News', 'https://www.yahoo.com/news/us/articles/cochiti-man-accused-impersonating-judge-214654312.html')],
+ 'source_name': 'Moneywise',
+ 'source_url': 'https://moneywise.com/news/top-stories/new-mexico-man-impersonating-judge-auto-loan-fraud-prison'},
+{'slug': 'arizona-artist-fake-speed-cameras-carefree-street',
+ 'title': 'Arizona Man Fed Up With Speeders Builds His Own Fake Speed Cameras. The Town Wants Them Gone',
+ 'dek': 'The first one got vandalized three times. He built a second. Carefree officials put up a "Hidden Driveway" sign and politely asked him to take the cameras '
+        'down.',
+ 'category': 'Across America',
+ 'state': 'Arizona',
+ 'location': 'Carefree, Arizona',
+ 'date': '2026-12-12',
+ 'emoji': '📸',
+ 'color': '#b45309',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a winding desert road lined with saguaro cactuses and boulders in golden afternoon light: a homemade gray box '
+                 "mounted on a pole at the edge of a desert home's front yard, styled to look like an official traffic speed camera with a big lens, a fictional artist "
+                 'in a paint-splattered shirt standing beside it with arms crossed and a proud grin, a fictional sports car slamming on its brakes in a cloud of dust, a '
+                 'pickup driver behind it ducking low, cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'Artist Sam Rodriguez put up two fake speed cameras on his property along Stagecoach Pass in Carefree, Arizona, to slow drivers on the 25 mph road, AZFamily '
+          'reported. The first went up in May and was vandalized three times. The town says it has no automated speed cameras, installed "Hidden Driveway" warning '
+          'signs, and asked homeowners to remove the privately installed camera displays.',
+ 'body': ['Some people complain about speeders at the HOA meeting. Some people write a sternly worded post on Nextdoor. And one Arizona artist built his own speed '
+          'cameras.',
+          'Sam Rodriguez has lived on Stagecoach Pass in Carefree, Arizona, with his wife for nine years, and for seven of them, he says, they have dealt with speeding '
+          'drivers and car haulers on their residential road, AZFamily reported. The posted limit is 25 mph, and signs tell trucks to stay off it. Rodriguez says '
+          'drivers ignore both and go "60, 70 miles an hour," though he admitted he has no device to clock them.',
+          '## The cameras',
+          'So he made two fake photo radar devices and put them on his property. The town describes them as a "cardboard camera display." They do not take pictures. '
+          'They do not issue tickets. Their only job is to make a driver think a real camera is watching, Guessing Headlights reported.',
+          "The first one went up in May. It was vandalized three times, according to AZFamily. A few weeks before the station's Dec. 8 report, Rodriguez added a second "
+          'one.',
+          'He told the station the devices had been "working really good." There was no before-and-after speed data to back that up, which means the most accurate '
+          'review so far comes from the vandals, who clearly felt something.',
+          '## The town weighs in',
+          "The Town of Carefree says it has no automated speed cameras and that the Maricopa County Sheriff's Office handles speed enforcement, AZFamily reported. The "
+          'town said it installed "Hidden Driveway" warning signs at its own expense and asked homeowners to remove their privately installed signs and camera displays. '
+          'Officials acknowledged the displays are on private property.',
+          'Rodriguez also built a second exit from his home to make it easier to pull out of the driveway, according to the report. That is commitment.',
+          '## The internet votes',
+          'Some YouTube commenters cheered the idea, Guessing Headlights reported. Another pointed out the obvious flaw in the plan: telling the evening news that your '
+          'speed cameras are fake.',
+          '## A note from Florida',
+          'Florida drivers would like Carefree to know that a cardboard camera would last about four minutes on I-4 before someone tried to fight it. Still, there is '
+          'something deeply relatable about a man so tired of traffic that he went full arts-and-crafts on it.',
+          'No word yet on whether the cameras are coming down. For now, the drivers on Stagecoach Pass have a choice: slow down, or keep wondering.'],
+ 'sources': [('AZFamily via KOLD', 'https://www.kold.com/2026/12/09/carefree-homeowner-installs-fake-photo-radar-devices-slow-drivers/'),
+             ('Guessing Headlights via Yahoo News', 'https://www.yahoo.com/news/articles/arizona-artist-built-fake-speed-165627556.html')],
+ 'source_name': 'AZFamily via KOLD',
+ 'source_url': 'https://www.kold.com/2026/12/09/carefree-homeowner-installs-fake-photo-radar-devices-slow-drivers/'},
 {'slug': 'cape-coral-fake-cia-agent-walks-into-police-interview-gold-bar-scam',
  'title': "Fake 'CIA Agent' Shows Up to Cape Coral Scam Victim's Home While Real Police Are Inside",
  'dek': 'She came with fresh "warrants," a badge on a lanyard and a mobile printer. Cape Coral detectives were already in the living room.',
