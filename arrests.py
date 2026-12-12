@@ -7,6 +7,35 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-10-23',
+ 'place': 'Mount Dora',
+ 'county': 'Lake',
+ 'emoji': '🚽',
+ 'headline': 'Deputies say she handed over her license at a traffic stop, then drove off without it. Her explanation: "I just had to pee."',
+ 'blurb': 'Lake County deputies say the 33-year-old ran a red light, then left the stop and led them on a slow, lane-drifting 4.5-mile pursuit to a roadblock '
+          "in Tavares. At the hospital she declined a urine sample, according to Guessing Headlights, which reported the case after the sheriff's office "
+          'released video.',
+ 'charge': 'Fleeing or eluding with lights and sirens, DUI, refusing DUI testing',
+ 'source_name': 'Guessing Headlights via AOL',
+ 'source_url': 'https://www.aol.com/articles/florida-woman-hands-deputy-her-153043000.html',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a Central Florida highway lined with palm trees and gas-station lights: a small sedan creeping '
+                 'along slowly while a parade of police cruisers with flashing lights follows behind at walking pace, a fictional deputy standing at the '
+                 'roadside holding a driver license and staring after the car in disbelief, a glowing restroom sign on a distant closed gas station, cinematic '
+                 'movie-still lighting, invented fictional people only, no logos, no readable text'},
+{'date': '2026-11-18',
+ 'place': 'Kissimmee',
+ 'county': 'Osceola',
+ 'emoji': '👹',
+ 'headline': "Accused of a barefoot carjacking, a crash into a semi and a getaway into the woods, she reportedly told investigators she was fleeing 'demons.'",
+ 'blurb': "According to court records reported by Men's Journal and Guessing Headlights, the 32-year-old said she was headed to Miami but took a detour to "
+          'escape the demons. The hospital interview ended when she reported a "spiritual attack."',
+ 'charge': 'Burglary of an unoccupied vehicle, petit theft; more charges tied to the carjacking and crash',
+ 'source_name': "Men's Journal",
+ 'source_url': 'https://mensjournal.com/news/florida-woman-accused-of-carjacking-claims-she-was-fleeing-demons',
+ 'image_prompt': 'Photorealistic, over-the-top dusk scene on a rural Osceola County road with cattle pastures and pine woods: a dented compact car nosed '
+                 'against the side of a big rig, a pair of discarded headphones on the asphalt, a barefoot fictional woman glancing over her shoulder as she '
+                 'dashes toward the trees, swirling dark storm clouds overhead with eerie purple light, deputies arriving with flashing lights, cinematic '
+                 'movie-still lighting, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-08',
  'place': 'Davie',
  'county': 'Broward',

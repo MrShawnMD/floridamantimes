@@ -12,6 +12,67 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'pompano-beach-hamster-wheel-man-624-day-ocean-crossing-taiwan-to-florida',
+ 'title': "Florida's 'Hamster Wheel' Man Is Back. This Time He Wants to Run From Taiwan to Florida. It Takes 624 Days",
+ 'dek': 'The Coast Guard has turned him back four times off the U.S. coast. So the Pompano Beach runner moved his launch to the other side of the planet.',
+ 'category': 'Florida Man',
+ 'location': 'Pompano Beach, Broward County',
+ 'date': '2026-12-12',
+ 'emoji': '🐹',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a choppy blue open ocean at sunrise: a fictional determined middle-aged runner in a sweatband jogging '
+                 'inside a giant clear plastic drum-shaped paddle wheel, the wheel mounted in a metal frame floating on two huge rings of bright orange buoys, '
+                 'small solar panels and a satellite dish bolted on top, a hammock and stacked jugs of water strapped inside, a massive cargo ship looming far '
+                 'behind and a curious seagull perched on the frame, spray flying, cinematic movie-still lighting, invented fictional people only, no logos, '
+                 'no readable text',
+ 'quick': 'Reza Baluchi, a 54-year-old long-distance runner from Pompano Beach known as "Captain Bubble," plans to leave Taiwan as soon as Dec. 19 in a '
+          'pedal-powered floating wheel and run it all the way back to Florida, a trip he expects to take 624 days, USA Today reported. His last big attempt, '
+          'in 2023, ended with the Coast Guard stopping him off Georgia and federal charges he resolved with a pretrial diversion deal. His first try from '
+          'Taiwan, in late October, ended against a breakwater.',
+ 'body': ['Most Floridians who want to see the world book a cruise out of Port Canaveral. Reza Baluchi wants to run home from Taiwan. On water. Inside a giant '
+          'wheel.',
+          'The Pompano Beach runner, 54, who goes by "Captain Bubble," is preparing a 624-day, human-powered ocean crossing from Taiwan back to Florida, with '
+          'a tentative start date of Dec. 19, USA Today reported this week. The only engine is his own two feet.',
+          '## The vessel',
+          'His new craft is called Bubble 360°. According to USA Today, it is about 12 feet long, with a 7-foot-high chamber inside, and weighs just over '
+          '3,000 pounds fully loaded. A drum works as a paddle wheel inside a metal frame, and the whole thing floats on two rings of fender buoys.',
+          'He told the paper it cost about $100,000 to build and outfit. It was built by a Taiwanese company, Haifeng Precision Co., with help from a local '
+          'supporter who found sponsors.',
+          'The gear list reads like a hurricane-prep run at Publix that got out of hand: solar panels, Starlink, a transponder, batteries, a rudder, a small '
+          "anchor and survival suits. For food and water, USA Today listed 120 liters of water, a rainwater filter, a year's worth of homemade energy bars, "
+          'beef jerky, energy drinks and canned tuna. He plans to catch fish and sleep in a covered hammock.',
+          '## The route',
+          'The plan, as described to USA Today: leave Taiwan, pass Malaysia, cross the Indian Ocean, go through the Mediterranean and then cross the Atlantic '
+          'to Florida. He hopes to average about 30 miles a day and never touch land. A shipping company has offered to tow him 12 miles offshore to get past '
+          'the coastal currents.',
+          'He says the trip is meant to raise awareness of hardships Iranians face and raise money for first responders and the homeless. His message is '
+          'simple. "If you have a dream, you chase your dream," he told USA Today.',
+          '## The history',
+          'This is not his first lap. Baluchi tried to reach Bermuda in 2014 and again in 2016, and the Coast Guard stopped him both times. In 2021 he tried '
+          'to ride the Gulf Stream to New York and wound up back on a Florida beach.',
+          'In August 2023, he was spotted in his wheel about 70 nautical miles off Tybee Island, Georgia, as Hurricane Franklin churned offshore. He said he '
+          'was headed for London. CBS News Miami reported that the standoff with the Coast Guard lasted days, and that he threatened to set off a bomb before '
+          'admitting he had none.',
+          'He was charged federally with obstructing a boarding and violating a Coast Guard captain of the port order. According to USA Today, he agreed to a '
+          'yearlong pretrial diversion deal that barred more voyages and building another vessel, and the government destroyed his first hydropod. The year is '
+          'up. The wheel is back.',
+          '## The test run',
+          'The Taiwan chapter has already had one splashdown. In late October, after being towed into the Taiwan Strait, the craft sat too low in the water, '
+          'and wind and currents pushed it onto a rocky breakwater, USA Today reported. He rebuilt it with better steering and more flotation.',
+          'Experts are not exactly lining up to cheer. A veteran sailor quoted by USA Today said he was not sure how it would handle high seas, and the paper '
+          'listed the risks: breakdowns, ship traffic, exposure, storms and military vessels in the South China Sea. The U.S. Coast Guard has called his past '
+          'trips "manifestly unsafe" for him and for rescuers.',
+          '## Meanwhile, on TV',
+          'His saga is famous enough that HBO\'s "It\'s Florida, Man" built an episode around it, titled "Hamster Wheel," with Mo Amer playing Baluchi and '
+          'Patton Oswalt as a Coast Guard officer, according to USA Today.',
+          'So here is where things stand: the Coast Guard turned him back off Bermuda, off New York and off Georgia, so he moved the starting line to the '
+          'other side of the planet. If all goes to plan, he will jog up to a Florida beach sometime in 2028, sunburned, out of beef jerky and still, '
+          'technically, running.'],
+ 'sources': [('USA Today via Yahoo News', 'https://www.yahoo.com/news/us/articles/why-florida-man-wants-cross-100620214.html'),
+             ('CBS News Miami', 'https://www.cbsnews.com/miami/news/florida-man-charged-for-attempting-to-cross-atlantic-in-giant-hamster-wheel/'),
+             ('Wisevoter', 'https://wisevoter.com/world/2026/12/11/reza-baluchi-624-day-ocean-crossing')],
+ 'source_name': 'USA Today via Yahoo News',
+ 'source_url': 'https://www.yahoo.com/news/us/articles/why-florida-man-wants-cross-100620214.html'},
 {'slug': 'davie-pantsless-woman-tries-to-get-into-strangers-lexus-dui-285',
  'title': "Florida Woman With No Pants Tries to Climb Into a Stranger's Lexus. Her Breath Test: .285",
  'dek': 'The Lexus driver had locked all four doors. Police say she slipped her handcuffs later, which is more than she managed with the Lexus.',
