@@ -12,6 +12,220 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'tesla-cybercab-held-hostage-by-cat-miami-musk-improvements-coming',
+ 'title': "Tesla's Driverless Cybercab Meets Its First Miami Obstacle: A Cat Who Would Not Move",
+ 'dek': 'Two hundred robotaxis, a $5 launch fare and zero steering wheels. The cat was not impressed. Elon Musk replied with a laughing emoji.',
+ 'category': 'Wild Florida',
+ 'location': 'Miami, Miami-Dade County',
+ 'date': '2026-12-13',
+ 'emoji': '🐈',
+ 'color': '#1e293b',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a narrow, leafy Miami side street at golden hour: a sleek futuristic two-seat silver robotaxi with no '
+                 'steering wheel stopped dead in the road, its headlights glowing, while a smug orange tabby cat sits perfectly upright in the middle of the '
+                 'street directly in front of the bumper, staring it down like a gunslinger, a couple of curious roosters strutting on the sidewalk, a '
+                 'fictional young passenger inside pressing his palms to the glass in disbelief, an old sedan honking behind, cinematic movie-still lighting, '
+                 'vivid Florida color, invented fictional people only, no logos, no readable text',
+ 'quick': 'Tesla began driverless Cybercab rides in Miami on Dec. 10, and within about a day a rider posted video of his Cybercab stopped on SW 13th Avenue '
+          'because a cat sat in its path and refused to move, Teslarati reported. He joked in his caption that the Cybercab was being held hostage by a cat. '
+          'Elon Musk replied with a laughing emoji and "Improvements are coming."',
+ 'body': ['Miami has seen everything on its roads. Iguanas falling out of trees. Roosters with right-of-way. Thirty Waymos at one driveway at 2 a.m. And now, '
+          'a robotaxi with no steering wheel losing a staring contest to a house cat.',
+          "Tesla launched its Cybercab ride service in Miami on Thursday, Dec. 10, NBC 6 reported. By that night, one rider's trip had become a hostage "
+          'situation, according to Teslarati. The hostage taker weighed maybe ten pounds.',
+          '## The standoff',
+          'Rider Dylan Barket posted video of his two-seat Cybercab stopped on a narrow street, which he later said was SW 13th Avenue. A cat was sitting in '
+          "the car's path and was not going anywhere. His caption declared the Cybercab a hostage of the cat, Teslarati reported.",
+          'Somebody honked. It was not the Cybercab. Teslarati noted the horn came from the human driver stuck behind it, which is the most Miami detail in '
+          'this entire story.',
+          'Barket did not get out to shoo the cat, according to Teslarati, because he was not sure whether opening the door would end his ride, and he was '
+          'only a few minutes from where he was going. Experts agree: never negotiate with a cat. You will lose.',
+          '## The neighborhood',
+          'In replies, Barket said the street also has chickens, and that roosters sometimes refuse to move until a car inches toward them, Teslarati '
+          'reported. So the Cybercab did not wander into a quiet cul-de-sac. It wandered into a livestock zone with a feline bouncer.',
+          '## The boss weighs in',
+          'Elon Musk replied to the video on Saturday with a laughing emoji and three words: "Improvements are coming." Teslarati said he did not explain what '
+          "would change or when. Tesla's Robotaxi account had not commented.",
+          'In fairness to the car, it did exactly what you want a two-ton robot to do when a cat is in the road: nothing. Shortly before the Miami clip, a '
+          'Dallas rider credited his Cybercab with braking for a black cat at night, and Musk said Tesla worked hard to make sure its robotaxis do not run '
+          'over pets, according to Teslarati.',
+          '## The fine print',
+          'The Cybercab has no steering wheel or pedals, seats two on a bench seat, and launched with $5 rides across parts of Miami-Dade including Wynwood, '
+          'Miami Beach, Doral and parts of Hialeah and South Miami, NBC 6 reported. More than 200 are operating in the county, and Tesla says it hopes to add '
+          'trips between cities like Miami and Orlando next year.',
+          'Miami is the first city outside Texas to get Cybercab rides, according to Teslarati. Welcome to Florida, Cybercab. The cat was here first.',
+          'If you see a cat holding a robotaxi hostage, do not call 911. Just wait. It will leave when it is ready, and not one second sooner.'],
+ 'sources': [('Teslarati', 'https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/'),
+             ('NBC 6 South Florida', 'https://www.nbcmiami.com/news/local/tesla-launches-cybercab-service-in-miami-with-5-rides/3899184/')],
+ 'source_name': 'Teslarati',
+ 'source_url': 'https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/'},
+{'slug': 'polk-dui-church-parking-lot-dont-kill-my-dog-threatened-deputies',
+ 'title': 'Florida Man Found Passed Out in a Closed Church Lot at 2 a.m. Yells "Don\'t Kill My Dog!" The Dog Was Fine',
+ 'dek': "Deputies say he blew a .142 and threatened to kill them. The dog, the calmest one there, went home with the car's owner.",
+ 'category': 'Florida Man',
+ 'location': 'Winter Haven area, Polk County',
+ 'date': '2026-12-13',
+ 'emoji': '🐕',
+ 'color': '#4c1d95',
+ 'image_prompt': 'Photorealistic, over-the-top night scene in the empty parking lot of a small white Florida country church under a single orange sodium '
+                 "streetlight: a dented sedan parked crooked across two spaces with its dome light on, two fictional sheriff's deputies with flashlights "
+                 'standing at the driver door, and in the passenger seat a perfectly calm, sleepy-eyed golden mutt sitting upright like the most reasonable '
+                 'one present, palm trees and a dark highway in the background, red and blue lights washing over the church wall, cinematic movie-still '
+                 'lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'Polk County deputies say they found a 39-year-old Haines City man passed out behind the wheel in the parking lot of a closed church east of Winter '
+          'Haven around 2:18 a.m. Thursday, Dec. 10, with a dog in the car. When they asked him to step away, he yelled "Don\'t kill my dog!" and threatened '
+          'them, the Tampa Free Press reported. He blew a .142 and faces charges of threatening a public servant, DUI, and loitering or prowling.',
+ 'body': ['There are many good reasons to be in a church parking lot. Sunday service. A potluck. Bingo. At 2:18 on a Thursday morning, asleep behind the '
+          'wheel, with your dog riding shotgun? Polk County deputies say that one is harder to explain.',
+          "It happened Thursday, Dec. 10, east of Winter Haven, according to the Polk County Sheriff's Office, as reported by the Tampa Free Press. By "
+          'sunrise, a 39-year-old Haines City man was facing a felony, and the only one at the scene with a clean record was the dog.',
+          '## The call',
+          'Deputies were sent to a report of an unconscious man near U.S. 27 and Waverly Road, according to the Tampa Free Press. They found his vehicle in '
+          'the parking lot of Iglesia Bautista Biblica El Faro on County Road 540, with the driver passed out behind the wheel and a dog inside.',
+          'Deputies said he had slurred speech and smelled of alcohol.',
+          '## The outburst',
+          'When deputies asked him to step away from the driver\'s door, the sheriff\'s office says he became belligerent and shouted, "Don\'t kill my dog!" '
+          'Nobody was trying to. Deputies say he then clenched his fists and threatened to kill all of them.',
+          'They handcuffed him and say they found brass knuckles concealed on him. He told deputies he had only had one drink. Asked why he was parked outside '
+          'a closed church in the middle of the night, he said he did not know, according to the report.',
+          'Honestly, that is the most relatable thing anybody has said to Polk County deputies all year.',
+          '## The numbers',
+          "At the Sheriff's Processing Center, his breath tests came back at .142, deputies said. Florida's legal limit is .08, so that is nearly double, or "
+          'roughly one drink, if the drink was a Big Gulp.',
+          '## The dog',
+          "The dog stayed calm the entire time, the Tampa Free Press reported. It was not arrested and was handed over to the vehicle's owner. Somewhere in "
+          'Polk County tonight, a good boy is asleep, having handled a stressful situation better than everyone else involved.',
+          '## The charges',
+          'He faces charges of threatening a public servant, a third-degree felony, plus DUI and loitering or prowling, both misdemeanors. In Florida, a '
+          'third-degree felony can carry up to five years in prison.',
+          'He is presumed innocent until proven guilty in court. And for the record, deputies never laid a finger on the dog. The dog would like that noted.'],
+ 'sources': [('Tampa Free Press',
+              'https://www.tampafp.com/dont-kill-my-dog-florida-man-accused-of-dui-threatening-polk-county-deputies-in-church-parking-lot/')],
+ 'source_name': 'Tampa Free Press',
+ 'source_url': 'https://www.tampafp.com/dont-kill-my-dog-florida-man-accused-of-dui-threatening-polk-county-deputies-in-church-parking-lot/'},
+{'slug': 'throwback-ocala-man-i-like-to-steal-cars-took-deputy-patrol-suv-20-years',
+ 'title': 'Throwback: Florida Man Warned Deputies "I Like to Steal Cars." Then He Stole Their Patrol SUV',
+ 'dek': 'Throwback: He told them to lock their doors. One deputy did not. A PIT maneuver and a jury later, he got 20 years.',
+ 'category': 'Florida Man',
+ 'location': 'Ocala, Marion County',
+ 'date': '2026-12-13',
+ 'emoji': '🚓',
+ 'color': '#1d4ed8',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a sunny Ocala road lined with live oaks and horse-farm fences: a white sheriff patrol SUV with its '
+                 'light bar flashing being driven away at speed by a fictional grinning man in a T-shirt, while two fictional deputies in tan uniforms stand '
+                 'in a grassy field behind it frozen in disbelief, one holding up an open hand as if to say "we warned ourselves," a second patrol car already '
+                 'giving chase with dust flying, cinematic movie-still lighting, vivid Florida color, invented fictional people only, no logos, no readable '
+                 'text',
+ 'quick': 'Throwback: On Oct. 26, 2024, a 41-year-old man found lying in a field in Marion County told deputies to lock their doors because "I like to steal '
+          'cars," then jumped into an unlocked patrol SUV with an agency rifle inside and drove off, according to deputies. A PIT maneuver ended the chase. '
+          'MotorBiscuit reports that a jury convicted him and a judge sentenced him to 20 years.',
+ 'body': ['Throwback time. On Oct. 26, 2024, Marion County deputies got one of the most honest warnings in the history of Florida law enforcement. And then, '
+          'like the rest of us with a smoke detector chirping, they did not act on it fast enough.',
+          'Deputies were called to a report of a suspicious person lying in a field near Southeast 59th Street in Ocala, MotorBiscuit reported, citing the '
+          "sheriff's office arrest report. The man told them he needed medical help. Then he gave them some free advice.",
+          '## The warning',
+          'According to WESH and the arrest report, the 41-year-old told deputies: "You better have your doors locked. I like to steal cars."',
+          'That is not a threat so much as a product disclosure. Most criminals keep their hobbies to themselves. This one put it in the terms and conditions.',
+          '## The heist',
+          "He then ran to the deputies' parked vehicles, climbed into a patrol SUV that had been left unlocked, and drove away, according to deputies. WESH "
+          "reported an agency-issued rifle was sitting next to the driver's seat. Somewhere, a deputy felt every hair on his neck stand up at once.",
+          'Deputies chased the SUV through Ocala, down South Pine Street and west on 10th Street, WESH reported. A first PIT maneuver attempt did not finish '
+          'the job. A second sent the stolen cruiser spinning near State Road 200 and Martin Luther King Jr. Avenue, and deputies surrounded it and took him '
+          'into custody. Police1 noted the arrest ended without injury.',
+          '## The trial',
+          'He was originally charged with grand theft of a motor vehicle, fleeing and eluding, and aggravated battery on a law enforcement officer, WESH '
+          'reported. According to MotorBiscuit, the battery count was later dropped, a burglary of an authorized emergency vehicle charge was part of the '
+          'case, and a jury convicted him after a one-day trial.',
+          "Judge Peter M. Brigham sentenced him to 20 years in prison in December 2025, MotorBiscuit reported, citing court records and the State Attorney's "
+          'Office.',
+          '## The lesson',
+          'Florida has been here before. MotorBiscuit noted a separate February 2024 Marion County case also involving a stolen deputy vehicle. So consider '
+          'this your annual reminder, deputies: when a man in a field announces he likes to steal cars, that is not small talk. Lock the car. Then lock it '
+          'again.',
+          'As for him, he got his ride. It just came with a 20-year round trip.'],
+ 'sources': [('MotorBiscuit', 'https://www.motorbiscuit.com/florida-man-told-deputies-i-like-to-steal-cars-then-took-their-patrol-suv-he-got-20-years/'),
+             ('WESH 2', 'https://www.wesh.com/article/man-stealing-sheriffs-cruiser-marion-county/62742110'),
+             ('Police1', 'https://www.police1.com/body-camera/i-like-to-steal-cars-fla-man-warns-deputy-he-might-steal-cruiser-then-steals-cruiser')],
+ 'source_name': 'MotorBiscuit',
+ 'source_url': 'https://www.motorbiscuit.com/florida-man-told-deputies-i-like-to-steal-cars-then-took-their-patrol-suv-he-got-20-years/'},
+{'slug': 'california-thieves-steal-6-foot-gingerbread-man-brewery-drive-by-taunt',
+ 'title': "California Thieves Swipe a Brewery's 6-Foot Gingerbread Man, Then Drive Back by With Him Hanging Out the Window",
+ 'dek': 'His name is Gingy. He has a pink bow tie and gumdrop buttons. He was supposed to be guest of honor at "Whoville After Dark."',
+ 'category': 'Across America',
+ 'state': 'California',
+ 'location': 'San Luis Obispo, California',
+ 'date': '2026-12-13',
+ 'emoji': '🍪',
+ 'color': '#9a3412',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a small-town California street outside a rustic brewery with string lights: a beat-up hatchback '
+                 'cruising slowly past with a giant six-foot foam gingerbread man with a pink bow tie and colorful gumdrop buttons hanging halfway out the '
+                 'rear window, arms flopping in the wind, a fictional young man in a backwards cap leaning out waving, while a fictional brewery security '
+                 'guard on the sidewalk throws up his hands, cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'A group of men walked out of Libertine Brewing Company in San Luis Obispo around 9 p.m. Dec. 9 with "Gingy," a 6-foot Styrofoam gingerbread man, '
+          'according to security footage described by the San Luis Obispo Tribune. About 70 minutes later, the group drove past the brewery with Gingy hanging '
+          'out a car window, taunting staff. Police were notified, and as of the latest reports, Gingy was still missing.',
+ 'body': ["Run, run, as fast as you can. You can't catch me, I'm the gingerbread man. Usually that is a nursery rhyme. In San Luis Obispo this week, it was "
+          'basically a police report.',
+          'On Wednesday night, Dec. 9, someone walked out of Libertine Brewing Company with "Gingy," a 6-foot-tall Styrofoam gingerbread man with a pink bow '
+          'tie and gumdrop buttons, according to the San Luis Obispo Tribune, as republished by cleveland.com and Yahoo News.',
+          '## The setup',
+          'Around 6:30 p.m., a group showed up and flashed out-of-state and military IDs, according to Wisevoter, citing the Tribune. The brewery waived their '
+          'cover, even though they did not seem interested in the line dancing going on that night.',
+          'Around 9 p.m., security footage shows two men propping a door open, pulling Gingy off the wall and leaving in a waiting vehicle, according to the '
+          'reports.',
+          '## The victory lap',
+          'This is where most thieves would lie low. Instead, about 70 minutes later, the group drove past the brewery with Gingy hanging out of a car window, '
+          'taunting the staff, event manager John Pranjic told the Tribune.',
+          '"It was a bigger elaborate scheme, not just a funny joke or a prank," Pranjic said, according to Wisevoter. Gingy was designed by Scott Chedester '
+          'and Mark Dillon Luna, according to Wisevoter.',
+          'Here in Florida we have seen a lot of getaway cars. We have never seen one with the loot waving at the victims.',
+          '## The search',
+          'The brewery first asked online for Gingy to come home without getting police involved. When that did not work, staff reported the theft to San Luis '
+          'Obispo police on Dec. 10, according to the reports. No one had been identified or arrested.',
+          'Gingy was supposed to be the guest of honor at the brewery\'s "Whoville After Dark" party on Saturday, Dec. 12. The party went on without him. As '
+          'of the latest reports, he had not been recovered, and the brewery said it hopes he makes it home for Christmas.',
+          'If you see a 6-foot cookie riding around the Central Coast, he is not on a road trip. He is a hostage. Bring him back, and nobody gets dunked in '
+          'milk.'],
+ 'sources': [('San Luis Obispo Tribune via Yahoo News', 'https://www.yahoo.com/news/articles/california-brewery-giant-christmas-decoration-215755915.html'),
+             ('Wisevoter', 'https://wisevoter.com/world/us/ca/san-luis-obispo/2026/12/11/gingerbread-man-stolen-san-luis-obispo-brewery')],
+ 'source_name': 'San Luis Obispo Tribune via Yahoo News',
+ 'source_url': 'https://www.yahoo.com/news/articles/california-brewery-giant-christmas-decoration-215755915.html'},
+{'slug': 'texas-kangaroo-named-jack-hops-loose-through-harris-county-neighborhood',
+ 'title': 'Texas Kangaroo Named Jack Goes for a Hop Through a Houston-Area Neighborhood. Deputies Give Chase',
+ 'dek': 'Constables say kangaroo wrangling was not covered at the academy. Jack went home, and no kangaroos were booked into jail.',
+ 'category': 'Across America',
+ 'state': 'Texas',
+ 'location': 'Spring, Texas',
+ 'date': '2026-12-13',
+ 'emoji': '🦘',
+ 'color': '#b45309',
+ 'image_prompt': 'Photorealistic, over-the-top suburban Texas street scene in bright afternoon light: a tall red kangaroo mid-hop down the middle of a tidy '
+                 "cul-de-sac lined with brick homes and inflatable Christmas decorations, two fictional sheriff's deputies in tan uniforms jogging behind it "
+                 'with arms wide like they are herding a runaway calf, patrol SUVs with lights flashing parked at angles, neighbors filming from driveways, '
+                 'cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': "Harris County Precinct 4 constable's deputies were called to the 22300 block of Highlandgate Drive in the Spring area after reports of a kangaroo "
+          'hopping through a neighborhood, CBS Austin reported. The kangaroo, named Jack, was reunited with his owner. The office joked that no kangaroos were '
+          'booked into the Harris County Jail.',
+ 'body': ['In Florida, the loose animals in our neighborhoods are mostly reptiles, and they do not hop. Texas, it turns out, has upgraded to marsupials.',
+          "Deputies with the Harris County Precinct 4 Constable's Office were called this week to reports of a kangaroo hopping through a neighborhood in the "
+          'Spring area north of Houston, KBTX and CBS Austin reported.',
+          '## The suspect',
+          'His name is Jack, according to CBS Austin and UPI. He was spotted in the 22300 block of Highlandgate Drive. The office posted a photo of the '
+          'kangaroo standing in the street next to patrol vehicles with their lights flashing, KBTX reported.',
+          'The reports did not say how Jack got out. The first rule of kangaroo ownership is apparently the same as the first rule of HOA living: something '
+          'will always find a way over the fence.',
+          '## The response',
+          "The constable's office leaned all the way into it. Its post bragged that deputies are trained to handle just about anything, then admitted that "
+          'kangaroo wrangling was not part of the academy curriculum, according to KBTX.',
+          'Deputies helped reunite Jack with his owner, CBS Austin reported. The office added that "no kangaroos were booked into the Harris County Jail" and '
+          'suggested Jack set up a ride-along next time.',
+          '## The verdict',
+          'No charges, no injuries, no paperwork. Jack is home. Florida remains proud of its iguanas, which fall out of trees, and its pythons, which never go '
+          'home. But we have to admit it: a kangaroo named Jack bouncing down a cul-de-sac is a strong entry. Texas, you are on the board.'],
+ 'sources': [('CBS Austin', 'https://cbsaustin.com/news/local/loose-kangaroo-reunited-with-owner-after-hopping-through-harris-county-neighborhood'),
+             ('KBTX', 'https://www.kbtx.com/2026/12/11/kangaroo-loose-draws-deputies-harris-county-neighborhood/'),
+             ('UPI', 'https://www.upi.com/Odd_News/2026/12/11/harris-county-houston-kangaroo/8931797008927/')],
+ 'source_name': 'CBS Austin',
+ 'source_url': 'https://cbsaustin.com/news/local/loose-kangaroo-reunited-with-owner-after-hopping-through-harris-county-neighborhood'},
 {'slug': 'pompano-beach-hamster-wheel-man-624-day-ocean-crossing-taiwan-to-florida',
  'title': "Florida's 'Hamster Wheel' Man Is Back. This Time He Wants to Run From Taiwan to Florida. It Takes 624 Days",
  'dek': 'The Coast Guard has turned him back four times off the U.S. coast. So the Pompano Beach runner moved his launch to the other side of the planet.',

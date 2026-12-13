@@ -7,6 +7,32 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-10',
+ 'place': 'Winter Haven',
+ 'county': 'Polk',
+ 'emoji': '🐕',
+ 'headline': 'Found passed out in a closed church parking lot at 2 a.m., he yelled "Don\'t kill my dog!" at deputies, who say nobody was trying to.',
+ 'blurb': 'Polk deputies say the 39-year-old threatened to kill them, had brass knuckles and blew a .142. Asked why he was parked at the church, he said he '
+          "did not know. The dog stayed calm and went home with the car's owner, the Tampa Free Press reported.",
+ 'charge': 'Threatening a public servant, DUI, loitering or prowling',
+ 'source_name': 'Tampa Free Press',
+ 'source_url': 'https://www.tampafp.com/dont-kill-my-dog-florida-man-accused-of-dui-threatening-polk-county-deputies-in-church-parking-lot/',
+ 'story': 'polk-dui-church-parking-lot-dont-kill-my-dog-threatened-deputies'},
+{'date': '2026-12-09',
+ 'place': 'Orlando',
+ 'county': 'Orange',
+ 'emoji': '📯',
+ 'headline': "Deputies say she drove her Kia onto a romantic rival's lawn, leaned on the horn, then reversed toward her.",
+ 'blurb': 'According to an Orange County arrest affidavit reported by Guessing Headlights, the 30-year-old Vero Beach woman drove to Orlando after a '
+          'relationship dispute. Deputies followed tire marks on the lawn and found her reclined in her Kia at a nearby apartment complex. She denied trying '
+          'to hit anyone.',
+ 'charge': 'Aggravated assault with a deadly weapon (the Kia)',
+ 'source_name': 'Guessing Headlights via NewsBreak',
+ 'source_url': 'https://www.newsbreak.com/guessing-headlights-373736147/5060837582007-florida-woman-accused-of-driving-kia-onto-romantic-rival-s-lawn-blasting-horn-and-attempting-to-run-her-over-deputies-say',
+ 'image_prompt': 'Photorealistic, over-the-top night scene in an Orlando suburb: a small black compact sedan parked diagonally across a front lawn right up to '
+                 'a front porch, deep tire ruts carved through the grass and a flattened flower bed, headlights blazing, a fictional woman on the porch with '
+                 "hands over her ears, porch light and inflatable holiday decorations knocked sideways, deputies' lights arriving at the curb, cinematic "
+                 'movie-still lighting, invented fictional people only, no logos, no readable text'},
 {'date': '2026-10-23',
  'place': 'Mount Dora',
  'county': 'Lake',

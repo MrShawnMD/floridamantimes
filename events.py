@@ -6,6 +6,17 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2027-02-26',
+ 'end': '2027-02-28',
+ 'name': 'Hondo Rodeo Fest (first Florida edition)',
+ 'city': 'Tampa',
+ 'emoji': '🤠',
+ 'tags': ['Rodeo', 'Concerts'],
+ 'blurb': "A rodeo inside the Bucs' stadium. Each night 76 invited athletes compete in eight events for a share of a $1 million purse, then Jon Pardi, Cody "
+          'Johnson, Nickelback and Jason Aldean take the stage. A free outdoor festival opens daily at noon. Raymond James Stadium has never smelled like '
+          'this.',
+ 'link': 'https://www.businessobserverfl.com/news/2026/aug/17/tampa-rodeo-festival-headliners/',
+ 'confirmed': True},
 {'start': '2027-01-15',
  'end': '2027-01-31',
  'name': 'South Florida Fair: "Mythical" edition',
