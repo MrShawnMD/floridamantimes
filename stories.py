@@ -12,6 +12,101 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'clermont-woman-christmas-jeep-11000-lights-ticketed-sheriff-drops-citations',
+ 'title': 'Florida Woman Gets Ticketed for Driving a Jeep Wrapped in 11,000 Christmas Lights. The Sheriff Now Wants the Tickets Gone',
+ 'dek': 'Her Jeep is named "Purty Durty," it has been glowing for a decade, and the Grinch turned out to be a misread statute.',
+ 'category': 'Florida Woman',
+ 'location': 'Clermont, Lake County',
+ 'date': '2026-12-13',
+ 'emoji': '🎄',
+ 'color': '#166534',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a palm-lined Central Florida road: an off-road SUV completely wrapped bumper to bumper in '
+                 'thousands of glowing multicolored Christmas lights, green, gold, white and purple, so bright it lights up the whole street like a parade '
+                 "float, a wreath on the spare tire, pulled over on the shoulder while a fictional sheriff's deputy in a tan uniform stands at the driver "
+                 'window shielding his eyes from the glare, a fictional smiling woman in a Santa hat behind the wheel, kids on the sidewalk pointing and '
+                 'cheering, cinematic movie-still lighting, vivid Florida color, invented fictional people only, no logos, no readable text',
+ 'quick': 'Clermont resident Jennifer Morris has decorated her Jeep, nicknamed "Purty Durty," with about 11,000 Christmas lights every season for a decade. '
+          'This year, on her first drive after Thanksgiving, Lake County deputies pulled her over and she got two citations, WESH reported. The Lake County '
+          "Sheriff's Office now says holiday lights are legal and is seeking to have the citations dismissed.",
+ 'body': ['Some people hang a wreath. Some people put antlers on the car. And then there is a Jeep in Clermont that wears about 11,000 Christmas lights and '
+          'has been doing it for ten years.',
+          'Its name is "Purty Durty." This season it got something new under the tree: two traffic citations from Lake County deputies, according to WESH 2 '
+          "News. Then, in a twist worthy of a Hallmark movie, the sheriff's office decided the tickets should go back to the North Pole.",
+          '## The stop',
+          'Owner Jennifer Morris told WESH she was pulled over on her very first drive after Thanksgiving. She saw blue lights behind her, which is a little '
+          'ironic when your own vehicle is generating enough light to be seen from Orlando.',
+          'She said she left with two citations. WESH did not list exactly what each one was for, and no fine amounts were reported.',
+          'For context, Morris has wrapped the Jeep in roughly 11,000 holiday lights every season for about a decade, according to WESH. That is not a '
+          'decoration. That is a utility bill on wheels.',
+          '## The law, explained',
+          'The relevant rule is Florida Statute 316.2397, which bars driving a vehicle that shows red, red and white, or blue lights visible from directly in '
+          'front, with certain exceptions. Lights that flash or strobe are also a problem.',
+          'In other words, the state is not anti-Christmas. It is anti-anything-that-looks-like-a-police-car-coming-up-behind-you. "The statute prohibits red '
+          'or blue lights," Sgt. James Vachon of the Lake County Sheriff\'s Office told WESH.',
+          'Vachon said holiday lights themselves are legal, and other colors are allowed as long as they do not flash or strobe. He said deputies are asked to '
+          'use discretion, and the real question is whether a driver is trying to impersonate an officer or just has Christmas lights.',
+          'Experts agree: a Jeep named "Purty Durty" covered in 11,000 lights is rarely mistaken for an undercover unit.',
+          '## The happy ending',
+          "On Friday, Dec. 11, the sheriff's office confirmed it is seeking to dismiss both citations, WESH reported. Morris thanked the town for rallying "
+          'around the Jeep, saying Clermont had wrapped its arms around "Purty Durty" in a way she never imagined, according to WESH.',
+          'Somewhere in Lake County, a cup of cocoa is being raised in her honor.',
+          '## Before you deck out your own ride',
+          "The sheriff's office offered some free holiday advice for anyone tempted to copy her: do not cover your license plate, do not block your view out "
+          'the windows, and do not hide your brake lights, backup lights or turn signals, Vachon told WESH. And skip the red and blue up front.',
+          'Follow those rules and you too can drive around Florida looking like a rolling holiday light show. Just maybe start with 500 lights. Working up to '
+          '11,000 takes a decade and a very patient alternator.'],
+ 'sources': [('WESH 2 News', 'https://www.wesh.com/article/clermont-christmas-jeep-citations-lake-county/74681365'),
+             ('Hyperlocal Loop', 'https://hyperlocalloop.com/lake-county-sheriffs-office-moves-to-dismiss-christmas-light-citations/')],
+ 'source_name': 'WESH 2 News',
+ 'source_url': 'https://www.wesh.com/article/clermont-christmas-jeep-citations-lake-county/74681365'},
+{'slug': 'michigan-coast-guard-cutter-suspect-arrested-walking-mackinac-bridge',
+ 'title': 'Illinois Man Accused of Flooding a Michigan Coast Guard Icebreaker Gets Arrested Again, This Time for Walking the Mackinac Bridge',
+ 'dek': 'Pedestrians get one day a year on the bridge. Police say he picked a random day in December and accepted a ride from a stranger halfway across.',
+ 'state': 'Michigan',
+ 'category': 'Across America',
+ 'location': 'St. Ignace, Michigan',
+ 'date': '2026-12-13',
+ 'emoji': '🌉',
+ 'color': '#0c4a6e',
+ 'image_prompt': 'Photorealistic, over-the-top wintry scene on a gigantic green-and-ivory suspension bridge over icy blue water: a lone fictional man in a '
+                 'hoodie trudging along the edge of the roadway against the wind while a small sedan slows beside him with the passenger door swung open in '
+                 'invitation, steel cables soaring overhead, chunks of ice floating far below, a distant toll plaza ahead with fictional state troopers '
+                 'waiting beside patrol cars, gray December sky, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Michigan State Police say a 27-year-old Chicago man was arrested on Dec. 8 after he was seen walking northbound on the Mackinac Bridge, where '
+          'pedestrians are banned, and accepted a ride from a passing stranger, the Mining Journal reported. Police say he is the same man accused days '
+          'earlier of breaking into the Coast Guard cutter Biscayne Bay and setting off its sprinklers. He faces a felony trespassing charge on a key facility '
+          'and is held on $25,000 bond.',
+ 'body': ['Last week, Michigan introduced us to a man accused of boarding a Coast Guard icebreaker and making it rain on deck. We assumed that was the season '
+          'finale. It was not.',
+          'Michigan State Police say the same 27-year-old Chicago man was arrested again this week, this time for strolling across the Mackinac Bridge, one of '
+          'the longest suspension bridges in the world and a place where walking is very much not allowed.',
+          '## The walk',
+          'Troopers from the St. Ignace post were called to the bridge around noon on Dec. 8 after a report of a man walking northbound, according to the '
+          'Mining Journal. Signs at the bridge entrance prohibit pedestrians and trespassing.',
+          'Then came the most Midwestern part of the story. A motorist who did not know him pulled over and offered him a ride across the rest of the span, '
+          'and he took it, the Mining Journal reported. Nice people, Michiganders. Maybe a little too nice.',
+          'Troopers did not stop the car mid-bridge. Lt. Benjamin Eckola told WCMU they waited until it got close to the toll plaza for safety. He said the '
+          "man went peacefully. Where he was trying to go is anybody's guess.",
+          '## Why a walk is a felony',
+          'The bridge is designated a key facility under Michigan law, which turns trespassing on it into a felony, according to the Mining Journal and WCMU. '
+          'He was arraigned in the 89th District Court in Cheboygan, and bond was set at $25,000 cash or surety.',
+          'For the record, there is a legal way to walk the Mighty Mac. It is called the annual Labor Day Bridge Walk, and it happens in September, with '
+          'thousands of other people, not alone in December.',
+          '## Previously, on the Straits of Mackinac',
+          'Police say this is the same man accused of breaking windows at a public works building in St. Ignace on the night of Dec. 4 and then getting aboard '
+          "the Coast Guard icebreaking tug Biscayne Bay, where the ship's sprinkler system was set off. Early reports of a fire were wrong: there was no fire, "
+          'but crews are still assessing water damage, WCMU reported.',
+          'The Coast Guard says it is investigating him for possible federal crimes. He is due back in Mackinac County court on Dec. 17, according to WCMU.',
+          '## The Florida angle',
+          'Florida has a long and proud tradition of people walking where they should not, on interstates, runways and the occasional causeway. But a '
+          'five-mile bridge over icy water in December, followed by hitchhiking with the first friendly stranger? That is a level of commitment usually '
+          'reserved for Florida Man himself.',
+          'He is presumed innocent until proven guilty in court. And if you ever find yourself on the Mackinac Bridge on foot, take the ride. Just know that '
+          'troopers will be waiting at the toll booth.'],
+ 'sources': [('The Mining Journal', 'https://www.miningjournal.net/news/front-page-news/2026/12/chicago-man-arrested-after-trespassing-on-mackinac-bridge'),
+             ('WCMU Public Media', 'https://www.wcmu.org/local-regional-news/2026-12-10/man-arrested-for-walking-on-mackinac-bridge')],
+ 'source_name': 'The Mining Journal',
+ 'source_url': 'https://www.miningjournal.net/news/front-page-news/2026/12/chicago-man-arrested-after-trespassing-on-mackinac-bridge'},
 {'slug': 'tesla-cybercab-held-hostage-by-cat-miami-musk-improvements-coming',
  'title': "Tesla's Driverless Cybercab Meets Its First Miami Obstacle: A Cat Who Would Not Move",
  'dek': 'Two hundred robotaxis, a $5 launch fare and zero steering wheels. The cat was not impressed. Elon Musk replied with a laughing emoji.',

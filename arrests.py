@@ -7,6 +7,22 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-12',
+ 'place': 'Davenport area',
+ 'county': 'Polk',
+ 'emoji': '✈️',
+ 'headline': 'The Canadian pilot who dropped pro-democracy leaflets over Havana, belly-landed in the Keys and vanished into the Everglades has now been booked '
+             'in Polk County.',
+ 'blurb': "Polk County Sheriff's Office jail records show the 37-year-old was booked Saturday, Dec. 12, after an alleged altercation with deputies near I-4 "
+          'and U.S. 27, the Daily Ridge reported. How he got from the Everglades to Polk, and what started it, is still unclear. He is presumed innocent.',
+ 'charge': 'Battery on a law enforcement officer, resisting an officer with and without violence',
+ 'source_name': 'Daily Ridge',
+ 'source_url': 'https://dailyridge.com/2026/12/13/canadian-pilot-who-flew-over-cuba-dropping-pro-democracy-leaflets-arrested-in-polk-county-on-battery-and-resisting-charges/',
+ 'image_prompt': 'Photorealistic, over-the-top late-afternoon scene at a busy Central Florida highway interchange lined with orange groves and billboards with '
+                 'no text: a small single-engine seaplane parked absurdly on the grassy shoulder, a few loose paper leaflets blowing across the asphalt, a '
+                 "calm scruffy dog sitting beside the plane's float, and two fictional sheriff's deputies in green uniforms walking toward the scene "
+                 'scratching their heads, traffic slowing to stare, cinematic movie-still lighting, vivid Florida color, invented fictional people only, no '
+                 'logos, no readable text'},
 {'date': '2026-12-10',
  'place': 'Winter Haven',
  'county': 'Polk',
