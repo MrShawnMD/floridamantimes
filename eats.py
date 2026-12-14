@@ -7,6 +7,37 @@ Fields: slug, name, place, city, address (optional), emoji, eats (list), blurb, 
 """
 
 EATS = [
+{'name': "Gator Nuggets at Gatorland's Pearl's Good Eats",
+ 'slug': 'gatorland-gator-nuggets',
+ 'image_prompt': 'Ultra-realistic over-the-top food photo: a red plastic basket of golden fried alligator bites with french fries, coleslaw and a '
+                 'cup of orange dipping sauce on a picnic table at a sunny old-Florida alligator park, a lagoon packed with dozens of basking '
+                 'alligators blurred in the background, one gator eyeing the basket, vivid colors, cinematic light, no people, no logos, no readable '
+                 'text.',
+ 'address': '14501 S. Orange Blossom Trail, Orlando, FL 32837',
+ 'place': 'Theme park restaurant',
+ 'city': 'Orlando',
+ 'emoji': '🐊',
+ 'eats': ['Fried gator nuggets', 'Gator Bite Basket'],
+ 'blurb': "Eat gator while thousands of gators watch. Pearl's Good Eats at Gatorland lists fried gator nuggets as the true guest favorite and adds, "
+          "helpfully, that it doesn't use its own gators.",
+ 'status': 'menu',
+ 'source_name': "Gatorland (Pearl's Good Eats menu)",
+ 'source_url': 'https://www.gatorland.com/?p=9428'},
+{'name': 'Black Hammock Restaurant',
+ 'slug': 'black-hammock',
+ 'image_prompt': 'Ultra-realistic food photo: blackened gator tacos and a pile of fried frog legs with corn fritters on a weathered wooden table on '
+                 "a rustic fish-camp deck over a dark lake, cypress trees dripping Spanish moss, a wild alligator's eyes and snout breaking the "
+                 'water just past the railing, golden late-afternoon light, no people, no logos, no readable text.',
+ 'address': '2316 Black Hammock Fish Camp Rd, Oviedo, FL 32765',
+ 'place': 'Fish camp',
+ 'city': 'Oviedo',
+ 'emoji': '🌮',
+ 'eats': ['Gator bites', 'Gator tacos', 'Gator platters', 'Frog legs'],
+ 'blurb': 'A 1930s-rooted fish camp on Lake Jesup where gator is the star: bites, blackened tacos and platters, plus frog legs. Wild gators cruise '
+          'past the dock and rescued gators live on the property, so dinner may have relatives nearby.',
+ 'status': 'menu',
+ 'source_name': 'Unearth the Voyage',
+ 'source_url': 'https://unearththevoyage.com/stepping-into-this-1930s-fish-camp-near-sanford-florida-feels-like-old-florida-never-left-b543d64e/'},
     {
         "name": "The Yearling Restaurant",
         "slug": "the-yearling",

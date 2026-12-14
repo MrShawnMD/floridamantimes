@@ -45,6 +45,44 @@ AREAS = [
 # describes it. Stock and prices change, so say "check your local menu". Paid picks: "sponsored": True (labeled).
 # Newest week first. Never post these to Facebook/Instagram/TikTok (Meta and TikTok ban cannabis promotion).
 STRAIN_WEEKS = [
+{'week': '2026-12-14',
+ 'title': 'Strains of the Week: A Road Warrior, Some Wild Garlic and a Blue Lobster Walk Into a Dispensary',
+ 'intro': "Three picks pulled off live Florida menus this week, one from each team. We don't smoke-test anything and we don't make medical promises; "
+          'we just read the menus so you have something to ask about at the counter. Card holders only. Stock and prices change daily, so check your '
+          'local menu.',
+ 'picks': [{'type': 'Sativa',
+            'name': 'Road Warrior',
+            'brand': 'Trulieve',
+            'dispensary': 'Trulieve',
+            'form': '3.5g whole flower (TruFlower)',
+            'thc': 'Not listed on the product page; check the label',
+            'lineage': 'Triangle Mints × Highwayman',
+            'notes': 'Trulieve lists it at $17.99 and describes kush, pine and floral aromas with a touch of citrus, with terpinolene, limonene and '
+                     "caryophyllene as the terpenes. The only road warrior in Florida who isn't merging across four lanes of I-4 without a blinker.",
+            'link': 'https://www.trulieve.com/product/trulieve-road-warrior-whole-flower-81474',
+            'source': 'Trulieve product page (checked Dec. 14, 2026)'},
+           {'type': 'Indica',
+            'name': 'Wild Garlic',
+            'brand': 'Grassroots',
+            'dispensary': 'Curaleaf (Lakeland)',
+            'form': '3.5g smalls',
+            'thc': '26.4% THC on the listed product',
+            'lineage': 'Listed as an indica',
+            'notes': 'Listed at $50 on the Curaleaf Lakeland live menu when we checked Dec. 14. A strain named after garlic, sold in the city of '
+                     'swans. Vampires, take note.',
+            'link': 'https://www.leafly.com/dispensary-info/curaleaf-lakeland/menu',
+            'source': 'Leafly live menu, Curaleaf Lakeland (checked Dec. 14, 2026)'},
+           {'type': 'Hybrid',
+            'name': 'Blue Lobster',
+            'brand': 'Reef Cannabis',
+            'dispensary': 'Curaleaf (Lakeland)',
+            'form': '3.5g whole flower',
+            'thc': '27.2% THC on the listed product',
+            'lineage': 'Listed as a hybrid',
+            'notes': 'Listed at $45 on the Curaleaf Lakeland live menu when we checked Dec. 14; a smalls version was $40. No butter, no bib, no '
+                     'market price.',
+            'link': 'https://www.leafly.com/dispensary-info/curaleaf-lakeland/menu',
+            'source': 'Leafly live menu, Curaleaf Lakeland (checked Dec. 14, 2026)'}]},
 {'week': '2026-12-07',
  'title': 'Strains of the Week: A Poison, a Purple Grandpa and a Wedding Cake Walk Into a Dispensary',
  'intro': "Three picks pulled off live Florida menus this week, one from each team, from three different shops. We don't smoke-test anything and we don't make medical promises; we just read the "

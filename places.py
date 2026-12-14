@@ -9,6 +9,37 @@ kind: "Haunted" | "Mystery" | "Cryptid" | "Strange"
 """
 
 PLACES = [
+{'slug': 'koreshan-state-park',
+ 'name': 'Koreshan State Park (the Hollow Earth settlement)',
+ 'city': 'Estero',
+ 'kind': 'Strange',
+ 'emoji': '🌐',
+ 'blurb': 'In 1894 Cyrus Teed, who renamed himself Koresh, led about 200 followers from Chicago to Estero to build a "New Jerusalem" for a faith '
+          'that held the entire universe existed inside a giant hollow sphere. Eleven of their buildings still stand, and the last four members '
+          'handed 305 acres to the state in 1961. You are, according to them, standing on the inside of the planet.',
+ 'visit': "Koreshan State Park, Estero, Lee County, along the Estero River; the historic settlement is on the National Register. Check the park's "
+          'page for hours and fees (it noted a phone outage in November 2026).',
+ 'source_name': 'Florida State Parks',
+ 'source_url': 'https://www.floridastateparks.org/parks-and-trails/koreshan-state-park/history',
+ 'image_prompt': 'Photorealistic, slightly surreal old-Florida scene: weathered 1890s wooden cottages and a two-story pioneer hall under towering '
+                 'palms and live oaks beside a dark river, and above them the sky curves upward into a vast inverted dome with distant land and '
+                 'ocean painted across it as if the world were the inside of a giant hollow ball, warm golden haze, eerie calm, no people, no logos, '
+                 'no readable text'},
+{'slug': 'monument-of-states',
+ 'name': 'Monument of States',
+ 'city': 'Kissimmee',
+ 'kind': 'Strange',
+ 'emoji': '🗿',
+ 'blurb': 'A roughly 50-foot, 100,000-pound stepped tower studded with rocks, fossils and plaques mailed in from every one of the then-48 states, '
+          'built after Pearl Harbor by a retired doctor who ran the local All-States Tourist Club. FDR sent a stone from Hyde Park. Part obelisk, '
+          'part pyramid, all Florida roadside attraction.',
+ 'visit': '300 E. Monument Ave., downtown Kissimmee, in a small park at the traffic circle by Lakefront Park on Lake Tohopekaliga. Free to look.',
+ 'source_name': 'Atlas Obscura',
+ 'source_url': 'https://atlasobscura.com/places/monument-of-states',
+ 'image_prompt': 'Photorealistic, over-the-top sunny scene: a tall stepped concrete pyramid-obelisk encrusted with hundreds of colorful rocks, '
+                 'geodes, fossils and blank metal plaques, rising from a small palm-lined traffic circle beside a sparkling lake, a fictional '
+                 'tourist family in visors craning their necks upward, a curious sandhill crane at the base, dramatic blue sky with towering clouds, '
+                 'vintage roadside-attraction mood, invented fictional people only, no logos, no readable text'},
 {'slug': 'fountain-of-youth-st-augustine',
  'name': "Ponce de Leon's Fountain of Youth Archaeological Park",
  'city': 'St. Augustine',

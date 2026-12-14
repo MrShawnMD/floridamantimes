@@ -12,6 +12,250 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'flagler-beach-open-cockpit-biplane-flips-surf-father-son-unhurt',
+ 'title': 'Open-Cockpit Biplane Lands on Flagler Beach, Flips Into the Surf. Father and Son Climb Out Fine',
+ 'dek': 'A woman filming dolphins and spinner sharks got a very different nature video. The pilot reportedly swerved to miss people on the sand.',
+ 'category': 'Wild Florida',
+ 'location': 'Flagler Beach, Flagler County',
+ 'date': '2026-12-14',
+ 'emoji': '🛩️',
+ 'color': '#ca8a04',
+ 'image_prompt': 'Photorealistic, over-the-top late-morning scene on a wide Atlantic Florida beach: a bright yellow vintage open-cockpit biplane '
+                 'lying completely upside down in the foamy shallow surf, wheels pointing at the sky, waves washing over its wings, a soaked '
+                 'fictional middle-aged man in an aviator jacket standing beside it with his hands on his hips, a fictional young man next to him '
+                 'scratching his head, a fictional beachgoer woman running toward them still holding up her phone, dolphins arcing out of the water '
+                 'in the background, beach houses and palm trees behind the dunes, cinematic news-photo look, vivid Florida color, invented '
+                 'fictional people only, no logos, no readable text',
+ 'quick': 'A yellow 2001 Waco open-cockpit biplane carrying a father and son made an emergency landing on Flagler Beach near 14th Street South on '
+          'Saturday, Dec. 12, then hit ruts in the sand and flipped into the surf, Fox News reported. Both climbed out on their own and nobody was '
+          'hurt. The FAA was notified and the Florida Highway Patrol is helping with the investigation.',
+ 'body': ['Florida beaches have seen it all: sea turtles, spring breakers, the occasional washed-up bale of something. On Saturday, Flagler Beach '
+          'added a yellow biplane, parked upside down in the surf like a beach chair that lost a fight with a wave.',
+          'Here is the good news up front: the father and son inside it walked away. Wet, bummed out and short one airplane, but fine.',
+          '## The flight',
+          'The single-engine 2001 Waco Classic open-cockpit biplane took off from Ormond Beach Municipal Airport at 11:26 a.m. on Saturday, Dec. 12, '
+          'according to flight data reported by Fox News. It was last tracked about nine minutes later near Palm Coast.',
+          'Witnesses said they heard the engine sputtering as the plane came down. It touched down on the shoreline near Ocean Shore Boulevard and '
+          '14th Street South. No official cause has been released.',
+          '## The landing',
+          'This is the part where the pilot deserves a round of applause. He reportedly adjusted his approach to avoid people standing on the '
+          'shoreline, which is the aviation version of steering around the kids building a sandcastle.',
+          'Then the wheels hit ruts in the sand, and the biplane flipped over into the surf, witnesses told Fox News. One second you are a flying '
+          'machine from a vintage postcard. The next, you are a very expensive pool float.',
+          '## The accidental filmmaker',
+          'Diane Parker, who lives nearby, was on the beach filming dolphins and spinner sharks when the plane came in, Fox News reported. She kept '
+          'recording. Parker, a former medical assistant, then ran to the plane to check on the people inside.',
+          '"Usually you don\'t see a plane coming that low and close," Parker told Fox News. Experts agree: usually you do not.',
+          'Both the father and son climbed out of the open cockpits on their own. The father was soaked from the surf. Parker said the pair were '
+          'mostly upset about the plane, and the father was reportedly trying to work out how to move it before the tide changed. Nothing says '
+          'Florida dad like treating a flipped biplane as a tide-chart problem.',
+          '## The cleanup',
+          "The Flagler County Sheriff's Office closed one southbound lane of Ocean Shore Boulevard at 14th Street South while deputies, firefighters "
+          'and towing crews worked the scene. Video from the scene showed crews hauling the wreckage out of the surf. The FAA was notified, and the '
+          'Florida Highway Patrol is assisting with the initial investigation.',
+          'So to recap: one plane, two pilots, zero injuries and one very lucky dolphin video that turned into the best beach footage of the year. '
+          'The dolphins, for the record, have not commented.'],
+ 'sources': [('Fox News', 'https://www.foxnews.com/us/open-cockpit-biplane-flips-emergency-landing-flagler-beach-father-son-walk-away-unhurt'),
+             ('FOX 35 Orlando', 'https://www.fox35orlando.com/video/fmc-8wtyk778ov3d43ny')],
+ 'source_name': 'Fox News',
+ 'source_url': 'https://www.foxnews.com/us/open-cockpit-biplane-flips-emergency-landing-flagler-beach-father-son-walk-away-unhurt'},
+{'slug': 'cocoa-woman-honks-at-drivers-stopping-at-stop-signs-arrested',
+ 'title': 'Florida Woman Honks at Drivers for Stopping at Stop Signs. Police Say She Ran Two Herself, Then Fled',
+ 'dek': 'She also got a ticket for improper horn use, which is a real thing you can be cited for in Florida, apparently.',
+ 'category': 'Florida Woman',
+ 'location': 'Cocoa, Brevard County',
+ 'date': '2026-12-14',
+ 'emoji': '📯',
+ 'color': '#b91c1c',
+ 'image_prompt': 'Photorealistic, over-the-top night scene at a quiet suburban Florida intersection with a red octagonal stop sign with no readable '
+                 'text: a line of ordinary cars politely stopped at the sign while a pickup truck behind them blares its horn, visible cartoonish '
+                 'sound shockwaves rippling the air, a fictional woman leaning on the steering wheel with both palms, the other drivers turning '
+                 'around in disbelief, blue and red police lights glowing far down the palm-lined street, cinematic movie-still lighting, vivid '
+                 'Florida color, invented fictional people only, no logos, no readable text',
+ 'quick': 'Cocoa police say a 40-year-old woman repeatedly honked at drivers who stopped at stop signs on the night of Dec. 5, ran two stop signs '
+          "herself, then ignored an officer's lights and siren for about half a mile, according to an arrest affidavit reported by Guessing "
+          'Headlights. Officers say they found an open beer within her reach and that she knew her license was suspended. She faces a felony fleeing '
+          'charge and is being held without bond.',
+ 'body': ['Every driver in Florida has a pet peeve. For some it is the left-lane camper. For others it is the guy who merges at 35 mph. And for one '
+          'Cocoa driver, police say, it was people who stop at stop signs.',
+          'You know. The thing the sign says to do.',
+          '## The horn concerto',
+          'Around 10:33 p.m. on Dec. 5, a Cocoa police officer was near North Fiske Boulevard and West Highland Drive when she saw a driver '
+          'repeatedly honking at drivers who had come to a full, legal, textbook stop at stop signs, according to an arrest affidavit reported by '
+          'Guessing Headlights.',
+          'Then, police say, the honker ran two stop signs herself. Which is one way to show everyone how it is done.',
+          '## The half-mile getaway',
+          'The officer turned on her emergency lights and siren. The 40-year-old driver kept going for about half a mile, police say, and did not '
+          'stop until she reached her own home. Technically, that is pulling over. Legally, it is called fleeing.',
+          'A second officer who speaks Spanish helped with the stop. Officers say they smelled alcohol and spotted an open 24-ounce Modelo in a Wawa '
+          'bag within her reach. She declined field sobriety exercises, according to the affidavit. Police say her license was suspended and that '
+          'she knew it.',
+          '## The charges',
+          'She was charged with felony fleeing or attempting to elude, driving on a suspended license and having an open container, Guessing '
+          'Headlights reported. She also got citations for running a stop sign and for improper use of a horn. No new DUI charge was filed in this '
+          'case.',
+          'The horn ticket is the cherry on top. Somewhere in Brevard County, a horn is finally being held accountable.',
+          '## The earlier case',
+          "This is not her first trip through the system this year. In May, a Brevard County Sheriff's deputy stopped her truck near Melbourne after "
+          'reports of slow, swerving driving on I-95, and she was charged with DUI, refusing a breath test and driving without a valid license, '
+          'according to Guessing Headlights. She pleaded not guilty in June.',
+          'She had been out on $3,000 in bonds in that case. A judge revoked them on Dec. 6 because of the new arrest, and she is now being held '
+          'without bond. Her next court dates are Jan. 7 and Jan. 27.',
+          'She is presumed innocent until proven guilty in court. And for everyone else in Cocoa: keep stopping at the stop signs. Let them honk.'],
+ 'sources': [('Guessing Headlights via NewsBreak',
+              'https://www.newsbreak.com/guessing-headlights-373736147/5067497993222-florida-woman-honks-at-drivers-stopping-at-stop-signs-winds-up-in-jail-herself-police-say')],
+ 'source_name': 'Guessing Headlights via NewsBreak',
+ 'source_url': 'https://www.newsbreak.com/guessing-headlights-373736147/5067497993222-florida-woman-honks-at-drivers-stopping-at-stop-signs-winds-up-in-jail-herself-police-say'},
+{'slug': 'former-fhp-captain-gps-tracker-off-duty-billing-arrested-again-polk',
+ 'title': 'Ex-FHP Captain Accused of Billing for Security Shifts a GPS Tracker Says She Skipped Gets Arrested Again',
+ 'dek': 'First Osceola County, now Polk. This time the list of charges includes "public servant falsifying official records."',
+ 'category': 'Florida Woman',
+ 'location': 'Polk County',
+ 'date': '2026-12-14',
+ 'emoji': '🛰️',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top scene at the gated entrance of a manicured Central Florida golf resort community at dusk: an empty '
+                 'folding chair and a little sign-in table with an empty coffee cup where a security guard should be, a single tumbleweed of palm '
+                 'frond blowing past, while in the sky above a cartoonishly huge glowing satellite beams a spotlight down onto the empty chair, a '
+                 'fictional investigator in a windbreaker crouched behind a hedge holding a tablet showing a map dot, golf carts parked nearby, '
+                 'cinematic movie-still lighting, vivid Florida color, invented fictional people only, no logos, no readable text',
+ 'quick': 'A 64-year-old former Florida Highway Patrol captain who was charged in June with billing a ChampionsGate community district for off-duty '
+          'security shifts she allegedly never worked has been arrested again, WKMG News 6 reported. Polk County jail records show she was booked '
+          'Dec. 11 on grand theft, fraud and record-falsifying charges and released the next day on $21,000 bond.',
+ 'body': ['Here is a career tip for anyone who bills by the shift: if investigators slap a GPS tracker on your car, the GPS tracker becomes your '
+          'timesheet.',
+          'That is the lesson from the June case against a former Florida Highway Patrol captain. And now, News 6 reports, she has been arrested '
+          'again, in a different county, on a fresh stack of charges.',
+          '## The new arrest',
+          'Polk County jail records obtained by WKMG News 6 show the 64-year-old was booked on Friday, Dec. 11, and released Saturday on a $21,000 '
+          'bond.',
+          'The new charges are uttering a false instrument, falsifying public or court records, public servant falsifying official records, grand '
+          'theft of $5,000 to $10,000, and scheming to defraud. News 6 said it did not know whether the new case is connected to the first one.',
+          '## The first case',
+          'Back in June, she was booked in Osceola County, accused of billing the ChampionsGate Community Development District for off-duty security '
+          'work she did not perform, News 6 reported.',
+          'According to the arrest affidavit, investigators put a covert GPS tracker on her car. It showed she was at the district on only 10 of the '
+          '19 days she billed in March and April 2026. Investigators say she overbilled the district $3,517, and the district had paid her $2,600 '
+          'before it stopped payments.',
+          'Her attorney entered a not guilty plea in that case, where she faces grand theft, fraud and falsifying an official record charges.',
+          '## The background',
+          'She spent 21 years with FHP and had been the Orlando District 2 commander for Troop D, News 6 reported. Off-duty police work is allowed '
+          'under FHP rules and is common all over Florida. Community districts hire officers to watch their gates and roads. The problem, '
+          'prosecutors say, was the billing, not the moonlighting.',
+          'Think of it like a Publix sub order: you can absolutely pay someone to make it. You just have to get a sandwich.',
+          '## What happens next',
+          'The Polk County case is just getting started, and the Osceola case is still pending. No court dates for the new charges were listed in '
+          'the News 6 report.',
+          'She is presumed innocent until proven guilty in court. The GPS tracker, for its part, has not been charged with anything.'],
+ 'sources': [('WKMG News 6 (ClickOrlando)', 'https://www.clickorlando.com/news/local/2026/12/14/ex-fhp-captain-arrested-in-central-florida-again/'),
+             ('WKMG News 6: June arrest',
+              'https://www.clickorlando.com/news/local/2026/06/17/central-florida-troopers-arrested-in-major-overtime-fraud-case/')],
+ 'source_name': 'WKMG News 6 (ClickOrlando)',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/14/ex-fhp-captain-arrested-in-central-florida-again/'},
+{'slug': 'maine-man-stolen-decommissioned-police-cruiser-140-mph-i-95-new-hampshire',
+ 'title': 'Maine Man Accused of Stealing a Retired Police Cruiser and Taking It to 140 MPH on I-95',
+ 'dek': 'The car was being retired from police work. Troopers say it ended up in one last chase, with a 24-year-old at the wheel this time.',
+ 'state': 'New Hampshire',
+ 'category': 'Across America',
+ 'location': 'Greenland, New Hampshire',
+ 'date': '2026-12-14',
+ 'emoji': '🚓',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top cinematic shot of a fully marked black-and-white police muscle sedan with a light bar on the roof, '
+                 'screaming up a snowy New England interstate at dawn with motion blur, pine trees whipping past, while a real state trooper cruiser '
+                 'with flashing blue lights chases it close behind, a fictional young man in a hoodie gripping the wheel with wide eyes visible '
+                 'through the windshield, frosty pink sunrise sky, spray of slush off the tires, shot like a big-budget action movie still, invented '
+                 'fictional people only, no logos, no badges, no readable text',
+ 'quick': 'New Hampshire State Police say a 24-year-old York, Maine, man stole a fully marked Woodstock, N.H., police cruiser that was being '
+          'decommissioned and drove it north on I-95 at more than 140 mph on Sunday morning, Dec. 13. He pulled over in Greenland, ran, and was '
+          'caught after a short foot chase, WMTW and Boston 25 News reported. He faces charges including felony reckless conduct, receiving stolen '
+          'property and aggravated DWI, and is due in Portsmouth District Court on Monday.',
+ 'body': ['Most police cruisers retire quietly. They get their decals peeled off, their light bars unbolted, and they spend their golden years as '
+          "somebody's commuter car.",
+          'Not this one. New Hampshire State Police say a 2019 Dodge Charger from the Woodstock Police Department got one last high-speed chase '
+          'before retirement. The twist: it was the car being chased.',
+          '## The heist',
+          "The fully marked Charger was sitting in a service provider's parking lot in New Hampshire, where it was being decommissioned, when it was "
+          'stolen overnight, Boston 25 News reported. Somewhere in that same overnight window, the cruiser was also reported driving recklessly in '
+          'Lawrence, Massachusetts.',
+          'Think about that for a second. A police car, lights and all, was reportedly the problem driver on the road. The neighbors must have been '
+          'very confused about who to call.',
+          '## The 140-mph commute',
+          'Around 7:57 a.m. Sunday, Massachusetts State Police told New Hampshire troopers the cruiser was heading north on I-95 and had crossed the '
+          'state line, according to Boston 25 News. About a minute later, a trooper spotted it in Hampton Falls doing 140 mph or more, officials '
+          'said.',
+          'For our Florida readers: that is I-4 at 2 a.m. speed, except on a public interstate in New England in December, in a car that had more or '
+          'less been handed its retirement papers.',
+          'Troopers caught up with the cruiser in Greenland. Police say the driver pulled over, then hopped out and ran. The foot chase was brief, '
+          'and troopers took him into custody, WMTW and Boston 25 News reported. Turns out a stolen police car does not come with a head start.',
+          '## The charges',
+          'The driver, a 24-year-old man from York, Maine, faces felony charges of reckless conduct with a deadly weapon and receiving stolen '
+          'property, according to WMTW. He is also charged with aggravated driving while intoxicated, driving while intoxicated, disobeying an '
+          'officer, resisting arrest and reckless driving.',
+          'Officials said he also had an active warrant from Portsmouth police on an unrelated charge. He declined to see a bail commissioner and '
+          'was being held at the Rockingham County Jail, with arraignment set for Monday in Portsmouth District Court. Boston 25 News reported that '
+          'the investigation is ongoing.',
+          '## The Florida angle',
+          'Down here, we like to think we have cornered the market on questionable getaway vehicles. Golf carts, riding mowers, the occasional '
+          'airboat. But stealing an actual police cruiser that still says police on the side, and then flooring it past real troopers? That is a '
+          'bold move even by our standards.',
+          'He is presumed innocent until proven guilty in court. And the Woodstock Charger can finally retire knowing it went out the way every '
+          'cruiser dreams of: at the center of a chase on I-95.'],
+ 'sources': [('WMTW', 'https://www.wmtw.com/article/york-man-arrested-after-stealing-decommissioned-police-cruiser-officials-say/74689419'),
+             ('Boston 25 News',
+              'https://www.boston25news.com/news/local/maine-man-arrested-after-allegedly-driving-stolen-police-cruiser-140-mph-i-95/6A2SREC6M5BIDHCHZP3GUK5BGA/')],
+ 'source_name': 'WMTW',
+ 'source_url': 'https://www.wmtw.com/article/york-man-arrested-after-stealing-decommissioned-police-cruiser-officials-say/74689419'},
+{'slug': 'georgia-man-footballs-stuffed-prison-contraband-alabama-bibb-correctional',
+ 'title': 'Georgia Man Accused of Bringing Contraband-Stuffed Footballs to an Alabama Prison',
+ 'dek': 'Officers say the footballs held suspected chemically altered paper. The car around them held nine smartphones and nine charging cords.',
+ 'state': 'Alabama',
+ 'category': 'Across America',
+ 'location': 'Brent, Alabama',
+ 'date': '2026-12-14',
+ 'emoji': '🏈',
+ 'color': '#7c2d12',
+ 'image_prompt': 'Photorealistic, over-the-top cinematic scene at dusk in piney woods outside a tall chain-link prison fence topped with razor wire: '
+                 'a police K-9 handler and an alert German shepherd standing beside a parked sedan with its trunk open, two slit-open footballs on '
+                 'the trunk lid spilling folded paper, beside a neat row of nine smartphones and a tangle of charging cords laid out like evidence, '
+                 'flashlight beams cutting through the trees, a guard tower glowing in the background, dramatic movie-still lighting, invented '
+                 'fictional people only, no logos, no badges, no readable text',
+ 'quick': 'The Alabama Department of Corrections says officers spotted a man in the woods near Bibb Correctional Facility on Dec. 8, and Brent '
+          'police stopped a suspicious car nearby the next day. ADOC K-9 officers searched it and found two footballs holding 28.8 grams of '
+          'suspected chemically altered paper, plus drugs, nine smartphones, two knives and nine charging cords, WSB-TV and AL.com reported. A '
+          'Carrollton, Georgia, man was booked into the Bibb County jail on charges including first-degree conspiracy to promote prison contraband.',
+ 'body': ['Football season in Alabama is serious business. But officials say one visitor from Georgia took the idea of a care package to a whole new '
+          'level.',
+          'The Alabama Department of Corrections says a Carrollton, Georgia, man was arrested near Bibb Correctional Facility with two footballs '
+          'that had something other than air inside them.',
+          '## The man in the woods',
+          'It started on Dec. 8, when ADOC K-9 officers spotted an unknown man in the woods near the prison, WSB-TV reported. They passed his '
+          'description along to local law enforcement.',
+          'The next afternoon, Brent police got a report of a suspicious vehicle near the facility. An officer stopped the car and identified the '
+          'driver as a man who matched the description of the trespasser from the day before, according to the department.',
+          'Pro tip from absolutely no one: if you get spotted lurking in the woods outside a prison, maybe do not come back the next day.',
+          '## The footballs',
+          'ADOC K-9 officers searched the car and found two footballs containing about 28.8 grams of suspected chemically altered paper, AL.com and '
+          'WSB-TV reported. The reports do not say what the plan for the footballs was. We will leave that part to your imagination and your '
+          'quarterback.',
+          'The footballs were not alone. Officers say the car also held 12.44 grams of marijuana, 84 grams of suspected promethazine, three '
+          'oxycodone/acetaminophen tablets, nine smartphones, two knives, nine charging cords and two SIM card removal tools.',
+          'Nine phones and nine chargers. Whatever else you say about the operation, someone was thinking about battery life.',
+          '## The charges',
+          'The man was booked into the Bibb County jail on charges of first-degree conspiracy to promote prison contraband, unlawful possession of '
+          'marijuana and two counts of possession of a controlled substance, according to WSB-TV. Neither outlet reported his age or a bond amount.',
+          'ADOC Commissioner Greg Lovelace said the arrests were "the result of ADOC\'s continued efforts" working with local law enforcement to '
+          'keep contraband out of Alabama prisons.',
+          '## The Florida angle',
+          'Florida likes to think it invented the creative hiding spot. Ask anyone who has ever packed a cooler for a beach that bans coolers. But '
+          'smuggling by pigskin? That is a trick play even the Gators might study on film.',
+          'He is presumed innocent until proven guilty in court. And if anyone needs a football this holiday season, maybe stick to the kind that '
+          'only holds air.'],
+ 'sources': [('WSB-TV',
+              'https://www.wsbtv.com/news/local/footballs-found-stuffed-with-prison-contraband-carrollton-man-charged/A22PSAU3N5EWRCYP2BYOC5NKQQ/'),
+             ('AL.com (via Yahoo News)', 'https://www.yahoo.com/news/us/articles/georgia-man-accused-using-footballs-201023708.html')],
+ 'source_name': 'WSB-TV',
+ 'source_url': 'https://www.wsbtv.com/news/local/footballs-found-stuffed-with-prison-contraband-carrollton-man-charged/A22PSAU3N5EWRCYP2BYOC5NKQQ/'},
 {'slug': 'clermont-woman-christmas-jeep-11000-lights-ticketed-sheriff-drops-citations',
  'title': 'Florida Woman Gets Ticketed for Driving a Jeep Wrapped in 11,000 Christmas Lights. The Sheriff Now Wants the Tickets Gone',
  'dek': 'Her Jeep is named "Purty Durty," it has been glowing for a decade, and the Grinch turned out to be a misread statute.',

@@ -7,6 +7,57 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-11',
+ 'place': 'Polk County',
+ 'county': 'Polk',
+ 'emoji': '🛰️',
+ 'headline': 'Accused in June of billing for security shifts a GPS tracker says she skipped, the ex-FHP captain has been booked again, this time in '
+             'Polk.',
+ 'blurb': 'Polk County jail records show the 64-year-old was booked Dec. 11 and released on a $21,000 bond, WKMG News 6 reported. She is presumed '
+          'innocent.',
+ 'charge': 'Grand theft, scheme to defraud, uttering a false instrument, falsifying official records',
+ 'source_name': 'WKMG News 6',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/14/ex-fhp-captain-arrested-in-central-florida-again/',
+ 'story': 'former-fhp-captain-gps-tracker-off-duty-billing-arrested-again-polk'},
+{'date': '2026-12-09',
+ 'place': 'Cocoa',
+ 'county': 'Brevard',
+ 'emoji': '🚐',
+ 'headline': 'Troopers say she hit a motorcyclist on I-95 and left. They found her minivan later, being towed away behind a pickup.',
+ 'blurb': 'A license plate reader flagged the damaged Honda, and a trooper spotted it on the tow and pulled it over, according to an affidavit '
+          'reported by Guessing Headlights. The rider got road rash. She told the trooper a crying child distracted her.',
+ 'charge': 'Leaving the scene with injury, leaving the scene with damage, drug possession, driving on a suspended license',
+ 'source_name': 'Guessing Headlights via NewsBreak',
+ 'source_url': 'https://www.newsbreak.com/guessing-headlights-373736147/5067709230195-florida-woman-accused-of-hitting-motorcyclist-on-i-95-caught-while-having-her-damaged-minivan-towed-away-troopers-say',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a Florida interstate shoulder lit by construction lights: a dented silver minivan '
+                 'being hauled behind a big pickup truck on a tow strap, a fictional state trooper in a campaign hat stepping out of a patrol car '
+                 'with lights flashing and holding up one hand to stop them, orange traffic barrels lining the road, cinematic movie-still lighting, '
+                 'invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-09',
+ 'place': 'Ocala',
+ 'county': 'Marion',
+ 'emoji': '🍺',
+ 'headline': 'Deputies say he jumped a Circle K counter for cigarettes, came back for the beer, then punched a deputy and drove into others.',
+ 'blurb': "Marion deputies boxed him in on South Pine Avenue and used Tasers after he refused to get out, WKMG reported. The sheriff's office summed "
+          'it up as a night of bad decisions that started with drinking and driving.',
+ 'charge': 'Battery on a law enforcement officer, fleeing, burglary, retail theft, DUI, resisting, two counts of hit-and-run',
+ 'source_name': 'WKMG News 6',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/14/brazen-circle-k-theft-leads-to-chase-in-marion-county-dashcam-shows/',
+ 'image_prompt': 'Photorealistic, over-the-top night scene at a brightly lit Florida gas station convenience store: a fictional man vaulting over '
+                 'the checkout counter with a stack of cigarette cartons tucked under one arm and a case of beer in the other, the clerk ducking, '
+                 'patrol car lights already flashing through the glass doors, cinematic movie-still lighting, invented fictional people only, no '
+                 'logos, no readable text'},
+{'date': '2026-12-05',
+ 'place': 'Cocoa',
+ 'county': 'Brevard',
+ 'emoji': '📯',
+ 'headline': 'Police say she honked at drivers for stopping at stop signs, ran two herself, then fled to her own driveway.',
+ 'blurb': 'Officers say they found an open Modelo within reach and that she knew her license was suspended, according to an affidavit reported by '
+          'Guessing Headlights. She also got a ticket for improper horn use.',
+ 'charge': 'Fleeing or eluding, driving on a suspended license, open container',
+ 'source_name': 'Guessing Headlights via NewsBreak',
+ 'source_url': 'https://www.newsbreak.com/guessing-headlights-373736147/5067497993222-florida-woman-honks-at-drivers-stopping-at-stop-signs-winds-up-in-jail-herself-police-say',
+ 'story': 'cocoa-woman-honks-at-drivers-stopping-at-stop-signs-arrested'},
 {'date': '2026-12-12',
  'place': 'Davenport area',
  'county': 'Polk',
