@@ -7,6 +7,22 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-13',
+ 'place': 'Marathon',
+ 'county': 'Monroe',
+ 'emoji': '🥩',
+ 'headline': 'Deputies say he tried to sell Publix shoppers a piece of meat he had just bought at that same Publix.',
+ 'blurb': 'Monroe County deputies say a manager at a Florida Keys Publix reported a 29-year-old man approaching customers around 5:45 p.m. Sunday, '
+          "trying to sell them meat from the store's own shelves. Asked to leave, he got loud and looked ready to fight an employee, deputies say; "
+          'they found him walking nearby, appearing intoxicated and refusing to identify himself. He is presumed innocent.',
+ 'charge': 'Disorderly intoxication, resisting arrest',
+ 'source_name': 'CBS News Miami',
+ 'source_url': 'https://www.cbsnews.com/miami/news/publix-meat-florida-keys-lozano-flores/',
+ 'image_prompt': 'Photorealistic, over-the-top early-evening scene inside a bright, clean Florida grocery store aisle near the meat case: a '
+                 'fictional sunburned man in a tank top and flip-flops holding up a shrink-wrapped steak like a game-show prize, trying to pitch it '
+                 'to a baffled fictional shopper pushing a cart, while a store manager in a green apron with arms crossed watches from the end of '
+                 'the aisle, other shoppers staring, a sheriff deputy visible through the front windows, vivid Florida color, news-photo look, '
+                 'invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-11',
  'place': 'Polk County',
  'county': 'Polk',

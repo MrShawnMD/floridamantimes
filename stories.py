@@ -12,6 +12,115 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'charlie-crist-44-story-lighthouse-tropicana-field-site',
+ 'title': "St. Pete's Next Mayor Reportedly Wants a 44-Story Lighthouse at the Trop Site. One Story for Each Governor Number",
+ 'dek': "At roughly 440 feet it would edge out the world's tallest lighthouse, in Saudi Arabia. There is no rendering, no price tag and no ocean "
+        'next to it.',
+ 'category': 'Florida Man',
+ 'location': 'St. Petersburg, Pinellas County',
+ 'date': '2026-12-14',
+ 'emoji': '🗼',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top golden-hour scene over a sprawling downtown Florida city on a bay: an absurdly gigantic red-and-white '
+                 'striped lighthouse, taller than every skyscraper around it, rising out of a huge empty dirt construction lot next to a low '
+                 'tilted-dome stadium, its beacon blazing a beam across the bay like a searchlight, pelicans circling the lantern room, tiny '
+                 'fictional construction workers in hard hats craning their necks at the base, palm trees and a sailboat in the foreground for '
+                 'scale, cinematic movie-still lighting, vivid Florida color, invented fictional people only, no logos, no readable text',
+ 'quick': 'St. Petersburg Mayor-elect Charlie Crist wants a lighthouse on the redeveloped Tropicana Field site, and he wants it 44 stories tall, a '
+          "nod to his time as Florida's 44th governor, Florida Politics reported Sunday, Dec. 13, citing people who met with him. At about 440 feet "
+          "it would top the world's tallest lighthouse. No design, rendering or cost has been made public, and Crist takes office Jan. 7.",
+ 'body': ['Every great city has a landmark. Paris has the Eiffel Tower. Seattle has the Space Needle. And St. Petersburg, if its next mayor gets his '
+          'way, may get a lighthouse so tall the ships in Tampa Bay will need sunglasses.',
+          'Not a cute little lighthouse, either. A 44-story one.',
+          '## The pitch',
+          'Mayor-elect Charlie Crist wants a lighthouse on the redeveloped Tropicana Field site, Florida Politics publisher Peter Schorsch reported '
+          "Sunday, citing people who met with Crist and asked not to be named. The height is the headline: 44 stories, a tribute to Crist's run as "
+          "Florida's 44th governor.",
+          'That would put it at roughly 440 feet. The tallest lighthouse in the world right now is the 436-foot Jeddah Light in Saudi Arabia, '
+          'according to the report. So St. Pete would not just get a lighthouse. It would get the lighthouse, by about four feet. Florida has always '
+          'loved winning by a nose.',
+          'Crist has reportedly called the idea "the Eiffel Tower of St. Petersburg" and wants it visible across the city, if not across Tampa Bay.',
+          '## The details (or lack of them)',
+          'Schorsch wrote that he first pictured something more like 44 feet, the kind of lighthouse you could put on a postcard or a mini-golf '
+          'course. Crist, he says, turned down smaller ideas like urban lighthouses and illuminated towers.',
+          'No rendering or design has been made public. Schorsch believes at least one developer has shown Crist a drawing. Neither Crist, the city '
+          "nor any developer has released a cost estimate. Schorsch's own back-of-the-napkin guess: $100 million to $175 million for a hollow tower "
+          'you ride to the top, and $250 million to $400 million if those 44 stories are real floors. Those are his estimates, not official numbers. '
+          'Crist was reportedly planning to ask at least one state lawmaker about money.',
+          "For the record, Schorsch has acknowledged a falling-out with Crist. His wife quit the mayor-elect's transition team on Dec. 3. He says "
+          'his reporting aims to keep the lighthouse from slowing down redevelopment, not to settle a score.',
+          '## The site it would sit on',
+          'The Trop site is 86 acres that have been in limbo since the Rays backed out of a ballpark deal. In July, outgoing Mayor Ken Welch picked '
+          'Blake Investment Partners, whose bid offers $275 million for 58 acres and more than 3,600 income-restricted homes. City Council still has '
+          'to approve any deal, and Crist has said he wants to hear from the other bidders too.',
+          'Crist also told Florida Politics he does not care for the official name, the Historic Gas Plant District. To him, it is the Trop site. He '
+          'also still insists the Rays are staying, even as the team pursues a new stadium in Tampa. Asked whether he had given up on that, he '
+          'reportedly answered by saying never give up, twice.',
+          '## The money problem',
+          'There is one small wrinkle. Amendment 3, the homestead exemption increase voters approved Nov. 3, is expected to cost the city about $33 '
+          'million in property tax revenue next budget year. Crist has already announced a hiring freeze and asked departments to plan for 4% and 8% '
+          'cuts. A record-breaking lighthouse is a big line item for a city looking for spare change in the couch cushions.',
+          '## What happens next',
+          'Crist is sworn in Jan. 7 and inherits the Trop decision, the budget squeeze and, apparently, a dream. Any request for state money would '
+          "go to the Legislature in the session that starts in March. Until someone unveils an actual plan, the world's tallest lighthouse exists in "
+          "one place only: the mayor-elect's imagination.",
+          'Which, to be fair, is where every lighthouse starts. Most of them just stop at about 15 stories.'],
+ 'sources': [('Florida Politics',
+              'https://floridapolitics.com/archives/837114-charlie-crist-wants-his-tropicana-field-lighthouse-to-be-44-stories-tall/'),
+             ('The Florida Press (summary of the Florida Politics report)',
+              'https://www.thefloridapress.com/news/charlie-crist-wants-a-44-story-lighthouse-on-the-tropicana-field-site-florida-po'),
+             ('Florida Politics: Crist wants a lighthouse at Tropicana Field',
+              'https://floridapolitics.com/archives/836404-charlie-crist-wants-a-lighthouse-at-tropicana-field/')],
+ 'source_name': 'Florida Politics',
+ 'source_url': 'https://floridapolitics.com/archives/837114-charlie-crist-wants-his-tropicana-field-lighthouse-to-be-44-stories-tall/'},
+{'slug': 'boulder-mountain-lion-naps-apartment-stairwell-grocery-run',
+ 'title': 'Colorado Woman Comes Home From the Grocery Store. A Mountain Lion Is Napping on Her Stairs',
+ 'dek': 'It hissed, she screamed, and then everybody waited about five hours for the big cat to finish its nap.',
+ 'state': 'Colorado',
+ 'category': 'Across America',
+ 'location': 'Boulder, Colorado',
+ 'date': '2026-12-14',
+ 'emoji': '🦁',
+ 'color': '#a16207',
+ 'image_prompt': 'Photorealistic, over-the-top midday scene in an outdoor concrete stairwell of a modern Colorado apartment complex with snowy '
+                 'foothills in the background: a huge tawny mountain lion stretched out fast asleep across the stair landing like a house cat on a '
+                 'sofa, one paw dangling over the edge, while a fictional young woman in a puffy winter coat stands frozen at the bottom of the '
+                 'stairs clutching overflowing reusable grocery bags with a baguette and celery sticking out, a wildlife officer in a uniform jacket '
+                 'peeking around a corner, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A University of Colorado Boulder art student came home from grocery shopping around 12:15 p.m. on Tuesday, Dec. 8, and found a mountain '
+          'lion napping on the stairwell landing of her Boulder apartment complex, Cox Media Group reported. The cat hissed, she screamed and called '
+          'police, and Colorado Parks and Wildlife officers waited it out. It left a little after 5 p.m., and nobody was hurt.',
+ 'body': ['Florida has gators on the doormat. Colorado, it turns out, has something with whiskers on the stairs.',
+          'In Boulder this week, the most dangerous part of a grocery run was not the checkout line. It was the landing outside the apartment.',
+          '## The encounter',
+          'Around 12:15 p.m. on Tuesday, Dec. 8, a University of Colorado Boulder art student was walking back into her apartment complex with her '
+          'groceries when she found a mountain lion napping on the stairwell landing, according to Cox Media Group, which cited Denver TV stations.',
+          'She described it as a giant mountain lion. It hissed at her. She screamed, backed away and called police as she retreated. That is '
+          'exactly the order of operations experts would approve of, except possibly the screaming, which is understandable.',
+          'She said the cat seemed calm and curious while she was on the phone, and she credited her own pet cat for helping her keep her cool. '
+          'Living with a housecat is, apparently, solid training for meeting the much larger, wilder version that does not use a litter box.',
+          '## The longest nap in Boulder',
+          'Colorado Parks and Wildlife officers came out to the complex. The plan, she said, was to let the lion leave on its own. So everyone '
+          'waited. And waited.',
+          'The lion finally left a little after 5 p.m., she said. That is about five hours of a wild predator treating an apartment stairwell like a '
+          'sunny window seat. ABC News reported that wildlife officers eventually scared it off. Either way, no one was hurt.',
+          'Somewhere in that building, a neighbor had a very good excuse for being late to everything that afternoon.',
+          '## Why now',
+          'The timing was not a total surprise. Colorado Parks and Wildlife had warned the day before that mountain lion activity near Boulder would '
+          'pick up as the weather turns colder. Lions have lived along the Front Range for thousands of years, the agency says, and they are '
+          'solitary and territorial.',
+          '## What to do if it happens to you',
+          'Wildlife officials say do not approach a lion, and give it a way out. Stay calm, talk firmly, stand tall and back away slowly while '
+          'facing it. Do not run. Make yourself look bigger by raising your arms or opening your jacket, and pick up small children. Around the '
+          'house, outdoor lighting, keeping pets inside and putting away pet food all help.',
+          'Meanwhile in Florida, we will keep checking the doormat for gators. Colorado can check the stairs. Everybody, please check before you put '
+          'the groceries down.'],
+ 'sources': [('WDBO / Cox Media Group',
+              'https://www.wdbo.com/news/trending/mountain-lion-discovered-snoozing-stairwell-colorado-apartment-complex/2NHQBR3HYZAVBHZSTYKDV7OU34/'),
+             ('ABC15 / Scripps',
+              'https://www.abc15.com/news/local-news/mountain-lion-spotted-in-boulder-apartment-stairwell-days-after-cpw-warns-of-increased-activity')],
+ 'source_name': 'WDBO / Cox Media Group',
+ 'source_url': 'https://www.wdbo.com/news/trending/mountain-lion-discovered-snoozing-stairwell-colorado-apartment-complex/2NHQBR3HYZAVBHZSTYKDV7OU34/'},
 {'slug': 'flagler-beach-open-cockpit-biplane-flips-surf-father-son-unhurt',
  'title': 'Open-Cockpit Biplane Lands on Flagler Beach, Flips Into the Surf. Father and Son Climb Out Fine',
  'dek': 'A woman filming dolphins and spinner sharks got a very different nature video. The pilot reportedly swerved to miss people on the sand.',
