@@ -7,6 +7,47 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-06',
+ 'place': 'Yulee',
+ 'county': 'Nassau',
+ 'emoji': '🐆',
+ 'headline': 'Deputies say the meth was riding inside a stuffed bobcat. The stop was for headlights.',
+ 'blurb': 'Nassau County deputies say a pickup pulled over on State Road 200 for driving without headlights had a bag of meth hidden inside a '
+          'taxidermy bobcat and a handgun behind the back seat. A 37-year-old Yulee passenger with a prior conviction was arrested and is presumed '
+          'innocent.',
+ 'charge': 'Possession of a controlled substance; possession of a weapon by a convicted felon',
+ 'source_name': 'WFTV / Cox Media Group',
+ 'source_url': 'https://www.wftv.com/news/trending/wild-discovery-deputies-discover-meth-hidden-stuffed-bobcat-during-traffic-stop/ABZOM6MGTBCKTF7DOWJ2D2EOYI/',
+ 'story': 'yulee-meth-hidden-inside-taxidermy-bobcat-nassau-traffic-stop'},
+{'date': '2026-12-12',
+ 'place': 'Marathon',
+ 'county': 'Monroe',
+ 'emoji': '🏍️',
+ 'headline': 'Deputies say two men asked bikers to buy them beer. The bikers said no. Then a motorcycle got knocked over.',
+ 'blurb': 'Monroe County deputies say a 36-year-old and a 40-year-old Marathon man asked a group of motorcyclists outside a Circle K to buy beer for '
+          'them; after the riders refused, one allegedly threatened and spat on a biker and pushed his motorcycle into another one, and a fight '
+          'followed, Tampa Free Press reported. No serious injuries. Both are presumed innocent.',
+ 'charge': 'Battery and disorderly conduct (one also charged with assault)',
+ 'source_name': 'Tampa Free Press',
+ 'source_url': 'https://www.tampafp.com/florida-men-arrested-after-motorcyclists-refuse-to-buy-them-beer-at-circle-k/',
+ 'image_prompt': 'Photorealistic, over-the-top late-afternoon scene outside a Florida Keys convenience store with palm trees and turquoise sky: a '
+                 'row of gleaming parked motorcycles toppling like dominoes, a group of fictional leather-vested bikers turning around in disbelief, '
+                 'and two fictional sunburned men in tank tops and flip-flops holding out crumpled cash, cinematic news-photo look, invented '
+                 'fictional people only, no logos, no readable text'},
+{'date': '2026-12-08',
+ 'place': 'Boca Raton',
+ 'county': 'Palm Beach',
+ 'emoji': '🔓',
+ 'headline': 'Police say she got out of her handcuffs in the back of the patrol car. They double-locked the second set.',
+ 'blurb': 'Boca Raton police say a 37-year-old North Miami woman made an illegal U-turn at the I-95 exit ramps, refused roadside and breath tests, '
+          'and was later found to have removed her handcuffs in the patrol car, BocaNewsNow reported. She posted bond and is presumed innocent.',
+ 'charge': 'DUI; refusing a test after a prior suspension; resisting an officer without violence',
+ 'source_name': 'BocaNewsNow',
+ 'source_url': 'https://bocanewsnow.com/2026/12/15/boca-raton-dui-arrest-woman-removed-handcuffs-in-patrol-car-police-say/',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene on a South Florida highway exit ramp under orange streetlights and flashing police '
+                 'lights: a fictional police officer peering through the rear window of a patrol car in shock as a fictional well-dressed woman in '
+                 'the back seat calmly holds up an empty pair of open handcuffs like a magician finishing a trick, a white SUV parked behind, '
+                 'cinematic movie-still look, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-12',
  'place': 'Clearwater',
  'county': 'Pinellas',

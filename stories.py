@@ -12,6 +12,156 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'yulee-meth-hidden-inside-taxidermy-bobcat-nassau-traffic-stop',
+ 'title': 'Deputies Find Meth Hidden Inside a Stuffed Bobcat During a Nassau County Traffic Stop',
+ 'dek': 'It started with headlights that were off. It ended with a taxidermy wildcat, a hidden handgun and a $65,004 bond.',
+ 'category': 'Florida Man',
+ 'location': 'Yulee, Nassau County',
+ 'date': '2026-12-15',
+ 'emoji': '🐆',
+ 'color': '#92400e',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime roadside scene on a dark two-lane Florida highway lined with pine trees, lit by flashing '
+                 "red and blue patrol lights: a fictional sheriff's deputy with a flashlight leaning into the open back door of a pickup truck and "
+                 'locking eyes with a snarling, glassy-eyed taxidermy bobcat posed on the back seat, mid-pounce, its belly seam slightly open with a '
+                 'small clear plastic bag peeking out, a second fictional deputy behind him doing a double take, moths swirling in the headlight '
+                 'beams, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Nassau County deputies say they pulled over a pickup truck on State Road 200 just after 11 p.m. on Dec. 5 because its headlights were '
+          'off, then found a bag of methamphetamine hidden inside a stuffed taxidermy bobcat riding in the truck. A handgun was also found behind '
+          'the back seat. A 37-year-old Yulee man who was a passenger faces drug and felon-with-a-gun charges and is presumed innocent.',
+ 'body': ['Florida has seen drugs stashed in a Cookie Monster doll and in a safe somebody insisted was mere collateral. Nassau County would like to '
+          'submit a new entry to the museum of bad hiding places: a bobcat.',
+          'Not a live one. A stuffed one. Mounted by a taxidermist, frozen forever mid-snarl, and, deputies say, carrying a bag of meth in places no '
+          'bobcat was ever meant to carry anything.',
+          '## The stop',
+          'Shortly after 11 p.m. on Saturday, Dec. 5, a Nassau County deputy pulled over a pickup truck on State Road 200, according to the '
+          "sheriff's office as reported by Cox Media Group. The reason was about as ordinary as it gets: the driver didn't have her headlights on.",
+          'Then the deputies noticed the passenger in the back. It had fur, fangs and glass eyes.',
+          "The bobcat, it turns out, was a taxidermy piece. Body camera video shared by the sheriff's office captures one deputy summing up the mood "
+          'on the shoulder of SR 200: "The taxidermy bobcat is kinda tripping me out." A man in the truck reportedly chuckled.',
+          '## The search',
+          'Deputies got consent to search the truck, according to the reports. Inside the bobcat, they say, was a bag of methamphetamine. Behind the '
+          'back seat, they say, was a semiautomatic handgun.',
+          'A records check showed the 37-year-old Yulee man riding in the truck had a previous conviction, deputies said, which turned a gun behind '
+          'a seat into a much bigger problem. The driver was not identified in the reports.',
+          'Sheriff Bill Leeper said deputies have found drugs in a lot of places, but never inside a bobcat, and called it a reminder to pay '
+          "attention to the details. The sheriff's office called the whole thing a wild discovery on social media, which is what happens when a "
+          'press office gets a bobcat for Christmas.',
+          '## The charges',
+          'The man was arrested Dec. 6 and charged with possession of a controlled substance and possession of a weapon by a convicted felon. In '
+          'Florida, simple meth possession is generally a third-degree felony, punishable by up to five years in prison, and a convicted felon '
+          'caught with a firearm faces a second-degree felony, punishable by up to 15 years.',
+          'He was booked into the Nassau County Jail and Detention Center with bond set at $65,004, which is a lot of money to put up for a ride '
+          'with a bobcat.',
+          '## A word for the bobcat',
+          'Real bobcats are native to Florida and famously shy. They do not, as a rule, run errands. This one was a victim of circumstance: stuffed '
+          'once by a taxidermist, then allegedly stuffed again by somebody with worse intentions.',
+          '## What happens next',
+          'The case moves through Nassau County court. The man is presumed innocent unless proven guilty.',
+          'As for the bobcat, it has no comment. It has had the same expression for years, and frankly, after this week, it has earned it.'],
+ 'sources': [('WFTV / Cox Media Group',
+              'https://www.wftv.com/news/trending/wild-discovery-deputies-discover-meth-hidden-stuffed-bobcat-during-traffic-stop/ABZOM6MGTBCKTF7DOWJ2D2EOYI/'),
+             ('WWSB ABC7 Sarasota', 'https://www.mysuncoast.com/2026/12/15/wild-discovery-florida-deputies-find-meth-hidden-inside-stuffed-bobcat/')],
+ 'source_name': 'WFTV / Cox Media Group',
+ 'source_url': 'https://www.wftv.com/news/trending/wild-discovery-deputies-discover-meth-hidden-stuffed-bobcat-during-traffic-stop/ABZOM6MGTBCKTF7DOWJ2D2EOYI/'},
+{'slug': 'orange-county-78-year-old-lawyer-jailed-since-march-hoa-fight-wont-name-clients',
+ 'title': "A 78-Year-Old Lawyer Has Been in Jail Since March Over an HOA Lawsuit. He Still Won't Name Two Neighbors",
+ 'dek': 'The fines are $500 a day and past $140,000. The HOA says he holds the keys. He says it is about client confidentiality.',
+ 'category': 'Florida Man',
+ 'location': 'Orlando, Orange County',
+ 'date': '2026-12-15',
+ 'emoji': '⚖️',
+ 'color': '#334155',
+ 'image_prompt': 'Photorealistic, over-the-top scene: a fictional silver-haired older man in an orange jail jumpsuit sitting calmly on a narrow jail '
+                 'cot with his arms folded and chin raised in stubborn defiance, a giant old-fashioned brass key hanging on a hook just outside the '
+                 'cell bars within easy reach, through a window behind him a perfectly manicured Florida HOA subdivision with identical beige '
+                 'houses, palm trees and a lake with a fountain, a towering stack of paper legal files beside the cot, cinematic dramatic lighting '
+                 'like a courtroom movie still, invented fictional person only, no logos, no readable text',
+ 'quick': 'A 78-year-old attorney has been held in the Orange County jail since March 4 for civil contempt in a lawsuit against the North Shore at '
+          'Lake Hart Homeowners Association, News 6 reports. A judge ordered him to reveal the real names of two neighbors who sued under the '
+          'pseudonyms Jane and Joe Doe; he refuses, citing client confidentiality, and his $500-a-day fines now top $140,000. A new judge just '
+          'denied a request to end the contempt order.',
+ 'body': ['Every Florida HOA fight eventually becomes about something bigger than the original complaint. Usually it is a mailbox color or a boat in '
+          'the driveway. This one has become about a 78-year-old lawyer, a jail cell and two people known only as Jane and Joe Doe.',
+          'And nine months in, nobody is blinking.',
+          '## How it started',
+          'The lawyer and his wife own a home in North Shore at Lake Hart, a community in southeast Orange County, according to WKMG News 6. In 2020 '
+          'he represented three neighbors in a lawsuit accusing the homeowners association of mismanagement. One plaintiff sued under her own name. '
+          'The other two sued as Jane Doe and Joe Doe.',
+          'In 2023 a judge dismissed the sixth amended version of the complaint, calling it incoherent, News 6 reported. Six versions. That is more '
+          'drafts than most HOAs give a fence permit.',
+          'After the dismissal, the HOA went after its legal costs. It says it has spent more than $500,000 defending the case, and it says it needs '
+          'the real names of the two Does in order to try to collect.',
+          '## The contempt',
+          'Circuit Judge John Jordan ordered the lawyer to identify Jane and Joe Doe. He repeatedly refused, News 6 reported. In February the judge '
+          'found him in civil contempt; the lawyer missed that hearing because he was on a cruise.',
+          "He has been jailed since March 4. Under the order, he can walk out any time he hands over the two plaintiffs' names, addresses and phone "
+          'numbers. Until then, a $500 daily fine keeps running. It has now passed $140,000, and paying it is not required for release.',
+          "## Why he won't budge",
+          'The lawyer argues that naming the two would break a Florida Bar rule that protects confidential client information. An appeals court '
+          'denied his habeas corpus petition, according to News 6.',
+          'Earlier this month his attorney asked the court to toss the contempt order, arguing that more jail time was not going to change his mind '
+          'and that the growing fines had become punishment rather than pressure. Judge Kevin Weiss, who took over the case after Judge Jordan '
+          'recused himself, denied the motion. The order says the jailing and fines end when he complies.',
+          'The HOA\'s attorney, Todd Hoepker, told News 6 the lawyer "has the keys to his jail cell." His wife told the station she worries about '
+          'his health; he has had COVID and repeated respiratory infections behind bars.',
+          '## What happens next',
+          "Nothing is scheduled that would end the standoff. Civil contempt is not a criminal conviction; it is a judge's tool to force someone to "
+          'follow an order, which is why the cell door is technically unlocked from his side.',
+          'Somewhere in southeast Orange County, Jane and Joe Doe are still Jane and Joe Doe. And a dispute over how a neighborhood was run has '
+          'turned into a nine-month jail stay for the guy who filed the lawsuit.'],
+ 'sources': [('WKMG News 6',
+              'https://www.clickorlando.com/news/local/2026/12/14/he-has-the-keys-to-his-jail-cell-78-year-old-jailed-over-hoa-fight-wont-budge/'),
+             ('ABA Journal',
+              'https://www.abajournal.com/news/article/florida-attorney-remains-jailed-for-refusing-to-disclose-anonymous-plaintiffs-in-hoa-lawsuit')],
+ 'source_name': 'WKMG News 6',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/14/he-has-the-keys-to-his-jail-cell-78-year-old-jailed-over-hoa-fight-wont-budge/'},
+{'slug': 'speakerphone-bandit-middletown-rhode-island-honda-dealership-three-cars',
+ 'title': 'Massachusetts Man Accused of Breaking Into a Honda Dealership While Narrating It on Speakerphone',
+ 'dek': 'He wore a tie, opened a drink and told someone on the phone he was "trying to upgrade the truck." Three Hondas left the lot.',
+ 'state': 'Rhode Island',
+ 'category': 'Across America',
+ 'location': 'Middletown, Rhode Island',
+ 'date': '2026-12-15',
+ 'emoji': '📱',
+ 'color': '#1d4ed8',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime security-camera-style scene inside a car dealership service bay: a fictional man in a black '
+                 'knit cap, long overcoat, dress shirt and necktie casually sipping a canned drink while chatting on a glowing phone held on '
+                 'speaker, strolling past shiny new sedans and SUVs with a shattered window glinting on the floor, harsh fluorescent and blue '
+                 'security lighting, grainy surveillance look with dramatic cinematic exaggeration, invented fictional person only, no logos, no '
+                 'brand badges on cars, no readable text, no timestamp text',
+ 'quick': 'Saccucci Honda in Middletown, Rhode Island, says a man in a cap, overcoat and tie broke into its service area overnight Dec. 11-12, '
+          'opened a drink and chatted on speakerphone on camera, saying he was trying to "upgrade the truck." A Honda Accord, CR-V and Pilot were '
+          'taken. North Providence police arrested a 32-year-old Fall River, Massachusetts, man that Saturday night after a plate reader flagged the '
+          'stolen Accord; he is presumed innocent.',
+ 'body': ['Most car thieves try to be quiet. They wear dark clothes, keep their heads down and definitely do not provide live commentary.',
+          'Then there is the man Rhode Island now calls the "Speakerphone Bandit," who, according to surveillance video, dressed for a job '
+          'interview, cracked open a drink and narrated his own alleged break-in to someone on the phone.',
+          '## The break-in',
+          'Saccucci Honda, a family-owned dealership on West Main Road in Middletown, posted the footage after three vehicles disappeared overnight '
+          'Friday into Saturday, Dec. 11 to 12, according to Newport Buzz.',
+          'The video shows a man in a black knit cap, an overcoat, a dress shirt and a tie checking car doors, then smashing a window to get in. '
+          'Once inside, he opened a drink and chatted on his phone. At one point he says he will put the caller on speaker and slip the phone in his '
+          'pocket. At another, he announces: "I\'m literally breaking into a dealership, trying to upgrade the truck."',
+          'Around 3:45 a.m. Saturday, cameras caught three people crouching in the service area. A Honda Accord, a CR-V and a Pilot were gone.',
+          '## Putting out the call',
+          'The dealership shared the video on Facebook with a line that deserves an award: he put the call on speaker, so now they were putting the '
+          'call out to Rhode Island. Footage went to Middletown police.',
+          '## The arrest',
+          'It did not take long. Saturday night, North Providence police stopped a 32-year-old Fall River, Massachusetts, man after an automated '
+          'license plate reader flagged the stolen Accord, Newport Buzz reported. Police say he had returned to the dealership early Saturday with '
+          'two other people.',
+          'He faces two counts of breaking and entering with felonious intent, larceny over $10,000, possession of a stolen vehicle and felony '
+          'conspiracy. According to Newport Buzz, he was sentenced in Massachusetts in 2021 after pleading guilty to a spree involving eight stolen '
+          'vehicles, and prosecutors there documented similar convictions in six states.',
+          '## What happens next',
+          'He was expected to be arraigned Tuesday. Police are still asking for tips on the other two people and the remaining vehicles. He is '
+          'presumed innocent unless proven guilty.',
+          'Florida would like to note, respectfully, that even our most chaotic suspects usually hang up the phone first. Usually.'],
+ 'sources': [('Newport Buzz', 'https://thenewportbuzz.com/speakerphone-bandit-middletown-honda-dealership-cars-stolen/78229'),
+             ('Newport Buzz (arrest)', 'https://thenewportbuzz.com/speakerphone-bandit-busted-alexander-amaral-car-theft/78233'),
+             ('Yahoo News', 'https://www.yahoo.com/news/articles/honda-dealership-hunts-speakerphone-bandit-171042412.html')],
+ 'source_name': 'Newport Buzz',
+ 'source_url': 'https://thenewportbuzz.com/speakerphone-bandit-middletown-honda-dealership-cars-stolen/78229'},
 {'slug': 'pinellas-park-man-gta-vi-truck-burglary-tired-of-being-poor',
  'title': "Florida Man Tells Police He Broke Into a Truck to Reenact GTA VI Because He Was 'Tired of Being Poor'",
  'dek': 'He also thought the officers chasing him were part of the game. Then came the Taser, and a question: "Am I having a bad dream?"',
