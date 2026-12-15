@@ -6,6 +6,17 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2026-12-29',
+ 'end': '2026-12-31',
+ 'name': "Downtown Sarasota New Year's Eve Pineapple Drop",
+ 'city': 'Sarasota',
+ 'emoji': '🍍',
+ 'tags': ["New Year's Eve", 'Only in Florida', 'Free'],
+ 'blurb': 'New York drops a ball. Sarasota drops a pineapple. A free block party at Selby Five Points Park with carnival rides, games, food, full '
+          'bars and local bands builds to the midnight Pineapple Drop, followed by fireworks over the bayfront.',
+ 'link': 'https://www.sarasotafl.gov/Events-directory/Downtown-Sarasota-New-Years-Eve-Pineapple-Drop',
+ 'confirmed': True,
+ 'date_note': "City listing runs Dec. 29 to New Year's Eve; the Pineapple Drop itself is at midnight Dec. 31."},
 {'start': '2026-11-13',
  'end': '2027-01-17',
  'name': 'Asian Lantern Festival: Into the Wild',

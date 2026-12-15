@@ -7,6 +7,92 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-12',
+ 'place': 'Clearwater',
+ 'county': 'Pinellas',
+ 'emoji': '☕',
+ 'headline': 'Deputies say she rolled past two checkouts with 99 items. Her explanation: she was going to pay after Starbucks.',
+ 'blurb': 'A 51-year-old woman is accused of loading $942.42 worth of groceries, beauty products, office supplies and detergent into her own bag and '
+          'a store duffel at a Clearwater Target, WTSP reported. Stopped outside by loss prevention, she said she meant to pay but wanted to visit '
+          'the Starbucks inside first. She has no prior record and is presumed innocent.',
+ 'charge': 'Felony retail theft',
+ 'source_name': 'WTSP 10 Tampa Bay (via Yahoo News)',
+ 'source_url': 'https://www.yahoo.com/news/us/articles/woman-charged-stealing-942-target-131415046.html',
+ 'image_prompt': 'Photorealistic, over-the-top daytime scene outside the bright red-and-white entrance of a big-box store in Clearwater, Florida, '
+                 'palm trees in the parking lot: a fictional well-dressed woman in sunglasses calmly holding a giant iced coffee while dragging a '
+                 'comically overstuffed duffel bag bursting with shampoo bottles, cereal boxes, sticky notes and laundry detergent, as a fictional '
+                 'loss prevention officer in a polo shirt holds up a hand to stop her, cinematic news-photo look, invented fictional people only, no '
+                 'logos, no readable text'},
+{'date': '2026-12-13',
+ 'place': 'Davie',
+ 'county': 'Broward',
+ 'emoji': '🅿️',
+ 'headline': 'Police say the fight over a Costco parking space ended with a 79-year-old man in handcuffs.',
+ 'blurb': 'Davie police say a 79-year-old Plantation man punched a woman twice in the arm during a dispute over a parking space at a Costco on '
+          'Sunday, Local 10 reported. He was arrested and is presumed innocent.',
+ 'charge': 'Battery',
+ 'source_name': 'WPLG Local 10',
+ 'source_url': 'https://www.local10.com/news/local/2026/12/14/79-year-old-man-accused-of-punching-woman-over-parking-space-at-davie-costco/',
+ 'image_prompt': 'Photorealistic, over-the-top sunny scene in a packed South Florida warehouse-club parking lot: two cars nosed toward the same '
+                 'single empty parking space from opposite directions like a standoff in a Western, a fictional silver-haired retiree in a visor and '
+                 'golf shirt standing in the space with arms out, shoppers pushing enormous carts piled with giant packs of paper towels stopping to '
+                 'stare, heat shimmer off the asphalt, a police cruiser pulling up, cinematic movie-still look, invented fictional people only, no '
+                 'logos, no readable text'},
+{'date': '2026-12-14',
+ 'place': 'North Lauderdale',
+ 'county': 'Broward',
+ 'emoji': '🧾',
+ 'headline': 'Deputies say an argument over a receipt ended with a store clerk pepper-sprayed. Tips and a social media comment cracked the case.',
+ 'blurb': 'Broward deputies made an arrest in an October pepper-spray attack on a North Lauderdale food store clerk during a dispute over a receipt, '
+          'helped by several tips and a social media comment, according to court documents reported by Local 10. She is presumed innocent.',
+ 'charge': 'Charges not detailed in the initial report',
+ 'source_name': 'WPLG Local 10',
+ 'source_url': 'https://www.local10.com/news/local/2026/12/14/woman-jailed-for-pepper-spraying-north-lauderdale-food-store-clerk-over-receipt-deputies-say/',
+ 'image_prompt': 'Photorealistic, over-the-top scene at the checkout counter of a small Florida neighborhood food store with shelves of snacks and a '
+                 'humming drink cooler: a long curling paper receipt unspooling dramatically across the counter and onto the floor like a streamer, '
+                 'a fictional store clerk ducking behind the register shielding her face with a clipboard, a faint orange mist hanging in the air, '
+                 'cinematic news-photo lighting, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-13',
+ 'place': 'Auburndale',
+ 'county': 'Polk',
+ 'emoji': '🏠',
+ 'headline': 'Police say he crashed into a house, then ran from officers wearing absolutely nothing.',
+ 'blurb': 'Auburndale police say a 20-year-old Tampa man fled naked from the scene of a crash into a house late Sunday night and was arrested, WFLA '
+          'reported. He is presumed innocent.',
+ 'charge': 'Charges not detailed in the initial report',
+ 'source_name': 'WFLA',
+ 'source_url': 'https://www.wfla.com/news/polk-county/naked-man-flees-officers-after-crashing-into-house-auburndale-pd/',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a quiet Central Florida street: a small sedan crunched into the front corner of a '
+                 'stucco house with a bent mailbox and toppled potted palm, police lights flashing blue and red, two fictional officers with '
+                 'flashlights pointing toward a distant hedge where only a pair of abandoned flip-flops and a trail of footprints in the dewy grass '
+                 'remain, neighbors in pajamas on porches, cinematic movie-still lighting, invented fictional people only, no nudity shown, no '
+                 'logos, no readable text'},
+{'date': '2026-12-08',
+ 'place': 'Century',
+ 'county': 'Escambia',
+ 'emoji': '⛄',
+ 'headline': 'Deputies say she took a baseball bat to the town park Christmas display, snowman included.',
+ 'blurb': 'Escambia deputies say a 45-year-old Century woman damaged a snowman and other Christmas decorations in the town park, more than $1,000 '
+          'worth, and was found holding a bat and a green extension cord; she told them she had been angry. Town workers fixed it before the parade, '
+          'and the mayor says the display stays up. She is presumed innocent.',
+ 'charge': 'Theft, criminal mischief',
+ 'source_name': 'WEAR-TV',
+ 'source_url': 'https://weartv.com/news/local/deputies-arrest-45-year-old-woman-for-damaged-century-park-christmas-display',
+ 'image_prompt': 'Photorealistic, over-the-top dusk scene in a small-town Florida Panhandle park decorated for Christmas: a giant light-up snowman '
+                 'lying on its side with a dent in its head, tangled strings of lights and a knocked-over plastic candy cane, a lone baseball bat '
+                 'and a green extension cord abandoned in the grass, a fictional sheriff deputy in a tan uniform shaking his head, town Christmas '
+                 'tree glowing behind, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-06',
+ 'place': 'Pinellas Park',
+ 'county': 'Pinellas',
+ 'emoji': '🎮',
+ 'headline': 'Police say he broke into a pickup to reenact Grand Theft Auto VI, then thought the officers chasing him were part of the game.',
+ 'blurb': 'Pinellas Park police say a 29-year-old man elbowed a truck owner who caught him, ran, and was Tasered; at the hospital he said he was '
+          '"tired of being poor" and asked, "Am I having a bad dream?" He is presumed innocent.',
+ 'charge': 'Burglary of a conveyance, battery, resisting an officer without violence',
+ 'source_name': 'IONTB',
+ 'source_url': 'https://iontb.com/pinellas-park-man-accused-of-vehicle-burglary-told-police-he-thought-he-was-playing-grand-theft-auto/',
+ 'story': 'pinellas-park-man-gta-vi-truck-burglary-tired-of-being-poor'},
 {'date': '2026-12-13',
  'place': 'Marathon',
  'county': 'Monroe',
@@ -85,6 +171,7 @@ ARRESTS = [
  'charge': 'Battery on a law enforcement officer, resisting an officer with and without violence',
  'source_name': 'Daily Ridge',
  'source_url': 'https://dailyridge.com/2026/12/13/canadian-pilot-who-flew-over-cuba-dropping-pro-democracy-leaflets-arrested-in-polk-county-on-battery-and-resisting-charges/',
+ 'story': 'havana-leaflet-pilot-arrested-walking-dog-i-4-off-ramp-polk',
  'image_prompt': 'Photorealistic, over-the-top late-afternoon scene at a busy Central Florida highway interchange lined with orange groves and billboards with '
                  'no text: a small single-engine seaplane parked absurdly on the grassy shoulder, a few loose paper leaflets blowing across the asphalt, a '
                  "calm scruffy dog sitting beside the plane's float, and two fictional sheriff's deputies in green uniforms walking toward the scene "

@@ -12,6 +12,258 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'pinellas-park-man-gta-vi-truck-burglary-tired-of-being-poor',
+ 'title': "Florida Man Tells Police He Broke Into a Truck to Reenact GTA VI Because He Was 'Tired of Being Poor'",
+ 'dek': 'He also thought the officers chasing him were part of the game. Then came the Taser, and a question: "Am I having a bad dream?"',
+ 'category': 'Florida Man',
+ 'location': 'Pinellas Park, Pinellas County',
+ 'date': '2026-12-15',
+ 'emoji': '🎮',
+ 'color': '#7c3aed',
+ 'image_prompt': 'Photorealistic, over-the-top midnight scene on a quiet Pinellas Park residential street lit by orange streetlights and the '
+                 'neon-pink and teal glow of a giant imaginary video-game sunset sky: a fictional sweaty young man in a tank top and flip-flops '
+                 'halfway inside the driver door of an old dented white pickup truck, frozen mid-step, while a fictional homeowner in a bathrobe and '
+                 'slippers storms down the driveway pointing at him, and two fictional police officers with flashlights sprint around the corner, '
+                 'palm trees silhouetted against the glowing sky, cinematic movie-still look like a video game loading screen come to life, invented '
+                 'fictional people only, no logos, no readable text, no on-screen game graphics',
+ 'quick': 'Pinellas Park police say a 29-year-old man was caught trying to break into a parked 2004 Chevy pickup around midnight on Sunday, Dec. 6, '
+          'elbowed the owner who chased him down, ran, and was stopped with a Taser. At the hospital, police say, he explained he had been playing '
+          'Grand Theft Auto, was "tired of being poor" and wanted to reenact the game in real life. He is charged with burglary of a conveyance, '
+          'battery and resisting an officer, and is presumed innocent.',
+ 'body': ['Every Florida gamer has had the thought. The new Grand Theft Auto is set in a sunburned, swampy, neon version of our state. The cops are '
+          'cartoonish. The consequences reset when you reload. What if you just... went outside?',
+          'One Pinellas Park man allegedly tried it, and discovered that real life has no respawn button, no cheat codes and a very angry truck '
+          'owner in the driveway.',
+          '## The mission',
+          "Around 12:07 a.m. on Sunday, Dec. 6, Pinellas Park police say a 29-year-old man was found in the driver's side door frame of a 2004 "
+          "Chevrolet 2500 pickup parked in front of its owner's home on the 5400 block of 100th Avenue North. According to arrest affidavits "
+          'reported by IONTB, he was trying to burglarize it.',
+          'The owner did what any Floridian does when somebody messes with his truck. He went after him, caught up a few houses away and tried to '
+          'hold him. Police say the man elbowed the owner in the cheek and lower lip area. No injuries were reported, which in this situation counts '
+          'as a win for everyone involved.',
+          'Then he ran. Officers chased him down and used a Taser to take him into custody. In the game, that is when you hit "retry." In Pinellas '
+          'Park, it is when you go to the hospital for a medical check.',
+          '## The confession',
+          'At Northside Hospital, after he was read his rights, police say the man explained himself. He had been playing GTA, robbing banks and '
+          'stealing vehicles, he reportedly said. He told officers he was tired of being poor and wanted to reenact the game in real life.',
+          'He also said that because he had been drinking, he was not sure whether he was playing the game or living it, and that when officers '
+          'chased him, he thought he was still inside it. At one point, police say, he asked a question that deserves to be printed on a T-shirt: '
+          '"Am I having a bad dream?"',
+          'Police documented that he had little or no memory of what happened and listed alcohol as a suspected factor. Experts agree: a 2004 Chevy '
+          "is not the kind of loot that changes anyone's tax bracket, in the game or out of it.",
+          '## The charges',
+          'He faces burglary of an unoccupied conveyance, a third-degree felony in Florida, plus simple battery and resisting an officer without '
+          'violence, both first-degree misdemeanors. A third-degree felony in Florida can carry up to five years in prison. Hits 96 / WDOD reported '
+          'he posted a $16,000 bond and pleaded not guilty.',
+          '## Not the first',
+          'Florida has a long and proud tradition of people treating the state like an open-world game. Last month, a Virginia man allegedly told a '
+          "victim he was the new game's main character after a break-in, and a pair of Miami pigs named after its stars got a holiday pardon. The "
+          'game is fiction. The Pinellas County jail is not.',
+          '## What happens next',
+          'The case moves through Pinellas County court. He is presumed innocent unless proven guilty.',
+          'And for everyone else who just bought the game: enjoy it. On the couch. Where the truck you steal is made of pixels and the only bond you '
+          'post is with your controller.'],
+ 'sources': [('IONTB', 'https://iontb.com/pinellas-park-man-accused-of-vehicle-burglary-told-police-he-thought-he-was-playing-grand-theft-auto/'),
+             ('Hits 96 / WDOD-FM', 'https://www.hits96.com/florida-man-arrested-after-trying-to-live-out-gta-vi-in-real-life/')],
+ 'source_name': 'IONTB',
+ 'source_url': 'https://iontb.com/pinellas-park-man-accused-of-vehicle-burglary-told-police-he-thought-he-was-playing-grand-theft-auto/'},
+{'slug': 'loose-sailboat-hits-power-line-seven-mile-bridge-blacks-out-florida-keys',
+ 'title': 'One Loose Sailboat Snags a Power Line at the Seven Mile Bridge and Blacks Out the Entire Florida Keys',
+ 'dek': 'All 30,000 Keys Energy customers, Marathon to Key West, went dark at lunchtime. Crews had to cut the mast off to set the boat free.',
+ 'category': 'Wild Florida',
+ 'location': 'Marathon, Monroe County',
+ 'date': '2026-12-15',
+ 'emoji': '⛵',
+ 'color': '#0369a1',
+ 'image_prompt': 'Photorealistic, over-the-top midday scene in the turquoise water beside a long low concrete Florida Keys bridge: a white sailboat '
+                 'tipped at a dramatic angle with its tall aluminum mast tangled in sagging high-voltage power lines strung between tall concrete '
+                 'poles, sparks flying, choppy current pushing the hull against the bridge pilings, a sheriff marine patrol boat and an orange '
+                 'utility work boat circling, fictional lineworkers in hard hats on a bucket truck on the bridge, pelicans watching from a piling, '
+                 'dark windy clouds over bright blue water, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Around 12:15 p.m. on Monday, Dec. 14, a sailboat broke loose near the Seven Mile Bridge south of Marathon and its mast hit the main '
+          'transmission line feeding the Lower Keys, knocking out power to all 30,000 Keys Energy Services customers. Generators brought hospitals, '
+          'businesses and the airport back first, and crews cut the mast and towed the boat away around 3 p.m., when the line was re-energized. No '
+          'injuries were reported.',
+ 'body': ['Hurricanes knock out power in the Keys. So do lightning, transformers and the occasional iguana. On Monday, it was a sailboat.',
+          'One boat. One mast. Thirty thousand customers, from Marathon all the way to Key West, suddenly eating lunch in the dark.',
+          '## What happened',
+          'Around 12:15 p.m. on Monday, Dec. 14, a sailboat broke loose near the Seven Mile Bridge, which runs between Marathon and Little Duck Key, '
+          'the Miami Herald reported. Strong currents moved it, and its mast struck the transmission line in the water. Keys Energy Services put the '
+          "strike at about 12:11 p.m. on the tie line south of Marathon, according to an update shared by the Monroe County Sheriff's Office and "
+          'reported by CBS12.',
+          "The fault took out power to every one of the utility's roughly 30,000 customers. The boat ended up lodged under the bridge, wedged in "
+          "place by the current, like the world's most expensive bookmark.",
+          '## The fix',
+          'Keys Energy started local generators around 1 p.m. and brought power back to hospitals, businesses and the airports over the next hour '
+          'and a half, according to the Herald. Most of Key West and parts of Stock Island ran on that local generation for the afternoon, WLRN '
+          'reported.',
+          "Meanwhile, out on the water, a small armada went to work. The U.S. Coast Guard said Station Marathon, FWC and the Sheriff's Office "
+          'responded and worked to stabilize the vessel because it was so close to the overhead lines and the tide was coming in. FWC took the lead '
+          'on scene, WLRN reported.',
+          "In the end, crews from Keys Energy, the Sheriff's Office, the Coast Guard and Florida Keys Electric Cooperative cut the mast and towed "
+          'the boat away around 3 p.m., the Herald reported. The line was re-energized just before 3 p.m., and the utility worked through the '
+          'evening to get everyone back on.',
+          '## Deja vu',
+          'If this sounds familiar, it is because the Keys have seen this movie before. In April 2021, a sailboat got stuck in transmission lines '
+          'about a half mile from the north end of the Seven Mile Bridge and knocked out power to about 30,000 customers then, too, CBS Miami '
+          'reported at the time.',
+          'Two sailboats, one bridge, the same 30,000 customers. At this point the power lines should come with a "no parking" sign for masts.',
+          '## What we still do not know',
+          'Officials have not said who owned the boat, whether anyone was aboard or how it broke loose. No injuries were reported.',
+          'So to the sailboat, wherever it is tied up tonight: you had one job, which was to float. Next time, try doing it a little farther from '
+          'the bridge.'],
+ 'sources': [('Miami Herald (via Yahoo News)',
+              'https://www.yahoo.com/news/weather-news/articles/sailboat-hits-electric-line-knocking-190231617.html'),
+             ('WLRN', 'https://www.wlrn.org/south-florida/2026-12-14/sailboat-crash-off-seven-mile-bridge-hits-power-supply-in-florida-keys'),
+             ('CBS12',
+              'https://cbs12.com/news/florida/sailboat-strikes-keys-energy-tieline-south-marathon-causing-power-outage-all-30000-customers-seven-mile-bridge-florida-keys-news'),
+             ('CBS News Miami (2021 incident)', 'https://cbsnews.com/miami/news/30000-florida-keys-power-outage-sailboat-transmission-lines')],
+ 'source_name': 'Miami Herald (via Yahoo News)',
+ 'source_url': 'https://www.yahoo.com/news/weather-news/articles/sailboat-hits-electric-line-knocking-190231617.html'},
+{'slug': 'havana-leaflet-pilot-arrested-walking-dog-i-4-off-ramp-polk',
+ 'title': 'Havana Leaflet Pilot Who Vanished in the Everglades Turns Up Walking His Dog on an I-4 Off-Ramp. Then Comes the Struggle',
+ 'dek': 'Before the arrest, deputies say, he told a motel he was Jesus Christ and refused to put the dog down at a Waffle House. The dog is now in '
+        'county care.',
+ 'category': 'Florida Man',
+ 'location': 'Davenport area, Polk County',
+ 'date': '2026-12-15',
+ 'emoji': '🐕',
+ 'color': '#b45309',
+ 'image_prompt': 'Photorealistic, over-the-top early-morning scene at a sprawling Central Florida interstate interchange with orange groves and '
+                 'empty billboards: a fictional scruffy man in a rumpled flight jacket walking a small mixed-breed dog on a leash down a highway '
+                 "off-ramp shoulder, cars streaming past, a fictional sheriff's deputy in a green uniform stepping out of a patrol car with lights "
+                 'flashing, a few paper leaflets fluttering in the wind, a tiny prop plane far overhead in the pink sunrise sky, cinematic long-lens '
+                 'news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Steven Mylrea, the 37-year-old Canadian pilot who dropped pro-democracy leaflets over Havana on Dec. 4 and later landed in the '
+          'Everglades, was arrested around 8 a.m. Saturday, Dec. 12, while walking his dog on an I-4 off-ramp at U.S. 27 near Davenport, the Tampa '
+          "Bay Times reported. Deputies say he refused to identify himself, clutched the dog, grabbed a deputy's waist and kicked at the patrol car "
+          'door. He faces battery on a law enforcement officer and resisting charges and is presumed innocent.',
+ 'body': ['Some people go missing and turn up on a beach in Mexico. The Havana leaflet pilot turned up on an I-4 off-ramp in Polk County, walking '
+          'his dog, at 8 in the morning.',
+          'Of all the places to resurface in Florida, he picked the one patrolled by Sheriff Grady Judd. Bold choice.',
+          '## How we got here',
+          'Quick recap. On Dec. 4, a small plane carrying a man and his dog flew over Havana and dropped leaflets calling for free elections and '
+          'free speech in Cuba, then belly-landed back in the Lower Keys. Two days later, Mylrea made an emergency landing in Everglades National '
+          'Park and stayed with his disabled plane, livestreaming on Facebook and saying he did not want to be found. Federal authorities eventually '
+          'confiscated the plane, and he avoided federal charges. Then he left South Florida.',
+          'Next stop, apparently: Davenport.',
+          '## The morning, according to deputies',
+          'Around 5:30 a.m. Saturday, Dec. 12, deputies say they were called to a Ramada Inn, where Mylrea told them his name was Jesus Christ and '
+          'called to complain the motel would not take cash. Deputies told him to leave, the Tampa Bay Times reported.',
+          'Around 7 a.m., deputies say, he was at a Waffle House, where he refused staff requests to put the dog on the floor. Deputies again told '
+          'him to leave. Sheriff Grady Judd summed up the motel encounter in a video statement: "told us that\'s who he was and off he wandered."',
+          '## The off-ramp',
+          'About an hour later, a deputy found him walking the dog down the I-4 off-ramp at U.S. 27, which has a sign prohibiting pedestrians. He '
+          'refused to give ID, according to the report. When the deputy tried to take him into custody, deputies say, he knelt and clutched the dog '
+          "to his chest, then grabbed the deputy's waist. After a struggle, the deputy got him in handcuffs, and the report says he kicked his legs "
+          'and braced his feet against the patrol car door frame.',
+          '## The charges',
+          'He faces battery on a law enforcement officer, resisting with violence, resisting without violence and a citation for walking in a '
+          'restricted area, the Times reported. WSVN reported he was being held without bond at the Polk County jail. In Florida, battery on a law '
+          'enforcement officer is a third-degree felony.',
+          '## The dog',
+          'Her name is Mexicali, a female mixed-breed and veteran of at least one international flight. Polk County Animal Control is caring for her '
+          'until Mylrea is released or someone he chooses picks her up, a county spokesman told the Times. If nobody claims her, she will eventually '
+          'go up for adoption.',
+          '## What happens next',
+          'His case goes through Polk County court. Mylrea is presumed innocent unless proven guilty.',
+          'Mexicali, meanwhile, has done nothing wrong except pick a co-pilot with a complicated December. She has flown over Havana, landed in the '
+          'Everglades and been to a Waffle House. Most Florida dogs never get past the dog park.'],
+ 'sources': [('Tampa Bay Times (via Yahoo News)', 'https://www.yahoo.com/news/us/articles/pilot-dropped-leaflets-over-cuba-212716400.html'),
+             ('WSVN 7News', 'https://wsvn.com/news/us-world/canadian-pilot-arrested-florida/'),
+             ('FOX 13 (via Yahoo News)', 'https://www.yahoo.com/news/us/articles/man-evaded-authorities-everglades-flying-120358844.html')],
+ 'source_name': 'Tampa Bay Times (via Yahoo News)',
+ 'source_url': 'https://www.yahoo.com/news/us/articles/pilot-dropped-leaflets-over-cuba-212716400.html'},
+{'slug': 'oregon-gps-detour-strands-30-drivers-snowy-forest-road-52-ukiah',
+ 'title': 'Oregon Drivers Follow GPS Around a Closed Interstate. It Sends More Than 30 of Them Up a Snowy Forest Road',
+ 'dek': 'I-84 was shut for snow, the apps suggested a shortcut, and a dozen vehicles ended up stuck two dozen miles from the nearest town.',
+ 'state': 'Oregon',
+ 'category': 'Across America',
+ 'location': 'Ukiah, Oregon',
+ 'date': '2026-12-15',
+ 'emoji': '🗺️',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a narrow snow-covered forest road in the Oregon mountains lined with tall dark pine '
+                 'trees: a long line of a dozen ordinary sedans, minivans and a small hatchback stuck in deep snow with headlights glowing, a giant '
+                 'glowing blue navigation arrow hovering absurdly in the air pointing deeper into the woods, a tracked snowcat and four-wheel-drive '
+                 'rescue trucks with orange lights arriving, fictional bundled-up travelers holding up phones, falling snow in the headlight beams, '
+                 'cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'When snow closed Interstate 84 in northeast Oregon on Sunday, Dec. 13, GPS navigation sent drivers onto U.S. Forest Service Road 52 near '
+          'Ukiah, where more than 30 people in about a dozen vehicles got stuck in the snow, including an infant. Search and rescue crews from '
+          'several counties reached them with four-wheel-drive and tracked vehicles and escorted everyone out. Nobody was hurt.',
+ 'body': ['Here in Florida, the GPS occasionally sends you into a retention pond. In Oregon, it sends you up a mountain in a snowstorm.',
+          'On Sunday night, more than 30 travelers found out the hard way that "fastest route" and "route that exists in winter" are not always the '
+          'same thing.',
+          '## The shortcut',
+          'Winter weather temporarily closed Interstate 84 in eastern Oregon on Sunday, Dec. 13. GPS navigation then pointed drivers to U.S. Forest '
+          "Service Road 52 near Ukiah, in Umatilla County, as an alternate route, according to the Umatilla County Sheriff's Office as reported by "
+          'OPB.',
+          'It was not an alternate route. It was a remote, snow-covered forest road about two dozen miles from the nearest town, OregonLive '
+          'reported.',
+          '## The rescue',
+          'Deputies got the first report just before 7 p.m. One stranded traveler reached 911 with an emergency SOS satellite text, according to '
+          'OregonLive. The first group was one adult and nine young people, including a 5-year-old and an infant.',
+          'While deputies were on the way, more cars kept arriving behind them, following the same directions. By the end, more than a dozen '
+          'vehicles and over 30 people were stuck. Temperatures in nearby Ukiah were in the low 30s.',
+          'Search and rescue crews and agencies from Umatilla, Morrow and Union counties responded with four-wheel-drive and tracked vehicles. The '
+          'county road department plowed and graded enough of the road to get vehicles out, and emergency crews escorted everyone to safety. No '
+          'injuries or medical emergencies were reported.',
+          '## The lesson',
+          'The sheriff\'s office said Forest Service roads and rural routes "should not be relied upon as alternate routes" when highways close. '
+          'Check road conditions, follow official detours, do not rely only on GPS, and carry winter gear and emergency supplies.',
+          'This is not new for the Northwest. Oregon has a long, chilly history of navigation apps sending drivers down roads that are fine in July '
+          'and a trap in December.',
+          "Florida's version of this story usually ends with a car in a canal and a gator watching. Oregon's ends with a snowcat. Either way, the "
+          'robot voice in your dashboard does not have to dig you out.'],
+ 'sources': [('OPB', 'https://www.opb.org/article/2026/12/14/gps-detours-strand-dozens-oregon-forest-service-road-i-84-closure/'),
+             ('OregonLive (via Yahoo News)', 'https://www.yahoo.com/news/weather-news/articles/over-30-stranded-including-infant-232827108.html')],
+ 'source_name': 'OPB',
+ 'source_url': 'https://www.opb.org/article/2026/12/14/gps-detours-strand-dozens-oregon-forest-service-road-i-84-closure/'},
+{'slug': 'minnesota-man-fake-ice-agent-bowling-alley-icefed-plates-fairmont',
+ 'title': "Minnesota Man Shows Up at a Bowling Alley in an 'ICE Federal Agent' Hat. Police Say He Bought the Badge Online",
+ 'dek': 'His truck had "ICEFED" plates and a pile of stickers. He told officers he is not an agent and the badge lives in a safe at home.',
+ 'state': 'Minnesota',
+ 'category': 'Across America',
+ 'location': 'Fairmont, Minnesota',
+ 'date': '2026-12-15',
+ 'emoji': '🎳',
+ 'color': '#334155',
+ 'image_prompt': 'Photorealistic, over-the-top late-night scene inside a retro small-town Midwest bowling alley with glowing lanes and neon lights: '
+                 'a fictional man in a plain black cap and dark shirt standing awkwardly beside a ball return while two fictional local police '
+                 'officers calmly question him, bowling pins scattered mid-strike in the background, regulars in bowling shoes watching from the '
+                 'snack bar, through the front window a white pickup truck covered in blank generic stickers in the snowy parking lot, cinematic '
+                 'news-photo look, invented fictional people only, no logos, no readable text, no badges or insignia',
+ 'quick': 'Police in Fairmont, Minnesota, say a 31-year-old man from Trimont showed up at Bowlmor Lanes on a Saturday night wearing a hat and shirt '
+          'reading "ICE Federal Agent," talked about being an agent and asked a regular if he was Mexican, suggesting handcuffs. His pickup had '
+          '"ICEFED" plates; officers found a badge and handcuff case, and he told them the badge was fake and bought online. He was charged with '
+          'impersonating a peace officer and is presumed innocent.',
+ 'body': ['Bowling night has rules. Rent the shoes. Do not cross the foul line. And, apparently, do not show up dressed as federal law enforcement '
+          'when you are not federal law enforcement.',
+          'A small-town Minnesota bowling alley learned that last one the hard way on a Saturday night.',
+          '## The outfit',
+          'Fairmont police were called to Bowlmor Lanes on South State Street at 10:14 p.m., CBS Minnesota reported. Inside was a 31-year-old man '
+          'from nearby Trimont wearing a hat and shirt that read "ICE Federal Agent."',
+          'Outside was his white Chevrolet Silverado, with license plates reading "ICEFED" and several ICE and Border Patrol stickers. Subtlety was '
+          'not part of the uniform.',
+          '## What witnesses told police',
+          'Witnesses said he talked about being an "ICE Agent" and complained about the regulars. One man told police he was asked if he was '
+          'Mexican, and that the man suggested he might need to grab his handcuffs. The witness is Native American, according to FOX 9.',
+          'The manager told police that about six months earlier, the same man claimed to be an ICE agent, showed a Homeland Security badge and said '
+          'he was armed, police said.',
+          '## His side',
+          'He denied telling anyone that night that he was an agent. Police say he admitted telling one witness before that he was with ICE, said he '
+          'is not one and only wished he was, and explained that the badge was a fake he ordered online and keeps in a safe at home.',
+          'With his permission, officers searched the truck and found a badge and a handcuff case. Police said he was not armed Saturday, did not '
+          'resist, and nobody was hurt.',
+          '## What happens next',
+          'He was booked into the Martin County Jail and charged with felony impersonation of a peace officer. Police said the Department of '
+          'Homeland Security was notified and the case file will be forwarded to DHS for review. He is presumed innocent unless proven guilty.',
+          'Florida, take note: in Minnesota, the vanity plate can be the evidence. Bowling alleys everywhere would like to remind customers that the '
+          'only badge you need there is the one that says you rolled a 200.'],
+ 'sources': [('CBS Minnesota', 'https://www.cbsnews.com/minnesota/news/fairmont-police-arrest-man-impersonating-ice-agent-bowlmor-lanes/'),
+             ('FOX 9', 'https://www.fox9.com/news/southern-minnesota-man-charged-impersonating-ice-agent-bowling-alley')],
+ 'source_name': 'CBS Minnesota',
+ 'source_url': 'https://www.cbsnews.com/minnesota/news/fairmont-police-arrest-man-impersonating-ice-agent-bowlmor-lanes/'},
 {'slug': 'charlie-crist-44-story-lighthouse-tropicana-field-site',
  'title': "St. Pete's Next Mayor Reportedly Wants a 44-Story Lighthouse at the Trop Site. One Story for Each Governor Number",
  'dek': "At roughly 440 feet it would edge out the world's tallest lighthouse, in Saudi Arabia. There is no rendering, no price tag and no ocean "
