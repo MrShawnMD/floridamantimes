@@ -7,6 +7,48 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-14',
+ 'place': 'Marathon',
+ 'county': 'Monroe',
+ 'emoji': '🎣',
+ 'headline': 'An undercover detective offered a $1,500 fishing rod with no ID. Deputies say the pawn shop offered $40 and had no pawn license.',
+ 'blurb': 'Monroe County deputies say a search of the unlicensed Marathon pawn shop turned up cocaine, marijuana, mushrooms, edibles, oxycodone, a '
+          'rifle and about 20 items believed to be illegally pawned. A 68-year-old man and a 62-year-old employee were arrested and are presumed '
+          'innocent.',
+ 'charge': 'Cocaine trafficking; drug possession; pawnbroking without a license; felon in possession of a firearm (68-year-old). Warrants for '
+           'earlier drug sales; possession (62-year-old)',
+ 'source_name': 'CBS12 / WPEC',
+ 'source_url': 'https://cbs12.com/news/crime/marathon-florida-keys-pawn-shop-drug-trafficking-arrests-cocaine-marijuana-gun-jimmy-macs-pawn-shop-monroe-county-sheriff-investigation-2026',
+ 'story': 'marathon-keys-unlicensed-pawn-shop-fishing-rod-sting-cocaine'},
+{'date': '2026-12-15',
+ 'place': 'Osceola County',
+ 'county': 'Osceola',
+ 'emoji': '🏎️',
+ 'headline': 'The speed limit was 40. Deputies say the Corvette was doing 155.',
+ 'blurb': 'Osceola County deputies say they clocked a 22-year-old driving a Chevrolet Corvette at 155 mph in a posted 40 mph zone, 115 mph over the '
+          'limit, News 6 reported. He was arrested and is presumed innocent.',
+ 'charge': 'Dangerous excessive speeding; reckless driving',
+ 'source_name': 'WKMG News 6',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/15/super-speeder-caught-driving-155-mph-in-40-mph-zone-osceola-sheriff-says/',
+ 'image_prompt': 'Photorealistic, over-the-top dusk scene on a palm-lined Central Florida suburban road: a low-slung sports car rocketing past a '
+                 'plain speed limit sign so fast it leaves motion-blur streaks and swirling leaves behind, a fictional deputy beside a parked patrol '
+                 'car holding a radar gun with his jaw dropped and hat blowing off, a fictional retiree in a golf cart in the bike lane gripping the '
+                 'wheel in shock, neon sunset sky, cinematic movie-still look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-14',
+ 'place': 'Stock Island',
+ 'county': 'Monroe',
+ 'emoji': '🚤',
+ 'headline': 'Deputies say a scuffle at a Keys boat ramp ended with him trying to climb into a patrol car on his own.',
+ 'blurb': 'Monroe County deputies say a 36-year-old Key West man tried to fight people at the Key Haven boat ramp, then ran at a patrol vehicle, '
+          'tried to get in, went limp and kicked while being put in a car; he was hit with a Taser and later threatened a sergeant at the hospital, '
+          'the Key West Citizen reported. He is presumed innocent.',
+ 'charge': 'Resisting arrest; threatening a law enforcement officer; burglary',
+ 'source_name': 'Key West Citizen',
+ 'source_url': 'https://www.keysnews.com/news/crime/man-arrested-after-disturbance-on-boat-ramp/article_b492ed53-0255-4851-9ed7-c371985e452b.html',
+ 'image_prompt': 'Photorealistic, over-the-top night scene at a small Florida Keys boat ramp lit by flashing blue and red police lights reflecting '
+                 'on calm water: a fictional shirtless man in board shorts halfway through the open back door of a patrol SUV as if trying to climb '
+                 'in by himself, two fictional deputies looking at each other in confusion, boat trailers and a bait cooler in the background, '
+                 'mangroves and a full moon, cinematic movie-still lighting, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-06',
  'place': 'Yulee',
  'county': 'Nassau',

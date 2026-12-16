@@ -18,18 +18,18 @@ EVENTS = [
  'confirmed': True,
  'date_note': "City listing runs Dec. 29 to New Year's Eve; the Pineapple Drop itself is at midnight Dec. 31."},
 {'start': '2026-11-13',
- 'end': '2027-01-17',
+ 'end': '2027-02-14',
  'name': 'Asian Lantern Festival: Into the Wild',
  'city': 'Sanford (Central Florida Zoo)',
  'emoji': '🏮',
  'tags': ['Light Show', 'Holiday', 'Family'],
  'blurb': 'A three-quarter-mile night walk past more than 30 glowing lantern displays at the Central Florida Zoo, 6-10 p.m., with food, live music '
-          "and artisan crafts. Extras: Santa Dec. 20-23, a family New Year's Eve countdown and a sensory-friendly night Jan. 12. Lake Monroe tried "
-          'to join the party; see the note.',
+          "and artisan crafts. Now extended to Valentine's Day, with adults-only (21+) nights Jan. 21, Jan. 28 and Feb. 11 and a sensory night "
+          'Feb. 3. Lake Monroe tried to join the party; see the note.',
  'link': 'https://www.centralfloridazoo.org/lanterns/',
  'confirmed': True,
- 'date_note': 'Select nights through Jan. 17. The zoo paused the festival in late November because of St. Johns River and Lake Monroe flooding and '
-              "said it would resume in December; check the zoo's page for open nights before you go."},
+ 'date_note': 'Extended through Feb. 14, 2027 after flooding closed the zoo in late November (per WKMG News 6, Dec. 15). The zoo was still closed with '
+              "no reopening date announced; timed-entry tickets online only. Check the zoo's page before you go."},
 {'start': '2027-01-16',
  'end': '2027-01-17',
  'name': 'Florida Manatee Festival',

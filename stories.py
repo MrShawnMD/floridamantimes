@@ -12,6 +12,259 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'redland-cattle-company-2000-pounds-beef-stolen-miami-dade',
+ 'title': "Where's the Beef? Thieves Haul Off 2,000 Pounds of It From a Redland Ranch Business",
+ 'dek': 'A freezer sensor went off, Mom went to check, and she walked straight into the heist. A $5,000 reward is now on the table.',
+ 'category': 'Wild Florida',
+ 'location': 'Redland, Miami-Dade County',
+ 'date': '2026-12-16',
+ 'emoji': '🥩',
+ 'color': '#991b1b',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene at a rural South Florida farm property surrounded by palms and nursery plants: a '
+                 'walk-in freezer door flung wide open with cold fog pouring out into the dark, a fictional masked figure in a hoodie staggering '
+                 'toward a waiting pickup truck while hugging an absurdly huge stack of frosty butcher-paper-wrapped beef packages piled higher than '
+                 'his head, a trail of dropped steaks on the gravel, a fictional older woman in a bathrobe in the background holding a flashlight '
+                 'and mid-scream, cattle silhouettes watching from a fence line, cinematic movie-still lighting, invented fictional people only, no '
+                 'logos, no readable text',
+ 'quick': "Thieves stole about 2,000 pounds of beef from a freezer at Redland Cattle Company, a family-run business in Miami-Dade County's Redland "
+          "area, on Sunday night, NBC 6 reports. The owner's mother went to check on a sensor alert, ran into the thieves, screamed and ran home. "
+          'The family is offering a $5,000 reward; tips go to Miami-Dade Crime Stoppers at 305-471-TIPS.',
+ 'body': ['Somewhere in South Florida tonight, somebody has a freezer problem. Specifically: they have about a ton of beef and nowhere to put it.',
+          'That is roughly the haul thieves walked away with on Sunday night in the Redland, the farm-country corner of Miami-Dade where the mango '
+          'groves and plant nurseries live. Not a few steaks. Not a cooler. About 2,000 pounds of beef.',
+          '## The heist',
+          'The target was Redland Cattle Company, a family business run by Adrian Castellanos and his wife, Ashley, according to NBC 6 South '
+          'Florida. The couple runs a cattle ranch in Central Florida and launched the South Florida side of the operation from their home in 2022.',
+          'The beef was sitting in a freezer on the property. Castellanos told the station it was a fresh load they had picked up just two days '
+          'earlier, on Friday. The thieves, in other words, had excellent timing and presumably a very large vehicle.',
+          '## Mom walks in on it',
+          "The alarm, so to speak, was a sensor alert. Castellanos's mother went to check on it and bumped right into the thieves, according to the "
+          'family. She screamed and ran home, yelling for her son to call the police.',
+          'That is the correct response. Experts agree: nobody should arm-wrestle a burglar over brisket.',
+          'Deputies arrived after the fact. By then, the family says, the beef was gone. Station coverage also shows a masked suspect caught on '
+          'camera.',
+          '## How much is a ton of beef?',
+          'The family estimates the loss in the tens of thousands of dollars, NBC 6 reported. For perspective, 2,000 pounds is about the weight of a '
+          'small car, if that car were made entirely of ribeyes and your Publix butcher had to wave it through the checkout lane.',
+          'It is also a lot to move quietly. Beef does not fold. It does not fit in a backpack. Somebody planned this, and somebody now owns a '
+          'freezer situation that would make a hurricane-prep shopper weep with envy.',
+          "## Not South Florida's first meat caper",
+          'Miami-Dade has a strange history with protein heists. In recent years, police have chased trailers full of stolen beef worth hundreds of '
+          'thousands of dollars and a six-figure frozen bacon theft. The difference this time is the victim: not a giant distributor, but a family '
+          'selling its own cattle from home.',
+          '## What happens next',
+          'No arrest had been announced as of the latest reports. The family is offering $5,000 for information that leads to one. Anyone with tips '
+          'can call Miami-Dade Crime Stoppers at 305-471-TIPS.',
+          'So if a neighbor suddenly hosts a backyard cookout for 400 people, with no apparent occasion and a suspiciously large cooler, you know '
+          'who to call. The beef has to go somewhere.'],
+ 'sources': [('NBC 6 South Florida',
+              'https://www.nbcmiami.com/news/local/thieves-make-off-with-2000-pounds-of-beef-after-mom-encounters-suspects-in-miami-dade/3901044/'),
+             ('NBC 6 South Florida (2023 beef trailer case)',
+              'https://www.nbcmiami.com/news/local/miami-man-charged-in-2023-theft-of-trailer-with-200k-worth-of-beef-inside/3702672/')],
+ 'source_name': 'NBC 6 South Florida',
+ 'source_url': 'https://www.nbcmiami.com/news/local/thieves-make-off-with-2000-pounds-of-beef-after-mom-encounters-suspects-in-miami-dade/3901044/'},
+{'slug': 'marathon-keys-unlicensed-pawn-shop-fishing-rod-sting-cocaine',
+ 'title': 'A $1,500 Fishing Rod, a $40 Offer and No ID: How a Keys Pawn Sting Turned Into a Cocaine Bust',
+ 'dek': 'Deputies say the Marathon shop had no pawn license. They also say it had cocaine, mushrooms, edibles and a rifle.',
+ 'category': 'Florida Man',
+ 'location': 'Marathon, Monroe County',
+ 'date': '2026-12-16',
+ 'emoji': '🎣',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a cluttered, sun-faded Florida Keys pawn shop with fishing rods, outboard motor parts, '
+                 'conch shells, old guitars and boat cleats crammed on every wall: a fictional undercover detective in a tropical shirt and '
+                 "sunglasses sliding a gleaming expensive fishing rod and reel across a glass counter, a fictional older shop owner in a captain's "
+                 'hat squinting at it and holding up two fingers with a lowball grin, a ceiling fan spinning, turquoise water visible through the '
+                 'front window, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Monroe County deputies say an undercover detective tried to pawn a Shimano rod and reel worth about $1,500 at a Marathon pawn shop with '
+          'no ID, and was offered $60 to pawn it or $40 to sell it. A search on Dec. 14 turned up cocaine, marijuana, mushrooms, edibles, oxycodone, '
+          'a rifle and about 20 items believed to be illegally pawned; the shop had no pawnbroker license, deputies say. Two men, 68 and 62, were '
+          'arrested and are presumed innocent.',
+ 'body': ['In the Florida Keys, a good fishing rod is close to a religious object. So when a man walks into a pawn shop with a $1,500 rod and reel, '
+          'the correct offer is not forty dollars.',
+          'Monroe County deputies say that was the offer anyway. And that was only the beginning.',
+          '## The setup',
+          "The shop is on Overseas Highway in Marathon, according to the Monroe County Sheriff's Office as reported by CBS12 and FOX. Before any "
+          'search warrant, an undercover detective walked in and tried to pawn a Shimano rod and reel valued at about $1,500.',
+          'Deputies say a 68-year-old man first offered $60 for a 30-day pawn, then $40 to buy the gear outright. The detective said he had no ID. '
+          "According to the sheriff's office, the deal went ahead anyway, with no ID collected or recorded.",
+          'Florida takes pawn paperwork seriously, because pawn shops are where stolen property tends to surface. Skipping the ID is not a shortcut. '
+          'It is the whole crime.',
+          '## The license problem',
+          'Investigators say the Florida Department of Agriculture and Consumer Services confirmed that neither the man nor the business held an '
+          'active pawnbroker license. No business or pawnbroker licenses were on display, either.',
+          '## The search',
+          "On Monday, Dec. 14, deputies served a warrant. According to the sheriff's office, the field-tested haul included about 2.3 ounces of "
+          'cocaine, 4.4 pounds of marijuana, more than 15 ounces of synthetic cannabinoids, marijuana edibles, about 8 ounces of psilocybin '
+          'mushrooms, four oxycodone pills and a .22-caliber rifle.',
+          'Deputies also found about 20 items they believe were illegally pawned. Their owners have not been identified yet. If you lost a Yeti and '
+          'a weed eater in Marathon this year, maybe make a call.',
+          '## The charges',
+          'The 68-year-old faces cocaine trafficking, drug possession and paraphernalia charges, several counts tied to running a pawn business '
+          'without a license and skipping the required ID and paperwork, plus possession of a firearm by a convicted felon and failure to register '
+          'as a felon. Deputies say he has prior convictions in Iowa for arson, burglary and larceny.',
+          "The sheriff's office says that if he is convicted on everything, he could face 63 years under Florida's sentencing guidelines. CBS12 "
+          'headlined it with a nod to Jimmy Buffett: a pirate looks at 63.',
+          'A 62-year-old employee was arrested at the scene on warrants tied to earlier sales of cocaine, synthetic opioids and marijuana, plus a '
+          'new possession charge.',
+          '## What happens next',
+          "The sheriff's office says the investigation is ongoing and more charges are expected. Both men are presumed innocent unless proven "
+          'guilty.',
+          'The moral for the rest of us: in the Keys, never take forty bucks for a $1,500 rod. And if a pawn shop offers you that deal without '
+          'asking for ID, that is not a bargain. That is a stakeout.'],
+ 'sources': [('CBS12 / WPEC',
+              'https://cbs12.com/news/crime/marathon-florida-keys-pawn-shop-drug-trafficking-arrests-cocaine-marijuana-gun-jimmy-macs-pawn-shop-monroe-county-sheriff-investigation-2026'),
+             ('FOX 35 Orlando',
+              'https://www.fox35orlando.com/news/cocaine-mushrooms-rifle-seized-unlicensed-florida-pawn-shop-during-undercover-sting')],
+ 'source_name': 'CBS12 / WPEC',
+ 'source_url': 'https://cbs12.com/news/crime/marathon-florida-keys-pawn-shop-drug-trafficking-arrests-cocaine-marijuana-gun-jimmy-macs-pawn-shop-monroe-county-sheriff-investigation-2026'},
+{'slug': 'tampa-trucking-company-refused-shipment-78100-marijuana-pre-rolls',
+ 'title': 'Nobody Wanted This Shipment. It Came Back to Tampa as 78,100 Marijuana Pre-Rolls',
+ 'dek': 'Five pallets labeled "unknown product" got refused, returned, and sniffed. Deputies put the value at $799,300.',
+ 'category': 'Wild Florida',
+ 'location': 'Tampa, Hillsborough County',
+ 'date': '2026-12-16',
+ 'emoji': '📦',
+ 'color': '#166534',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a Tampa trucking warehouse with roll-up doors and fluorescent lights: five '
+                 'shrink-wrapped pallets of plain brown cardboard boxes with one box torn open and thousands of neatly rolled joints spilling out '
+                 'like a waterfall, a faint green haze hanging in the air, fictional warehouse workers in safety vests pinching their noses and '
+                 "waving their hands, a fictional sheriff's deputy with a clipboard staring in disbelief, a forklift frozen mid-turn, cinematic "
+                 'news-photo lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'A Tampa trucking company called deputies on Dec. 10 after five pallets of "unknown product" came back from a refused delivery smelling '
+          "strongly of marijuana, the Hillsborough County Sheriff's Office says. With a search warrant, deputies opened 125 boxes and found 78,100 "
+          'pre-rolled marijuana cigarettes, about 1,500 pounds, valued at $799,300. No arrests had been announced.',
+ 'body': ['Every shipping company has a pile of returns nobody wants. A Tampa trucking company just found out its pile could be smelled from the '
+          'parking lot.',
+          'Hillsborough County deputies say a refused delivery came back to the company as five pallets of "unknown product." It turned out to be '
+          'about 1,500 pounds of the most known product in America.',
+          '## The return to sender',
+          "According to the sheriff's office, as reported by FOX 13, the shipment had been refused at its destination and sent back from a local "
+          'address. When it arrived, workers noticed a strong smell of marijuana.',
+          'They did what every warehouse manual should say: do not open the mystery boxes, call the deputies. That call came on Dec. 10.',
+          '## The paperwork did not help',
+          'Deputies say they confirmed the smell and found discrepancies in the shipping paperwork. "Unknown product" on a manifest is the shipping '
+          'equivalent of a teenager saying he was "out." Detectives got a search warrant.',
+          '## The count',
+          'Inside 125 boxes, deputies say, were store-ready pre-rolled marijuana cigarettes. The count: 78,100 of them, weighing roughly 1,500 '
+          'pounds and testing positive for high THC content.',
+          "The sheriff's office valued the load at $799,300. That is about $10 a joint, or roughly the price of a nice used boat, or in Tampa terms, "
+          'one very aggressive Gasparilla weekend.',
+          'For context: Florida allows marijuana only through its licensed medical program. Under state law, possessing more than 25 pounds of '
+          'cannabis is already trafficking territory. This shipment cleared that line about sixty times over.',
+          '## Who ordered it?',
+          "That is the question nobody has answered publicly. The sheriff's office has not named a sender or a recipient, and no arrests had been "
+          'announced as of the latest reports. The case remains under investigation.',
+          'Somewhere out there is a person who placed an order, then refused to sign for it. It is the rare case where turning down a delivery may '
+          'have been the smartest move in the whole chain, right up until the boxes boomeranged back to a warehouse full of people with working '
+          'noses.',
+          '## What happens next',
+          "Deputies are asking anyone with information to call the Hillsborough County Sheriff's Office at 813-247-8200.",
+          'As for the trucking company, it did everything right. It got a mystery return, smelled a problem and let the professionals sort it out. '
+          'Most of us just let the returns pile up in the garage.'],
+ 'sources': [('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/hillsborough-deputies-marijuana-tampa-shipment')],
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/hillsborough-deputies-marijuana-tampa-shipment'},
+{'slug': 'wisconsin-man-pet-alligator-kallie-bathtub-every-winter-vesper',
+ 'title': 'Wisconsin Man Moves His 8-Foot Pet Alligator Into the Farmhouse Bathtub Every Winter. The Neighbors Come to Watch',
+ 'dek': 'Kallie is 350 pounds, 26-plus years old and a boy, despite the name. He cost $100 from a classified ad.',
+ 'state': 'Wisconsin',
+ 'category': 'Across America',
+ 'location': 'Vesper, Wisconsin',
+ 'date': '2026-12-16',
+ 'emoji': '🛁',
+ 'color': '#0369a1',
+ 'image_prompt': 'Photorealistic, over-the-top cozy winter scene inside an old Midwestern farmhouse bathroom with frosted windows and snow falling '
+                 'outside on a red barn: a huge eight-foot alligator lounging serenely in a too-small clawfoot bathtub, tail draped over the edge '
+                 'onto a braided rug, a rubber duck floating near its snout, a fictional older farmer in a flannel shirt and knit cap kneeling '
+                 'beside the tub like a proud dad, a crowd of fictional neighbors in winter coats peeking in through the doorway with mugs of cocoa, '
+                 'warm lamplight, cinematic movie-still look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Every winter, Carl Schunke of Vesper, Wisconsin, moves his roughly 8-foot, 350-pound alligator, Kallie, from an outdoor pond into a '
+          'bathtub in his farmhouse, WSAW reports. He bought the gator for $100 from a college student in Marshfield more than 26 years ago, when it '
+          'was about a foot long. The annual move now draws dozens of onlookers.',
+ 'body': ['In Florida, an alligator in the house is an emergency. In central Wisconsin, apparently, it is a party.',
+          'Every year when the cold sets in, Carl Schunke of Vesper moves his pet alligator out of the backyard pond and into the farmhouse bathtub. '
+          'And every year, more people show up to watch.',
+          '## Meet Kallie',
+          "The gator is named Kallie, and he is a he, according to WSAW NewsChannel 7. Schunke's daughter, Christina, picked the name, and it stuck "
+          'long after everyone figured out the details.',
+          'Kallie is now more than 8 feet long and weighs about 350 pounds. That is roughly a Florida golf-course gator, living in a state better '
+          'known for cheese curds and ice fishing.',
+          '## The $100 classified ad',
+          'Schunke has had Kallie for more than 26 years, the station reported. He saw an ad, paid a college student in Marshfield $100, and went '
+          'home with a baby alligator about 10 to 12 inches long.',
+          "Most impulse buys from the year 2000 are in a landfill by now. Schunke's is in the bathtub, and it is bigger than he is.",
+          '## Why the bathtub',
+          'Once the daytime and nighttime temperatures both hover around freezing, Kallie moves indoors. Alligators go into brumation in the cold, a '
+          'hibernation-like slowdown in which the heart rate can drop to one to three beats per minute, WSAW explained.',
+          'That sluggishness, it turns out, is a feature. Kallie gets slower and less energetic before the move, which makes him easier to relocate. '
+          'Moving an alligator is still moving an alligator, but at least this one is half asleep.',
+          '## The crowd',
+          'What started as a family chore has turned into a neighborhood event. Schunke told the station that every year more people come; last year '
+          'he invited six or seven people, and it grew from there. A neighbor described him as someone who happily explains everything he knows '
+          'about the animal to anyone who asks.',
+          'Kallie also has a school connection. Christina first brought him to her "Critter Companion" class at Auburndale High School for show and '
+          'tell, and Auburndale students now take field trips to the farm.',
+          '## A note from the swamp',
+          'Florida would like to point out that we have about 1.3 million alligators and none of them have ever been invited to a bathtub party. '
+          'Ours show up uninvited, sit on doormats and wander through Publix parking lots. Wisconsin, somehow, has made it wholesome.',
+          'Schunke has no plans to end the tradition. So somewhere in Vesper this winter, a 350-pound reptile is soaking in a farmhouse tub, heart '
+          'beating once or twice a minute, waiting for spring. Honestly, same.'],
+ 'sources': [('WSAW NewsChannel 7', 'https://www.wsaw.com/2026/12/13/see-you-later-alligator/'),
+             ('Parade', 'https://parade.com/news/wisconsin-man-moves-his-pet-alligator-into-his-bathtub-every-winter')],
+ 'source_name': 'WSAW NewsChannel 7',
+ 'source_url': 'https://www.wsaw.com/2026/12/13/see-you-later-alligator/'},
+{'slug': 'illinois-man-12-hours-inside-lake-forest-home-for-sale-burglary',
+ 'title': "Illinois Man Accused of Spending 12 Hours Inside a Lake Forest House for Sale, Then Driving Off in the Owner's Car",
+ 'dek': 'Police say he targets listings. A real estate agent noticed the car was gone. License plate cameras did the rest.',
+ 'state': 'Illinois',
+ 'category': 'Across America',
+ 'location': 'Lake Forest, Illinois',
+ 'date': '2026-12-16',
+ 'emoji': '🏡',
+ 'color': '#7c2d12',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside an elegant staged suburban home that is clearly for sale, with neutral furniture, fresh '
+                 'flowers and a stack of glossy brochures on the kitchen island: a fictional man in a borrowed oversized bathrobe lounging on the '
+                 'designer sofa with his feet up, eating cereal from a mixing bowl and watching the big TV, a duffel bag stuffed with clothes and a '
+                 'laptop by the door, car keys dangling from his finger, a wall clock showing it is morning, a for-sale sign visible on the lawn '
+                 'through the window, cinematic movie-still lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'Lake Forest police say a 29-year-old Chicago man broke into a vacant home listed for sale on Aug. 7, stayed about 12 hours, and left in '
+          "the owner's 2018 Chevrolet Trax with clothes, electronics, alcohol and a laptop. License plate cameras tracked the car to Wisconsin, "
+          'where he was stopped Aug. 11. He has now been indicted on burglary and theft charges and is presumed innocent.',
+ 'body': ['Open houses are supposed to last a couple of hours on a Sunday. Police in Lake Forest, Illinois, say one visitor stretched his to about '
+          'twelve, and did not bother with an appointment.',
+          "And when he left, they say, he took the owner's car.",
+          '## The empty house',
+          'The home on North Western Avenue was listed for sale, and the owner had left town, according to NBC Chicago and the Lake and McHenry '
+          "County Scanner. A real estate agent showed the house on Aug. 6 and noticed the owner's Chevrolet sitting in the garage.",
+          'Police say a 29-year-old Chicago man arrived around 10:30 p.m. on Aug. 7 and stayed roughly 12 hours.',
+          '## What went missing',
+          "When the agent returned on Aug. 8, the car was gone. According to court coverage, the haul included the owner's clothing, a toolbox, a "
+          "bicycle, alcohol, electronics and a son's HP laptop, all apparently loaded into the owner's black 2018 Chevrolet Trax.",
+          'Lake Forest Deputy Police Chief Kevin Zelk told NBC Chicago the man is "known to target homes that are listed for sale." Every real '
+          'estate agent in America just double-checked their lockboxes.',
+          '## The cameras',
+          'License plate reader cameras picked up the stolen SUV after the burglary, first in North Chicago and then in Wisconsin, police said. On '
+          "Aug. 11, officers in Jefferson, Wisconsin, stopped him driving it with another state's plate, according to the Scanner. Police say he "
+          "handed them a fake Pennsylvania ID in another man's name. The owner's things were in the car.",
+          '## A long résumé',
+          'Prosecutors say he has six warrants pending in three states and theft cases in seven states over 10 years. He is wanted in connection '
+          'with a June burglary in Montgomery County, Maryland, too. One prosecutor called him "a menace basically all across the country."',
+          'His defense noted the Lake Forest home was vacant at the time and said several of the other warrants are minor.',
+          '## The charges',
+          'He served time in Wisconsin after pleading no contest to driving the car without consent, then waived extradition. In Lake County, he was '
+          'recently indicted on residential burglary, a Class 1 felony, and theft. A separate case charges him with two counts of identity theft. A '
+          'judge ordered him held pending trial, and he is due for arraignment on Dec. 17.',
+          'He is presumed innocent unless proven guilty.',
+          '## The Florida angle',
+          'Florida, a state with more vacation homes than people who remember to check on them, would like to thank Illinois for this public service '
+          'announcement. If your house is for sale, the open house should end when the agent leaves. Nobody needs a 12-hour showing.'],
+ 'sources': [('NBC Chicago',
+              'https://www.nbcchicago.com/news/local/illinois-man-wanted-in-several-states-spends-12-hours-inside-home-he-burglarized/4029757/'),
+             ('Lake and McHenry County Scanner',
+              'https://www.lakemchenryscanner.com/2026/12/13/man-wanted-in-several-states-allegedly-burglarizes-lake-forest-home-spends-12-hours-inside-steals-owners-car-clothes-and-laptop/')],
+ 'source_name': 'NBC Chicago',
+ 'source_url': 'https://www.nbcchicago.com/news/local/illinois-man-wanted-in-several-states-spends-12-hours-inside-home-he-burglarized/4029757/'},
 {'slug': 'yulee-meth-hidden-inside-taxidermy-bobcat-nassau-traffic-stop',
  'title': 'Deputies Find Meth Hidden Inside a Stuffed Bobcat During a Nassau County Traffic Stop',
  'dek': 'It started with headlights that were off. It ended with a taxidermy wildcat, a hidden handgun and a $65,004 bond.',
