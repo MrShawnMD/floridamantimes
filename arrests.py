@@ -7,6 +7,17 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-15',
+ 'place': 'Northwest Miami-Dade',
+ 'county': 'Miami-Dade',
+ 'emoji': '🎧',
+ 'headline': "She finished the driver's license test in 17 minutes. Deputies say the earpiece, hidden recorder and mobile router helped.",
+ 'blurb': "Miami-Dade deputies say a 32-year-old woman used an earpiece and a recording device to cheat on her license exam at the Tax Collector's "
+          'office on NW 27th Avenue; the manager spotted a black cord and an unusual shirt button, WSVN reported. She is presumed innocent.',
+ 'charge': 'Cheating; unlawful use of a communications device (third-degree felonies)',
+ 'source_name': 'WSVN 7News',
+ 'source_url': 'https://wsvn.com/news/local/florida-woman-cheats-drivers-exam/',
+ 'story': 'miami-dade-woman-earpiece-cheat-drivers-license-exam-arrested'},
 {'date': '2026-12-11',
  'place': 'Collier County',
  'county': 'Collier',

@@ -12,6 +12,65 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'miami-dade-woman-earpiece-cheat-drivers-license-exam-arrested',
+ 'title': "Florida Woman Accused of Taking Her Driver's License Test With an Earpiece, a Hidden Recorder and a Mobile Router",
+ 'dek': 'She aced it in 17 minutes. Then the office manager spotted the black cord and a very unusual shirt button.',
+ 'category': 'Florida Woman',
+ 'location': 'Northwest Miami-Dade, Miami-Dade County',
+ 'date': '2026-12-16',
+ 'emoji': '🎧',
+ 'color': '#1d4ed8',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a fluorescent-lit Florida government driver license office: a fictional woman seated at '
+                 'a testing computer looking innocently at the ceiling while an absurdly obvious tangle of black wires snakes from her ear down into '
+                 'her purse, a blinking pocket router and a spare phone peeking out, a giant shiny button on her blouse glinting like a camera lens, '
+                 'a fictional office manager in a cardigan leaning over the cubicle wall with narrowed eyes and a magnifying glass, other fictional '
+                 'applicants in plastic chairs staring, take-a-number machine in the background, cinematic news-photo look, invented fictional '
+                 'people only, no logos, no readable text',
+ 'quick': "Miami-Dade deputies say a 32-year-old woman used an earpiece and a hidden recording device to cheat on her Florida driver's license exam "
+          "at the Miami-Dade Tax Collector's office on NW 27th Avenue on Tuesday, Dec. 15. The office manager grew suspicious after she finished in "
+          '17 minutes and spotted a cord and an odd button on her shirt; deputies say they found a recorder, wiring, headphones, a mobile router and '
+          'a second phone in her purse. She faces two third-degree felonies and a judge set bond at $5,000.',
+ 'body': ["Most people prepare for the Florida driver's license test by reading the handbook. Allegedly, one applicant in Miami-Dade prepared by "
+          'packing like a spy.',
+          "Deputies say a 32-year-old woman walked into the Miami-Dade County Tax Collector's office at 7900 NW 27th Ave. on Tuesday afternoon, Dec. "
+          '15, sat down for the knowledge exam and finished it in 17 minutes, missing only three questions, WSVN reported. Impressive. Suspiciously '
+          'impressive, according to the people running the room.',
+          '## The giveaway',
+          'The office manager, who helps run the exams, grew suspicious that the applicant could not read or write English, according to the arrest '
+          'report cited by WSVN. When the manager asked her questions in English, she could not answer several of them.',
+          'Then the manager noticed an earpiece with a black cord and what the report described as an unusual button on her shirt. That is the thing '
+          'about high-tech cheating: it works great right up until somebody looks at your shirt.',
+          "The manager called authorities. Miami-Dade Sheriff's Office deputies responded to a report of fraud in progress and detained her as she "
+          'left the office.',
+          '## What was in the purse',
+          'Deputies say they found a black recording device, wiring, headphones, a mobile router and an additional cellphone in her purse, WSVN '
+          'reported. That is not a purse. That is a small field office.',
+          'After deputies read her rights with help from a translating deputy, she made "several incriminating statements," according to the arrest '
+          'report. Reports did not explain who, if anyone, was on the other end of the earpiece.',
+          'A deputy described the recording device as a significant effort to mislead examiners, and deputies said the scheme posed a substantial '
+          'safety risk to the community. Which is fair. The whole point of the test is to make sure you know what a flashing yellow arrow means '
+          'before you meet one on Biscayne Boulevard.',
+          '## The charges',
+          'She was booked into the Turner Guilford Knight Correctional Center on two third-degree felonies: cheating and unlawful use of a '
+          'communications device. At bond court on Wednesday, a judge found probable cause on both counts and set bond at $5,000, or $2,500 per '
+          'charge, WSVN reported. Under Florida law, a third-degree felony carries up to five years in prison.',
+          '## Not the first time',
+          'Miami-Dade Tax Collector Dariel Fernandez praised the Northside office staff and said his office has zero tolerance for fraud. His office '
+          'also warned that anyone selling answers, supplying devices or falsifying documents will be pursued, and that driving schools or examiners '
+          'caught taking money to pass applicants could lose their testing authority.',
+          "It is not the county's first brush with gadget-assisted test taking. In July, the tax collector's office announced three arrests after "
+          'investigators said a man used strategically placed cameras and earpieces to help two people through the same knowledge exam outside its '
+          'Midway Crossings office.',
+          '## What happens next',
+          'Her case moves forward in Miami-Dade court. She is presumed innocent until proven guilty.',
+          'And the lesson for everyone else in line at the DMV: the earpiece is optional. The handbook is free.'],
+ 'sources': [('WSVN 7News', 'https://wsvn.com/news/local/florida-woman-cheats-drivers-exam/'),
+             ('Miami-Dade County Tax Collector',
+              'https://mdctaxcollector.gov/blog/miami-dade-county-tax-collector-dariel-fernandez-reaffirms-zero-tolerance-for-fraud-after-arrest-in-driver-license-exam-case'),
+             ('Miami-Dade County Tax Collector (July 2026 case)',
+              'https://mdctaxcollector.gov/blog/three-arrested-in-driver-license-exam-cheating-scheme-following-joint-investigation')],
+ 'source_name': 'WSVN 7News',
+ 'source_url': 'https://wsvn.com/news/local/florida-woman-cheats-drivers-exam/'},
 {'slug': 'florida-kissing-bug-triatoma-ambigua-confirmed-unique-species-uf',
  'title': 'Florida Has Its Very Own Kissing Bug, Scientists Confirm. It Was Hiding in Plain Sight for 115 Years',
  'dek': 'It is smaller, sneakier and eats palmetto bugs. UF researchers say it was mislabeled as its cousin for over a century.',
