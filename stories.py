@@ -12,6 +12,63 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'florida-kissing-bug-triatoma-ambigua-confirmed-unique-species-uf',
+ 'title': 'Florida Has Its Very Own Kissing Bug, Scientists Confirm. It Was Hiding in Plain Sight for 115 Years',
+ 'dek': 'It is smaller, sneakier and eats palmetto bugs. UF researchers say it was mislabeled as its cousin for over a century.',
+ 'category': 'Wild Florida',
+ 'location': 'Gainesville, Alachua County',
+ 'date': '2026-12-16',
+ 'emoji': '🪲',
+ 'color': '#9a3412',
+ 'image_prompt': 'Photorealistic, over-the-top macro nighttime scene inside a Florida living room lit only by a glowing TV: a small dark beetle-like '
+                 'insect with bold alternating orange-and-black stripes along the edge of its flat body tiptoeing across a tile floor like a cat '
+                 'burglar, casting an enormous dramatic shadow up the wall, a startled palmetto bug fleeing in the foreground, a fictional scientist '
+                 'in a lab coat and headlamp peeking around the doorway with a magnifying glass and a specimen jar, a sleeping fictional man on the '
+                 'couch in the background with a bag of chips, cinematic movie-still lighting, invented fictional people only, no logos, no readable '
+                 'text',
+ 'quick': 'University of Florida researchers have confirmed that the Florida kissing bug, Triatoma ambigua, is its own species and not a local '
+          'version of the eastern bloodsucking conenose it was lumped in with for decades, UF Health reported Dec. 14. Genetic tests and a close '
+          'look at 18 body features set it apart: it is smaller, has orange-and-black abdomen markings and close-set eyes. Kissing bugs can carry '
+          'the parasite that causes Chagas disease, so the team says knowing exactly which bug is which matters.',
+ 'body': ['Florida has its own state pie, its own state reptile and its own state everything else. Now, scientists say, it has its own kissing '
+          'bug. Nobody asked. Florida got one anyway.',
+          'Researchers at the University of Florida have confirmed that the Florida kissing bug, known to science as Triatoma ambigua, is a distinct '
+          'species, UF Health announced on Dec. 14. For years it was filed under a much more widespread cousin, Triatoma sanguisuga. Turns out the '
+          'cousin was getting the credit for a bug that was quietly doing its own thing in Florida the whole time.',
+          '## A 1911 hunch, finally confirmed',
+          'The idea is not new. According to UF Health, a Brazilian physician and scientist first described the Florida version back in 1911. It '
+          'just never got the respect. Over the decades it was folded back into the bigger species, the scientific equivalent of being called by '
+          "your older brother's name at every family reunion.",
+          "Dr. Norman Beatty, an associate professor of medicine in UF's infectious diseases division, led the push to settle it. The team used "
+          "genetic analysis and found the bugs' genes differed from the original species, with the distinct specimens clustering in Florida. They "
+          'also compared 18 physical traits.',
+          'The point, Beatty told UF Health, was to prove the Florida bug was a unique species rather than a variation of the original.',
+          '## How to tell them apart (from a respectful distance)',
+          'According to UF Health, the Florida bug is much smaller than its cousin. The edge of its abdomen has alternating black and orange '
+          'markings lined up with its breathing holes. And its eyes sit much closer together. Two of those traits, the abdomen pattern and the space '
+          'between the eyes, now anchor a simple identification key.',
+          'Its menu is different too. The researchers say it prefers cold-blooded animals like toads, frogs and lizards, while its cousin goes for '
+          'birds. The young ones also eat cockroaches, including palmetto bugs. So, yes: Florida finally found a bug that hunts the other bug '
+          'everyone hates. Do not get attached.',
+          '## The sneaky part',
+          'Here is the less charming news. UF Health says the bug tends to slip into homes at night, moves slowly and backs off if it is noticed. '
+          'Its bites are largely painless but can leave itchy welts that people find after it is gone. Repeat bites are common.',
+          '"They don\'t want you to know that they\'re there," Beatty said.',
+          'Kissing bugs are a main carrier of the parasite behind Chagas disease, which can cause heart and digestive problems. According to UF '
+          "Health, the disease does not come from the bite itself; the parasite spreads through the bug's droppings. A 2025 study by UF and Texas "
+          'A&M researchers, reported by CIDRAP, found that roughly 30% of more than 300 kissing bugs collected in Florida carried the parasite, with '
+          'infected bugs turning up in 12 of 23 counties sampled.',
+          "That study's authors suggested sealing up entry points in the home and keeping woodpiles away from the house and from where dogs sleep.",
+          '## What happens next',
+          'Beatty says the work is only at the beginning stages. The team now has its eye on three more possible new species, according to UF '
+          'Health.',
+          'So the next time something small and stripy strolls across your tile at midnight, do not panic. Do not name it, either. Just know that it '
+          'is, officially, a Florida original.'],
+ 'sources': [('UF Health', 'https://ufhealth.org/news/2026/researchers-confirm-kissing-bug-unique-to-florida'),
+             ('CIDRAP (2025 Florida kissing bug study)',
+              'https://www.cidrap.umn.edu/chagas-disease/chagas-disease-carrying-kissing-bugs-establish-new-base-florida-homes')],
+ 'source_name': 'UF Health',
+ 'source_url': 'https://ufhealth.org/news/2026/researchers-confirm-kissing-bug-unique-to-florida'},
 {'slug': 'redland-cattle-company-2000-pounds-beef-stolen-miami-dade',
  'title': "Where's the Beef? Thieves Haul Off 2,000 Pounds of It From a Redland Ranch Business",
  'dek': 'A freezer sensor went off, Mom went to check, and she walked straight into the heist. A $5,000 reward is now on the table.',

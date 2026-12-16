@@ -7,6 +7,36 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-11',
+ 'place': 'Collier County',
+ 'county': 'Collier',
+ 'emoji': '😎',
+ 'headline': 'Deputies say he was doing 111 mph in the wrong lane of SR-29. His explanation: "I was just chilling and vibing."',
+ 'blurb': 'Collier County deputies say a 32-year-old driving a black sedan north in the southbound lane of SR-29 around 10:10 p.m. barely missed '
+          'oncoming drivers, then told them his cruise control was set at 65, WBBH reported. He was arrested and is presumed innocent.',
+ 'charge': 'Super speeding; careless driving',
+ 'source_name': 'WBBH / Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/florida-man-chilling-and-vibing-speeding-arrest/74711122',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a dark two-lane Southwest Florida highway lined with cypress swamp: a black sedan '
+                 'blasting down the wrong side of the road leaving glowing motion-blur streaks, oncoming headlights swerving, a fictional driver '
+                 'inside visible through the window wearing sunglasses at night and bobbing his head with one hand casually out the window, a '
+                 'fictional deputy on the shoulder with a radar gun and a stunned expression, a heron watching from a ditch, cinematic movie-still '
+                 'lighting, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-13',
+ 'place': 'Lee County',
+ 'county': 'Lee',
+ 'emoji': '🦈',
+ 'headline': 'The boat had no registration. The cooler had a shark tail sticking out. FWC says the gillnet was in plain view.',
+ 'blurb': 'FWC officers say they stopped an unregistered commercial-style boat near Jugg Creek and found a shark, ladyfish, black drum and pompano '
+          'in a cooler, all showing signs of gillnet capture, WBBH reported. A 34-year-old Charlotte County man was arrested on an outstanding '
+          'warrant plus new charges and is presumed innocent.',
+ 'charge': 'Gillnet on a vessel under 25 feet; improperly stowed and unmarked net; no hull ID; no registration; outstanding warrant',
+ 'source_name': 'WBBH / Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/lee-county-shark-in-cooler-illegal-gillnet-arrest/74706086',
+ 'image_prompt': 'Photorealistic, over-the-top daytime scene in a mangrove-lined Southwest Florida creek: a scruffy unmarked fishing boat piled with '
+                 'a tangled heap of glinting monofilament net, a white cooler with its lid propped open by a huge shark tail sticking straight up '
+                 'out of it, two fictional wildlife officers in a patrol boat pulling alongside with raised eyebrows, pelicans perched on the bow '
+                 'looking guilty, bright Gulf sunlight, phone-snapshot news look, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-14',
  'place': 'Marathon',
  'county': 'Monroe',
