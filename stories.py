@@ -127,8 +127,8 @@ STORIES = [
  'emoji': '📦',
  'color': '#166534',
  'image_prompt': 'Photorealistic, over-the-top scene inside a Tampa trucking warehouse with roll-up doors and fluorescent lights: five '
-                 'shrink-wrapped pallets of plain brown cardboard boxes with one box torn open and thousands of neatly rolled joints spilling out '
-                 'like a waterfall, a faint green haze hanging in the air, fictional warehouse workers in safety vests pinching their noses and '
+                 'shrink-wrapped pallets of plain brown cardboard boxes with one box torn open and an absurd avalanche of packing peanuts and leafy green plant clippings spilling out '
+                 'like a waterfall, fictional warehouse workers in safety vests pinching their noses and '
                  "waving their hands, a fictional sheriff's deputy with a clipboard staring in disbelief, a forklift frozen mid-turn, cinematic "
                  'news-photo lighting, invented fictional people only, no logos, no readable text',
  'quick': 'A Tampa trucking company called deputies on Dec. 10 after five pallets of "unknown product" came back from a refused delivery smelling '
