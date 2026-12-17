@@ -12,6 +12,158 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'miami-beach-cyclist-stops-driverless-tesla-cybercab-on-beachwalk',
+ 'title': 'Florida Man Stops a Driverless Tesla Cybercab on the Miami Beach Beachwalk With His Bicycle',
+ 'dek': 'The robotaxi took the scenic route, right down the pedestrian path. A guy on a red road bike said no.',
+ 'category': 'Florida Man',
+ 'location': 'Miami Beach, Miami-Dade County',
+ 'date': '2026-12-17',
+ 'emoji': '🚲',
+ 'color': '#0891b2',
+ 'image_prompt': 'Photorealistic, over-the-top morning scene on a palm-lined oceanfront pedestrian boardwalk path in Miami Beach: a small futuristic '
+                 'gold two-seat driverless robotaxi with no driver inside rolling slowly down the paved walkway, stopped nose-to-nose by a fictional '
+                 'fit middle-aged man in cycling gear standing heroically with his red road bike planted against its front bumper like a shield, '
+                 'fictional joggers, a fictional mother with a stroller and tourists in flip-flops peeking out from behind palm trees and sea grape '
+                 'hedges, a fictional police officer on a bicycle pedaling up fast, turquoise ocean and pastel lifeguard tower in the background, '
+                 'bright cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A driverless Tesla Cybercab rolled onto the pedestrian-only Beachwalk in Miami Beach from the 15th Street service road on Wednesday '
+          'morning, Dec. 16, until a cyclist, Tom Tarasovic, put his bike in front of it and it stopped. Police and a Tesla employee got the car off '
+          'the path. Nobody was hurt, and Miami Beach police say they are working with Tesla on geofencing to keep the cars out of pedestrian-only '
+          'areas citywide.',
+ 'body': ['Every Miami Beach tourist eventually wanders somewhere they are not supposed to be. Usually it is a guy in a Speedo walking into a hotel '
+          'lobby. On Wednesday, it was a car with nobody in the driver seat.',
+          'A driverless Tesla Cybercab turned onto the Beachwalk, the paved oceanfront path that is meant for people on foot and on bikes, just '
+          'before 9:15 a.m., WSVN reported. It came in from the 15th Street public access service road near the 1400 block and kept going. The '
+          'Beachwalk did not have a lane for it. The Beachwalk does not have lanes at all.',
+          '## The stop',
+          'Tom Tarasovic was out on his bike when the little two-seater passed him at about 15 mph, he told NBC 6, according to Electrek. He said '
+          'people ducked behind trees and the car nearly hit a mother pushing a stroller.',
+          'So he did what no software engineer had planned for. He turned around, pedaled past the Cybercab, stopped in front of it and leaned his '
+          'bike against its nose. The car stopped. Video aired by ABC News shows the gold Cybercab parked against a hedge, turn signal blinking '
+          'politely, a red road bike resting on its hood like a parking boot made by Schwinn.',
+          'Experts agree: in a standoff between a robot and a guy who has been riding the Beachwalk for years, bet on the guy.',
+          '## Then the humans showed up',
+          'Miami Beach police officers and park rangers arrived, along with a Tesla representative, WSVN reported. Officers escorted the car off the '
+          'path and the Tesla employee took control of it. NBC 6 reported the employee drove it off the Beachwalk across the sand, which is the most '
+          'Florida exit possible for any vehicle.',
+          'Nobody was hurt. Police spokesperson Christopher Bess still did not sugarcoat it. "This could\'ve been tragic," he said, according to '
+          'Electrek, adding that someone could have been struck. He also said Tesla has been cooperative.',
+          '## The fix: invisible fences',
+          'In a written statement, the department said it is working with Tesla to set up geofencing restrictions across all pedestrian-only areas '
+          'in the city. In plain English, that means digital walls the cars are not allowed to cross. Like a dog collar, but for a car.',
+          'That is about all a city can do. Electrek noted that Florida law gives local governments very little say over self-driving cars, so Miami '
+          'Beach cannot pull them off its streets. It can only ask Tesla nicely to keep them off the sidewalk. Tesla had not explained why the car '
+          'ended up on the path as of Thursday morning, WSVN reported.',
+          '## A busy first week in Florida',
+          'Tesla expanded its Miami service area to include Miami Beach on Dec. 7 and launched $5 Cybercab rides in Miami on Dec. 10, Electrek '
+          'reported. Tesla told WSVN it has more than 400 Robotaxi vehicles across Miami-Dade County.',
+          'It has been an eventful debut. A Cybercab and a pickup truck collided downtown on Sunday with no injuries, WSVN said, and on Tuesday '
+          'police could not get one to back up on Ocean Drive, according to Electrek. Earlier, as we reported, one sat frozen in a Miami street '
+          'because a cat would not move.',
+          'Welcome to South Florida, Cybercab. The cats own the streets, the cyclists own the Beachwalk, and the sand, apparently, is a road if a '
+          'human is driving.'],
+ 'sources': [('WSVN 7News', 'https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-beach-walkway/'),
+             ('Electrek', 'https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/')],
+ 'source_name': 'WSVN 7News',
+ 'source_url': 'https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-beach-walkway/'},
+{'slug': 'key-west-chickens-relocation-holding-facility-workshop-again',
+ 'title': 'Key West Has Too Many Chickens Again. The Plan: A Chicken Holding Facility and Rides to Mainland Farms',
+ 'dek': 'Two farms in Punta Gorda and Okeechobee are ready for hundreds of birds. Someone just has to catch them.',
+ 'category': 'Wild Florida',
+ 'location': 'Key West, Monroe County',
+ 'date': '2026-12-17',
+ 'emoji': '🐓',
+ 'color': '#ea580c',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a sunny Key West street lined with pastel conch houses and palm trees: dozens of colorful '
+                 'free-roaming roosters and hens swarming the sidewalk and a crosswalk, a few perched on a scooter and a bicycle basket, a fictional '
+                 'animal control officer in a khaki uniform holding a big empty wire cage with a hopeful expression while a proud rooster stands on '
+                 'top of the cage crowing, a fictional city official in a guayabera shirt holding a clipboard and looking overwhelmed, a small '
+                 'livestock trailer waiting at the curb, a curious green iguana watching from a fence, bright cinematic tropical light, news-photo '
+                 'look, invented fictional people only, no logos, no readable text',
+ 'quick': "Key West city commissioners held a workshop on Dec. 14 because the island's chicken population has again become untenable, Keys Weekly "
+          'reported. Officials are weighing a temporary chicken holding facility, possibly at Indigenous Park, so ranchers can pick up birds for '
+          'farms in Punta Gorda and Okeechobee. The island lost its main chicken relocation program this year after 17 years.',
+ 'body': ['In most cities, a rooster crowing at 4 a.m. is a neighbor problem. In Key West, it is a municipal agenda item. Again.',
+          "The city commission held a workshop on Monday, Dec. 14, to talk population control for two of the island's most famous residents: "
+          'chickens and iguanas. Keys Weekly put it plainly. The chicken population has once again become untenable.',
+          '## The plan, such as it is',
+          'Officials are looking at humanely moving several hundred chickens to private farms on the mainland where they can roam freely, according '
+          'to Keys Weekly. The chickens cannot be euthanized, so they are getting a one-way trip up U.S. 1 instead. Think of it as a retirement '
+          'community, but with fewer pickleball courts.',
+          'Paul Zambrano, owner of Bandit Wildlife Management, told commissioners two private farms, one in Punta Gorda and one in Okeechobee, are '
+          'ready to take hundreds of birds, as they have in years past. The catch is the catching. Zambrano said the city will probably still need a '
+          'holding facility, where 50 to 100 birds could wait once or twice a month for pickup. Done right, that could move up to 200 chickens off '
+          'the island each month.',
+          'City Manager Brian Barroso said the city is considering a temporary chicken holding facility, likely at Indigenous Park. An animal '
+          'control officer floated the old Kmart building, which would make it the only Kmart in America with a crowd.',
+          "Vice Mayor Donie Lee asked if the birds could skip the waiting room and go straight to the farm. Barroso's answer, per Keys Weekly: "
+          '"That\'s the question we need answered."',
+          '## Why now',
+          'For 17 years, the Key West Wildlife Center took in trapped, sick and injured chickens and shipped them to the mainland, roughly 25,000 '
+          'birds in all, the Key West Citizen reported in November. That stopped in May after state and federal officials warned that keeping feral '
+          'chickens next to wild birds was a disease risk, with avian flu spreading in Lee County. On Oct. 1, the commission voted 7-0 to drop '
+          "chicken duty from the center's $7,500-a-month contract.",
+          'Since then, the chickens have been doing what chickens do. Commissioner Mark Rossi said in November the population had grown out of '
+          'control, the Citizen reported.',
+          '## Please stop feeding them',
+          'Feeding the chickens is already illegal in Key West. Commissioner Monica Haskell wants signs saying so, and Barroso said staff will work '
+          'up a plan for where they go. Commissioner Sarah Compton told the workshop the best population control is controlling the feeding, Keys '
+          'Weekly reported.',
+          '## And the iguanas',
+          'The iguanas get no farm. Florida classifies them as invasive, so they cannot be relocated, and they can be humanely euthanized, an FWC '
+          'captain told the workshop. The city already pays for regular removals at the cemetery, Indigenous Park and near the police station, and '
+          'Barroso is expected to bring iguana proposals to the January commission meeting.',
+          'So the roosters get a ride to the country and the iguanas get a sternly worded meeting. On an island that famously lets chickens cross '
+          'the road whenever they want, it turns out the hard part is getting them to cross the Seven Mile Bridge.'],
+ 'sources': [('Keys Weekly', 'https://keysweekly.com/42/key-west-is-kickin-chicken-out-again/'),
+             ('Key West Citizen',
+              'https://www.keysnews.com/news/local/walking-on-eggshells-city-of-key-west-looks-for-solution-for-chickens-that-have-grown/article_d52cd9f8-6904-4684-81b0-8eb2c904d1b4.html')],
+ 'source_name': 'Keys Weekly',
+ 'source_url': 'https://keysweekly.com/42/key-west-is-kickin-chicken-out-again/'},
+{'slug': 'massachusetts-runaway-rodeo-bull-three-days-lassoed-rochester',
+ 'title': 'Massachusetts Rodeo Bull Escapes, Stays on the Run for Three Days, Gets Lassoed by Its Rodeo-Champ Owner',
+ 'dek': 'Police tried the rope first. They later admitted five seasons of a cowboy TV show did not qualify them.',
+ 'state': 'Massachusetts',
+ 'category': 'Across America',
+ 'location': 'Rochester, Massachusetts',
+ 'date': '2026-12-17',
+ 'emoji': '🐂',
+ 'color': '#7c2d12',
+ 'image_prompt': 'Photorealistic, over-the-top night scene at the edge of a frosty New England cranberry bog and pine woods: a huge dark '
+                 'two-year-old rodeo bull glaring into flashlight beams, a fictional rugged cowboy in a hat and denim jacket mid-swing with a lasso '
+                 'looping toward its horn, several fictional small-town police officers in winter jackets holding tangled ropes and looking '
+                 'sheepish, a police drone with a glowing light hovering overhead, an open livestock trailer waiting with its ramp down, a '
+                 'bewildered fictional homeowner in a bathrobe on a porch nearby, cinematic cold blue moonlight mixed with red and blue police '
+                 'lights, news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A 2-year-old, 1,000-pound rodeo bull escaped from an arena in Middleborough, Massachusetts, on Saturday, Dec. 12, and spent three days '
+          'wandering through a cranberry bog and onto railroad tracks in neighboring Rochester, NBC Boston reported. Police found it with a thermal '
+          'drone, and its owner, New England Rodeo champ Derrick Costa, lassoed it by the horn and led it into a trailer. Nobody was hurt.',
+ 'body': ['Florida likes to think it owns the loose-animal beat. But this week, the runaway of the year belongs to Massachusetts, where a bull went '
+          'on the lam for three days and the local police learned some things about themselves.',
+          'The bull, a 2-year-old weighing more than 1,000 pounds, broke out of an arena in Middleborough on Saturday, according to its owner, '
+          'Derrick Costa, a New England Rodeo champ, NBC Boston reported. Nobody, it should be said, was in the arena hoping it would leave.',
+          '## The getaway',
+          'The next day, the bull was spotted on a Middleborough street. From there, Costa told NBC Boston, it went into a cranberry bog and crossed '
+          'into the town of Rochester. Railroad workers later noticed it on the tracks. A bull in a cranberry bog sounds like a Thanksgiving '
+          'centerpiece gone wrong, but this one was very much alive and very much not interested in going home.',
+          'Middleborough animal control tracked it, and Rochester police joined the hunt at night. Sgt. Connor Ledin flew a drone with thermal '
+          'imaging, and officers followed hoofprints into the Connett Woods neighborhood.',
+          '## Amateur hour',
+          'Officers tried to lasso it themselves, UPI reported. It did not go well. The department later joked on social media that watching five '
+          'seasons of a certain cowboy TV drama does not make you a cowboy, and said the suspect had "a serious beef with law enforcement."',
+          'Police Chief Michael Assad Jr. told NBC Boston his officers have chased some pretty bad fugitives, but this one weighed 1,000 pounds. He '
+          'also pointed out that a loose bull is not a loose dog or cat, which is the kind of public safety message you hope you never need.',
+          '## The professional arrives',
+          'Then the owner showed up. Costa roped the bull by one horn and walked it into a waiting trailer, NBC Boston reported. Three days of '
+          'drones, deputies and bog-stomping, wrapped up with one throw.',
+          'Nobody was hurt. One Rochester resident told NBC Boston her dog walk ended with a bull-sized souvenir on her front lawn. Another said he '
+          'is used to wildlife around the bogs and trails, but a bull was a surprise.',
+          '## The Florida angle',
+          'So, Massachusetts: nice work. Next time, call the rodeo champ first. Bring the trailer. Leave the TV show at home.'],
+ 'sources': [('NBC Boston', 'https://www.nbcboston.com/news/local/runaway-bull-wrangled-in-rochester-days-after-escape-in-middleborough/4065303/'),
+             ('UPI via Yahoo News', 'https://www.yahoo.com/news/articles/loose-bull-leads-impromptu-rodeo-150555969.html')],
+ 'source_name': 'NBC Boston',
+ 'source_url': 'https://www.nbcboston.com/news/local/runaway-bull-wrangled-in-rochester-days-after-escape-in-middleborough/4065303/'},
 {'slug': 'florida-flamingo-state-bird-bill-hb-37-mooney-dethrone-mockingbird-again',
  'title': 'Florida Lawmaker Files Bill to Make the Flamingo the State Bird. Again. The Mockingbird Has Held On Since 1927',
  'dek': 'Fourth straight year, same pink dream. Last time it cleared a committee 6-0, then died quietly in another one.',
