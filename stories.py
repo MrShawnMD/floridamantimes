@@ -12,6 +12,203 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'florida-flamingo-state-bird-bill-hb-37-mooney-dethrone-mockingbird-again',
+ 'title': 'Florida Lawmaker Files Bill to Make the Flamingo the State Bird. Again. The Mockingbird Has Held On Since 1927',
+ 'dek': 'Fourth straight year, same pink dream. Last time it cleared a committee 6-0, then died quietly in another one.',
+ 'category': 'Wild Florida',
+ 'location': 'Tallahassee, Leon County',
+ 'date': '2026-12-17',
+ 'emoji': '🦩',
+ 'color': '#db2777',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a grand wood-paneled Florida legislative committee room: a towering bright pink American '
+                 'flamingo standing on one leg at the witness table in front of a microphone, looking dignified, while a small gray mockingbird '
+                 'perches defiantly on top of a stack of old leather-bound law books at the other end of the table, a tiny blue-gray scrub-jay '
+                 'sitting on the shoulder of a fictional lawmaker in a navy suit who is pointing at the flamingo with pride, rows of fictional '
+                 'staffers in the gallery holding pink paper fans, palm fronds in tall vases, warm cinematic news-photo lighting, invented fictional '
+                 'people only, no logos, no readable text',
+ 'quick': "State Rep. Jim Mooney (R-Islamorada) has filed HB 37 for the 2027 session to make the American flamingo Florida's state bird and the "
+          'Florida scrub-jay the state songbird, replacing the mockingbird, which has held the title since 1927. An identical Senate bill, SB 76, '
+          "was filed Dec. 7. Mooney's 2026 version passed a Senate committee 6-0 but died in March without a final vote.",
+ 'body': ['Florida has a state bird that it shares with four other states, that nobody flies across the country to see, and that does impressions of '
+          'car alarms for a living. One lawmaker would like to talk about that.',
+          "State Rep. Jim Mooney, a Republican from Islamorada, filed House Bill 37 on Dec. 4, according to the Florida Legislature's bill records. "
+          "It would make the American flamingo Florida's official state bird and the Florida scrub-jay the official state songbird, and it says "
+          "outright that the flamingo replaces the mockingbird. If you are keeping score at home, this is at least Mooney's fourth swing at it.",
+          '## The pitch',
+          'Mooney told WUSF the flamingo stands for more than pink feathers. "It\'s not just about a bird," he said, pointing to the bird\'s ties to '
+          'the Everglades ecosystem and to restoration work there. The flamingo was once nearly wiped out in Florida, the station reported, so its '
+          'return reads like a progress report with legs. Very skinny legs.',
+          'He also said he has known nothing but flamingos and palm trees his whole life, which is the most Florida Keys sentence ever spoken under '
+          'oath or otherwise.',
+          'The scrub-jay piece matters too. WUSF reports it is the only bird species found exclusively in Florida, and Mooney has called it the only '
+          'true songbird of the bunch. So the bill gives the flamingo the crown and hands the scrub-jay a consolation trophy that is honestly pretty '
+          'nice.',
+          '## The incumbent',
+          'The mockingbird got the job in 1927, back when the hot new technology was the radio. It is also the state bird of Arkansas, Mississippi, '
+          'Tennessee and Texas, according to the Orlando Sentinel. That is a lot of states for one gray bird to represent. Florida has never been '
+          'great at sharing.',
+          'Dethroning it has been tried for decades. The Sentinel reported a 1998 push to swap in the scrub-jay, a student campaign starting in '
+          '1999, a 2021 bill from then-Sen. Jeff Brandes to drop the mockingbird, and several flamingo bills that went nowhere. The mockingbird has '
+          'outlasted them all, presumably by mimicking a "no" vote.',
+          '## So close last time',
+          "Mooney's 2026 attempt got further than most. The Senate version, SB 150, passed the Environment and Natural Resources Committee 6-0 in "
+          'November 2025, legislative records show. Then it died in an appropriations subcommittee on March 13, 2026, and the House version died the '
+          'same day. Unanimous love, followed by silence. Every Floridian who has dated in Tampa knows the feeling.',
+          '## What happens next',
+          'An identical Senate bill, SB 76, was filed Dec. 7. Both versions would take effect July 1, 2027, if they pass the session that starts in '
+          'March. Being state bird would not give either bird any extra legal protection, the Sentinel noted. It is purely symbolic, which in '
+          'Tallahassee can still take four years and counting.',
+          'The flamingo, for its part, is already on lottery logos, lawn ornaments and roughly half the souvenirs on Duval Street. It does not need '
+          'the title. But it would look great in the official portrait. Standing on one leg, obviously.'],
+ 'sources': [('WUSF', 'https://wusf.org/politics-issues/2026-12-10/2027-bills-florida-flamingos-prisons-and-tax-breaks'),
+             ('Florida Senate: HB 37 (2027)', 'https://flsenate.gov/Session/Bill/2027/37/ByVersion'),
+             ('Florida Senate: SB 150 (2026)', 'https://flsenate.gov/Session/Bill/2026/150/ByCategory'),
+             ('Orlando Sentinel via Yahoo News', 'https://www.yahoo.com/news/lawmaker-tries-again-dethrone-mockingbird-090000658.html')],
+ 'source_name': 'WUSF',
+ 'source_url': 'https://wusf.org/politics-issues/2026-12-10/2027-bills-florida-flamingos-prisons-and-tax-breaks'},
+{'slug': 'florida-bear-hunt-opponents-entered-permit-lottery-hold-half-of-193-permits',
+ 'title': "Florida's Bear Hunt Opponents Say They Won More Than Half the Permits in the Lottery. Their Plan: Don't Use Them",
+ 'dek': "The tags cost $100 apiece. Opponents say the applications alone put about $800,000 into the state's pocket.",
+ 'category': 'Wild Florida',
+ 'location': 'St. Petersburg, Pinellas County',
+ 'date': '2026-12-17',
+ 'emoji': '🐻',
+ 'color': '#78350f',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a sunny Florida pine forest clearing: a big, calm Florida black bear sitting on a tree stump '
+                 'reading a giant oversized paper hunting permit with great interest, while behind it a long line of fictional people in Sierra '
+                 'Club-style hiking gear and sun hats proudly hold up matching paper permits and orange tags like winning lottery tickets, one '
+                 'fictional man in a full camouflage hunting outfit standing alone off to the side looking baffled with an empty tag, a lottery ball '
+                 'machine sitting absurdly in the palmettos, cinematic warm afternoon light, news-photo look, invented fictional people only, no '
+                 'logos, no readable text',
+ 'quick': "Florida's second black bear hunt in two years opened Dec. 6 with 193 lottery permits for state lands. Sierra Club Florida organizer "
+          "Michael McGrath says hunt opponents entered the lottery and now hold more than half of those permits, which they don't plan to use; the "
+          "state hasn't confirmed the number. FWC reported seven bears killed on state lands on the opening weekend. The season runs through Dec. "
+          '27.',
+ 'body': ["Every lottery has one rule: you can't win if you don't play. Florida's bear hunt opponents read that rule, bought a stack of tickets, and "
+          'won. Their prize was the right to go bear hunting. They would like to decline.',
+          "Florida's black bear hunt opened Saturday, Dec. 6, with 193 single-use permits handed out by lottery for state lands in four regions, "
+          "WUSF reported. Michael McGrath, lead organizer for the Sierra Club's Florida chapter, says people opposed to the hunt applied in large "
+          'numbers and now hold more than half of those permits. The plan is simple: keep the tags in a drawer.',
+          '## The math',
+          'This year, 9,091 people submitted just over 156,000 applications at $5 apiece, according to WUSF. Winners then paid $100 for a Florida '
+          'resident permit or $300 for a nonresident one, with no refunds. Each permit is good for one bear in one zone.',
+          'McGrath says the effort put about $800,000 into a state fund for black bear conservation. So, to recap, people who do not want bears '
+          'hunted paid the state a lot of money for the right to hunt bears, so that they could not hunt bears. In Florida this is called civic '
+          'engagement.',
+          'State officials have not confirmed the "more than half" figure, FOX 35 reported, and it isn\'t clear how many permit holders are actually '
+          'out in the woods. Before the season, WUSF reported opponents were claiming somewhere around 40 to 52 permits, so the count has grown with '
+          'the telling.',
+          '## Meanwhile, in the woods',
+          'Not every permit is sitting in a junk drawer. FWC reported seven bears killed on state lands over the opening weekend of the 23-day '
+          'season, with each one checked by agency staff or contractors, FOX 35 said. Six more were taken on private lands, which have their own '
+          'separate permits and, this year, allow baiting.',
+          'The zones are the eastern Panhandle around Apalachicola, Northeast Florida around Osceola, Central Florida around Ocala, and Southwest '
+          'Florida in parts of Lee, Hendry and Collier counties. The South zone alone got 63 permits.',
+          '## The fight behind the lottery',
+          'Protesters gathered outside FWC\'s office in St. Petersburg on opening day. McGrath argued that a hunt "does nothing to remove the '
+          'garbage and attractants" that pull bears into neighborhoods. State Rep. Linda Chaney, a Pinellas Republican, called for banning baiting '
+          'and hounding, limiting hunters to one permit each, and barring bows and arrows, WUSF reported.',
+          'State wildlife leaders say the hunt is needed to cut down on bear-human conflicts. FWC estimates more than 4,000 black bears statewide, '
+          "up from about 300 in the 1970s. Last year's hunt, the first since 2015, took 52 bears from 172 permits. The 2015 hunt took 304 in two "
+          'days.',
+          '## What happens next',
+          'The season on state lands runs through Dec. 27, and FWC will post final numbers after that. Then everyone gets to see who actually went '
+          'hunting and who just went shopping. The bears, for the record, did not enter the lottery. Nobody sent them the link.'],
+ 'sources': [('WUSF',
+              'https://www.wusf.org/text/environment/2026-12-06/floridas-black-bear-hunt-begins-as-protesters-claim-theyve-bagged-half-the-permits'),
+             ('FOX 35 Orlando', 'https://www.fox35orlando.com/news/floridas-bear-hunt-opens-7-kills-opponents-claim-secured-half-permits'),
+             ('WUSF (permits)', 'https://wusf.org/text/environment/2026-11-30/almost-200-permits-have-been-approved-for-floridas-bear-hunt')],
+ 'source_name': 'WUSF',
+ 'source_url': 'https://www.wusf.org/text/environment/2026-12-06/floridas-black-bear-hunt-begins-as-protesters-claim-theyve-bagged-half-the-permits'},
+{'slug': 'wisconsin-hockey-players-tie-up-intruder-with-hockey-tape-madison',
+ 'title': 'Wisconsin Hockey Players Find an Intruder in Their House at Midnight and Tie Him Up With Hockey Tape',
+ 'dek': 'He came in through the sliding glass door. He left in a police car, wrapped like a stick blade.',
+ 'state': 'Wisconsin',
+ 'category': 'Across America',
+ 'location': 'Madison, Wisconsin',
+ 'date': '2026-12-17',
+ 'emoji': '🏒',
+ 'color': '#b91c1c',
+ 'image_prompt': 'Photorealistic, over-the-top late-night scene in a messy college house living room in snowy Madison, Wisconsin: a group of huge '
+                 'fictional college hockey players in hoodies, gym shorts and socks standing in a proud semicircle, one holding up a roll of black '
+                 'hockey tape like a trophy, while a fictional young man sits on a couch comically mummified from shoulders to ankles in black and '
+                 'white hockey tape, an open sliding glass door with snow blowing in, hockey sticks and skate bags piled in the corner, red and blue '
+                 'police lights glowing through the window, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': "Madison police say an 18-year-old man walked into a house shared by University of Wisconsin men's hockey players through a sliding glass "
+          'door around 12:15 a.m. on Friday, Dec. 11. The players held him down and wrapped him in hockey tape until officers arrived, FOX6 '
+          'reported. He was arrested on trespassing, disorderly conduct and bail jumping charges.',
+ 'body': ['Of all the houses in Madison, Wisconsin, to walk into uninvited at midnight, one full of college hockey players might be the worst. They '
+          'are large. They are awake at odd hours. And they own a truly alarming amount of tape.',
+          'Police say an 18-year-old man came into the home through a sliding glass door around 12:15 a.m. on Friday, Dec. 11, FOX6 News reported. '
+          "The roommates who live there play for the University of Wisconsin men's hockey team. One of them rounded up the others, and they handled "
+          'it the way hockey players handle most problems: together, and with tape.',
+          '## The wrap job',
+          'The players held the man and tied him up with hockey tape until Madison police arrived, according to FOX6. Hockey tape exists to grip '
+          'sticks and hold up socks, and it turns out it also holds up 18-year-olds. Nobody tell the equipment manager how much they used.',
+          'Wisconsin Athletics said in a statement that the players contacted the authorities and then subdued and detained the man until officers '
+          'got there. The department said the players are cooperating with investigators and would not comment further while the case is open.',
+          '## The charges',
+          'The man was arrested for trespassing, disorderly conduct and bail jumping, police said. That last one suggests he was already supposed to '
+          'be on his best behavior, which is a hard look when you are found swaddled on a hockey house floor.',
+          'Reports did not say what he was doing inside or whether anyone was hurt. Police did not release his name, and the investigation is '
+          'ongoing. He is presumed innocent until a court says otherwise.',
+          '## Meanwhile, the hockey',
+          'The Badgers lost to Omaha 5-2 later that night, FOX6 noted. Rough game. But the season stats will show at least one clean takedown nobody '
+          'will forget. Down here in Florida, we usually settle these things with a pool noodle and a strongly worded HOA letter. Wisconsin just '
+          'brings more tape.'],
+ 'sources': [('FOX6 News Milwaukee', 'https://www.fox6now.com/news/wisconsin-players-hockey-tape-intruder.amp'),
+             ('FOX 35 Orlando (FOX6 report)', 'https://www.fox35orlando.com/news/wisconsin-players-hockey-tape-intruder.amp')],
+ 'source_name': 'FOX6 News Milwaukee',
+ 'source_url': 'https://www.fox6now.com/news/wisconsin-players-hockey-tape-intruder.amp'},
+{'slug': 'california-man-posed-as-sheriffs-captain-to-fight-90-year-old-mothers-parking-ticket',
+ 'title': "California Man Accused of Posing as a Sheriff's Captain to Fight His 90-Year-Old Mom's Parking Ticket",
+ 'dek': 'He came back a week later still without a placard. Police found fake badges, a ballistic vest and two pistols, one of them stolen.',
+ 'state': 'California',
+ 'category': 'Across America',
+ 'location': 'Fountain Valley, California',
+ 'date': '2026-12-17',
+ 'emoji': '🎫',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a suburban California police department front counter: a fictional middle-aged man in an '
+                 'ill-fitting tactical polo and an obviously oversized shiny badge on a lanyard leaning on the counter and holding up a tiny paper '
+                 'parking ticket like evidence in a murder trial, a fictional tiny elderly woman with white hair and big sunglasses peeking over his '
+                 'shoulder holding her purse, a fictional civilian clerk behind bulletproof glass raising one skeptical eyebrow, a parking lot with '
+                 'a blue disabled parking space visible through the window, bright fluorescent light, news-photo look, invented fictional people '
+                 'only, no logos, no readable text',
+ 'quick': "Orange County prosecutors say a 59-year-old Costa Mesa man showed Fountain Valley police a fake Los Angeles County Sheriff's Department "
+          "ID on Nov. 5 while contesting his 90-year-old mother's ticket for parking in a disabled space without a valid placard. He returned Nov. "
+          '12, admitted the ID was fake and was arrested; police say his car held fake badges, tactical gear and two 9mm pistols, one reported '
+          'stolen. He faces three felonies and six misdemeanors.',
+ 'body': ['Most people fight a parking ticket with a stern letter and a photo of a faded curb. A Costa Mesa man allegedly went a different route: he '
+          "promoted himself to sheriff's captain.",
+          'Orange County prosecutors say the 59-year-old walked into the Fountain Valley Police Department on Nov. 5 to contest a citation his '
+          '90-year-old mother got for parking in a disabled space without a valid placard. To help make his case, he showed a civilian employee an '
+          "ID card with his photo on it identifying him as a captain with the Los Angeles County Sheriff's Department, New Santa Ana reported. He "
+          'does not work there.',
+          '## The follow-up call',
+          'When a police sergeant later contacted him, he repeated the captain claim, according to prosecutors. Prosecutors say he also talked about '
+          'an alleged assignment to an eviction task force, and Fountain Valley police are now asking anyone who heard that pitch to call them.',
+          'On Nov. 12, he came back to the station. He still did not have a valid placard. He eventually admitted the law enforcement ID was fake, '
+          'and he was arrested, MyNewsLA reported. The ticket, meanwhile, remained a ticket.',
+          '## What was in the car',
+          'Investigators searched his vehicle and found fake badges, tactical equipment, handcuffs, business cards bearing the LASD seal, law '
+          "enforcement polo shirts, a green sheriff's ballistic vest, a Taurus 9mm handgun and a Sig Sauer 9mm handgun that had been reported "
+          'stolen, according to prosecutors. That is a lot of gear for a disabled parking fine.',
+          '## The charges',
+          'He faces three felonies: carrying a loaded stolen firearm in public, carrying a concealed firearm in public, and forging a public or '
+          'corporate seal. He also faces six misdemeanors, including impersonating a peace officer and exhibiting a badge. The maximum if convicted '
+          "on every count is three years and eight months in state prison, the DA's office said.",
+          'District Attorney Todd Spitzer said there is "nothing flattering about someone impersonating a law enforcement officer." Bail was set at '
+          '$100,000 and he has been released. He is due for arraignment Feb. 10, 2027, and is presumed innocent until proven guilty.',
+          '## The lesson',
+          "A disabled parking ticket in California is a fine. Pretending to be a sheriff's captain to make it go away is a felony case with a "
+          '$100,000 bail. Here in Florida we have plenty of fake cops, but even we usually save the costume for something bigger than a parking '
+          'spot. Mom, for the record, was never accused of anything beyond the placard.'],
+ 'sources': [('New Santa Ana',
+              'https://newsantaana.com/costa-mesa-man-allegedly-posed-as-sheriffs-captain-to-fight-his-90-year-old-mothers-parking-ticket'),
+             ('MyNewsLA', 'https://mynewsla.com/crime/2026/12/16/costa-mesa-man-accused-of-impersonating-sheriffs-captain/')],
+ 'source_name': 'New Santa Ana',
+ 'source_url': 'https://newsantaana.com/costa-mesa-man-allegedly-posed-as-sheriffs-captain-to-fight-his-90-year-old-mothers-parking-ticket'},
 {'slug': 'miami-dade-woman-earpiece-cheat-drivers-license-exam-arrested',
  'title': "Florida Woman Accused of Taking Her Driver's License Test With an Earpiece, a Hidden Recorder and a Mobile Router",
  'dek': 'She aced it in 17 minutes. Then the office manager spotted the black cord and a very unusual shirt button.',

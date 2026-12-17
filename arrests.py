@@ -8,6 +8,36 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 
 ARRESTS = [
 {'date': '2026-12-15',
+ 'place': 'Lakeland',
+ 'county': 'Polk',
+ 'emoji': '💍',
+ 'headline': 'About $10,475 in jewelry went missing. Deputies say each half of a Lakeland couple swore the other one took it. Then both admitted '
+             'pawning some.',
+ 'blurb': 'Polk County deputies say a 33-year-old woman and a 26-year-old man took seven pieces of jewelry from a home they had permission to enter '
+          'and pawned several pieces in early December. Each blamed the other, deputies say; both are presumed innocent.',
+ 'charge': 'Dealing in stolen property; false information on a pawn transaction; grand theft (plus meth and paraphernalia possession for her)',
+ 'source_name': 'Tampa Free Press',
+ 'source_url': 'https://www.tampafp.com/lakeland-couple-blames-each-other-after-10475-in-jewelry-goes-missing-deputies-say/',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a sunny Lakeland, Florida pawn shop: a fictional young couple standing side by side at the '
+                 'glass counter each pointing dramatically at the other with outraged expressions, a pile of sparkling rings and necklaces between '
+                 "them on the counter, a fictional pawn shop clerk with reading glasses calmly writing on a clipboard, a fictional sheriff's deputy "
+                 'in a green uniform standing in the doorway with arms crossed, guitars and power tools hanging on the walls, cinematic news-photo '
+                 'lighting, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-05',
+ 'place': 'Boca Raton',
+ 'county': 'Palm Beach',
+ 'emoji': '🚗',
+ 'headline': 'Pulled over for 52 in a 40, she handed police an ID card instead of a license. Records showed nine prior cases.',
+ 'blurb': "Boca Raton police say a 44-year-old woman stopped on South Dixie Highway said she didn't know if her license had been reinstated after a "
+          'past DUI suspension; a records check turned up nine earlier cases, BocaNewsNow reported. She is presumed innocent.',
+ 'charge': 'Driving with a suspended, canceled or revoked license (third or subsequent offense)',
+ 'source_name': 'BocaNewsNow',
+ 'source_url': 'https://bocanewsnow.com/2026/12/16/boca-raton-woman-with-nine-suspended-license-convictions-arrested-again-police-say',
+ 'image_prompt': 'Photorealistic, over-the-top dusk traffic stop on a palm-lined South Florida avenue: a small gray SUV pulled over, a fictional '
+                 'police officer reading an absurdly long paper printout that unrolls down the street like a scroll, a fictional woman in the driver '
+                 'seat holding up a plastic ID card with a hopeful smile, a lidar speed gun resting on the patrol car hood, pink and orange sky, '
+                 'cinematic news-photo look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-15',
  'place': 'Northwest Miami-Dade',
  'county': 'Miami-Dade',
  'emoji': '🎧',

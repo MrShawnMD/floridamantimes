@@ -6,6 +6,17 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2027-01-23',
+ 'end': '2027-01-24',
+ 'name': 'Caloosahatchee Celtic Festival',
+ 'city': 'Fort Myers (Centennial Park)',
+ 'emoji': '☘️',
+ 'tags': ['Festival', 'Music', 'Family'],
+ 'blurb': 'Kilts in Southwest Florida in January: a weekend of Celtic music and food at Centennial Park in downtown Fort Myers. Celtic-inspired '
+          'attire is encouraged; kids 12 and under get in free with a paying adult.',
+ 'link': 'https://www.wgcu.org/arts-and-culture/2026-11-27/discounted-advance-tickets-to-caloosahatchee-celtic-festival-now-available',
+ 'confirmed': True,
+ 'date_note': 'Jan. 23-24, 2027 per WGCU; tickets at fortmyers.gov/celtic.'},
 {'start': '2026-12-29',
  'end': '2026-12-31',
  'name': "Downtown Sarasota New Year's Eve Pineapple Drop",
