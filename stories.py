@@ -159,45 +159,6 @@ STORIES = [
              ('WDIV ClickOnDetroit', 'https://www.clickondetroit.com/news/local/2026/12/17/wild-turkey-breaks-into-oakland-county-courthouse/')],
  'source_name': 'Oakland County Times',
  'source_url': 'https://oaklandcounty115.com/2026/12/17/turkey-released-without-charges-after-breaking-in-to-oakland-county-courthouse/'},
-{'slug': 'wisconsin-man-bites-inflatable-snowman-burlington-turns-himself-in',
- 'title': 'Wisconsin Man in Pajamas Bites an Inflatable Snowman at 4 a.m., Deflates It Instantly, Then Turns Himself In',
- 'dek': 'No shoes. One chomp. Police say he was remorseful, and they hope Frosty rises again.',
- 'state': 'Wisconsin',
- 'category': 'Across America',
- 'location': 'Burlington, Wisconsin',
- 'date': '2026-12-18',
- 'emoji': '⛄',
- 'color': '#1d4ed8',
- 'image_prompt': 'Photorealistic, over-the-top 4 a.m. doorbell-camera-style scene on a snowy small-town Wisconsin front lawn glowing with Christmas '
-                 'lights: a giant inflatable snowman with a carrot nose and top hat collapsing dramatically in a wrinkled heap, a fictional man in '
-                 "flannel pajamas and bare feet in the snow leaning in with his mouth wide open like a vampire mid-bite on the snowman's puffy arm, "
-                 'breath fogging in the cold, blue night tones with warm holiday light glow, grainy security-camera look with a fisheye lens, '
-                 'invented fictional person only, no logos, no readable text',
- 'quick': 'Police in Burlington, Wisconsin, posted video of a man in pajamas and no shoes walking up to an inflatable snowman around 4 a.m. on Nov. '
-          '26 and biting its arm, deflating it instantly. After the video went viral, the man turned himself in, and police said he was remorseful.',
- 'body': ['Every holiday season somebody declares war on Christmas. In Burlington, Wisconsin, somebody declared it on one snowman, with his teeth.',
-          'The Burlington Police Department posted home security video showing a man in pajamas, without shoes, walking up to an inflatable snowman '
-          'around 4 a.m. on Nov. 26, according to FOX 9 and LiveNOW from FOX. He leans in, bites the snowman on the arm, and the whole thing '
-          'deflates on the spot.',
-          '## The crime scene',
-          'Inflatables are a Midwestern art form. They survive wind, sleet, raccoons and that one neighbor with the leaf blower. They do not, it '
-          'turns out, survive a single human bite at 4 in the morning.',
-          'The video spread fast after police posted it on Dec. 7, with one Fox News headline wondering about a possible vampire. FOX 6 in Milwaukee '
-          'also covered it.',
-          '## The confession',
-          'Here is the twist: the suspect came to the police. After the video went viral, the man turned himself in, FOX 9 reported. Police said he '
-          'was remorseful.',
-          'Police did not release his name, and the reports did not say what charges, if any, he faces. The department did close its post with the '
-          'kind of optimism Wisconsin is famous for, saying it hopes to see Frosty rise again.',
-          '## A note from Florida',
-          'Down here, our inflatables face hurricanes, iguanas and HOA letters, and they still stand tall by Thanksgiving. We have a lot of respect '
-          'for a state that can make an inflatable snowman a crime victim in November and still have real snow on the ground to cover the evidence.',
-          'The man is presumed innocent. Frosty, for his part, is presumed reinflatable. Plug him back in and he will be fine. That is the magic of '
-          'Christmas, and of an extension cord.'],
- 'sources': [('FOX 9 / LiveNOW from FOX', 'https://www.fox9.com/news/watch-man-turns-himself-after-video-shows-him-biting-inflatable-snowman'),
-             ('LiveNOW from FOX', 'https://www.livenowfox.com/news/watch-man-turns-himself-after-video-shows-him-biting-inflatable-snowman')],
- 'source_name': 'FOX 9',
- 'source_url': 'https://www.fox9.com/news/watch-man-turns-himself-after-video-shows-him-biting-inflatable-snowman'},
 {'slug': 'miami-beach-cyclist-stops-driverless-tesla-cybercab-on-beachwalk',
  'title': 'Florida Man Stops a Driverless Tesla Cybercab on the Miami Beach Beachwalk With His Bicycle',
  'dek': 'The robotaxi took the scenic route, right down the pedestrian path. A guy on a red road bike said no.',
@@ -3344,8 +3305,11 @@ STORIES = [
           '## The scorecard',
           'So this week the Midwest gave us a snowman biter and a roadside elf. Respectable work. In Florida, of course, the snowman would have been eaten by an actual alligator and the elf would '
           'have been on a golf cart in a Christmas parade.',
-          'Keep practicing, Wisconsin. You are getting there.'],
+          'Keep practicing, Wisconsin. You are getting there.',
+          '## Update, Dec. 18',
+          'The snowman case is closed, more or less. After the video went viral, the man turned himself in, FOX 9 reported, and police said he was remorseful. The department added that it hopes to see Frosty rise again. He is still presumed innocent.'],
  'sources': [('WFRV Local 5 (via Yahoo News)', 'https://www.yahoo.com/news/articles/wisconsin-police-seek-man-bit-222355998.html'),
+             ('FOX 9', 'https://www.fox9.com/news/watch-man-turns-himself-after-video-shows-him-biting-inflatable-snowman'),
              ('WKVI', 'https://wkvi.com/2026/12/man-dressed-as-buddy-the-elf-reported-relieving-himself-in-la-porte-county/')],
  'source_name': 'WFRV Local 5 (via Yahoo News)',
  'source_url': 'https://www.yahoo.com/news/articles/wisconsin-police-seek-man-bit-222355998.html'},
