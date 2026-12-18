@@ -7,6 +7,28 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-16',
+ 'place': 'Titusville',
+ 'county': 'Brevard',
+ 'emoji': '🪓',
+ 'headline': 'A neighbor tried to photograph his speeding SUV for the HOA. Deputies say he answered with his fists, then an axe to the golf cart.',
+ 'blurb': 'Deputies say the 21-year-old punched a 67-year-old man and his 65-year-old neighbor, then hacked about $4,000 of damage into a golf cart '
+          'before fleeing to Miami, WESH reported. He was arrested on I-95 in Cocoa and is presumed innocent.',
+ 'charge': 'Battery on a person 65 or older; criminal mischief; burglary with assault or battery',
+ 'source_name': 'WESH 2 News',
+ 'source_url': 'https://www.wesh.com/article/titusville-man-punching-neighbors-attacking-golf-cart-ax/74736490',
+ 'story': 'titusville-man-axe-golf-cart-punched-neighbors-photo-for-hoa'},
+{'date': '2026-12-16',
+ 'place': 'Westlake',
+ 'county': 'Palm Beach',
+ 'emoji': '🚗',
+ 'headline': "He said his SUV was stolen from a Bonefish Grill. Deputies say the video shows his wife's new Explorer following it out of the lot.",
+ 'blurb': 'The red Hyundai ended up in a Westlake canal and the claim paid $27,000, CBS12 reported; Palm Beach County deputies say surveillance '
+          'video showed the 50-year-old retrieved it hours before reporting it stolen. He is presumed innocent.',
+ 'charge': 'Insurance fraud; giving false information to law enforcement',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/local/man-accused-making-false-report-27000-insurance-fraud-car-found-in-canal-red-2024-hyundai-santa-fe-reported-vehicle-stolen-filed-insurance-claim-different-accounts-investigation-bonefish-grill-palm-beach-county-sheriffs-office-crime-florida-news',
+ 'story': 'westlake-canal-hyundai-stolen-claim-bonefish-grill-video-insurance-fraud'},
 {'date': '2026-12-17',
  'place': 'Miami',
  'county': 'Miami-Dade',

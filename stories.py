@@ -12,6 +12,149 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'titusville-man-axe-golf-cart-punched-neighbors-photo-for-hoa',
+ 'title': "Florida Man Accused of Taking an Axe to a Neighbor's Golf Cart Over Photos for the HOA",
+ 'dek': 'It started with a near miss on Harmony Lane. Deputies say it ended with about $4,000 in axe cuts and a detour to Miami.',
+ 'category': 'Florida Man',
+ 'location': 'Titusville, Brevard County',
+ 'date': '2026-12-18',
+ 'emoji': '🪓',
+ 'color': '#b45309',
+ 'image_prompt': 'Photorealistic, over-the-top sunny afternoon scene in a Florida retirement RV and manufactured-home community with palm trees, '
+                 'tidy lawns and a small lake: a shiny blue golf cart parked in a driveway with dramatic straight gashes cut into its roof and seat, '
+                 'a long-handled axe lying on the pavement beside it, two fictional retired men in polo shirts and visors peeking out from behind a '
+                 'screen door with stunned faces, a fictional retiree on the next lawn holding a small dog and a phone up to take a picture, an SUV '
+                 'speeding away down the street kicking up leaves, a homeowners association clipboard dropped on the grass, cinematic news-photo '
+                 'look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A 21-year-old Titusville man is accused of punching two older neighbors and hacking at a golf cart with an axe after one of them tried to '
+          'photograph his speeding SUV for the homeowners association, WESH reported. Deputies say he then fled to Miami. He was arrested Dec. 16 on '
+          'I-95 in Cocoa and faces charges including burglary with assault or battery.',
+ 'body': ['In most Florida neighborhoods, the most dangerous weapon in an HOA dispute is a strongly worded letter. In one Titusville community, '
+          'deputies say somebody brought an axe.',
+          'A 21-year-old man is accused of punching two neighbors in their 60s and then taking an axe to a golf cart in The Great Outdoors Hidden '
+          "Lakes community, WESH reported. The whole thing, according to the arrest report, began with a man walking his dog and an SUV that didn't "
+          'slow down.',
+          '## The near miss',
+          'On Dec. 6, a 67-year-old man was walking his dog on Harmony Lane when an SUV sped through the intersection and nearly hit him, according '
+          'to WESH. He threw his hands up. Then he did the most Florida thing possible: he went home, got his golf cart and went back out to take a '
+          'picture of the SUV so he could report it to the homeowners association.',
+          'That is when, deputies say, the 21-year-old came out of a driveway and yelled at him not to take pictures. The man drove off in his golf '
+          'cart.',
+          '## The punches',
+          "He made it as far as a neighbor's house. According to the report, the younger man pulled up beside him in the SUV, got out and punched "
+          'him in the face four to five times while he was still sitting in the cart. Talk of Titusville reported the punches left redness.',
+          "A 65-year-old neighbor stepped in and was punched in the face too, WESH reported. The two men ran inside the neighbor's home. Deputies "
+          'say the suspect followed and forced his way in, and the two retirees pushed him back out the door. Score one for the home team.',
+          '## The axe',
+          'Then, according to the report, he went back to his SUV, came out with an axe and struck multiple spots on a blue 2020 E-Z-GO golf cart. A '
+          'deputy noted the cuts were straight and consistent with an axe. Talk of Titusville put the damage at about $4,000.',
+          'He was gone before deputies arrived. You can outrun a golf cart. You cannot outrun a golf cart owner with a grievance and a phone.',
+          '## The Miami detour',
+          "Deputies reached the suspect's father, who said his son wasn't home but acknowledged something had happened in the neighborhood, WESH "
+          "reported. The son agreed to meet deputies and didn't show. The next day, according to the report, deputies learned he had gone to Miami.",
+          'The trip ended on Dec. 16, when deputies arrested him on northbound I-95 near mile marker 207 in Cocoa, Talk of Titusville reported. He '
+          'was booked into the Brevard County Jail.',
+          '## What happens next',
+          'He faces charges of battery on a person 65 or older, criminal mischief, and burglary with assault or battery, WESH reported. That last '
+          'one is the heavyweight: under Florida law, burglary with an assault or battery is a first-degree felony that can carry up to life in '
+          'prison. His bond was set at $37,500, and his next court date is Jan. 14.',
+          'The SUV photo, meanwhile, never made it to the HOA. Experts agree: the paperwork would have been a lot less work.',
+          'He is presumed innocent until proven guilty. The golf cart is presumed totaled until proven otherwise.'],
+ 'sources': [('WESH 2 News', 'https://www.wesh.com/article/titusville-man-punching-neighbors-attacking-golf-cart-ax/74736490'),
+             ('Talk of Titusville',
+              'https://talkoftitusville.com/2026/12/18/man-accused-of-punching-two-titusville-neighbors-and-taking-an-axe-to-a-golf-cart/'),
+             ('WFTV',
+              'https://www.wftv.com/news/local/brevard-man-arrested-after-axe-attack-golf-cart-2-neighbors-punched/TRXAHOONXRCT3CY6FGIZPGF5QE/')],
+ 'source_name': 'WESH 2 News',
+ 'source_url': 'https://www.wesh.com/article/titusville-man-punching-neighbors-attacking-golf-cart-ax/74736490'},
+{'slug': 'westlake-canal-hyundai-stolen-claim-bonefish-grill-video-insurance-fraud',
+ 'title': 'Florida Man Said His SUV Was Stolen From a Bonefish Grill. Deputies Say the Video Shows Him Taking It',
+ 'dek': 'The red Hyundai turned up in a Westlake canal. The surveillance footage turned up the family Ford Explorer following it out of the lot.',
+ 'category': 'Florida Man',
+ 'location': 'Westlake, Palm Beach County',
+ 'date': '2026-12-18',
+ 'emoji': '🚗',
+ 'color': '#dc2626',
+ 'image_prompt': 'Photorealistic, over-the-top night scene at a Palm Beach County canal lined with palm trees and reeds: a shiny red mid-size SUV '
+                 "half submerged nose-first in dark green water with bubbles rising, a fictional sheriff's deputy on the bank shining a flashlight "
+                 'at it, a curious alligator watching from the water nearby, in the background a restaurant parking lot under orange lights where a '
+                 'grainy security camera on a pole points at a blue SUV driving off behind the red one, a fictional insurance adjuster in a rumpled '
+                 'suit holding a clipboard and frowning, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A 50-year-old Florida DJ told Palm Beach County deputies his red 2024 Hyundai Santa Fe was stolen overnight from a Bonefish Grill on Lake '
+          'Worth Road; the SUV was later found in a Westlake canal. Deputies say surveillance video shows it leaving the lot hours before he '
+          "reported it, with his wife's new Ford Explorer following. He was arrested Dec. 16 on insurance fraud and false-information charges tied "
+          'to a $27,000 claim.',
+ 'body': ['Somewhere in Palm Beach County, a red Hyundai is drying out and thinking about what it did. Deputies say it had help getting into that '
+          'canal.',
+          'A 50-year-old Florida DJ was arrested Dec. 16 after deputies say he reported his SUV stolen, collected on the insurance, and then got '
+          'undone by the most reliable witness in any South Florida strip mall: the security camera. CBS12 and Guessing Headlights, which obtained '
+          'the probable cause affidavit, reported the case.',
+          '## The story he told',
+          "According to the affidavit, he told the Palm Beach County Sheriff's Office he left his red 2024 Hyundai Santa Fe overnight in the "
+          'Bonefish Grill parking lot on Lake Worth Road after dinner and drinks. He said he locked it, came back around noon, and it was gone. '
+          'Nobody else had access, he said, and there were no spare keys floating around.',
+          'The SUV was later found submerged in a canal in Westlake. Progressive insured it for $27,000, according to the report, and CBS12 reported '
+          'he received $27,000 from the claim.',
+          '## The story the cameras told',
+          "Detectives pulled video. Footage from Connolly's Sports Bar and Grill showed him and his wife leaving in their blue Ford Explorer, a "
+          'vehicle his wife had bought just two days earlier, according to the affidavit.',
+          'Then came the Bonefish Grill footage. Deputies say it showed the Explorer pulling into the lot about seven minutes after the couple left '
+          "Connolly's, and then the red Santa Fe driving out with the Explorer right behind it. In other words, investigators say, the SUV left the "
+          'lot hours before it was ever reported stolen. A getaway convoy. With a fresh new-car smell.',
+          '## The story, revised',
+          "His account and his wife's account did not line up, according to the report. He then changed his version, saying he had misremembered "
+          'which vehicle was which. That is a lot of vehicles to keep track of for one dinner.',
+          '## What happens next',
+          'He faces charges of felony insurance fraud and giving false information to law enforcement, and a judge found probable cause on Dec. 17. '
+          'In Florida, insurance fraud involving $20,000 to $100,000 is a second-degree felony, which can carry up to 15 years in prison.',
+          'A quick public service reminder from every insurance adjuster in the state: canals are not a disposal service, and restaurant parking '
+          'lots have better cameras than your phone.',
+          'He is presumed innocent until proven guilty. The Hyundai is presumed waterlogged.'],
+ 'sources': [('CBS12 News',
+              'https://cbs12.com/news/local/man-accused-making-false-report-27000-insurance-fraud-car-found-in-canal-red-2024-hyundai-santa-fe-reported-vehicle-stolen-filed-insurance-claim-different-accounts-investigation-bonefish-grill-palm-beach-county-sheriffs-office-crime-florida-news'),
+             ('Yahoo News / Guessing Headlights', 'https://www.yahoo.com/news/us/articles/florida-man-faces-insurance-fraud-162324960.html')],
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/local/man-accused-making-false-report-27000-insurance-fraud-car-found-in-canal-red-2024-hyundai-santa-fe-reported-vehicle-stolen-filed-insurance-claim-different-accounts-investigation-bonefish-grill-palm-beach-county-sheriffs-office-crime-florida-news'},
+{'slug': 'texas-man-deer-fur-bumper-fake-animal-collision-hit-and-run-wake-county',
+ 'title': 'Texas Man Accused of Putting Deer Fur on His Truck to Fake a Deer Crash and Hide a Hit-and-Run',
+ 'dek': 'Troopers say the "deer" was a BMW, the fur was a prop, and the $20,000 insurance claim was the punchline.',
+ 'category': 'Across America',
+ 'state': 'North Carolina',
+ 'location': 'Raleigh, North Carolina',
+ 'date': '2026-12-18',
+ 'emoji': '🦌',
+ 'color': '#78350f',
+ 'image_prompt': 'Photorealistic, over-the-top roadside scene on a North Carolina highway shoulder at golden hour with tall pine trees: a white '
+                 'pickup truck with a dented front bumper covered in obviously glued-on tufts of brown deer fur, a fictional state trooper in a '
+                 'campaign hat crouching and holding up a single tuft of fur with tweezers and a skeptical raised eyebrow, a real live deer standing '
+                 'at the tree line staring at the scene with an offended look, an evidence bag on the hood, cinematic news-photo look, invented '
+                 'fictional people only, no logos, no readable text',
+ 'quick': 'A man from McKinney, Texas, is accused of fleeing a Dec. 7 crash in Wake County, North Carolina, where his pickup T-boned a BMW and a '
+          'woman was injured. Troopers say he then reported a deer collision, put deer fur on his bumper and filed a $20,000 insurance claim. He '
+          'faces seven charges, including felony hit-and-run and insurance fraud, and is jailed on a $100,000 bond.',
+ 'body': ['Florida has spent years setting the bar for creative alibis. North Carolina troopers say a Texas man just tried to clear it with a '
+          'handful of deer fur.',
+          'A man from McKinney, Texas, is accused of covering up a hit-and-run in Wake County by claiming he hit a deer and then putting deer fur on '
+          "his pickup's bumper to sell the story, WRAL reported. The North Carolina State Highway Patrol says the deer never existed.",
+          '## The crash',
+          'Just before 3 p.m. on Dec. 7, a white 2024 Nissan pickup T-boned a black 2011 BMW at Ten Ten Road and Penny Road, according to WRAL. A '
+          'woman was injured. The pickup driver left the scene.',
+          '## The deer',
+          'The next day, troopers got a report of a separate crash: a pickup versus a deer on I-40 near Harrison Avenue, which the driver said had '
+          'happened the night before, WRAL reported. Court documents say he later put deer fur on the bumper. Troopers say he also reported the '
+          'crash to his insurer as an animal collision and filed a $20,000 claim.',
+          'It is a bold strategy. Deer do a lot of damage to trucks in North Carolina, but they rarely leave behind black BMW paint.',
+          '## How troopers caught up',
+          'The Highway Patrol said troopers used warrants, vehicle examinations, records checks, employment records, statements and photographs to '
+          'identify the truck and the driver, according to WRAL. That is a lot of detective work to disprove one deer.',
+          '## What happens next',
+          'He faces felony charges of hit-and-run, insurance fraud and obstructing justice, plus misdemeanor charges of failure to give information, '
+          'filing a false police report, failure to report an accident and reckless driving to endanger, WRAL reported. He is being held at the Wake '
+          'County jail on a $100,000 bond, with his next court date set for Jan. 6.',
+          'He is presumed innocent until proven guilty. The deer, for the record, has an airtight alibi.'],
+ 'sources': [('WRAL', 'https://www.wral.com/news/local/texas-man-accused-of-hit-and-run-fake-deer-fur-animal-collision-december-2026/')],
+ 'source_name': 'WRAL',
+ 'source_url': 'https://www.wral.com/news/local/texas-man-accused-of-hit-and-run-fake-deer-fur-animal-collision-december-2026/'},
 {'slug': 'florida-poly-police-flying-patrol-vehicle-astro-faa-registration',
  'title': "Florida Campus Cops Bought a $148,000 Flying Patrol Vehicle Named After the Jetsons' Dog. The FAA Just Signed Off",
  'dek': 'Astro flies on a joystick, tops out around 63 mph and lasts about 20 minutes a charge. Parking enforcement will never be the same.',
