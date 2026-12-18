@@ -12,6 +12,192 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'florida-poly-police-flying-patrol-vehicle-astro-faa-registration',
+ 'title': "Florida Campus Cops Bought a $148,000 Flying Patrol Vehicle Named After the Jetsons' Dog. The FAA Just Signed Off",
+ 'dek': 'Astro flies on a joystick, tops out around 63 mph and lasts about 20 minutes a charge. Parking enforcement will never be the same.',
+ 'category': 'Wild Florida',
+ 'location': 'Lakeland, Polk County',
+ 'date': '2026-12-18',
+ 'emoji': '🚁',
+ 'color': '#7c3aed',
+ 'image_prompt': 'Photorealistic, over-the-top morning scene above a futuristic white university campus in central Florida with a big domed building '
+                 'and palm trees: a small open-frame single-seat electric aircraft with eight spinning propellers, painted in blue and white police '
+                 'livery with flashing red and blue lights, hovering about twenty feet above a parking lot, a fictional police officer in a helmet '
+                 'and uniform piloting it with a joystick and a calm expression, fictional college students below with backpacks and coffee cups '
+                 'staring straight up with jaws dropped, one student dropping a skateboard, a fictional campus parking attendant pointing at the '
+                 'sky, a pond with a sunbathing alligator in the corner, bright cinematic news-photo look, invented fictional people only, no logos, '
+                 'no readable text',
+ 'quick': "Florida Polytechnic University's police department in Lakeland says the FAA has issued the registration for Astro, its Jetson ONE "
+          'electric single-seat aircraft, a step the department needed before it can fly the machine on duty. The ultralight, named after the '
+          "Jetsons' dog, cost $148,000 before taxes and fees, Fox News reported. The department is still finishing safety inspections and pilot "
+          'training before it goes into service.',
+ 'body': ['Somewhere, a guy who parked in a faculty spot at Florida Poly just felt a chill. The campus police now have a ride that does not need the '
+          'road.',
+          "Florida Polytechnic University's police department says the Federal Aviation Administration issued registration last week for Astro, its "
+          'Jetson ONE electric aircraft, WFLA reported Thursday, citing a university news release. That paperwork was the missing piece between a '
+          'very cool photo op and an actual patrol vehicle.',
+          '## Meet Astro',
+          'The Jetson ONE is a single-seat electric vertical takeoff and landing aircraft, the kind you have seen in videos and assumed was a movie '
+          'prop. It can carry up to 210 pounds, according to WFLA. Fox News reported it cost the department $148,000 before taxes and fees.',
+          "Jetson's published specs give it a top speed of about 63 mph and roughly 20 minutes of flight per charge, according to Fox News and New "
+          'Atlas. Eight electric motors spin eight propellers, the pilot steers with a joystick, and New Atlas reported it carries a ballistic '
+          'parachute. The department nicknamed it Astro, after the family dog in The Jetsons. Of course it did.',
+          '## The paperwork problem',
+          'Florida Poly unveiled Astro in October and billed it as a law enforcement first. Then came the catch. Jetson sells the ONE in the U.S. as '
+          "an ultralight, which under the FAA's Part 103 rules can be flown for sport or recreation, New Atlas reported. Police callouts are "
+          'neither.',
+          'So the department needed different approval to fly it as a public aircraft under Part 91 rules, which includes registering the machine, '
+          'according to New Atlas and Fox News. In other words, the flying police car spent a couple of months grounded by forms, which is the most '
+          'realistic thing about the future so far.',
+          '## What it will actually do',
+          'Police Chief Aaron Murray called the registration a major step toward safely bringing advanced air mobility into law enforcement, WFLA '
+          'reported. The department says it plans to use Astro to keep an eye on campus, reach hard-to-reach spots, help with emergency response and '
+          'serve as a research platform for students and faculty. It also wants to work with local agencies in situations where a drone or a '
+          'helicopter would be less useful.',
+          'Do not expect a daily flyover. Murray told New Atlas the department is "not planning to fly it around campus every day" just for fun. As '
+          "of November, he was also the only officer who had finished Jetson's required training, the outlet reported. WFLA said final safety "
+          'inspections and pilot training are still underway before Astro goes into active use.',
+          '## What happens next',
+          'Once the inspections and training wrap up, Lakeland gets a police officer who can rise above I-4 traffic instead of sitting in it. Every '
+          'commuter in Polk County will want to know where to sign up.',
+          'Until then, Astro waits in the hangar like a good dog. Sit. Stay. Hover.'],
+ 'sources': [('WFLA', 'https://www.wfla.com/news/polk-county/florida-polys-flying-police-vehicle-gets-faa-approval/'),
+             ('Fox News', 'https://www.foxnews.com/tech/florida-police-unveil-148k-flying-patrol-vehicle'),
+             ('New Atlas', 'https://newatlas.com/aircraft/florida-poly-police-jetson-one-evtol-faa/')],
+ 'source_name': 'WFLA',
+ 'source_url': 'https://www.wfla.com/news/polk-county/florida-polys-flying-police-vehicle-gets-faa-approval/'},
+{'slug': 'island-boys-rapper-arrested-twice-three-days-never-had-drivers-license',
+ 'title': "Florida Man From the 'Island Boys' Arrested Twice in Three Days. Police Say He Has Never Had a Driver's License",
+ 'dek': 'The crash was in a Land Rover with a temporary tag. The license, according to the arrest report, never existed at all.',
+ 'category': 'Florida Man',
+ 'location': 'Miami, Miami-Dade County',
+ 'date': '2026-12-18',
+ 'emoji': '🚙',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top afternoon scene at a sunny Miami intersection with palm trees and pastel apartment buildings: a shiny '
+                 'white luxury SUV with a paper temporary tag gently bumped against a small sedan, both with minor dents, a fictional young man with '
+                 'bleached hair and face tattoos made of simple stars standing beside the SUV holding up an empty wallet with a baffled shrug, a '
+                 'fictional Miami police officer writing on a notepad, a crowd of fictional bystanders filming on their phones, a giant glowing '
+                 'outline of a missing driver license floating in the air like a ghost, cinematic news-photo look, invented fictional people only, '
+                 'no logos, no readable text',
+ 'quick': 'Alex Venegas, 25, one half of the viral TikTok rap duo Island Boys, was arrested Wednesday afternoon after a two-vehicle crash in Miami, '
+          "WSVN reported. The arrest report says he had never been issued a driver's license. It was his second arrest in three days, after a "
+          'downtown Miami traffic stop where police said they found suspected cocaine and more than 30 suspected Xanax pills, Local 10 reported.',
+ 'body': ['In 2021, the Island Boys went viral by announcing who they were. On Wednesday, Miami police learned something else about one of them: he '
+          'was never a licensed driver.',
+          'Alex Venegas, 25, who performs as Flyysoulja, was taken into custody Wednesday afternoon at the scene of a crash, WSVN reported. NBC 6 '
+          'reported it was his second arrest in three days.',
+          '## The crash',
+          'City of Miami police responded shortly after 4 p.m. to a two-vehicle crash near Southwest Sixth Street and 15th Avenue, according to '
+          'WSVN. Investigators said Venegas was driving a white 2019 Land Rover Discovery with a temporary Florida tag and failed to yield to an '
+          'eastbound car on Southwest Sixth Street.',
+          'Then came the line from the arrest report that turned a fender bender into a headline: "the defendant had never been issued a driver\'s '
+          'license," WSVN reported. Not suspended. Not expired. Never issued. He was charged with one count of operating a motor vehicle without a '
+          "valid driver's license.",
+          '## Round one, earlier in the week',
+          'Days earlier, Venegas was arrested after a traffic stop in downtown Miami, Local 10 reported. Police said they found suspected cocaine '
+          'and more than 30 suspected Xanax pills in his vehicle and charged him with drug possession.',
+          "NBC 6 said video of Wednesday's arrest shared by Only in Dade shows him being taken into custody at the crash scene.",
+          '## Who are the Island Boys?',
+          'Venegas and his twin brother, Franky Venegas, who performs as Kodiyakredd, became famous on TikTok in 2021 with the freestyle "I\'m an '
+          'Island Boy," WSVN reported. The internet has not stopped quoting it since.',
+          '## What happens next',
+          'Driving without a license is a criminal charge in Florida, not just a ticket, and the drug possession case from earlier in the week is '
+          "separate. Both will play out in Miami-Dade court. Nobody was reported hurt in Wednesday's crash.",
+          'A quick note for anyone keeping score at home: the Florida DMV does not care how many followers you have. You still have to take the '
+          'test.',
+          'Venegas is presumed innocent, and like everyone else, he is innocent of everything until proven otherwise. Including, apparently, '
+          'parallel parking.'],
+ 'sources': [('WSVN 7News', 'https://wsvn.com/entertainment/island-boys-rapper-arrested-crash/'),
+             ('Local 10',
+              'https://www.local10.com/news/local/2026/12/17/traffic-stop-in-downtown-miami-leads-to-arrest-of-island-boys-rapper-on-drug-possession-charges/'),
+             ('NBC 6 Miami', 'https://www.nbcmiami.com/news/local/island-boys-rapper-arrested-for-2nd-time-in-3-days-at-scene-of-crash/3901707/')],
+ 'source_name': 'WSVN 7News',
+ 'source_url': 'https://wsvn.com/entertainment/island-boys-rapper-arrested-crash/'},
+{'slug': 'michigan-wild-turkey-breaks-into-oakland-county-courthouse-no-charges',
+ 'title': 'Michigan Turkey Smashes Into the Oakland County Courthouse Through the Jury Room Window. The Sheriff Declines to Press Charges',
+ 'dek': 'It skipped the metal detectors, the line and the public entrance. Released on its own recognizance.',
+ 'state': 'Michigan',
+ 'category': 'Across America',
+ 'location': 'Pontiac, Michigan',
+ 'date': '2026-12-18',
+ 'emoji': '🦃',
+ 'color': '#92400e',
+ 'image_prompt': 'Photorealistic, over-the-top early evening scene inside a wood-paneled county courthouse jury assembly room with rows of chairs '
+                 'and a broken window with glass sparkling on the carpet: a big wild turkey perched proudly on an interior windowsill with its '
+                 'feathers puffed out like a defendant who knows his rights, a fictional animal control officer tiptoeing toward it holding a '
+                 'blanket open like a matador, two fictional court security deputies in tan uniforms watching with folded arms and barely hidden '
+                 'smiles, a gavel and a stack of jury forms on a table, snow visible outside the window, cinematic news-photo lighting, invented '
+                 'fictional people only, no logos, no readable text',
+ 'quick': 'A wild turkey crashed through a window into the jury assembly room of the 6th Circuit Court in Pontiac, Michigan, around 5 p.m. on '
+          "Wednesday, Dec. 16, according to the Oakland County Sheriff's Office. An animal control officer caught it with a blanket, it had no "
+          'visible injuries, and it was released back into the wild. Sheriff Michael Bouchard said no charges will be sought.',
+ 'body': ['Most people who end up in the jury room at the Oakland County courthouse got a summons in the mail. This one got there by going through '
+          'the window.',
+          'Around 5 p.m. on Wednesday, Dec. 16, a wild turkey smashed into the 6th Circuit Court in Pontiac, Michigan, entering through a window in '
+          "the jury assembly room instead of the public entrance, the Oakland County Times reported, citing the sheriff's office. Florida has its "
+          'share of animals wandering into government buildings. Michigan would like everyone to know it can play too.',
+          '## The break-in',
+          "Sheriff's court security got the alert and found a shattered window, glass across the floor and the suspect standing on an interior "
+          "windowsill, according to the Oakland County Times. Photos posted by the sheriff's office and shared by WDIV showed the bird on a "
+          'countertop and at a window, looking like it had every right to be there.',
+          '## The arrest, sort of',
+          "The sheriff's Search and Rescue Team responded along with Oakland County Animal Control. An animal control officer tossed a blanket over "
+          'the turkey and carried it outside, the Times reported. An assessment found no visible injuries, and it was released back into the wild.',
+          'Maintenance cleaned up the glass and secured the window. The incident was classified as accidental property damage.',
+          '## The verdict',
+          'Sheriff Michael J. Bouchard showed the defendant some holiday mercy. "In the spirit of the season we will be seeking no charges," he '
+          'said, according to the Oakland County Times. The case is closed.',
+          "The sheriff's office had the best line on social media, WDIV reported, asking how a turkey breaks into a courthouse and then gets off "
+          'with a warning. Experts agree: it helps to be the only witness.',
+          '## Timing is everything',
+          'The bird has excellent instincts. It is the week before Christmas, Thanksgiving is safely behind it, and it now holds the rare '
+          'distinction of walking out of a courthouse a free turkey.',
+          "Somewhere in Florida, a gator that once rolled up to a Wendy's drive-thru is asking for the same deal."],
+ 'sources': [('Oakland County Times',
+              'https://oaklandcounty115.com/2026/12/17/turkey-released-without-charges-after-breaking-in-to-oakland-county-courthouse/'),
+             ('WDIV ClickOnDetroit', 'https://www.clickondetroit.com/news/local/2026/12/17/wild-turkey-breaks-into-oakland-county-courthouse/')],
+ 'source_name': 'Oakland County Times',
+ 'source_url': 'https://oaklandcounty115.com/2026/12/17/turkey-released-without-charges-after-breaking-in-to-oakland-county-courthouse/'},
+{'slug': 'wisconsin-man-bites-inflatable-snowman-burlington-turns-himself-in',
+ 'title': 'Wisconsin Man in Pajamas Bites an Inflatable Snowman at 4 a.m., Deflates It Instantly, Then Turns Himself In',
+ 'dek': 'No shoes. One chomp. Police say he was remorseful, and they hope Frosty rises again.',
+ 'state': 'Wisconsin',
+ 'category': 'Across America',
+ 'location': 'Burlington, Wisconsin',
+ 'date': '2026-12-18',
+ 'emoji': '⛄',
+ 'color': '#1d4ed8',
+ 'image_prompt': 'Photorealistic, over-the-top 4 a.m. doorbell-camera-style scene on a snowy small-town Wisconsin front lawn glowing with Christmas '
+                 'lights: a giant inflatable snowman with a carrot nose and top hat collapsing dramatically in a wrinkled heap, a fictional man in '
+                 "flannel pajamas and bare feet in the snow leaning in with his mouth wide open like a vampire mid-bite on the snowman's puffy arm, "
+                 'breath fogging in the cold, blue night tones with warm holiday light glow, grainy security-camera look with a fisheye lens, '
+                 'invented fictional person only, no logos, no readable text',
+ 'quick': 'Police in Burlington, Wisconsin, posted video of a man in pajamas and no shoes walking up to an inflatable snowman around 4 a.m. on Nov. '
+          '26 and biting its arm, deflating it instantly. After the video went viral, the man turned himself in, and police said he was remorseful.',
+ 'body': ['Every holiday season somebody declares war on Christmas. In Burlington, Wisconsin, somebody declared it on one snowman, with his teeth.',
+          'The Burlington Police Department posted home security video showing a man in pajamas, without shoes, walking up to an inflatable snowman '
+          'around 4 a.m. on Nov. 26, according to FOX 9 and LiveNOW from FOX. He leans in, bites the snowman on the arm, and the whole thing '
+          'deflates on the spot.',
+          '## The crime scene',
+          'Inflatables are a Midwestern art form. They survive wind, sleet, raccoons and that one neighbor with the leaf blower. They do not, it '
+          'turns out, survive a single human bite at 4 in the morning.',
+          'The video spread fast after police posted it on Dec. 7, with one Fox News headline wondering about a possible vampire. FOX 6 in Milwaukee '
+          'also covered it.',
+          '## The confession',
+          'Here is the twist: the suspect came to the police. After the video went viral, the man turned himself in, FOX 9 reported. Police said he '
+          'was remorseful.',
+          'Police did not release his name, and the reports did not say what charges, if any, he faces. The department did close its post with the '
+          'kind of optimism Wisconsin is famous for, saying it hopes to see Frosty rise again.',
+          '## A note from Florida',
+          'Down here, our inflatables face hurricanes, iguanas and HOA letters, and they still stand tall by Thanksgiving. We have a lot of respect '
+          'for a state that can make an inflatable snowman a crime victim in November and still have real snow on the ground to cover the evidence.',
+          'The man is presumed innocent. Frosty, for his part, is presumed reinflatable. Plug him back in and he will be fine. That is the magic of '
+          'Christmas, and of an extension cord.'],
+ 'sources': [('FOX 9 / LiveNOW from FOX', 'https://www.fox9.com/news/watch-man-turns-himself-after-video-shows-him-biting-inflatable-snowman'),
+             ('LiveNOW from FOX', 'https://www.livenowfox.com/news/watch-man-turns-himself-after-video-shows-him-biting-inflatable-snowman')],
+ 'source_name': 'FOX 9',
+ 'source_url': 'https://www.fox9.com/news/watch-man-turns-himself-after-video-shows-him-biting-inflatable-snowman'},
 {'slug': 'miami-beach-cyclist-stops-driverless-tesla-cybercab-on-beachwalk',
  'title': 'Florida Man Stops a Driverless Tesla Cybercab on the Miami Beach Beachwalk With His Bicycle',
  'dek': 'The robotaxi took the scenic route, right down the pedestrian path. A guy on a red road bike said no.',

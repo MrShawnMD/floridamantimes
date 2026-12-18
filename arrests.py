@@ -7,6 +7,60 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-17',
+ 'place': 'Miami',
+ 'county': 'Miami-Dade',
+ 'emoji': '🚙',
+ 'headline': "Half of a viral TikTok rap duo got arrested at a Miami crash. Police say he had never been issued a driver's license. Ever.",
+ 'blurb': 'City of Miami police say the 25-year-old Island Boys rapper failed to yield in a 2019 Land Rover with a temporary tag near SW Sixth '
+          'Street and 15th Avenue, WSVN reported; it was his second arrest in three days. He is presumed innocent.',
+ 'charge': "Operating a motor vehicle without a valid driver's license",
+ 'source_name': 'WSVN 7News',
+ 'source_url': 'https://wsvn.com/entertainment/island-boys-rapper-arrested-crash/',
+ 'story': 'island-boys-rapper-arrested-twice-three-days-never-had-drivers-license'},
+{'date': '2026-12-16',
+ 'place': 'Ocala',
+ 'county': 'Marion',
+ 'emoji': '🔨',
+ 'headline': 'A father and son let their dog pee on his mailbox. Deputies say he answered with a hammer from the garage.',
+ 'blurb': "Marion County deputies say a 61-year-old Ocala man grabbed a hammer and threatened the neighbor's family after their dog urinated on his "
+          "mailbox, and knocked a phone out of one person's hand, WCJB reported. He bonded out and is presumed innocent.",
+ 'charge': 'Aggravated assault; simple battery',
+ 'source_name': 'WCJB',
+ 'source_url': 'https://www.wcjb.com/2026/12/17/ocala-man-accused-threatening-neighbors-after-dog-urinates-mailbox/',
+ 'image_prompt': 'Photorealistic, over-the-top suburban Ocala street scene at dusk: a small fluffy dog happily lifting its leg on a mailbox at the '
+                 'curb, a fictional older man in a tank top and cargo shorts storming out of his garage holding a hammer high with an outraged face, '
+                 'a fictional father and teenage son holding the leash and backing away wide-eyed, horse fences and oak trees with Spanish moss in '
+                 'the background, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-16',
+ 'place': 'Punta Gorda',
+ 'county': 'Charlotte',
+ 'emoji': '🛢️',
+ 'headline': 'Surveillance video shows buckets of engine oil poured into a construction pit. His explanation: it fell out when his truck got stuck '
+             'in mud.',
+ 'blurb': 'Police say a pickup driver dumped 10 to 20 gallons of engine oil into the cement washout pit at a Punta Gorda development in 2025; the '
+          'cleanup could cost $30,000 to $50,000, WBBH reported. He was arrested Wednesday and is presumed innocent.',
+ 'charge': 'Pollution to harm humans, animals or plants',
+ 'source_name': 'WBBH / Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/punta-gorda-engine-oil-dumping-construction-site/74731517',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a sunny Southwest Florida construction site: a fictional man in a ball cap standing in the '
+                 'bed of a white pickup truck tipping a bucket of thick black oil into a muddy concrete washout pit, more buckets lined up behind '
+                 'him, a security camera on a pole pointing right at him, the truck tires spotless and not muddy at all, palm trees and half-built '
+                 'condos in the background, cinematic news-photo look, invented fictional person only, no logos, no readable text'},
+{'date': '2026-12-15',
+ 'place': 'Palm Coast',
+ 'county': 'Flagler',
+ 'emoji': '📦',
+ 'headline': 'Deputies say she swiped a package off a Palm Coast porch and left an empty, opened box in its place, like a receipt.',
+ 'blurb': "Flagler County deputies say a doorbell camera caught a 46-year-old Port Orange woman taking an unopened package on Dec. 13; the sheriff's "
+          'Real Time Crime Center tracked her Camry with a missing hubcap. She is presumed innocent.',
+ 'charge': 'Two counts of felony petit theft',
+ 'source_name': "Flagler County Sheriff's Office",
+ 'source_url': 'https://flaglersheriff.com/news/porch-pirate-arrested-after-being-caught-on-camera-and-identified-by-fcsos-real-time-crime-center',
+ 'image_prompt': 'Photorealistic, over-the-top doorbell-camera-style scene on a Palm Coast front porch: a fictional woman in sunglasses and a hoodie '
+                 'tiptoeing away clutching a cardboard delivery box while carefully setting down an empty torn-open box on the welcome mat like a '
+                 'trade, a light blue sedan with one missing hubcap idling at the curb, Christmas wreath on the door, grainy fisheye security-camera '
+                 'look, invented fictional person only, no logos, no readable text'},
 {'date': '2026-12-15',
  'place': 'Lakeland',
  'county': 'Polk',

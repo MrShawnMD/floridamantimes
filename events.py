@@ -6,6 +6,29 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2027-01-26',
+ 'end': '2027-01-30',
+ 'name': 'Mile 0 Fest (10th anniversary)',
+ 'city': 'Key West',
+ 'emoji': '🎸',
+ 'tags': ['Music', 'Festival', 'Keys'],
+ 'blurb': 'Five days of Red Dirt, Americana and country on more than 10 stages around Key West, from the Truman Waterfront Amphitheater to tiny bar '
+          'stages, with surprise pop-up sets. Ryan Bingham, Cross Canadian Ragweed and Old Crow Medicine Show headline. Cowboy boots optional; '
+          'flip-flops strongly implied.',
+ 'link': 'https://www.jambase.com/article/mile-0-fest-2027-lineup',
+ 'confirmed': True,
+ 'date_note': 'Jan. 26-30, 2027 per JamBase and the Key West Citizen.'},
+{'start': '2027-04-01',
+ 'end': '2027-04-11',
+ 'name': 'Clay County Agricultural Fair',
+ 'city': 'Green Cove Springs',
+ 'emoji': '🚜',
+ 'tags': ['County Fair', 'Only in Florida', 'Family'],
+ 'blurb': 'Eleven days of North Florida fair life with concerts from Clay Walker and Gretchen Wilson, plus the good stuff: a demolition derby on '
+          'April 8 and free lawn mower racing on closing day, April 11. Bring earplugs and an appetite.',
+ 'link': 'https://www.actionnewsjax.com/news/local/clay-county-fair-announces-2027-entertainment-lineup-april-1-11/TFX7BID24RGKBJ55MSJ2XS6YVA/',
+ 'confirmed': True,
+ 'date_note': 'April 1-11, 2027 per Action News Jax; tickets at claycountyfair.org.'},
 {'start': '2027-01-23',
  'end': '2027-01-24',
  'name': 'Caloosahatchee Celtic Festival',
