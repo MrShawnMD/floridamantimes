@@ -12,6 +12,107 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'fort-pierce-chimp-roger-first-chimpanzee-pacemaker-save-the-chimps',
+ 'title': 'Florida Sanctuary Chimp Becomes the First Chimpanzee Known to Get a Pacemaker',
+ 'dek': 'Roger, 35, runs his group on a Fort Pierce island. Now a wireless gadget inside his heart helps run Roger.',
+ 'category': 'Wild Florida',
+ 'location': 'Fort Pierce, St. Lucie County',
+ 'date': '2026-12-19',
+ 'emoji': '🐒',
+ 'color': '#b45309',
+ 'image_prompt': 'Photorealistic, over-the-top sunny scene on a lush grassy island at a Florida chimpanzee sanctuary ringed by palm trees '
+                 'and a blue moat: a big, dignified older chimpanzee sitting on a wooden climbing platform like a king on a throne, one '
+                 'hand pressed proudly to his chest, a faint glowing heart-shaped light visible through his fur, other chimps gathered '
+                 'around him in awe, in the foreground a fictional veterinarian in green scrubs and a fictional cardiologist in a white '
+                 'coat giving each other a high five while holding a tiny capsule-shaped medical device, dramatic golden-hour light, '
+                 'cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Roger, a 35-year-old former lab chimpanzee at the Save the Chimps sanctuary in Fort Pierce, is believed to be the first chimp '
+          'ever to get a pacemaker, WPBF and CNN reported. A routine checkup found complete heart block, so in August a team of human and '
+          'veterinary heart specialists implanted a donated, wire-free Medtronic pacemaker. He was back to his usual self the next day, '
+          'and his latest heart reading was normal.',
+ 'body': ['Florida has seen plenty of firsts. First space launches. First theme parks. First man arrested for whatever that man in '
+          'Pinellas did last Tuesday. Now add this one: the first chimpanzee known to walk around with a pacemaker.',
+          'His name is Roger. He is 35, he lives at Save the Chimps in Fort Pierce, and according to WPBF and CNN, he is the first chimp '
+          'to receive one. He also happens to be the boss of his group, which means the leader of the pack now runs on a battery.',
+          '## The checkup that caught it',
+          'Roger did not look sick. That is the twist. A routine heart test earlier this year showed his heart rate had slowed way down, '
+          'CNN reported, and vets diagnosed complete heart block, a rhythm problem that affects how the heart beats.',
+          '"He was showing no clinical signs," Save the Chimps veterinary director Dr. Lisa Lewis told CNN. In other words, without the '
+          'routine screening, nobody would have known. Vets said a pacemaker was the only treatment.',
+          'Part of the problem with great apes, as Great Ape Heart Project director Dr. Marietta Danforth explained to CNN, is that they '
+          'cannot tell anyone how they feel. No chimp has ever walked into urgent care to complain about chest pain.',
+          '## The procedure',
+          'The surgery happened in August at Sawgrass Veterinary Cardiology, more than 80 miles from the sanctuary, according to CNN. A '
+          "team of human and veterinary heart specialists worked on it together, with cardiologists and expertise from the Detroit Zoo's "
+          'Great Ape Heart Project.',
+          'Medtronic donated the device. It was placed directly inside his heart, in the right ventricle, and it needs no wires. That '
+          'detail matters. Traditional pacemaker wires can come loose, WPBF reported, and normal chimp activity is not exactly gentle. '
+          'Think less "shuffleboard at The Villages" and more "full-contact jungle gym."',
+          '## The recovery',
+          'Roger was back to his usual self the day after the procedure, according to both outlets. He spent about a week indoors so the '
+          'team could keep an eye on him, with friends nearby and foraging activities to keep him busy.',
+          "Then he went home to the good stuff: exploring the sanctuary's island and hanging out with the other chimps. His latest heart "
+          'reading was normal, vets said. CNN reported he is now expected to live into his 50s or 60s.',
+          '## Why it matters beyond Roger',
+          "The vets hope Roger's case could help other chimps with heart "
+          'problems down the road, WPBF reported. Roger, a former lab chimp, is now the test case for something good.',
+          '## The bottom line',
+          'Plenty of Floridians in their golden years have a pacemaker, a favorite chair and strong opinions about who is in charge. Roger '
+          'has all three. The only difference is his retirement community has a moat.'],
+ 'sources': [('WPBF 25 News', 'https://www.wpbf.com/article/florida-chimpanzee-lifesaving-pacemaker/74745314'),
+             ('CNN via KSL.com',
+              'https://www.ksl.com/article/51652877/for-the-first-time-ever-a-florida-chimp-got-a-lifesaving-pacemaker')],
+ 'source_name': 'WPBF 25 News',
+ 'source_url': 'https://www.wpbf.com/article/florida-chimpanzee-lifesaving-pacemaker/74745314'},
+{'slug': 'california-man-accused-air-rifle-shooting-down-power-line-inspection-drone-tracy',
+ 'title': 'California Man Accused of Shooting a Power-Line Inspection Drone Out of the Sky With an Air Rifle',
+ 'dek': 'The federal charge is "destroying an aircraft," and it carries up to 20 years. The aircraft was a drone checking wires.',
+ 'category': 'Across America',
+ 'state': 'California',
+ 'location': 'Tracy, California',
+ 'date': '2026-12-19',
+ 'emoji': '🚁',
+ 'color': '#0f766e',
+ 'image_prompt': 'Photorealistic, over-the-top summer afternoon scene on a dusty rural road in California farm country under tall steel '
+                 'power line towers: a small white quadcopter drone tumbling out of a bright blue sky trailing a puff of smoke and a few '
+                 'broken propeller pieces, below it a fictional sunburned man in a trucker cap and work shirt lowering an air rifle with a '
+                 'stunned look, an old pickup truck with its tailgate down beside him, in the distance a fictional utility worker in a '
+                 'hard hat and safety vest staring at a remote controller in disbelief, golden dry grass and heat shimmer, cinematic '
+                 'news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A federal grand jury indicted a 50-year-old man accused of using an air rifle to shoot down a utility company drone that was '
+          'inspecting power lines in Tracy, California, on Aug. 12, 2025, CBS Sacramento and federal prosecutors said. Prosecutors say he '
+          'put the downed drone in his truck, and it was later found abandoned by a road. He faces up to 20 years on the aircraft charge '
+          'alone.',
+ 'body': ['Florida has a long, proud tradition of people taking things into their own hands. This week, California filed a strong entry in '
+          'the category. Federal prosecutors say a man in Tracy looked up, saw a drone, and reached for an air rifle.',
+          "The drone was not spying on anyone's backyard barbecue. According to the U.S. Attorney's Office for the Eastern District of "
+          'California, it was being flown by a utility company employee to inspect power lines.',
+          '## What prosecutors say happened',
+          'It was Aug. 12, 2025, in Tracy, a city in San Joaquin County, prosecutors said. A worker for a utility that serves Northern and '
+          'Central California was using the drone to check power lines.',
+          'Prosecutors say a 50-year-old man of no fixed address shot it down with an air rifle. Then, they say, he picked it up and put '
+          'it in his truck. The damaged drone was later found abandoned along a roadside, CBS Sacramento reported.',
+          'So, to recap the alleged plan: shoot down the flying robot, take the flying robot, then leave the flying robot by the side of '
+          'the road. Experts agree that step two and step three were in direct conflict.',
+          '## What investigators found',
+          'A search of his truck turned up an air rifle, ammunition, a carrying case and related equipment, according to the federal press '
+          'release. The FBI led the investigation with help from the Tracy Police Department.',
+          '## The charges, and why they sound so big',
+          'A federal grand jury indicted him on Thursday, Dec. 17, and prosecutors announced it Friday. He is charged with destroying an '
+          'aircraft and with damaging property belonging to an energy facility.',
+          'Yes, under federal law a drone counts as an aircraft. The aircraft charge carries up to 20 years in federal prison and a fine '
+          'of up to $250,000, prosecutors said. The energy facility charge carries up to five more years and another fine of up to '
+          '$250,000. Those are maximums; any actual sentence would be decided by a judge.',
+          '## What happens next',
+          'The case is being prosecuted by Assistant U.S. Attorney Elliot Wong. Prosecutors did not announce a court date, and CBS '
+          'Sacramento reported it was not clear whether he had entered a plea.',
+          'The charges are only allegations, and he is presumed innocent unless proven guilty. Down in Florida, where we shoot our space '
+          'rockets into the sky on purpose, we are watching with interest.'],
+ 'sources': [('CBS Sacramento', 'https://www.cbsnews.com/sacramento/news/tracy-drone-shot-down-federal-charges/'),
+             ("U.S. Attorney's Office, Eastern District of California",
+              'https://www.justice.gov/usao-edca/pr/northern-california-man-indicted-shooting-down-drone-used-inspect-power-lines-tracy')],
+ 'source_name': 'CBS Sacramento',
+ 'source_url': 'https://www.cbsnews.com/sacramento/news/tracy-drone-shot-down-federal-charges/'},
 {'slug': 'walton-county-scammer-posing-as-deputy-calls-real-deputy',
  'title': "Scammer Posing as a Florida Deputy Calls a Real Deputy. From the Same Sheriff's Office.",
  'dek': 'Two warrants, a blocked number and his home address. The caller had everything except the right phone number.',
