@@ -12,6 +12,289 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'walton-county-scammer-posing-as-deputy-calls-real-deputy',
+ 'title': "Scammer Posing as a Florida Deputy Calls a Real Deputy. From the Same Sheriff's Office.",
+ 'dek': 'Two warrants, a blocked number and his home address. The caller had everything except the right phone number.',
+ 'category': 'Florida Man',
+ 'location': 'Walton County',
+ 'date': '2026-12-19',
+ 'emoji': '📞',
+ 'color': '#1d4ed8',
+ 'image_prompt': "Photorealistic, over-the-top scene in a small Florida Panhandle kitchen at dusk: a fictional uniformed sheriff's corporal in a tan "
+                 'uniform leaning on the counter, holding a smartphone to his ear with a slow, delighted grin and one raised eyebrow, his patrol hat '
+                 'and radio on the counter, a coffee mug beside him, through the window a white-sand beach and pine trees in pink sunset light, in a '
+                 'dim inset corner a fictional nervous man in a hoodie in a cluttered room with a headset, sweating and reaching to hang up, '
+                 'cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': "Someone pretending to be with the Walton County Sheriff's Office called a man with a blocked number, said he had two warrants for missing "
+          "court and knew his home address, WSB-TV reported. The man who answered was a real corporal with the Walton County Sheriff's Office. He "
+          "said so, and the caller hung up. The sheriff's office shared the call on Dec. 16 as a warning.",
+ 'body': ['Every scam call is a gamble. You dial, you threaten, you hope the person on the other end panics. Somewhere in the Florida Panhandle, one '
+          'caller rolled the dice and landed on the worst possible number: an actual deputy.',
+          "The Walton County Sheriff's Office shared the call on Wednesday, Dec. 16, WSB-TV reported. The caller claimed to be with the Walton "
+          "County Sheriff's Office. The man he called works for the Walton County Sheriff's Office. You can see where this is going.",
+          '## The pitch',
+          "The call came in from a blocked number, according to the report. The caller said he was with the sheriff's office and told the man he had "
+          'two warrants out for missing a court appearance.',
+          "To make it sound real, the caller knew the man's home address. That is the scary part, and it is a common trick: scammers pull bits of "
+          'public information to sound official, then use fear to do the rest.',
+          '## The plot twist',
+          "The man on the other end calmly explained that he was a corporal with the Walton County Sheriff's Office. Then, WSB-TV reported, he added "
+          'a warm little line about how nice it was to hear from a colleague.',
+          'The caller hung up quickly. No goodbye. No badge number. No follow-up about those two very serious warrants, which apparently evaporated '
+          'the moment a real deputy picked up the phone. Experts agree: that is not how real warrants work.',
+          "## What the sheriff's office wants you to know",
+          "The sheriff's office used the call as a public service announcement, and the advice is simple. If a caller says they are coming to arrest "
+          "you, hang up. Don't confirm any personal information over the phone. And no law enforcement agency takes payment to stop an arrest, the "
+          'office said.',
+          "Real warrants are not handled by surprise phone calls demanding money. If you are worried, hang up and call your local sheriff's office "
+          'yourself, using the number from its official website.',
+          '## The law on pretending to be the law',
+          'Nobody has been identified or charged in this call. But in Florida, falsely pretending to be a law enforcement officer is a third-degree '
+          "felony under state law, punishable by up to five years in prison. Running a phone scam on top of it doesn't help.",
+          '## The lesson',
+          'Scammers work from long lists of names and numbers. This one found out that some of the names on the list wear a badge to work. Somewhere '
+          'out there, a man with a headset is quietly crossing the Florida Panhandle off his call sheet.'],
+ 'sources': [('WSB-TV',
+              'https://www.wsbtv.com/news/trending/man-posing-deputy-florida-panhandle-tries-scam-deputy-same-department/QCA5646LIBF33P2RLFYB6JE7CI/'),
+             ('KIRO 7',
+              'https://www.kiro7.com/news/trending/man-posing-deputy-florida-panhandle-tries-scam-deputy-same-department/QCA5646LIBF33P2RLFYB6JE7CI/')],
+ 'source_name': 'WSB-TV',
+ 'source_url': 'https://www.wsbtv.com/news/trending/man-posing-deputy-florida-panhandle-tries-scam-deputy-same-department/QCA5646LIBF33P2RLFYB6JE7CI/'},
+{'slug': 'pompano-beach-man-brags-instagram-343-gas-station-robbery-federal-charges',
+ 'title': "Florida Man Accused of Robbing a Gas Station for $343, Then Posting That It Was 'So Easy'",
+ 'dek': 'The take was $343. The federal charges carry a seven-year minimum. The math, investigators say, started on Instagram.',
+ 'category': 'Florida Man',
+ 'location': 'Pompano Beach, Broward County',
+ 'date': '2026-12-19',
+ 'emoji': '⛽',
+ 'color': '#dc2626',
+ 'image_prompt': 'Photorealistic, over-the-top 3 a.m. scene outside a brightly lit South Florida gas station convenience store under orange sodium '
+                 'lights and palm trees: a fictional young man in black clothes and black shoes walking away grinning at his phone, the glowing '
+                 'screen showing a social media post with fire and laughing emoji icons (no readable text), behind him a stunned fictional clerk '
+                 'peering out from behind the counter, and in the shadows across the parking lot a line of FBI agents in tactical vests quietly '
+                 'watching him, a lone receipt fluttering on the pavement, cinematic news-photo look, invented fictional people only, no logos, no '
+                 'readable text',
+ 'quick': 'A 21-year-old Broward County man faces federal charges after investigators say he robbed a Pompano Beach Chevron at gunpoint for $343 on '
+          'Dec. 5, then bragged on Instagram that it was easy, CBS12 reported. He is charged with Hobbs Act robbery and brandishing a firearm, which '
+          'carries a seven-year mandatory minimum. He is being held for the U.S. Marshals Service.',
+ 'body': ['Some people celebrate a big score with a steak dinner. Investigators say one Pompano Beach man celebrated a $343 score with an Instagram '
+          'story. That turned out to be the expensive part.',
+          'A 21-year-old Broward County man now faces federal charges in a gas station robbery, CBS12 reported, and prosecutors say his own posts '
+          'helped point investigators straight to him.',
+          '## The robbery',
+          'It happened at about 3:15 a.m. on Dec. 5 at a Chevron in Pompano Beach, according to the report. Investigators say the man walked behind '
+          'the counter, pointed a gun at the clerk and ordered the employee to open the register.',
+          "He left with $343. In Florida terms, that is roughly a tank of gas, a Pub Sub and a mild case of buyer's remorse.",
+          '## The victory lap',
+          'Then came the posts. According to CBS12, an Instagram story on his account read "Damn robbing a gas station so easy," decorated with fire '
+          'and laughing emojis. Hours later, investigators say, another post bragged about getting in and out like a robbery, this time with blood '
+          'drop emojis.',
+          "A word to the wise: the internet is forever, and so is the FBI's attention span.",
+          '## The search',
+          'Investigators say they connected him to the robbery through surveillance footage, social media photos and clothing recovered from his '
+          'home. An FBI SWAT team searched the home, CBS12 reported, and agents found black shoes, a bag of short dreadlock hair clippings, two '
+          'Glock gun cases, magazines and handgun rounds.',
+          "## Why it's a federal case",
+          'Robbing a business that sells goods in interstate commerce can be charged under the federal Hobbs Act. He is charged with Hobbs Act '
+          'robbery and with brandishing a firearm during a crime of violence.',
+          'The stakes are steep. The robbery count carries up to 20 years in federal prison, and the firearm charge carries a mandatory minimum of '
+          'seven years, according to CBS12. Federal gun minimums like that are served on top of any other sentence.',
+          '## What happens next',
+          'He appeared in federal court in Fort Lauderdale this week, TAPinto reported. As of Friday, he was being held at the Broward Main Jail for '
+          'the U.S. Marshals Service.',
+          'He is presumed innocent until proven guilty. The Instagram story, for the record, expired after 24 hours. The case did not.'],
+ 'sources': [('CBS12 News',
+              'https://cbs12.com/news/crime/florida-man-allegedly-brags-about-343-gas-station-robbery-instagram-federal-charges-tavares-anthony-jones-pompano-beach-chevron-hobbs-act-robbery-fbi-broward-county-florida-news-december-18-2026'),
+             ('TAPinto Pompano Beach',
+              'https://www.tapinto.net/towns/pompano-beach/sections/police-and-fire/articles/pompano-man-s-instagram-posts-link-him-to-december-gas-station-robbery')],
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/crime/florida-man-allegedly-brags-about-343-gas-station-robbery-instagram-federal-charges-tavares-anthony-jones-pompano-beach-chevron-hobbs-act-robbery-fbi-broward-county-florida-news-december-18-2026'},
+{'slug': 'falling-iguana-forecast-georgia-tech-iguana-cast-zip-code',
+ 'title': 'Florida Now Has an Official-Ish Falling Iguana Forecast. You Can Check It by Zip Code.',
+ 'dek': 'A Georgia Tech lab built an "iguana-cast" after last winter\'s freeze, when about 5,000 frozen lizards were turned in.',
+ 'category': 'Wild Florida',
+ 'location': 'South Florida',
+ 'date': '2026-12-19',
+ 'emoji': '🦎',
+ 'color': '#15803d',
+ 'image_prompt': 'Photorealistic, over-the-top chilly winter morning in a South Florida backyard: several big green iguanas stiff and frozen '
+                 'mid-fall from a palm tree, one bouncing off a patio umbrella, another lying belly-up on a pool deck, a fictional TV weather '
+                 'forecaster in a parka standing on the lawn pointing at a giant weather map shaped like Florida covered in cartoon iguana icons '
+                 'with no words, a fictional homeowner in a bathrobe and flip-flops holding a coffee mug and staring up in disbelief, frost on the '
+                 'grass, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A Georgia Tech lab led by evolutionary ecologist James Stroud launched AreIguanasFallingInFlorida.com this month, an "iguana-cast" that '
+          'predicts where cold-stunned iguanas may drop from trees, statewide and by Zip code, the Palm Beach Post reported. It follows last '
+          "winter's long cold snap, when about 5,000 cold-stunned iguanas were dropped off at FWC collection sites.",
+ 'body': ['Other states get frost warnings. Florida now gets a reptile advisory.',
+          'A lab at Georgia Tech has launched an online "iguana-cast" that predicts where the state\'s invasive green iguanas might go stiff and '
+          'tumble out of the trees when the temperature drops, the Palm Beach Post reported. It lives at AreIguanasFallingInFlorida.com, which is '
+          'the most Florida web address ever registered.',
+          '## How it works',
+          'The forecast comes from the Stroud Lab, led by evolutionary ecologist James Stroud, and it launched this month. It offers a statewide '
+          'prediction of iguana comfort, plus an individual forecast by Zip code, according to the Post.',
+          "There is also a slider that sets temperatures around the state relative to Miami. The Post's example: if Miami's low is 56 degrees, "
+          "Tampa's average might be 39. Move the slider, and you can see where the lizards would be in trouble. Stroud told the paper there is new "
+          'science behind it, too.',
+          '## Why iguanas fall',
+          "Iguanas can't make their own body heat. When it gets cold enough, they lose muscle control and can drop from their perches, the Post "
+          'explained. The old rule of thumb is that trouble starts when temperatures dip much below 45 degrees, which the paper notes is pretty '
+          'vague. Hence the forecast.',
+          "They usually aren't dead, just stunned. But a long cold spell with cloudy skies can be deadly. Immobilized iguanas also become easy prey, "
+          'and some later die from bacterial infections.',
+          '## The great freeze of 2026',
+          "The tool grew out of last winter. From Jan. 27 to Feb. 9, South Florida's four official National Weather Service gauges averaged in the "
+          'upper 50s, about 10 to 11 degrees below normal and the coldest two-week stretch since 2010, the Post reported. Palm Beach International '
+          'hit 30 degrees on two straight mornings, the first time since 1989, and Miami International bottomed out at 35 on Feb. 1.',
+          'It rained iguanas. About 5,000 cold-stunned lizards were dropped off at collection sites opened by the Florida Fish and Wildlife '
+          "Conservation Commission. Stroud's lab, the Post reported, packed a research van and headed south to study the fallout in person.",
+          '## Are they getting tougher?',
+          "Here's the twist. Stroud's earlier research after a 2020 cold snap found Florida's lizards were tolerating colder temperatures than "
+          'before, and the iguanas have already rebounded in South Florida. His lab is studying whether the population is adapting to the cold over '
+          'generations.',
+          'That matters because iguanas are not just lawn ornaments with attitude. They chew up landscaping, dig into canal banks and levees, foul '
+          'equipment and even cause power outages, according to the report.',
+          '## Your part',
+          'The site also lets the public submit photos of cold-stunned iguanas, so citizen scientists can help the lab track where the lizards drop. '
+          "Bundle up, look up, and maybe don't park your convertible under the sea grape this weekend."],
+ 'sources': [('The Palm Beach Post via Yahoo News',
+              'https://www.yahoo.com/news/weather-news/articles/floridas-infamous-falling-iguanas-now-181408679.html'),
+             ('The Palm Beach Post via Yahoo News',
+              'https://www.yahoo.com/news/science/articles/biologists-develop-falling-iguana-forecast-181357513.html')],
+ 'source_name': 'The Palm Beach Post',
+ 'source_url': 'https://www.yahoo.com/news/weather-news/articles/floridas-infamous-falling-iguanas-now-181408679.html'},
+{'slug': 'message-in-a-bottle-palm-beach-marine-institute-1989-bahamas',
+ 'title': 'A Message in a Bottle From a 1989 Palm Beach School Washes Up in the Bahamas',
+ 'dek': 'A teacher and his students tossed it for a science project on ocean currents. The currents took about 37 years to answer.',
+ 'category': 'Wild Florida',
+ 'location': 'Palm Beach County',
+ 'date': '2026-12-19',
+ 'emoji': '🍾',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top golden-hour scene on a remote, empty Bahamas beach with turquoise water: a fictional bearded '
+                 'beachcomber in a sun hat kneeling in the sand, holding up an old weathered glass bottle with a rolled yellowed paper inside, his '
+                 'jaw dropped in amazement, seaweed and driftwood around him, a faded vintage 1980s photo ghosted into the sky of a fictional '
+                 'teacher and teenagers on the deck of a small marine research boat tossing a bottle overboard, cinematic news-photo look, invented '
+                 'fictional people only, no logos, no readable text',
+ 'quick': 'Musician and beachcomber Clint Buffington found a glass bottle on a remote Bahamas island and opened it on Instagram on Dec. 4, the Tampa '
+          'Bay Times reported. Inside was a note from around 1989 from the Palm Beach Marine Institute, an alternative program for teens in trouble '
+          'with the law, asking finders to report where it landed for a science project on ocean currents.',
+ 'body': ['Most mail from 1989 has been lost, recycled or buried in a junk drawer. One letter from Palm Beach County took the scenic route.',
+          'A beachcomber found a message in a bottle on a remote island in the Bahamas and traced it back to a Palm Beach school program from around '
+          '1989, the Tampa Bay Times reported. That makes its delivery time roughly 37 years. The Postal Service has competition.',
+          '## The find',
+          'The finder is Clint Buffington, a musician and beachcomber who hunts for exactly this kind of treasure. He opened the glass bottle in an '
+          'Instagram reel on Dec. 4, according to the Times. The paper did not name the island, which is probably for the best. Every beachcomber in '
+          'Florida would be on a boat by lunchtime.',
+          '## What the note said',
+          'The note came from a Palm Beach Marine Institute instructor named Pablo Carvallo, the Times reported. It asked whoever found the bottle '
+          'to help with a science project on ocean currents by filling out a mailing sticker or letter with the date and location, then tossing the '
+          'bottle back into the sea. If the stickers ran out, the finder was asked to return the note.',
+          'The note also explained what the institute was: an alternative program for young people ages 14 to 18 who had been in trouble with the '
+          'law.',
+          '## The school behind the bottle',
+          'The Palm Beach Marine Institute let teens work aboard a marine research vessel as an alternative to juvenile detention, according to the '
+          'Times. The program grew into Associated Marine Institutes, which became the nonprofit now known as AMIkids.',
+          'Buffington dated the bottle to 1989, the paper reported, and connected it to that era through a Palm Beach Post article about Carvallo '
+          'winning an Outstanding Teacher of the Year award around that time.',
+          '## What happens next',
+          'Buffington says he would like to track down the students who sent it and hear how they look back on that time. So far, the Times '
+          'reported, none have been found.',
+          'One thing is settled. He told the paper he is not throwing this one back. After 37 years at sea, the bottle has earned its retirement, '
+          'and like everyone else from Palm Beach County, it ended up somewhere with a beach.'],
+ 'sources': [('Tampa Bay Times', 'https://www.tampabay.com/news/florida/2026/12/16/message-in-a-bottle-palm-beach-juvenile-offenders/'),
+             ('Tampa Bay Times via Yahoo',
+              'https://www.yahoo.com/lifestyle/family-relationships/articles/man-finds-florida-school-message-120000756.html')],
+ 'source_name': 'Tampa Bay Times',
+ 'source_url': 'https://www.tampabay.com/news/florida/2026/12/16/message-in-a-bottle-palm-beach-juvenile-offenders/'},
+{'slug': 'virginia-driver-sideswipes-police-cruiser-during-dwi-arrest-chantilly',
+ 'title': 'Virginia Man Accused of Sideswiping a Police Cruiser While Officers Were Arresting Another Drunk Driver',
+ 'dek': 'Officers were busy with one suspected DWI on Route 50. Police say a second one drove right into the middle of it.',
+ 'category': 'Across America',
+ 'state': 'Virginia',
+ 'location': 'Chantilly, Virginia',
+ 'date': '2026-12-19',
+ 'emoji': '🚓',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a wide suburban Virginia highway lit by flashing red and blue lights: a police cruiser '
+                 'pulled over on the shoulder behind a car, two fictional officers mid-leap diving out of the way as a dented sedan sideswipes the '
+                 'cruiser with sparks flying, a fictional handcuffed driver beside the first car watching with his mouth open, winter bare trees and '
+                 'a strip-mall glow in the background, dashcam-style wide angle, cinematic news-photo look, invented fictional people only, no '
+                 'logos, no readable text',
+ 'quick': 'Fairfax County police say officers were arresting a suspected drunk driver on Route 50 in Chantilly at about 12:25 a.m. Dec. 11 when a '
+          'second suspected drunk driver sideswiped their cruiser and kept going, NBC Washington reported. Dashcam video shows the officers jumping '
+          'out of the way; nobody was hurt. A 27-year-old man was arrested shortly after on DWI and move-over charges.',
+ 'body': ['Florida has seen plenty of DUI arrests that go sideways. Virginia just produced one that went sideways literally.',
+          'Fairfax County police say officers were in the middle of arresting one suspected drunk driver when a second suspected drunk driver '
+          'sideswiped their police cruiser, NBC Washington reported. Talk about bad timing. Also, talk about a very well-lit place to crash.',
+          '## The scene',
+          'It happened at about 12:25 a.m. on Friday, Dec. 11, on Route 50 in Chantilly, according to the station. The cruiser was pulled over for a '
+          'DWI stop, lights flashing, the universal signal for slow down and move over.',
+          'Instead, police say, a passing car clipped the cruiser and kept on going. Dashcam video shows the officers jumping out of the way. Nobody '
+          'was injured, which is the best news in this story by a mile.',
+          '## The arrest',
+          'Officers caught up with the driver shortly after, NBC Washington reported. The 27-year-old is charged with DWI, second offense within '
+          'five years, and with failing to move over for an emergency vehicle. He is being held without bond.',
+          'In Virginia, a second DWI conviction within five years carries mandatory jail time, so this is not a ticket-and-a-lecture situation.',
+          '## A pattern on the shoulder',
+          'Police said there have been six Move Over law violations involving their scenes in the past 12 months, five involving officers and one '
+          'involving a construction worker. One police official summed it up: "The real common theme there is this involves impaired drivers."',
+          "Virginia's Move Over law requires drivers to change lanes or slow down when they pass vehicles with hazard lights, flares or other "
+          'warning devices. Florida has a similar law, and both states would like you to know that flashing lights are not a suggestion.',
+          '## The lesson',
+          'If you see a police car on the side of the road with its lights going, someone is already having a bad night. There is no need to make it '
+          'two. The driver is presumed innocent until proven guilty. The cruiser is presumed to need some bodywork.'],
+ 'sources': [('NBC Washington',
+              'https://www.nbcwashington.com/news/local/northern-virginia/suspected-dwi-driver-side-swipes-polarresting-a-different-dwi-driver-in-fairfax-county/4197655/')],
+ 'source_name': 'NBC Washington',
+ 'source_url': 'https://www.nbcwashington.com/news/local/northern-virginia/suspected-dwi-driver-side-swipes-polarresting-a-different-dwi-driver-in-fairfax-county/4197655/'},
+{'slug': 'dearborn-heights-misplaced-decimal-800000-jail-millage',
+ 'title': 'Michigan City Comes Up an Estimated $800,000 Short Because of One Misplaced Decimal Point',
+ 'dek': 'Somebody typed 0.09 instead of 0.9. Now some Dearborn Heights homeowners could owe about $70 to $80 each.',
+ 'category': 'Across America',
+ 'state': 'Michigan',
+ 'location': 'Dearborn Heights, Michigan',
+ 'date': '2026-12-19',
+ 'emoji': '🧮',
+ 'color': '#7c3aed',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a drab Michigan city hall office in winter: a giant glowing decimal point the size of a '
+                 'basketball rolling off a desk and bouncing across the floor, a fictional clerk at an old computer with hands over her mouth, a '
+                 'stack of property tax bills toppling over, a fictional city official in a suit chasing the runaway dot with a butterfly net, snow '
+                 'falling outside the window, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Property owners in the Dearborn Heights part of the Crestwood School District were billed about one-tenth of the 2025 Wayne County jail '
+          'millage because a clerk typed 0.09 instead of 0.9, the treasurer said, leaving an estimated $800,000 shortfall, WDIV and FOX 2 reported. '
+          'Leaders learned of it Dec. 8 when a resident asked about a tax bill. Homeowners could owe about $70 to $80 each.',
+ 'body': ['In most offices, a typo means an awkward email. In Dearborn Heights, Michigan, officials say one typo means an estimated $800,000.',
+          "The city treasurer's office billed property owners in the Dearborn Heights portion of the Crestwood School District at about one-tenth of "
+          'the expected rate for the 2025 Wayne County jail millage, WDIV and FOX 2 Detroit reported. The culprit, according to the treasurer: a '
+          'single decimal point that wandered off.',
+          '## One keystroke',
+          'Treasurer Lisa Hicks-Clayton told WDIV the whole thing "came down to a single keystroke." The clerk entered 0.09 instead of 0.9, she '
+          'said. FOX 2 reported the affected bills used a rate of 0.0927 mills.',
+          "The good news, if you're a homeowner, is that you paid less. The bad news, if you're a homeowner, is that you may be asked to pay the "
+          'rest. Residents could owe roughly $70 to $80 each, depending on home value, WDIV reported.',
+          '## Who knew what, and when',
+          'Mayor Mo Baydoun and City Council learned about it on Dec. 8, when a resident raised questions about a tax bill during public comment, '
+          'according to both stations. The mayor called it a serious property tax billing error and said the city cannot afford mistakes this big.',
+          'Council Chairman Hassan Saab said the treasurer had known for months, FOX 2 reported, and that her first email blamed Wayne County before '
+          'she acknowledged responsibility. Hicks-Clayton told WDIV she is fully accountable and delayed disclosure to gather the facts first. She '
+          'also stressed it is uncollected revenue owed to Wayne County, not money that was lost or misused.',
+          '## Maybe a sequel',
+          'There may be a second chapter. Wayne County told the city the treasurer was notified in April about a possible under-levy on the parks '
+          "millage, too, FOX 2 reported, and that one could be bigger. Hicks-Clayton says that issue was already worked through; the mayor's office "
+          'is still checking.',
+          '## What happens next',
+          "The treasurer has proposed spreading the extra charges over three years, subject to Wayne County's recommendations and legal "
+          'requirements. The city attorney is bringing in outside finance counsel. Residents, understandably, are asking why they should pay for a '
+          "mistake they didn't make.",
+          'Florida, for the record, has had its share of municipal blunders. But even we have to admit: losing $800,000 to a dot is impressively '
+          'compact.'],
+ 'sources': [('WDIV ClickOnDetroit',
+              'https://www.clickondetroit.com/news/local/2026/12/17/a-misplaced-decimal-cost-dearborn-heights-800000-now-residents-may-be-stuck-with-the-bill/'),
+             ('FOX 2 Detroit', 'https://www.fox2detroit.com/news/dearborn-heights-treasurers-tax-millage-typo-causes-800k-shortfall-mayor-says'),
+             ('WDIV ClickOnDetroit',
+              'https://www.clickondetroit.com/news/local/2026/12/16/dearborn-heights-treasurer-takes-responsibility-for-800k-tax-billing-mistake/')],
+ 'source_name': 'WDIV ClickOnDetroit',
+ 'source_url': 'https://www.clickondetroit.com/news/local/2026/12/17/a-misplaced-decimal-cost-dearborn-heights-800000-now-residents-may-be-stuck-with-the-bill/'},
 {'slug': 'titusville-man-axe-golf-cart-punched-neighbors-photo-for-hoa',
  'title': "Florida Man Accused of Taking an Axe to a Neighbor's Golf Cart Over Photos for the HOA",
  'dek': 'It started with a near miss on Harmony Lane. Deputies say it ended with about $4,000 in axe cuts and a detour to Miami.',

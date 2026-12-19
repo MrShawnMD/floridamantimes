@@ -7,6 +7,32 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-18',
+ 'place': 'Pompano Beach',
+ 'county': 'Broward',
+ 'emoji': '⛽',
+ 'headline': 'Investigators say he robbed a gas station for $343, then posted that it was "so easy." Now it is a federal case.',
+ 'blurb': 'Federal prosecutors say the 21-year-old pointed a gun at a Chevron clerk on Dec. 5 and later bragged on Instagram; surveillance video and '
+          'his posts helped link him to the robbery, CBS12 reported. He is presumed innocent.',
+ 'charge': 'Hobbs Act robbery; brandishing a firearm during a crime of violence',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/crime/florida-man-allegedly-brags-about-343-gas-station-robbery-instagram-federal-charges-tavares-anthony-jones-pompano-beach-chevron-hobbs-act-robbery-fbi-broward-county-florida-news-december-18-2026',
+ 'story': 'pompano-beach-man-brags-instagram-343-gas-station-robbery-federal-charges'},
+{'date': '2026-12-17',
+ 'place': 'Hialeah',
+ 'county': 'Miami-Dade',
+ 'emoji': '📮',
+ 'headline': 'He asked what paperwork his legal documents needed. Police say the postal clerk answered by raising a tape dispenser.',
+ 'blurb': 'Hialeah police say the USPS clerk refused service, threatened to throw a tape dispenser, then snatched his envelope of legal documents, '
+          'tossed it over the counter and shoved him with her shoulder, all caught on his phone video. She turned herself in Thursday and is '
+          'presumed innocent.',
+ 'charge': 'Battery; robbery by sudden snatching',
+ 'source_name': 'Local 10 News',
+ 'source_url': 'https://www.local10.com/news/local/2026/12/18/are-you-a-dumba-hialeah-postal-worker-accused-of-snatching-customers-legal-documents-threatening-to-throw-tape-dispenser-at-him/',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a busy South Florida post office: a fictional postal clerk behind the counter holding a '
+                 'heavy tape dispenser high over her head like a trophy, a fat manila envelope flying through the air over the counter, a fictional '
+                 'customer in a guayabera filming on his phone with wide eyes, a line of stunned customers holding packages, wanted-poster style '
+                 'bulletin board with no readable text, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-16',
  'place': 'Titusville',
  'county': 'Brevard',
