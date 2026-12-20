@@ -12,6 +12,120 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'g20-escort-10-police-harleys-crash-florida-turnpike-fhp-blames-road',
+ 'title': "Ten Police Harleys Go Down on Florida's Turnpike During a G20 Escort. FHP Says the Road Did It",
+ 'dek': 'Five riders were treated for non-life-threatening injuries. The prime suspect, per FHP: rain-soaked debris and a mystery slick.',
+ 'category': 'Wild Florida',
+ 'location': "Florida's Turnpike, Broward County",
+ 'date': '2026-12-20',
+ 'emoji': '🏍️',
+ 'color': '#b91c1c',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a rain-soaked Florida highway: a long line of ten gleaming police '
+                 'motorcycles toppled on their sides like dominoes across wet asphalt shining with red and blue light, fictional '
+                 'motorcycle officers in helmets and rain gear standing up and dusting themselves off in disbelief, a black motorcade of '
+                 'shiny SUVs with small flags waiting politely behind them, a road crew in reflective vests pushing a giant squeegee at a '
+                 'mysterious glistening puddle, palm trees bending in the downpour, cinematic news-photo look, invented fictional people '
+                 'only, no logos, no readable text',
+ 'quick': "Ten police motorcycles, five from the Florida Highway Patrol and five from the Miami-Dade Sheriff's Office, overturned on the "
+          'southbound Turnpike near Hollywood Boulevard early on Tuesday, Dec. 15, while escorting G20 summit dignitaries from Mar-a-Lago '
+          'to Doral. One trooper and four deputies were treated for non-life-threatening injuries. FHP says heavy rain broke up debris '
+          'already on the road and the slick pavement was the only cause.',
+ 'body': ["There are many ways to make an entrance at a world summit. Ten police motorcycles lying on their sides across Florida's "
+          "Turnpike in the middle of the night was not on anyone's run of show.",
+          'Yet that is how the G20 week went for a motorcade escort in South Florida, according to the Florida Highway Patrol. Ten '
+          'Harley-Davidsons went down. And FHP has named the culprit, and it is not a rider. It is the road.',
+          '## The ride',
+          'The crash happened around 1:30 a.m. on Tuesday, Dec. 15, on the southbound Turnpike near Hollywood Boulevard, the Miami Herald '
+          'reported, in a story republished by Officer.com. Motorcycle officers were riding ahead of a convoy of G20 summit VIPs and staff '
+          'headed from Mar-a-Lago in Palm Beach to summit headquarters in Doral.',
+          "Five of the bikes belonged to FHP and five to the Miami-Dade Sheriff's Office. All ten ended up on the pavement, according to "
+          'WPTV and the Herald.',
+          '## The suspect: wet garbage',
+          'FHP spokesperson Lt. Indiana Miranda said a heavy downpour caused debris that was already on the road to start breaking apart, '
+          "making the surface slick. Crews activated the state's Rapid Incident Scene Clearance program to remove what officials called an "
+          'unknown slick substance.',
+          'So, to recap: a road, a rainstorm and some mystery goo took out a ten-bike police formation in one shot. Somewhere, every '
+          'Floridian who has hydroplaned on I-95 in a summer storm is nodding grimly.',
+          'FHP did not hedge in its statement to WPTV: "The unsafe roadway is the only cause." Case closed, at least for the riders. The '
+          'pavement has not commented.',
+          '## The damage',
+          'One FHP trooper and four Miami-Dade deputies were taken for treatment with non-life-threatening injuries, the agencies said. '
+          'Miami-Dade Sheriff Rosie Cordero-Stutz said no civilians or members of any G20 delegation were involved in the crash, and that '
+          "her office's priority was the well-being of its people. Miami-Dade Mayor Daniella Levine Cava posted her support for the "
+          'injured deputies.',
+          "We will say it plainly, with no joke attached: here's to a fast recovery for all five.",
+          '## Who was in the motorcade?',
+          'That part is classified, more or less. FHP said it would not release which dignitaries were being moved at the time, citing '
+          'federal protocols. Whoever it was got to Doral with a story they will not be allowed to tell.',
+          'The crash shut down the Turnpike from I-595 to Hollywood Boulevard for several hours, and southbound drivers were diverted onto '
+          'Griffin Road, per WPTV and the Herald. Commuters who were annoyed by that detour can take comfort in knowing they were briefly '
+          'part of international diplomacy.',
+          '## What happens next',
+          'FHP says the investigation is ongoing. Three days later, the Tampa Bay Times took a deeper look at how a single stretch of wet '
+          'road could take down ten trained riders at once, under a headline calling it a perfect storm.',
+          'The lesson for the rest of us is the one Florida teaches every rainy season: the first few minutes of a downpour turn the '
+          'highway into a slip-and-slide. The G20 got the full Florida welcome. It just came from the Turnpike.'],
+ 'sources': [('WPTV', 'https://www.wptv.com/news/state/10-law-enforcement-motorcycles-overturn-during-g20-dignitary-escort-fhp'),
+             ('Miami Herald via Officer.com',
+              'https://www.officer.com/vehicles-fleet/vehicles-equipment/motorcycles-accessories/news/55425547/five-florida-officers-injured-in-crash-during-escort-for-g20-summit'),
+             ('Tampa Bay Times',
+              'https://www.tampabay.com/news/florida/2026/12/18/perfect-storm-how-10-florida-motorcycle-cops-crashed-during-g20-summit/')],
+ 'source_name': 'WPTV',
+ 'source_url': 'https://www.wptv.com/news/state/10-law-enforcement-motorcycles-overturn-during-g20-dignitary-escort-fhp'},
+{'slug': 'new-hampshire-man-plane-abandoned-quebec-says-hes-in-moscow',
+ 'title': "New Hampshire Man Takes Off in a Small Plane. It Turns Up Abandoned in Quebec. He Says He's in Moscow",
+ 'dek': 'He told a magazine he was sorry about the plane and offered to pay for it. His travel companion, allegedly: a former Florida '
+        'deputy.',
+ 'category': 'Across America',
+ 'state': 'New Hampshire',
+ 'location': 'Laconia, New Hampshire',
+ 'date': '2026-12-20',
+ 'emoji': '🛩️',
+ 'color': '#0f766e',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a small snowy rural airport in Quebec: a lonely little white single-engine '
+                 'propeller plane parked by itself on an icy apron with its door hanging open, a fictional provincial police officer in a '
+                 'fur hat peering inside with a flashlight, a single fur ushanka hat and a tiny paper airplane left on the pilot seat, '
+                 'snowflakes swirling, pale winter sunset, cinematic news-photo look, invented fictional people only, no logos, no '
+                 'readable text, no registration numbers',
+ 'quick': "A small Piper plane from a Laconia, New Hampshire, aviation company's fleet went missing after taking off from Laconia "
+          'Municipal Airport and turned up abandoned on Dec. 17 at an airport outside Montreal, Quebec police said. The 31-year-old man '
+          'believed to have flown it, who is on federal supervised release for passport and wire fraud, told WIRED he is now in Moscow. '
+          'Authorities have not confirmed where he is.',
+ 'body': ['Most people who want to leave New Hampshire in December drive to Florida. One man, authorities believe, took a slightly '
+          'different route: a small plane, a quiet landing in Canada, and then, by his own account, Moscow.',
+          'Florida, for once, can only watch. Mostly.',
+          '## The disappearing Piper',
+          'The plane is a 1973 Piper PA-28 from the fleet of Emerson Aviation at Laconia Municipal Airport, according to AVweb. New '
+          'Hampshire State Police said it was reported missing after taking off from Laconia on a Sunday morning, Boston.com reported.',
+          'The man believed to be its pilot is a 31-year-old from the town of Hill, New Hampshire, according to Boston.com and AVweb.',
+          '## Found in Quebec, minus one pilot',
+          'Shortly before 1 p.m. on Thursday, Dec. 17, Quebec provincial police found the plane abandoned at Saint-Hyacinthe Airport '
+          'outside Montreal. No one was aboard or nearby, and authorities told NBC Boston it appeared to have landed without incident, '
+          'AVweb reported.',
+          'The Sûreté du Québec said all indications suggest the presumed pilot may have already left Canada, and a Royal Canadian Mounted '
+          'Police spokesperson said the same, per Boston.com.',
+          '## A complicated resume',
+          'According to the reports, the man pleaded guilty in 2023 to passport fraud and wire fraud, tied to what federal prosecutors '
+          'called a sophisticated hack of his former employer, Motorola Solutions. While awaiting trial, he allegedly tried to get a '
+          'passport using a fake birth certificate and state ID. He finished his prison sentence in 2024 and has been on federal '
+          'supervised release since.',
+          'In March, AVweb reported, he asked a court to end that supervision early, citing travel restrictions. WIRED also reported he '
+          'had been summoned by a federal grand jury in a separate computer fraud and identity theft investigation this month.',
+          '## The call from Moscow',
+          'Then came the twist. WIRED reported the man told the magazine by video call that he is in Moscow, apologized for taking the '
+          'plane and offered to pay for its use. "Send me a bill," he said, per WIRED\'s account as reported by Boston.com.',
+          "His company in Moscow, according to WIRED, is a former Florida sheriff's deputy who fled to Russia in 2016 while facing charges "
+          'in the U.S. So yes, even this story found a way to have a Florida Man in it. We are nothing if not consistent.',
+          '## What happens next',
+          'None of this is confirmed. Authorities have not said where the man is or how he could have gotten from a small Quebec airfield '
+          'to Russia, and his account comes only from his own statements to WIRED. None of the reports say he has been charged over the '
+          'plane. Anyone accused of a crime is presumed innocent until proven guilty.',
+          'As for Emerson Aviation, it has a 1973 Piper sitting in Quebec and, apparently, an open invitation to send an invoice to '
+          'Moscow. Good luck with the return address.'],
+ 'sources': [('Boston.com', 'https://www.boston.com/news/local-news/2026/12/18/missing-new-hampshire-plane-canada/'),
+             ('AVweb', 'https://avweb.com/aviation-news/missing-plane-found-canada-pilot-russia/')],
+ 'source_name': 'Boston.com',
+ 'source_url': 'https://www.boston.com/news/local-news/2026/12/18/missing-new-hampshire-plane-canada/'},
 {'slug': 'polk-hialeah-man-urinates-on-deputy-patrol-car-7-eleven-beer',
  'title': 'Florida Man Refused Beer at a 7-Eleven Ends Up Urinating on a Polk Deputy, Sheriff Says',
  'dek': 'Grady Judd says the clerk cut him off first. Then the beer cans flew. Then things got wet in the back seat.',
