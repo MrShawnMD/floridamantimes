@@ -8,6 +8,45 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 
 ARRESTS = [
 {'date': '2026-12-18',
+ 'place': 'Polk County (U.S. 27)',
+ 'county': 'Polk',
+ 'emoji': '🚓',
+ 'headline': 'The 7-Eleven clerk said he had had enough to drink. Deputies say the night ended with him urinating on one of them.',
+ 'blurb': 'Sheriff Grady Judd says the 36-year-old Hialeah man threw beer cans at a clerk who refused to sell him more, fought deputies, '
+          'then urinated toward a deputy from the back of a patrol car. He is presumed innocent.',
+ 'charge': 'Battery on a law enforcement officer (full charge list not yet released)',
+ 'source_name': 'LiveNOW from FOX',
+ 'source_url': 'https://www.livenowfox.com/news/if-you-urinate-deputy-its-felony-florida-man-arrested-after-patrol-car-incident',
+ 'story': 'polk-hialeah-man-urinates-on-deputy-patrol-car-7-eleven-beer'},
+{'date': '2026-12-16',
+ 'place': 'Hudson',
+ 'county': 'Pasco',
+ 'emoji': '🎰',
+ 'headline': 'State agents named it Operation Christmas Cash Out. Twelve arrests, 232 slot machines and $159,000 later, the name fits.',
+ 'blurb': 'The Florida Gaming Control Commission says raids at nine spots, including arcades in Hudson and Holiday and four Jacksonville '
+          'Beach bars, ended in 12 arrests, FOX 13 reported. Those arrested are presumed innocent.',
+ 'charge': 'Illegal gambling-related charges (specific charges not released)',
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/operation-christmas-cash-out-12-arrested-232-illegal-slot-machines-seized-florida',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a dim Florida strip-mall arcade: fictional state agents in navy windbreakers '
+                 'wheeling out rows of flashing slot machines on hand trucks, one agent holding a giant duffel bag overflowing with cash, '
+                 'tinsel and a sad little Christmas tree blinking in the corner, a fictional customer still clutching his stool in shock, '
+                 'neon reflections everywhere, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-18',
+ 'place': 'Holly Hill',
+ 'county': 'Volusia',
+ 'emoji': '🎸',
+ 'headline': 'Police say he rented the storage unit near his victim, then helped himself to $200,000 in music memorabilia over a month.',
+ 'blurb': 'Port Orange and Holly Hill police say the 37-year-old sold items to secondhand dealers near Jacksonville and tried to barricade '
+          'himself at home when they came with a warrant; most of the collection was recovered, WFTV reported. He is presumed innocent.',
+ 'charge': 'Theft (specific charges not listed in the report)',
+ 'source_name': 'WFTV Channel 9',
+ 'source_url': 'https://www.wftv.com/news/local/holly-hill-man-arrested-theft-200k-music-memorabilia-port-orange/7VKQO2HCK5A2HCO5WQOI766VFI/',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a Florida self-storage facility at dusk: a fictional man in a hoodie sneaking out '
+                 'of an open roll-up storage unit with his arms full of electric guitars, framed gold records and vintage concert posters '
+                 'with no readable text, a second open unit next door crammed with even more music treasures, orange sunset sky and palm '
+                 'trees behind the metal doors, cinematic movie-still look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-18',
  'place': 'Pompano Beach',
  'county': 'Broward',
  'emoji': '⛽',

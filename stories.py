@@ -12,6 +12,247 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'polk-hialeah-man-urinates-on-deputy-patrol-car-7-eleven-beer',
+ 'title': 'Florida Man Refused Beer at a 7-Eleven Ends Up Urinating on a Polk Deputy, Sheriff Says',
+ 'dek': 'Grady Judd says the clerk cut him off first. Then the beer cans flew. Then things got wet in the back seat.',
+ 'category': 'Florida Man',
+ 'location': 'U.S. 27, Polk County',
+ 'date': '2026-12-20',
+ 'emoji': '🚓',
+ 'color': '#1d4ed8',
+ 'image_prompt': 'Photorealistic, over-the-top late-night scene outside a brightly lit Florida convenience store on a busy highway: a '
+                 'fictional sweaty man in a rumpled tank top being guided into the back of a sheriff patrol SUV by two fictional deputies, '
+                 'one deputy leaping back with a look of pure horror and holding his clipboard up like a shield, crushed beer cans '
+                 'scattered across the parking lot, a fictional store clerk watching through the glass door with arms crossed, red and '
+                 'blue lights bouncing off puddles, palm trees and humid haze, cinematic news-photo look, invented fictional people only, '
+                 'no logos, no readable text',
+ 'quick': 'A 36-year-old Hialeah man was arrested after a clerk at a 7-Eleven on Highway 27 in Polk County refused to sell him beer '
+          'because he was already drunk, deputies say. Sheriff Grady Judd says the man threw beer cans at the clerk, fought deputies, then '
+          'pulled down his pants in the back of a patrol car and urinated toward a deputy. He faces a battery count, which Judd called a '
+          'felony.',
+ 'body': ['Some nights, the 7-Eleven says no. Most people take the hint, buy a hot dog and go home. In Polk County, Sheriff Grady Judd '
+          'says, one customer took a different route, and it ended with a deputy needing a very long shower.',
+          'Judd laid out the whole saga in a Facebook video on Friday, and it has the full Florida arc: a beer run, a refusal, flying '
+          'cans, a scuffle, and a patrol car back seat that will never be the same.',
+          '## The beer that never was',
+          'According to the sheriff, a 36-year-old man from Hialeah walked into a 7-Eleven on Highway 27 hoping to buy beer. The clerk '
+          'looked at him and said no. The reason, per FOX 13 and LiveNOW from FOX: he was already drunk, and selling him more would be a '
+          'liability.',
+          'That is, by the way, exactly the job. Clerks are not supposed to pour gasoline on a fire, and in Florida that fire is usually '
+          'wearing flip-flops.',
+          '## Then came the cans',
+          'Instead of leaving, deputies say, the man got angry while the clerk tried to calm him down and get him out the door. Then he '
+          'started throwing beer cans at the clerk. So the beer did get used that night. Just not the way Anheuser-Busch intended.',
+          'The clerk called law enforcement. When deputies arrived, the sheriff says, the man resisted arrest and battered deputies while '
+          'they were detaining him.',
+          '## The ride to jail',
+          'Deputies finally got him into a patrol car for the trip to the county jail. That is normally the quiet part of the story. Not '
+          'this time.',
+          'According to Judd, the man wiggled around in the back seat, pulled his pants down and urinated toward a deputy, splashing both '
+          'the seat and the deputy. Judd, never one to undersell a moment, made it clear the man had exposed himself in the process, and '
+          'said the deputy did not appreciate it one bit.',
+          'The sheriff also offered his own scouting report on the suspect\'s condition: "He was so drunk he couldn\'t hit the ground with '
+          'his hat."',
+          '## What happens next',
+          'Judd said the man faces a battery count for the back-seat incident, on top of what happened at the store, and summed up the law '
+          'in a sentence every Floridian should memorize: urinating on a deputy is a felony. The full list of charges had not been '
+          'released as of Saturday, according to FOX 13.',
+          'Mock-serious public service announcement: if a convenience store clerk tells you that you have had enough, the correct response '
+          'is "fair enough." Not cans. And definitely not whatever happened next.',
+          'The man is presumed innocent until proven guilty in court. The deputy, we assume, is presumed in need of new pants.'],
+ 'sources': [('LiveNOW from FOX',
+              'https://www.livenowfox.com/news/if-you-urinate-deputy-its-felony-florida-man-arrested-after-patrol-car-incident'),
+             ('FOX 13 Tampa Bay via Yahoo News', 'https://www.yahoo.com/news/articles/pcso-man-urinates-polk-county-215110610.html')],
+ 'source_name': 'LiveNOW from FOX',
+ 'source_url': 'https://www.livenowfox.com/news/if-you-urinate-deputy-its-felony-florida-man-arrested-after-patrol-car-incident'},
+{'slug': 'indian-shores-st-patricks-festival-renamed-spring-festival-anti-dei-law',
+ 'title': "Florida Beach Town Renames Its St. Patrick's Festival the 'Spring Festival' Over the State's Anti-DEI Law",
+ 'dek': 'The bagpipers may or may not survive. The shamrock, legally speaking, is now a liability.',
+ 'category': 'Wild Florida',
+ 'location': 'Indian Shores, Pinellas County',
+ 'date': '2026-12-20',
+ 'emoji': '☘️',
+ 'color': '#15803d',
+ 'image_prompt': 'Photorealistic, over-the-top sunny scene on a Gulf Coast beach town street in Florida: a fictional town worker on a '
+                 'ladder nervously painting over a giant green shamrock on a festival banner with plain pastel spring flowers, below him a '
+                 'fictional bagpiper in a kilt and a fictional Irish dancer in a curly wig staring up in disbelief, a confused seagull '
+                 'wearing a tiny green bow tie on a lamppost, palm trees and turquoise water in the background, cinematic news-photo look, '
+                 'invented fictional people only, no logos, no readable text',
+ 'quick': "Indian Shores, a Pinellas County beach town, has agreed to rename its long-running St. Patrick's Day festival the Spring "
+          'Festival, the Tampa Bay Beacon and FOX 13 reported. The town attorney warned that sponsoring a celebration tied to Irish '
+          'heritage could invite lawsuits under SB 1134, the new state law barring local governments from promoting DEI, which takes '
+          "effect Jan. 1, 2027. Planning resumes after New Year's.",
+ 'body': ["Every March, Florida's Gulf beaches turn green. Green beer, green hats, green sunburn. In Indian Shores, at least on paper, "
+          'that green is about to become a gentle, legally neutral pastel.',
+          "The tiny Pinellas County town has decided to rename its St. Patrick's Day festival the Spring Festival, according to the Tampa "
+          'Bay Beacon and FOX 13. The reason is not a lack of leprechauns. It is a new state law.',
+          '## How a saint became a legal risk',
+          'The law is Senate Bill 1134, which Gov. Ron DeSantis signed in April. Starting Jan. 1, 2027, it bars counties and cities from '
+          'funding, promoting or taking official action related to DEI, short for diversity, equity and inclusion. The law has exceptions '
+          "for certain state and federal holidays, the Beacon reported. St. Patrick's Day is not on the list.",
+          "At a Dec. 8 Town Council meeting, Town Attorney Noah Daiker raised the concern that a town-sponsored St. Patrick's Day "
+          'celebration is tied to Irish ethnicity, which could expose the town to a lawsuit. FOX 13 reported he estimated defending one '
+          'could cost taxpayers $100,000 to $1 million, even if the town won.',
+          '## Spring Fling, anyone?',
+          'Council member Ellen A. Bauer asked whether calling it a Spring Fling or a Spring Festival would solve the problem, the Beacon '
+          'reported. The council agreed on the Spring Festival by consensus.',
+          'Mayor Diantha Schear told FOX 13 the town could not afford to gamble, since a small beach town has no deep pockets for a court '
+          'fight. She also told the station she was not sure how successful the renamed event would be.',
+          '## Not the first, not the last',
+          "Indian Shores is not alone. In November, Delray Beach canceled its city-run St. Patrick's Day parade, citing the same law, and "
+          'DeSantis accused that city of deliberately overreacting to make a point, the Beacon noted.',
+          'The Indian Shores festival started in March 2010, according to FOX 13, and has featured bagpipers, Irish dancers and live '
+          'music. Whether the bagpipes, the dancers or anything else Irish will survive the rebrand has not been decided.',
+          '## What happens next',
+          'Planning for the Spring Festival is expected to pick back up after the first of the year. So in March, somewhere on the Gulf, a '
+          'bagpiper may stand on a stage under a Spring Festival banner and play a song that is extremely, unmistakably Irish. Somewhere, '
+          'a town attorney will reach for the antacids.',
+          'Only in Florida does a fifth-century saint need a lawyer.'],
+ 'sources': [('Tampa Bay Beacon',
+              'https://www.tampabaybeacons.com/2026/12/15/indian-shores-renames-st-patricks-festival-to-comply-with-anti-dei-law/'),
+             ('FOX 13 Tampa Bay via Yahoo News',
+              'https://www.yahoo.com/news/politics/articles/indian-shores-st-patricks-day-015702473.html')],
+ 'source_name': 'Tampa Bay Beacon',
+ 'source_url': 'https://www.tampabaybeacons.com/2026/12/15/indian-shores-renames-st-patricks-festival-to-comply-with-anti-dei-law/'},
+{'slug': 'daytona-beach-peabody-bandshell-bartenders-cant-keep-tips',
+ 'title': "Daytona Beach's City Bartenders Can't Keep Their Tips. The Tip Box Goes Somewhere in the Back",
+ 'dek': 'The city calls the money "donations." The city manager, asked how it works, said he couldn\'t tell you.',
+ 'category': 'Wild Florida',
+ 'location': 'Daytona Beach, Volusia County',
+ 'date': '2026-12-20',
+ 'emoji': '🍸',
+ 'color': '#7c3aed',
+ 'image_prompt': 'Photorealistic, over-the-top scene at the bar of a grand old Florida concert hall after a show: a fictional bartender in '
+                 'a black vest watching sadly as a fictional man in a suit carries away an overflowing glass tip jar stuffed with cash '
+                 'through a door marked only by a glowing exit-style light with no words, coins and dollar bills fluttering to the floor, '
+                 'a line of fictional concertgoers in sparkly outfits holding up money in confusion, warm theater lighting and velvet '
+                 'curtains, cinematic movie-still look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Bartenders at two city-run Daytona Beach venues, the Peabody Auditorium and the Daytona Beach Bandshell, say they cannot keep '
+          'customer tips, WFTV reported. The city says they are paid $16 an hour, so the tip boxes are treated as donations for the venue, '
+          'which brought in $14,948 last fiscal year. Asked about it at a commission meeting, the city manager said he would look into it.',
+ 'body': ['You tip your bartender. It is practically the law of the land in Florida, right up there with hurricane snacks and complaining '
+          'about I-4. But at two city-run venues in Daytona Beach, that dollar may not be going where you think.',
+          'Bartenders at the Peabody Auditorium and the Daytona Beach Bandshell say they are not allowed to keep customer tips, according '
+          'to WFTV. The tip boxes get collected after events, and the money goes to the city.',
+          '## The view from behind the bar',
+          'A city employee, whom WFTV did not name to protect their job prospects, told the station workers were told not to accept tips '
+          'because they are city employees. They were told the boxes were donations to help the Peabody, and they never see the money.',
+          'The employee described the end of a shift this way: when they get cut, someone carries the tip box off to a room in the back.',
+          "## The city's math",
+          "The city gave WFTV its reasons. The bartenders earn $16 an hour, which the city says is $1 above Florida's current minimum "
+          'wage, so they are barred from accepting tips. The city also cited ethics concerns about government workers taking tips, plus '
+          'the extra payroll and recordkeeping that tips would require under IRS rules and the Fair Labor Standards Act. A flat hourly '
+          'rate, the city says, keeps things simple.',
+          'As for the money: the city calls the contents of the boxes donations that help secure future bookings and promote shows. It '
+          'reported $14,948 in donations last fiscal year and $2,935 since Oct. 1.',
+          'Mock-serious note for concertgoers: if you were trying to tip the guy who made your rum and Coke, you may have instead '
+          'sponsored a future tribute band. Congratulations on your patronage of the arts.',
+          '## The meeting',
+          'The issue surfaced at a City Commission meeting on Wednesday, when Commissioner Stacy Cantu asked city leaders whether '
+          'bartenders receive tips. City Manager Deric Feacher answered, "I couldn\'t tell you," WFTV reported, and said he would research '
+          "the city's process.",
+          'WFTV also noted that Florida allows employers to pay tipped workers $11.98 an hour as long as wages plus tips average at least '
+          '$15. The article did not say whether the city looked at that option.',
+          '## What happens next',
+          'For now, no change has been announced. The only promise on the table is that the city manager will look into it. In the '
+          'meantime, the tip box keeps filling up, and somewhere in the back of a historic auditorium, the arts are very well hydrated.'],
+ 'sources': [('WFTV Channel 9',
+              'https://www.wftv.com/news/local/daytona-beach-city-venue-bartenders-are-barred-keeping-customer-tips/AP4BM4ISLNFUBMC7RHG24RTGLI/')],
+ 'source_name': 'WFTV Channel 9',
+ 'source_url': 'https://www.wftv.com/news/local/daytona-beach-city-venue-bartenders-are-barred-keeping-customer-tips/AP4BM4ISLNFUBMC7RHG24RTGLI/'},
+{'slug': 'massachusetts-man-fought-leaf-blowers-accused-throwing-rock-landscaper-brookline',
+ 'title': 'Massachusetts Man Who Spent Years Fighting Gas Leaf Blowers Accused of Throwing a Rock at a Landscaper',
+ 'dek': 'He took his crusade to Town Meeting in 2019 and 2022. Police say in November it went over a fence.',
+ 'category': 'Across America',
+ 'state': 'Massachusetts',
+ 'location': 'Brookline, Massachusetts',
+ 'date': '2026-12-20',
+ 'emoji': '🍂',
+ 'color': '#b45309',
+ 'image_prompt': 'Photorealistic, over-the-top autumn scene in a leafy New England suburb: a fictional young landscaper in earmuffs and a '
+                 'safety vest holding a roaring gas leaf blower that is blasting a tornado of orange and red leaves, ducking as a small '
+                 'rock arcs through the air from behind a tall wooden fence, a fictional older man in a cardigan peeking over the fence '
+                 'with a furious expression, another fictional landscaper pointing in shock, brick colonial homes and bare maple trees, '
+                 'golden morning light, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A 78-year-old Brookline, Massachusetts, man known for campaigning against gas leaf blowers has been charged with assault and '
+          'battery with a dangerous weapon after police say a rock hit a 21-year-old landscaper on the head on Nov. 28, Boston.com '
+          'reported. The man denies throwing it, and his lawyer says he is innocent. He is due in Brookline District Court on Jan. 5.',
+ 'body': ['Florida has its noise feuds. Mostly they involve airboats, leaf blowers at 7 a.m. and the neighbor who tests his karaoke '
+          'machine every Sunday. But this week Massachusetts showed it can bring a leaf blower beef all the way to court.',
+          'According to Boston.com, a 78-year-old Brookline man who has spent years fighting gas-powered leaf blowers has been charged '
+          'with assault and battery with a dangerous weapon. The alleged weapon: a rock.',
+          '## What police say happened',
+          'Police were called to Willow Crescent shortly after 9:40 a.m. on Nov. 28, the outlet reported, citing a report first published '
+          'by Brookline.News. A 21-year-old landscaper had been blowing leaves along a fence line when a rock hit him on the top of the '
+          'head.',
+          'Officers found him sitting on the ground, icing a knot on his head. He declined a medical evaluation. A second landscaper told '
+          'police he saw a man on the other side of the fence, and the description matched the 78-year-old.',
+          '## A history with the blowers',
+          "The neighbor whose yard was being cleared told police he and the man had argued before over the crew's blowers, according to "
+          'Boston.com. The owner of the landscaping company alleged he harasses his employees again and again.',
+          'The man is a well-known critic of gas leaf blowers. He has pushed at Brookline Town Meeting to scale them back or ban them, '
+          'including at a special meeting in 2019 and the annual meeting in 2022. Brookline already heavily restricts commercial crews '
+          'from using gas blowers outside limited windows in spring and fall.',
+          'Mock-serious observation: there are many ways to make a leaf blower quieter. A town bylaw is one. Earplugs are another. Neither '
+          'involves geology.',
+          '## His side',
+          'He denied throwing the rock, police said, and told officers a landscaper had threatened him years ago after he reported a crew '
+          'to the town for using gas blowers. Officers wrote that he seemed nervous when they first questioned him.',
+          'His attorney, Michael A. Contant, told Boston.com his client maintains his innocence and that the evidence will bear that out.',
+          '## What happens next',
+          'He received a court summons and is scheduled to be arraigned Jan. 5 in Brookline District Court. The charge is a felony in '
+          'Massachusetts. He is presumed innocent unless proven guilty.',
+          'Down in Florida, where our leaves fall roughly never, we are watching with interest and a great deal of gratitude for palm '
+          'trees.'],
+ 'sources': [('Boston.com', 'https://boston.com/news/crime/2026/12/17/brookline-man-leaf-blower-rock-landscaper')],
+ 'source_name': 'Boston.com',
+ 'source_url': 'https://boston.com/news/crime/2026/12/17/brookline-man-leaf-blower-rock-landscaper'},
+{'slug': 'wisconsin-man-bites-inflatable-snowman-burlington-turns-himself-in',
+ 'title': 'Wisconsin Man Caught on Video Biting an Inflatable Snowman at 4 a.m. Turns Himself In',
+ 'dek': 'Police asked the public to help find the "possible vampire." Frosty deflated on the spot.',
+ 'category': 'Across America',
+ 'state': 'Wisconsin',
+ 'location': 'Burlington, Wisconsin',
+ 'date': '2026-12-20',
+ 'emoji': '⛄',
+ 'color': '#0369a1',
+ 'image_prompt': 'Photorealistic, over-the-top 4 a.m. scene on a snowy small-town Wisconsin front lawn lit by Christmas lights: a '
+                 'fictional man in plaid pajamas and bare feet leaning in to bite the arm of a giant glowing inflatable snowman that is '
+                 'dramatically collapsing with a puff of air, its carrot nose drooping, snow falling, a doorbell-camera fisheye look with '
+                 'a cold blue night tint, other cheerful lawn inflatables watching in horror, cinematic and absurd, invented fictional '
+                 'people only, no logos, no readable text',
+ 'quick': 'Police in Burlington, Wisconsin, say a man was caught on video around 4 a.m. on Nov. 26 walking up to an inflatable snowman, '
+          'biting it, and walking off as it deflated. After police posted the video asking for help finding the "possible vampire," the '
+          'man turned himself in and was described as remorseful. No charges were mentioned in the reports.',
+ 'body': ['Florida, we need to talk. You have the airboat Santas, the flamingo lawn ornaments and the guy who decorated his Jeep with '
+          '11,000 lights. But Wisconsin just introduced a new holiday tradition, and it has teeth.',
+          'According to the Burlington Police Department, a man was caught on camera biting an inflatable snowman in the middle of the '
+          'night. The snowman did not survive the encounter, at least not in inflated form.',
+          '## The 4 a.m. snack',
+          'It happened around 4 a.m. on Nov. 26, police said. The video, as described by LiveNOW from FOX, shows a man who appears to be '
+          'wearing pajamas and no shoes walk up to the decoration and bite into its arm. The Daily Beast described it as a bite to the '
+          'hand. Either way, the snowman deflated instantly.',
+          'Then the man simply walked away. No chase. No getaway sled. Just a quiet stroll off into a Wisconsin night, barefoot, in late '
+          'November, which on its own raises questions.',
+          '## The manhunt for a "possible vampire"',
+          'Burlington police turned to Facebook. According to the Daily Beast, the department said it had never seen anything like it and '
+          'asked the public to help identify the "possible vampire" on the loose.',
+          'Police also wondered aloud about motive: a personal grudge, a holiday disagreement, or whether the snowman had said something '
+          'offensive. They also said they hoped the snowman would rise again.',
+          '## The confession',
+          'The post worked. After the video spread online, the man turned himself in, and police later updated the post to say he was '
+          'sorry about it, both outlets reported. The reports did not mention any charges, his age or the cost of the snowman.',
+          'Mock-serious holiday safety tip: inflatable snowmen are made of nylon and air. They contain no nutritional value. They are not '
+          'a midnight snack, even in Wisconsin, even after cheese curds.',
+          '## The bottom line',
+          'No one was hurt, unless you count Frosty, and police seem hopeful he will make a full recovery with an air pump. Down here in '
+          'Florida, our inflatable snowmen mostly melt from the humidity. At least nobody is biting them. Yet.'],
+ 'sources': [('LiveNOW from FOX',
+              'https://www.livenowfox.com/news/watch-man-turns-himself-after-video-shows-him-biting-inflatable-snowman'),
+             ('The Daily Beast',
+              'https://www.thedailybeast.com/man-turns-himself-in-after-biting-inflatable-snowman-in-burlington-wisconsin')],
+ 'source_name': 'LiveNOW from FOX',
+ 'source_url': 'https://www.livenowfox.com/news/watch-man-turns-himself-after-video-shows-him-biting-inflatable-snowman'},
 {'slug': 'fort-pierce-chimp-roger-first-chimpanzee-pacemaker-save-the-chimps',
  'title': 'Florida Sanctuary Chimp Becomes the First Chimpanzee Known to Get a Pacemaker',
  'dek': 'Roger, 35, runs his group on a Fort Pierce island. Now a wireless gadget inside his heart helps run Roger.',

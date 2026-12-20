@@ -6,6 +6,28 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2027-02-04',
+ 'end': '2027-02-08',
+ 'name': 'VanFest Liftoff 2027',
+ 'city': 'Viera (Space Coast Daily Park)',
+ 'emoji': '🚐',
+ 'tags': ['Vanlife', 'Expo', 'Only in Florida'],
+ 'blurb': 'Hundreds of tricked-out camper vans park a few miles from the rocket launches for a van-life expo and festival. Come for the '
+          'pop-top tours, stay to quietly price out quitting your job.',
+ 'link': 'https://vanfestusa.com/',
+ 'confirmed': True,
+ 'date_note': 'Feb. 4-8, 2027 per the OpenVan.camp event listing (organizer: Ever Onward LLC). Confirm at vanfestusa.com before you go.'},
+{'start': '2027-03-13',
+ 'end': '2027-03-13',
+ 'name': "St. Augustine St. Patrick's Day Parade (Celtic Festival & Highland Games)",
+ 'city': 'St. Augustine',
+ 'emoji': '🎺',
+ 'tags': ['Parade', 'Celtic', 'Free'],
+ 'blurb': "Pipe and drum bands, Celtic clans and marching bands parade from Francis Field through the nation's oldest city and back, as "
+          'part of the revived St. Augustine Celtic Festival & Highland Games. Kilts encouraged; sunscreen mandatory.',
+ 'link': 'https://www.actionnewsjax.com/news/local/st-patricks-day-parade-returns-historic-st-augustine-march-2027/MEYQTYY5GBBUVHLU6CHHREKEZ4/',
+ 'confirmed': True,
+ 'date_note': 'Parade Saturday, March 13, 2027 per Action News Jax; other festival dates not yet listed.'},
 {'start': '2027-01-26',
  'end': '2027-01-30',
  'name': 'Mile 0 Fest (10th anniversary)',
