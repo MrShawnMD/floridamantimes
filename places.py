@@ -9,6 +9,23 @@ kind: "Haunted" | "Mystery" | "Cryptid" | "Strange"
 """
 
 PLACES = [
+{'slug': 'ochopee-post-office',
+  'name': 'Ochopee Post Office (smallest in the U.S.)',
+  'city': 'Ochopee',
+  'kind': 'Strange',
+  'emoji': '📮',
+  'blurb': 'The smallest post office in the country is a 7-by-8-foot shack in the Everglades with room for exactly one employee. It used '
+           'to be a storage closet for irrigation pipes, and got the promotion after the general store that held the mail burned down in '
+           '1953. Going postal here means going outside.',
+  'visit': "38000 Tamiami Trail East, Ochopee, about 3 miles east of the U.S. 41 and State Road 29 intersection. It's a working post "
+           'office, so check the hours before you go.',
+  'source_name': 'Atlas Obscura',
+  'source_url': 'https://atlasobscura.com/places/ochopee-post-office',
+  'image_prompt': 'Photorealistic, over-the-top Everglades roadside scene: a comically tiny white wooden shack of a post office standing '
+                  'alone beside a long empty highway, a flagpole towering over it, a line of fictional tourists in sun hats stretching '
+                  'down the road waiting to fit inside one at a time, a great blue heron and a sunbathing alligator in the grass nearby, '
+                  'giant blue sky with towering storm clouds, sawgrass to the horizon, vintage roadside-attraction mood, invented '
+                  'fictional people only, no logos, no readable text'},
 {'slug': 'koreshan-state-park',
  'name': 'Koreshan State Park (the Hollow Earth settlement)',
  'city': 'Estero',

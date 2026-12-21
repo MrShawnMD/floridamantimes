@@ -12,6 +12,276 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'largo-woman-breaks-in-front-door-eats-ramen-on-couch',
+  'title': "Florida Woman Accused of Breaking Down a Largo Front Door, Then Eating the Homeowner's Ramen on the Couch",
+  'dek': 'The homeowner was in her room yelling at the intruder to leave. Deputies say the intruder made it to the noodles.',
+  'category': 'Florida Woman',
+  'location': 'Largo',
+  'date': '2026-12-21',
+  'emoji': '🍜',
+  'color': '#c2410c',
+  'image_prompt': 'Photorealistic, over-the-top early-morning scene in a tidy Florida living room: a splintered front door hanging crooked '
+                  'off its frame with pink sunrise and palm trees glowing behind it, a fictional woman sitting calmly on the couch '
+                  'slurping an enormous steaming bowl of ramen with noodles stretching from bowl to chopsticks, two fictional deputies '
+                  'frozen in the doorway with flashlights and dropped jaws, the refrigerator wide open in the background spilling cold '
+                  'light, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+  'quick': 'Deputies were called to a two-story home in Largo around 6:34 a.m. on Saturday, Dec. 19, for a burglary in progress, WTSP '
+           'reported. An arrest affidavit says a 28-year-old woman broke down the front door while the homeowner was inside, went to the '
+           'fridge and was found on the couch eating ramen. She is charged with burglary of an occupied dwelling.',
+  'body': ['Most burglars grab the television. The jewelry box. Maybe a set of car keys. According to deputies in Pinellas County, one '
+           'Largo intruder kicked down a front door before sunrise and went straight for the noodles.',
+           'When deputies walked in, WTSP reported, they found her "sitting on the couch eating ramen." Not hiding. Not running. Having '
+           'breakfast.',
+           '## The door',
+           'It was about 6:34 a.m. on Saturday, Dec. 19, when deputies responded to a reported burglary in progress at a two-story home in '
+           'Largo, according to an arrest affidavit described by WTSP.',
+           'The homeowner was in her room when the trouble started, the caller reported. She yelled at the woman to leave. The affidavit '
+           'says the woman answered by kicking the front door and announcing that she knew she could break it down.',
+           'Give her this much: it was an accurate forecast. The reporting deputy noted that the lock was completely broken and the door '
+           'jamb was hanging off. In Florida we spend thousands on doors rated for flying debris. Nobody at the hardware store mentions '
+           'the hunger rating.',
+           '## The noodles',
+           "From there, the affidavit says, the 28-year-old went to the homeowner's fridge, came away with ramen and settled in on the "
+           'living room couch.',
+           'Think about the confidence that takes. You have just taken a door off its frame. There is a very awake homeowner in the house. The clock is running. And you have looked at the situation and decided that what it needs is soup.',
+           "The report does not mention a flavor. It also doesn't say whether she used the whole seasoning packet, a question we consider "
+           'very much open.',
+           "## What we don't know",
+           "WTSP reported that it isn't clear whether the two women knew each other, or whether anything else was taken. The report does "
+           'not mention any injuries, which is the best news in it.',
+           "It also doesn't offer a motive. The available evidence points to breakfast.",
+           '## The charge',
+           'She was arrested on one count of burglary of an occupied dwelling. That word "occupied" is doing heavy lifting. Under Florida '
+           'law, burglary of a home with someone inside is a second-degree felony even when nobody is armed or hurt, and a second-degree '
+           'felony can carry up to 15 years in prison.',
+           "Burglary also doesn't require a big haul. Prosecutors don't have to show that anyone left with a flat-screen. Entering "
+           "someone's home without permission and intending to commit a crime inside is the heart of it, and the size of the snack is not "
+           'a defense.',
+           '## What happens next',
+           "The case now heads to court in Pinellas County. WTSP's report did not include a bond amount or a court date. The charge is an "
+           'accusation, and she is presumed innocent unless proven guilty.',
+           'In the meantime, a Largo homeowner needs a new lock, a new door jamb and, at the bare minimum, a replacement pack of ramen. '
+           'Two of those are going to be expensive.'],
+  'sources': [('WTSP 10 Tampa Bay via Yahoo News', 'https://www.yahoo.com/news/articles/woman-breaks-largo-house-eats-210012744.html'),
+              ('Florida Statutes 810.02 (burglary)', 'https://flsenate.gov/Laws/Statutes/2026/810.02')],
+  'source_name': 'WTSP 10 Tampa Bay via Yahoo News',
+  'source_url': 'https://www.yahoo.com/news/articles/woman-breaks-largo-house-eats-210012744.html'},
+ {'slug': 'orlando-target-mobility-scooter-tell-the-police-i-said-hi',
+  'title': "Florida Woman Accused of Pinning a Target Worker With a Scooter: 'Tell the Police I Said Hi'",
+  'dek': 'She paid for some of it. The rest allegedly left by scooter, then by Mercedes. The police did, in time, get the message.',
+  'category': 'Florida Woman',
+  'location': 'Orlando',
+  'date': '2026-12-21',
+  'emoji': '🛒',
+  'color': '#be123c',
+  'image_prompt': 'Photorealistic, over-the-top scene at the exit of a giant generic Florida superstore: a fictional woman in huge '
+                  'sunglasses hunched over the handlebars of a motorized shopping scooter like a motorcycle racer, basket overflowing with '
+                  'merchandise flying into the air, a fictional store employee in a plain polo shirt pressed flat against the wall with '
+                  "arms up, tire smoke curling from the scooter's tiny wheels, a red SUV with no rear bumper waiting in blazing sunshine "
+                  'beyond the sliding doors, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+  'quick': 'Orange County deputies say a 44-year-old Winter Park woman used a store scooter to pin a Target employee against a wall on '
+           'June 28 after leaving with $419.98 in unpaid goods, then later fled a traffic stop in a Mercedes, according to court records '
+           'reported by Guessing Headlights. The robbery charge was dropped, but she still faces a felony fleeing count and two '
+           'misdemeanors. She pleaded not guilty, missed a court date and turned herself in on Dec. 14.',
+  'body': ['There are getaway cars. There are getaway boats, because this is Florida. And then there is the motorized shopping scooter, a '
+           'machine built to carry a person and some paper towels at the speed of a polite stroll.',
+           'Deputies in Orange County say one of those was the opening vehicle in a case that began at an Orlando Target in June and was '
+           'still rolling through court this month. It came with a farewell line, too.',
+           '## Aisle one: the scooter',
+           'The story comes from arrest affidavits and court records obtained by the outlet Guessing Headlights. On June 28, investigators '
+           "say, a woman at the Target on North Goldenrod Road climbed onto one of the store's motorized scooters and went shopping.",
+           'She paid for some of it at self-checkout. Records show two purchases, for $91.47 and $115.77. Then, deputies say, she headed '
+           'out with another $419.98 in merchandise that had never met a scanner.',
+           'An employee stepped in. According to the affidavit, she bumped him with the scooter and pinned him against a wall, and he '
+           'dropped the items he had recovered. She allegedly scooped them back up and left him with a message: "Tell the police I said '
+           'hi."',
+           'The employee reported pain but did not need medical attention, the records say. We would like to nominate him for a raise and '
+           'a wider hallway.',
+           '## Aisle two: the Mercedes',
+           'The next ride was an upgrade. Investigators tied the case to a red 2019 Mercedes-Benz SUV with no rear bumper and an Instagram '
+           'handle for nail services lettered across the back window.',
+           'As disguises go, this is the opposite of one. It is a rolling business card.',
+           'Deputies tried to pull the Mercedes over and the driver fled, according to the records. The citations that followed include '
+           'two red lights run about two minutes apart, an expired registration and driving on a suspended or revoked license.',
+           '## Aisle three: the paper trail',
+           'Detectives later found the SUV at a Winter Park apartment complex. They say the bank card matched the two purchases that did '
+           'get paid for, some of the unpaid merchandise was at her home, and the employee picked her out of a photo lineup.',
+           'She admitted she had shopped at the store, the affidavit says, but denied stealing anything and pointed detectives to a '
+           'relative instead. The detective believed that relative was in the Dominican Republic.',
+           'Here is your reminder that paying for part of the cart creates a very tidy receipt for the rest of it.',
+           "## What she's charged with",
+           'She was first arrested on warrants for robbery and felony fleeing. Prosecutors dropped the robbery charge. What remains, '
+           'according to the court file, is felony fleeing and eluding plus misdemeanor counts of petit theft and resisting the recovery '
+           'of merchandise.',
+           'She pleaded not guilty on Sept. 17. Then she missed a pretrial conference on Dec. 8, and the court forfeited her bonds and '
+           'ordered her arrest. On Dec. 14 she turned herself in.',
+           '## What happens next',
+           'Her next court date is Jan. 7, 2027. The charges are only accusations, and she is presumed innocent unless proven guilty.',
+           'As for the message, it was delivered. The police got the hello. They just preferred to answer it in person.'],
+  'sources': [('Guessing Headlights via NewsBreak',
+               'https://www.newsbreak.com/guessing-headlights-373736147/5078800227190-florida-woman-accused-of-ramming-target-employee-with-mobility-scooter-then-fleeing-deputies-in-mercedes-suv')],
+  'source_name': 'Guessing Headlights via NewsBreak',
+  'source_url': 'https://www.newsbreak.com/guessing-headlights-373736147/5078800227190-florida-woman-accused-of-ramming-target-employee-with-mobility-scooter-then-fleeing-deputies-in-mercedes-suv'},
+ {'slug': 'disney-skyliner-three-wild-bobcats-below-gondola',
+  'title': "Three Wild Bobcats Stroll Under Disney's Skyliner, and a Guest Screams Through Her FaceTime Call",
+  'dek': "No ticket, no reservation, no Lightning Lane. Just three of Florida's native cats using the walkway.",
+  'category': 'Wild Florida',
+  'location': 'Walt Disney World, Bay Lake',
+  'date': '2026-12-21',
+  'emoji': '🐈',
+  'color': '#0f766e',
+  'image_prompt': 'Photorealistic, over-the-top golden-hour scene at a lush Florida resort: three majestic wild bobcats with tufted ears '
+                  'strutting in a perfect line down a landscaped pathway like they own the place, a brightly colored generic gondola cabin '
+                  'gliding just overhead with a fictional tourist pressed against the window screaming in delight and holding up a phone, '
+                  'palm trees, sparkling lagoon, dramatic low sun, vivid color, cinematic news-photo look, invented fictional people only, '
+                  'no logos, no readable text',
+  'quick': 'A Walt Disney World guest riding the Skyliner filmed three wild bobcats walking on the path below as her gondola neared the '
+           'Caribbean Beach Resort station, WDW News Today reported on Dec. 17. She was on a FaceTime call and started screaming. The cats '
+           'kept walking. Bobcats are native to Florida and live all over the state.',
+  'body': ['People pay a small fortune to see wild animals at Walt Disney World. There is an entire park for it, with trucks. One guest '
+           'got the deluxe version by looking down.',
+           "She was riding the Disney Skyliner, the resort's gondola system, when three wild bobcats strolled down the walkway underneath "
+           'her. She did what any of us would do. She screamed, on a video call, while somebody on the other end wondered what on earth '
+           'was happening in that gondola.',
+           '## The sighting',
+           'WDW News Today reported on Dec. 17 that the guest posted the video to TikTok under the name @mom.makes.the.magic. Her caption '
+           'explains that she was on FaceTime when the screaming started.',
+           'In the video, the camera tilts down and zooms in on three bobcats heading toward the trees and bushes beside the path. '
+           "According to WDW News Today, she was on the last stretch into the Skyliner station at Disney's Caribbean Beach Resort, coming "
+           'from the direction of the Art of Animation and Pop Century resorts.',
+           'The cats, for their part, appear in no hurry at all. They had the relaxed pace of locals who know which entrance has no line.',
+           '## They may be regulars',
+           "This isn't the first report of a bobcat on that beat. In November, a Reddit user posted photos of one below the gondolas, and "
+           'another commenter said they had spotted a bobcat in the same area in August.',
+           'Disney Fanatic, which also covered the video, rounded up other resort wildlife that guests say they have seen: deer from the '
+           'Monorail, rabbits at EPCOT, armadillos, and a snake at Blizzard Beach. None of them are on the payroll.',
+           '## So what is a bobcat doing at Disney?',
+           'Living there, more or less. The Florida Fish and Wildlife Conservation Commission says bobcats are found throughout the state, '
+           'in deep forest, swamps and hammocks. Thick patches of saw palmetto and shrubs are where they like to den and rest.',
+           "They're about twice the size of a house cat. In rural areas a bobcat may cover five or six square miles, the FWC says, while "
+           'in cities and suburbs the range shrinks to about one or two.',
+           'They mostly hunt at night. But the FWC notes they sleep only two or three hours at a time, so seeing one in the daytime is not '
+           'all that strange. Seeing three at once, from a gondola, during a phone call, is still a very good day.',
+           '## If you spot one',
+           "Look, film, scream if you must, and keep your distance. Disney Fanatic's advice is to never approach, feed or touch wild "
+           'animals, and to tell a cast member if one turns up in a guest area. That includes the ones that look like something from the '
+           'gift shop.',
+           '## Plan your bobcat commute',
+           'If you want to try your luck from the air, check the calendar. The Skyliner is set to close for refurbishment from Jan. 24 '
+           'through Jan. 30, 2027, with free buses filling in, according to WDW News Today.',
+           'The bobcats have not announced any closure dates. They were here before the gondolas, and judging by that walk, they know it.'],
+  'sources': [('WDW News Today', 'https://wdwnt.com/2026/12/video-guests-spots-bobcats-while-riding-the-skyliner-at-walt-disney-world/'),
+              ('Disney Fanatic',
+               'https://www.disneyfanatic.com/guest-spots-three-bobcats-from-the-disney-skyliner-a-reminder-that-florida-wildlife-still-calls-disney-world-home-el1/'),
+              ('Florida Fish and Wildlife Conservation Commission', 'https://myfwc.com/wildlifehabitats/profiles/mammals/land/bobcat/')],
+  'source_name': 'WDW News Today',
+  'source_url': 'https://wdwnt.com/2026/12/video-guests-spots-bobcats-while-riding-the-skyliner-at-walt-disney-world/'},
+ {'slug': 'kentucky-man-tracking-device-game-warden-truck-glasgow',
+  'title': "Kentucky Man Accused of Putting a Tracking Device on a Game Warden's Patrol Vehicle",
+  'dek': "Tracking is usually the warden's job. Officers say somebody tried to flip the script, one patrol vehicle at a time.",
+  'category': 'Across America',
+  'state': 'Kentucky',
+  'location': 'Glasgow, Kentucky',
+  'date': '2026-12-21',
+  'emoji': '📡',
+  'color': '#3f6212',
+  'image_prompt': 'Photorealistic, over-the-top dusk scene on a misty wooded back road: a fictional man in full camouflage and a leafy '
+                  'ghillie hood crawling on his belly under the bumper of a muddy unmarked green patrol truck, holding a comically large '
+                  'blinking gadget with a glowing red light, while a fictional game warden in a plain olive uniform stands right behind '
+                  'him with folded arms and a raised eyebrow, a curious whitetail buck watching from the tree line, cinematic news-photo '
+                  'look, invented fictional people only, no logos, no readable text',
+  'quick': 'A 58-year-old Glasgow, Kentucky, man is charged with first-degree stalking and unlawful use of a tracking device after a '
+           "tracker was found on a game warden's patrol vehicle in December 2025, FOX 17 Nashville reported. Kentucky Fish and Wildlife "
+           'announced the arrest on Friday, Dec. 18. He was released on a $2,500 bond and is due in court Jan. 20.',
+  'body': ['There is an order to these things. The deer leaves tracks. The hunter follows the deer. The game warden keeps an eye on the '
+           'hunter. Everyone knows their place in line.',
+           'In Barren County, Kentucky, officers say somebody cut to the front and started following the warden.',
+           '## The gadget',
+           "A tracking device was found on a Kentucky game warden's patrol vehicle in December 2025, according to FOX 17 Nashville. WCLU "
+           'Radio, citing a uniform citation, reported that the Kentucky Department of Fish and Wildlife Resources opened its '
+           'investigation on Dec. 4.',
+           'None of the reports say what kind of device it was, exactly where on the vehicle it had been tucked, or who spotted it. We do '
+           "know it was attached to a vehicle driven by a person whose whole career is noticing things that don't belong in the woods.",
+           '## A year later, a knock',
+           'The case took its time. On Friday morning, Dec. 18, Kentucky Fish and Wildlife Law Enforcement announced that game wardens had '
+           'served an arrest warrant on a 58-year-old Glasgow man. Montana Outdoor reported that five wardens took part.',
+           'Five. If you are ever tempted to monitor the location of a game warden, please consider the possibility of learning the '
+           'location of five of them at once.',
+           '## The charges',
+           'He is charged with first-degree stalking and unlawful use of a tracking device. Montana Outdoor reported that the stalking '
+           'count is a Class D felony in Kentucky.',
+           "The reports don't include a motive or any statement from the man or an attorney, so we can't tell you why anyone would want to "
+           'know where a game warden was at all times. We trust you to sit quietly with that question.',
+           '## A note from Florida',
+           'Down here, wildlife officers spend their days with gators, pythons and people selling lizards out of their trunks. We have '
+           'seen a man on a jet ski tell one of them "Bye!" and gun it. But putting a gadget on the truck itself? Kentucky, that is a new '
+           'one, and we are a little impressed and very concerned.',
+           '## What happens next',
+           'He was released on a $2,500 bond, FOX 17 reported, and has a court date of Jan. 20, 2027. The charges are only accusations, '
+           'and he is presumed innocent unless proven guilty.',
+           'Until then, let the record show that the natural order has been restored in Barren County. The deer are ahead of the hunters, '
+           'the wardens are behind the hunters, and nobody is supposed to be behind the wardens.'],
+  'sources': [('FOX 17 Nashville',
+               'https://fox17.com/news/local/arrest-made-after-tracking-device-placed-on-kentucky-game-wardens-patrol-vehicle'),
+              ('WCLU Radio', 'https://www.wcluradio.com/2026/12/18/glasgow-man-charged-with-tracking-game-warden/'),
+              ('Montana Outdoor',
+               'https://www.montanaoutdoor.com/2026/12/not-your-average-wildlife-tracking-operation-for-a-glasgow-ky-man/')],
+  'source_name': 'FOX 17 Nashville',
+  'source_url': 'https://fox17.com/news/local/arrest-made-after-tracking-device-placed-on-kentucky-game-wardens-patrol-vehicle'},
+ {'slug': 'california-sea-lion-byron-highway-couch-sandhill',
+  'title': 'California Sea Lion Shuts Down a Highway Before Dawn, Then Stretches Out on a Couch',
+  'dek': 'He was about 3½ miles from the nearest water. The couch was red, it was outside, and it was apparently perfect.',
+  'category': 'Across America',
+  'state': 'California',
+  'location': 'Byron, California',
+  'date': '2026-12-21',
+  'emoji': '🦭',
+  'color': '#1d4ed8',
+  'image_prompt': 'Photorealistic, over-the-top pre-dawn scene in a rural California front yard: an enormous glossy sea lion sprawled like '
+                  'a king across a battered red couch on the lawn, chin up and eyes blissfully closed, flippers draped over the armrest, '
+                  'two fictional highway patrol officers standing nearby scratching their heads in the glow of red and blue lights, a line '
+                  'of stopped cars with headlights on the dark two-lane road behind them, light fog, cinematic detail, cinematic '
+                  'news-photo look, invented fictional people only, no logos, no readable text',
+  'quick': 'A California sea lion was reported walking along Byron Highway in Contra Costa County at about 4:38 a.m. on Thursday, Dec. 17, '
+           'roughly 3½ miles from the nearest waterway, the Sacramento Bee reported. The road closed for less than an hour while officers '
+           'herded him into a yard, where he settled onto a couch. Rescuers named him Sandhill and took him to the Marine Mammal Center in '
+           'Sausalito.',
+  'body': ["Everybody has had a night like this. You're a long way from home, you've been walking on the shoulder of a highway since who "
+           "knows when, and then, like a vision, there it is on somebody's lawn. A couch.",
+           'The difference is that this particular traveler was a sea lion.',
+           '## 4:38 a.m., Byron Highway',
+           "Drivers in unincorporated Byron, in Northern California's Contra Costa County, reported the animal walking along the shoulder "
+           'at about 4:38 a.m. on Thursday, Dec. 17, the Sacramento Bee reported, citing the California Highway Patrol.',
+           'Then he moved into the traffic lanes, and the highway closed for a little under an hour. Officers put the nearest waterway at '
+           "roughly 3½ miles away. Sea lions aren't built for a 5K, but nobody had told him.",
+           '## The couch',
+           'Officers herded him off the road and into the yard of a nearby home. In the yard was a discarded red couch. The sea lion '
+           "looked at the couch. The couch, presumably, looked like the best thing he'd seen all night.",
+           'The CHP posted photos of him lounging on it. The agency said he "appeared uninjured and unbothered," HeyDay News reported, '
+           'which is also how we would like to be described at every family holiday.',
+           '## Meet Sandhill',
+           'Rescuers from the Marine Mammal Center named him Sandhill, loaded him up and drove him to their hospital in Sausalito, about '
+           'two hours away. The whole response took around six hours, a center spokesperson told HeyDay News.',
+           'He is an adult male. The California Post, citing the center, put him at about 330 pounds, though other outlets gave very '
+           'different numbers. Nobody asked the couch.',
+           "## How's he doing?",
+           'A Friday exam found him moderately underweight and dehydrated but not injured, according to HeyDay News. He was given fluids, '
+           'stayed alert and was eating herring. Lab results were still pending.',
+           'Nobody knows exactly where his walk began. The center pointed to canals and waterways around Discovery Bay, and HeyDay News '
+           'noted that sightings of male sea lions in the Sacramento-San Joaquin Delta have become more common over the past two decades.',
+           '## What to do if one shows up on your patio furniture',
+           'Admire from afar. Sea lions are protected under federal law, and even a sleepy one is a large wild animal with teeth. Call '
+           'your local marine mammal rescue group and let the professionals negotiate.',
+           '## A word from Florida',
+           "We have to respect it. Our state has gators on doormats and iguanas falling out of trees, but we can't recall one of them "
+           'picking out furniture.',
+           "Get well soon, Sandhill. When you're ready to head back to sea, take the canal. And if anyone in Byron is missing a buyer for "
+           'a used red couch, it now comes with a celebrity endorsement.'],
+  'sources': [('The Sacramento Bee via Yahoo News', 'https://www.yahoo.com/news/articles/sea-lion-shuts-down-california-202657134.html'),
+              ('HeyDay News', 'https://heyday.news/articles/byron-highway-sea-lion-sandhill-underweight-dehydrated-525f564e'),
+              ('California Post via Yahoo News', 'https://www.yahoo.com/news/articles/bizarre-moment-massive-sea-lion-162538376.html')],
+  'source_name': 'The Sacramento Bee via Yahoo News',
+  'source_url': 'https://www.yahoo.com/news/articles/sea-lion-shuts-down-california-202657134.html'},
 {'slug': 'g20-escort-10-police-harleys-crash-florida-turnpike-fhp-blames-road',
  'title': "Ten Police Harleys Go Down on Florida's Turnpike During a G20 Escort. FHP Says the Road Did It",
  'dek': 'Five riders were treated for non-life-threatening injuries. The prime suspect, per FHP: rain-soaked debris and a mystery slick.',

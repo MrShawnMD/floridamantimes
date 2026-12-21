@@ -45,6 +45,44 @@ AREAS = [
 # describes it. Stock and prices change, so say "check your local menu". Paid picks: "sponsored": True (labeled).
 # Newest week first. Never post these to Facebook/Instagram/TikTok (Meta and TikTok ban cannabis promotion).
 STRAIN_WEEKS = [
+{'week': '2026-12-21',
+  'title': 'Strains of the Week: A Nine-Pound Hammer, a Silver Haze and a Cap Junky Walk Into a Dispensary',
+  'intro': "Three picks pulled off Florida menus this week, one from each team. We don't smoke-test anything and we don't make medical "
+           'promises; we just read the menus so you have something to ask about at the counter. Card holders only. Stock and prices change '
+           'daily, so check your local menu.',
+  'picks': [{'type': 'Sativa',
+             'name': 'Super Silver Haze',
+             'brand': 'Modern Flower',
+             'dispensary': 'Trulieve (Sarasota)',
+             'form': '1000mg "Sauz" product (check the menu for format)',
+             'thc': '76% THC on the listed product',
+             'lineage': 'Listed as a sativa',
+             'notes': 'Listed at $25, down from $80, at Trulieve in Sarasota on menus read Dec. 16-18. Silver Haze is also what you call '
+                      "Siesta Key's parking lot on a Saturday in season.",
+             'link': 'https://www.jointcommerce.com/dispensaries/state/florida/sarasota',
+             'source': 'JointCommerce live-menu tracker (menus read Dec. 16-18, 2026)'},
+            {'type': 'Indica',
+             'name': '9lb Hammer',
+             'brand': 'Trulieve',
+             'dispensary': 'Trulieve',
+             'form': '3.5g whole flower',
+             'thc': 'Not listed on the product page; check the label',
+             'lineage': "Jack the Ripper × GooBerry × Hell's OG",
+             'notes': 'Trulieve lists it at $20, down from $35, and describes grape, lime and earthy notes, with myrcene, caryophyllene '
+                      'and alpha-pinene as the terpenes. Not available in the tool aisle, no matter how you ask.',
+             'link': 'https://www.trulieve.com/product/trulieve-9lb-hammer-whole-flower-18329',
+             'source': 'Trulieve product page (checked Dec. 21, 2026)'},
+            {'type': 'Hybrid',
+             'name': 'Cap Junky',
+             'brand': 'Grassroots',
+             'dispensary': 'Curaleaf (Tallahassee)',
+             'form': '3.5g smalls',
+             'thc': '31.3% THC on the listed product',
+             'lineage': 'Cataloged as a hybrid by AllBud; the store menu shows no lineage',
+             'notes': 'Listed at $28, down from $50, on the Curaleaf Tallahassee menu. The name also describes every Florida dad with 40 '
+                      'fishing hats and one head.',
+             'link': 'https://weedmaps.com/dispensaries/curaleaf-tallahassee/menu/grassroots-durban-nights-whole-flower-3-5g',
+             'source': 'Weedmaps live menu, Curaleaf Tallahassee (checked Dec. 21, 2026)'}]},
 {'week': '2026-12-14',
  'title': 'Strains of the Week: A Road Warrior, Some Wild Garlic and a Blue Lobster Walk Into a Dispensary',
  'intro': "Three picks pulled off live Florida menus this week, one from each team. We don't smoke-test anything and we don't make medical promises; "

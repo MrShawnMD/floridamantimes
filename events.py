@@ -6,6 +6,17 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2027-03-13',
+  'end': '2027-03-21',
+  'name': 'The Great Imaginarium: A Fantasy Festival (first year)',
+  'city': 'Myakka City (Woods of Mallaranny)',
+  'emoji': '🧙',
+  'tags': ['Fantasy', 'Costumes', 'Only in Florida'],
+  'blurb': 'The Sarasota Medieval Fair crew is turning its woods into four realms: Arthurian, Villains, Shire and Storybook, with '
+           'wandering wizards, pirates and quests. Finally, a place where your cape is underdressed.',
+  'link': 'https://thegreatimaginarium.com/',
+  'confirmed': True,
+  'date_note': 'Two weekends only: March 13-14 and 20-21, 2027, 10 a.m.-5:30 p.m., rain or shine. Tickets listed as coming soon.'},
 {'start': '2027-02-04',
  'end': '2027-02-08',
  'name': 'VanFest Liftoff 2027',

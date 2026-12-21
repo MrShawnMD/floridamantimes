@@ -7,6 +7,76 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-19',
+  'place': 'Largo',
+  'county': 'Pinellas',
+  'emoji': '🍜',
+  'headline': "She broke down the front door, deputies say. They found her on the couch with the homeowner's ramen.",
+  'blurb': 'An arrest affidavit says the 28-year-old kicked in the door around 6:30 a.m. while the homeowner was inside yelling at her to '
+           'leave, then raided the fridge, WTSP reported. She is presumed innocent.',
+  'charge': 'Burglary of an occupied dwelling',
+  'source_name': 'WTSP 10 Tampa Bay via Yahoo News',
+  'source_url': 'https://www.yahoo.com/news/articles/woman-breaks-largo-house-eats-210012744.html',
+  'story': 'largo-woman-breaks-in-front-door-eats-ramen-on-couch'},
+ {'date': '2026-12-18',
+  'place': 'DeLand',
+  'county': 'Volusia',
+  'emoji': '🏃',
+  'headline': 'Arrested, handcuffed, standing next to the patrol car. Then she ran, and it took a helicopter and about two hours to finish '
+              'the arrest.',
+  'blurb': 'DeLand police say the 23-year-old, wanted on warrants, bolted along U.S. 92 near Kepler Road on Friday night with the cuffs '
+           "still on. Officers and the Volusia Sheriff's Air One found her inside the search area. She is presumed innocent.",
+  'charge': 'Battery on a person 65 or older; two counts of failure to appear',
+  'source_name': 'WFTV Channel 9',
+  'source_url': 'https://www.wftv.com/news/local/deland-woman-recaptured-after-fleeing-handcuffed-police-during-search/C6B6DVV44ZDOLE5IEQM7XWYCP4/',
+  'image_prompt': 'Photorealistic, over-the-top night scene beside a Florida highway: a fictional woman with her hands cuffed behind her '
+                  'back sprinting full speed through tall roadside grass, a police helicopter overhead throwing a blinding spotlight beam '
+                  'across the palms, fictional officers with flashlights jogging far behind, one hat flying off, patrol car lights glowing '
+                  'red and blue in the mist, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
+ {'date': '2026-12-17',
+  'place': 'St. Petersburg',
+  'county': 'Pinellas',
+  'emoji': '🏹',
+  'headline': "The store didn't have what he wanted. Deputies say he ended up threatening one of them with a crossbow, from the back seat "
+              'of a patrol car.',
+  'blurb': 'An affidavit says the 37-year-old yelled at a food store manager, followed her into the parking lot and claimed he had a gun, '
+           "then told a deputy he would shoot him with a crossbow, WTSP reported. The report doesn't mention an actual crossbow being "
+           'found. He is presumed innocent.',
+  'charge': 'Disorderly conduct at a licensed establishment; threatening a public servant',
+  'source_name': 'WTSP 10 Tampa Bay via Yahoo News',
+  'source_url': 'https://www.yahoo.com/news/articles/arrest-affidavit-man-threatened-pinellas-201813083.html',
+  'image_prompt': 'Photorealistic, over-the-top scene outside a small Florida corner store at dusk: a fictional red-faced man in the back '
+                  'seat of a patrol car shouting through the window and miming aiming an invisible medieval crossbow with both hands, a '
+                  'fictional deputy in the front seat staring straight ahead with total calm and a coffee, a fictional store manager '
+                  'peeking out from behind an empty shelf display, neon glow on wet pavement, cinematic news-photo look, invented '
+                  'fictional people only, no logos, no readable text'},
+ {'date': '2026-12-14',
+  'place': 'Orlando',
+  'county': 'Orange',
+  'emoji': '🛒',
+  'headline': "'Tell the police I said hi,' she allegedly told the Target worker she'd pinned with a store scooter. She has now said it "
+              'herself.',
+  'blurb': 'Court records say the 44-year-old left with $419.98 in unpaid goods in June and later fled a traffic stop in a Mercedes with '
+           'no rear bumper. After missing a December court date, she turned herself in. She has pleaded not guilty and is presumed '
+           'innocent.',
+  'charge': 'Felony fleeing and eluding; petit theft; resisting recovery of merchandise (robbery charge dropped)',
+  'source_name': 'Guessing Headlights via NewsBreak',
+  'source_url': 'https://www.newsbreak.com/guessing-headlights-373736147/5078800227190-florida-woman-accused-of-ramming-target-employee-with-mobility-scooter-then-fleeing-deputies-in-mercedes-suv',
+  'story': 'orlando-target-mobility-scooter-tell-the-police-i-said-hi'},
+ {'date': '2026-11-22',
+  'place': 'Titusville',
+  'county': 'Brevard',
+  'emoji': '🎣',
+  'headline': 'Jet ski gets too close to his fishing lines. Police say he answered with a 9mm.',
+  'blurb': 'The 37-year-old told Titusville police the watercraft came at the dock at about 20 mph near the A. Max Brewer Bridge and he '
+           'feared it would come closer. The rider and his mother say he aimed the gun at the rider. He is presumed innocent.',
+  'charge': 'Aggravated assault with a deadly weapon',
+  'source_name': 'Talk of Titusville',
+  'source_url': 'https://talkoftitusville.com/2026/11/24/cape-canaveral-man-arrested-for-allegedly-pointing-gun-at-jet-skier-near-a-max-brewer-bridge/',
+  'image_prompt': 'Photorealistic, over-the-top sunny scene on a Florida causeway fishing dock: a fictional angler in a bucket hat tangled '
+                  'head to toe in his own fishing line, rods bent and flying, waving his arms furiously as a jet ski throws up an enormous '
+                  'wall of spray right beside the dock, pelicans scattering, a tall bridge arching over sparkling blue water behind, no '
+                  'weapons shown, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-18',
  'place': 'Polk County (U.S. 27)',
  'county': 'Polk',

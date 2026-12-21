@@ -7,6 +7,22 @@ Fields: slug, name, place, city, address (optional), emoji, eats (list), blurb, 
 """
 
 EATS = [
+{'name': "Joanie's Blue Crab Cafe",
+  'slug': 'joanies-blue-crab-cafe',
+  'image_prompt': 'Ultra-realistic over-the-top food photo: a paper-lined platter piled with golden fried gator nuggets, crispy frog legs, '
+                  'a crab cake and Indian fry bread with a bowl of chunky swamp cabbage salsa on a worn wooden table on the porch of a '
+                  "weathered old Everglades roadside cafe, sawgrass and cypress behind, a gator's eyes peeking from a roadside canal, "
+                  'blazing sunshine, no people, no logos, no readable text.',
+  'address': '39395 Tamiami Trail E, Ochopee, FL 34141',
+  'place': 'Roadside cafe',
+  'city': 'Ochopee',
+  'emoji': '🦀',
+  'eats': ['Gator nuggets', 'Gator ribs', 'Frog legs', 'Swamp cabbage salsa'],
+  'blurb': 'Order the Swamp Combo and you get gator nuggets, frog legs, a crab cake, Indian fry bread and a salsa made with swamp cabbage '
+           'instead of tomatoes. The building started out as a cattle barn, which may be the least strange thing about lunch here.',
+  'status': 'menu',
+  'source_name': 'Family Vacations US',
+  'source_url': 'https://familyvacationsus.com/why-do-families-keep-lining-up-for-gator-tail-at-joanie-s-blue-crab-cafe-in-ochopee-florida-bb77cb4f/'},
 {'name': "Gator Nuggets at Gatorland's Pearl's Good Eats",
  'slug': 'gatorland-gator-nuggets',
  'image_prompt': 'Ultra-realistic over-the-top food photo: a red plastic basket of golden fried alligator bites with french fries, coleslaw and a '
