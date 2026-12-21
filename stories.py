@@ -12,6 +12,190 @@ Fields:
 """
 
 STORIES = [
+ {'slug': 'tampa-man-fell-asleep-grocery-aisle-after-closing-had-a-drink',
+  'title': 'Florida Man Found in a Closed Tampa Grocery Store Says He Fell Asleep in the Aisle. Then Came the Part About the Drink',
+  'dek': 'The first story had a nap in it. The second one, deputies say, had a beverage and a lot more planning.',
+  'category': 'Florida Man',
+  'location': 'Tampa, Hillsborough County',
+  'date': '2026-12-21',
+  'emoji': '🛒',
+  'color': '#0f766e',
+  'image_prompt': 'Photorealistic, over-the-top midnight scene inside a dark, closed Florida grocery store: a fictional sleepy-eyed man '
+                  'with wild bed hair stepping out from between towering shelves with both hands high in the air, a half-finished drink '
+                  'left sitting on a stack of rice sacks behind him like a nightstand, two fictional deputies with flashlights and one very '
+                  'serious German shepherd staring at him from the end of the aisle, a single overhead light glowing on the polished floor, '
+                  'palm trees and blue patrol lights visible through the front windows, cinematic news-photo look, invented fictional '
+                  'people only, no logos, no readable text',
+  'quick': 'Hillsborough County deputies were called to a closed grocery store on East Fowler Avenue in Tampa around 12:36 a.m. on Sunday, '
+           'Dec. 20. They say a 36-year-old man came out with his hands up and said he had fallen asleep in an aisle, then later admitted '
+           'he stayed until closing and had a drink. He is charged with burglary of an unoccupied structure and possession of a controlled '
+           'substance.',
+  'body': ['We have all hit the wall in a grocery store. You came in for cumin. You are now staring at 14 kinds of rice, and your knees '
+           'would like a word. But most of us make it back to the car.',
+           "According to the Hillsborough County Sheriff's Office, a man found inside a closed Tampa grocery store early Sunday told "
+           "deputies he did not. He said he fell asleep in an aisle, and when he woke up, he couldn't get out.",
+           '## The call',
+           'It was about 12:36 a.m. on Sunday, Dec. 20, when deputies responded to a reported burglary at a store at 1730 East Fowler '
+           'Avenue. Patch identified it as an Apna Bazaar, an international grocery market.',
+           'Deputies went in with a K-9. The man came out with his hands up. Say what you like about the rest of the evening, but that is '
+           'the correct response to a police dog in the dark.',
+           '## Version one: the nap',
+           "The 36-year-old's first account was simple, the sheriff's office said. He had dozed off in an aisle, the store had closed "
+           'around him, and he was stuck.',
+           'CBS12 reported that he also said he was hungry. That does raise a question about falling asleep in a building made entirely of '
+           "food. It's a bit like dying of thirst at Wet 'n Wild.",
+           "On body camera video, WTSP reported, he insisted he hadn't sneaked in. And then he asked the deputies whether he was going to "
+           'jail.',
+           '## Version two: the drink',
+           'The nap did not survive the night. Deputies say he later admitted he had stayed inside until the store closed, and then had a '
+           'drink.',
+           "What kind of drink? The sheriff's office hasn't said. Mango lassi? Guava nectar? The public has a right to know, and so far the "
+           'public has been denied.',
+           "There is also footage. The sheriff's office released store video that shows a person walking the aisles and then a storage "
+           'area, WTSP reported. About 50 minutes later in the released video, the body camera clip shows the surrender.',
+           '## The charges',
+           "He was arrested on two counts: burglary of an unoccupied structure and possession of a controlled substance. Deputies haven't "
+           'publicly said what the substance was.',
+           'If "burglary" sounds odd for a man who may have walked in through the front door during business hours, here is the fine print. '
+           "Florida's law also covers people who enter a place legally and then stay behind in secret, intending to commit an offense "
+           'inside.',
+           'When nobody else is in the building, and there is no weapon or assault, that is a third-degree felony. In Florida, a '
+           'third-degree felony can mean up to five years in prison.',
+           '## The awkward calendar',
+           "The sheriff's office added one more detail. The man was released from Florida State Prison in December 2025, after serving more "
+           "than a year for burglary. That's roughly one trip around the sun, ending in the dry goods section.",
+           '## What happens next',
+           'The case moves to court in Hillsborough County. The reports we read did not list a bond amount or a court date. The charges are '
+           'accusations, and he is presumed innocent unless proven guilty.',
+           'As for the rest of us, a small public service announcement. When the lights flicker and a voice says to bring your final '
+           'purchases to the register, that is not a lullaby.'],
+  'sources': [('Patch (South Tampa)',
+               'https://patch.com/florida/southtampa/man-arrested-after-claiming-he-fell-asleep-inside-tampa-grocery-store-sheriff'),
+              ('WTSP 10 Tampa Bay via Yahoo News', 'https://www.yahoo.com/news/articles/video-man-charged-staying-inside-041528522.html'),
+              ('WWSB ABC7 Sarasota',
+               'https://www.mysuncoast.com/2026/12/21/man-stayed-inside-tampa-grocery-store-after-closing-had-drink-deputies-say/'),
+              ('Florida Statutes 810.02 (burglary)', 'https://flsenate.gov/Laws/Statutes/2026/810.02')],
+  'source_name': 'Patch (South Tampa)',
+  'source_url': 'https://patch.com/florida/southtampa/man-arrested-after-claiming-he-fell-asleep-inside-tampa-grocery-store-sheriff'},
+ {'slug': 'stowaway-owl-oscar-harmony-of-the-seas-port-canaveral',
+  'title': 'A Stowaway Owl Has Been Living on a Florida Cruise Ship Since Before Thanksgiving. The Chef Makes Him Dinner',
+  'dek': 'His name is Oscar. He has a garden, a personal menu and a fan club, and he has never once been to the muster drill.',
+  'category': 'Wild Florida',
+  'location': 'Port Canaveral, Brevard County',
+  'date': '2026-12-21',
+  'emoji': '🦉',
+  'color': '#1d4ed8',
+  'image_prompt': 'Photorealistic, over-the-top evening scene in a lush open-air garden in the middle of a gigantic cruise ship, balconies '
+                  'rising on both sides under a starry sky: one tiny, stern, long-legged burrowing owl with huge yellow eyes standing on a '
+                  'white tablecloth like a VIP guest, a fictional chef in a tall white hat bowing as he presents a silver platter with the '
+                  'lid lifted, a crowd of fictional passengers in tropical shirts and leis holding up phones in awe behind a velvet rope, '
+                  'string lights glowing in the trees, cinematic news-photo look, invented fictional people only, no logos, no readable '
+                  'text',
+  'quick': 'A small owl nicknamed Oscar, believed to be a burrowing owl, has been living in the Central Park garden aboard Royal '
+           "Caribbean's Harmony of the Seas, which sails from Port Canaveral. The cruise line's CEO says the chef prepares him food daily. "
+           'A Florida wildlife rescue team is expected to board and return him to the wild. The ship is due back Wednesday, Dec. 23.',
+  'body': ['Somewhere off the coast of Florida tonight, a bird about nine inches tall is enjoying a longer cruise than you will ever be '
+           'able to afford.',
+           "His name is Oscar. He is an owl. He lives in the garden on Deck 8 of Royal Caribbean's Harmony of the Seas, a ship based at "
+           'Port Canaveral, and he does not appear to have paid for any of it.',
+           '## How to board a cruise ship without a ticket',
+           "Guests and crew first spotted him just before Thanksgiving, Cruise Hive reported. The cruise line's best guess is that he "
+           'hopped on during a Nov. 17 stop in St. Thomas, in the U.S. Virgin Islands, while the ship was on a seven-night trip out of Port '
+           'Canaveral.',
+           'Nobody has proved it. Oscar has declined to clarify.',
+           'He settled in Central Park, an open-air garden in the middle of the ship with real trees. By day he naps in the branches, Royal '
+           'Caribbean Blog reported. By night he patrols the garden. A guest reported seeing him near the park exit around 11:15 p.m. on '
+           'Sunday, which is also when most passengers are out hunting, though generally for pizza.',
+           '## The meal plan',
+           "On Monday, Royal Caribbean International CEO Michael Bayley shared an update from the ship's hotel director, who said Oscar has "
+           "become a celebrity on board. The chef's team prepares a daily owl food service.",
+           'Read that again. Daily. Owl. Food service. People book two years out and still wait in line for an omelet.',
+           'The fans are organized, too. A Facebook group in his honor launched Dec. 14 and already has more than 430 members. Some guests '
+           'have suggested a statue.',
+           "## Why he can't just stay",
+           'Oscar is believed to be a burrowing owl, which is a very Florida thing to be. They stand about nine inches tall and live in '
+           'holes in the ground, and the state lists them as threatened. Florida wildlife officials say you need a permit to possess one.',
+           'They mostly eat insects, plus the odd frog, lizard or small snake. A cruise ship offers 24-hour soft serve and very few '
+           'beetles.',
+           '## He is not the first',
+           'Here is the part that should worry the cruise line. This keeps happening.',
+           'In 2023, a state wildlife biologist caught an owl aboard Symphony of the Seas, using fine nets, in a one-hour window before the '
+           'next guests came on. In early 2025, a pair of burrowing owls rode Allure of the Seas from Miami all the way to Spain. They '
+           'spent months in care there, and a Florida wildlife foundation stepped in to pay for the flight home.',
+           "Those owls were found in the ship's garden as well. A state wildlife expert told WLRN she suspects the little park, towering "
+           'above the port, is what draws them in. As for exactly how they get aboard, she called it "owl discretion."',
+           '## What happens next',
+           'The Florida Wild Rescue Team is expected to come aboard and return Oscar to the wild, Bayley said. The ship is on a four-night '
+           'Bahamas run and is due back at Port Canaveral on Wednesday, Dec. 23, so the handoff may have to wait until then.',
+           'If you spot a burrowing owl on land, the polite thing is to give it space and leave the burrow alone.',
+           "And if you're boarding Harmony of the Seas this week, please be kind to the staff. They are about to lose their favorite guest, "
+           'the only one who never complained about the Wi-Fi.'],
+  'sources': [('Royal Caribbean Blog', 'https://www.royalcaribbeanblog.com/2026/12/21/royal-caribbean-stowaway-owl'),
+              ('Cruise Hive', 'https://www.cruisehive.com/stowaway-owls-royal-caribbean-cruise-vacation-is-set-to-come-to-an-end/228612'),
+              ('WLRN via WUSF', 'https://www.wusf.org/environment/2026-01-02/burrowing-owls-headed-home-miami-hitch-ride-cruise-ship'),
+              ('Florida Fish and Wildlife: burrowing owl', 'https://myfwc.com/wildlifehabitats/profiles/birds/owls/burrowing-owl/')],
+  'source_name': 'Royal Caribbean Blog',
+  'source_url': 'https://www.royalcaribbeanblog.com/2026/12/21/royal-caribbean-stowaway-owl'},
+ {'slug': 'washington-chimpanzee-george-escapes-sanctuary-crosses-highway-walks-back',
+  'title': 'Washington Chimpanzee Slips Past Two Electric Fences, Crosses a Highway, Then Walks Himself Back Home',
+  'dek': 'George is the youngest and most adventurous chimp at the sanctuary. On Saturday he added "pedestrian" to the list.',
+  'category': 'Across America',
+  'state': 'Washington',
+  'location': 'Cle Elum, Washington',
+  'date': '2026-12-21',
+  'emoji': '🐒',
+  'color': '#166534',
+  'image_prompt': 'Photorealistic, over-the-top winter scene on a two-lane mountain highway in the Pacific Northwest: a confident young '
+                  'adult chimpanzee strolling upright across the crosswalk-free road like a commuter, one hand raised to stop traffic, a '
+                  'line of pickup trucks with stunned fictional drivers leaning out of their windows, a fictional sanctuary caregiver in a '
+                  'fleece jacket on the far shoulder holding out a banana with a pleading smile, a fictional state trooper with his hat '
+                  'pushed back in disbelief, snowy evergreen hills and golden light behind them, cinematic news-photo look, invented '
+                  'fictional people only, no logos, no readable text',
+  'quick': 'A chimpanzee named George got past a double electric fence at Chimpanzee Sanctuary Northwest in Cle Elum, Washington, on '
+           "Saturday, Dec. 19, and walked across Highway 10, the Kittitas County Sheriff's Office said. Staff prepared to sedate him, but "
+           'he returned with a caregiver without incident. Nobody was hurt. The sanctuary is reviewing security video to work out how he '
+           'did it.',
+  'body': ['Florida would like to formally acknowledge the state of Washington. We have had gators on porches, boas in checkout lanes and a '
+           'taxidermy bobcat full of meth. We have not, this week, had a chimpanzee cross a state highway on foot.',
+           "His name is George. On Saturday, he left home, had a look around and came back. Total damage: one sanctuary's nerves.",
+           '## The great outdoors',
+           'George lives at Chimpanzee Sanctuary Northwest in Cle Elum, in the hills east of Seattle. His habitat is wrapped in not one but '
+           'two electric fences.',
+           "According to the Kittitas County Sheriff's Office, he got past both on Saturday, Dec. 19, left the property and walked across "
+           'Highway 10.',
+           "The sanctuary called for help, and sheriff's deputies and Washington State Patrol troopers headed over. Somewhere in there, a "
+           'dispatcher got to say the word "chimpanzee" on a Saturday shift. That is a career highlight.',
+           '## The return',
+           "Sanctuary staff followed their escape plan, which included getting ready to sedate him if they had to. They didn't have to.",
+           'George walked back with a caregiver, without incident, officials said. No chase. No net. He simply concluded his errand.',
+           'The sanctuary said he was safe, unhurt and back indoors, and that nobody was injured or in immediate danger.',
+           '## The chimp with a past',
+           "It's hard to blame George for being curious. He spent about 13 years at a roadside zoo in Oregon, for most of that time with "
+           'one elderly chimp as his only company, World Animal News reported. Authorities raided the place in May 2025, and it has since '
+           'shut down.',
+           'He was the first animal taken out, and he has been making up for lost time since: climbing, building nests and wrestling with '
+           'the other males.',
+           'Co-director Diana Goodrich described him to the Daily Record as the youngest and most adventurous chimp at the sanctuary. That '
+           'now reads less like a compliment and more like a warning label.',
+           '## The mystery',
+           'The sanctuary finished its first electric-fence habitat in 2011. In all the years since, it says, no chimpanzee had ever gotten '
+           'past both fences.',
+           'So how did he do it? Nobody has said yet. Staff are going through security video to find out and to keep it from happening '
+           'again.',
+           '"We\'re grateful George is safe," Goodrich told the paper.',
+           '## The Florida perspective',
+           "Regular readers may remember Roger, the Fort Pierce chimp who got a pacemaker. So to recap the season: Florida's "
+           "chimp got cardiac care, and Washington's gave everyone around him a reason to need it.",
+           "George is home. The fence is under review. And somewhere on Highway 10 there's a driver telling a story at Christmas dinner "
+           'that absolutely nobody at the table believes.'],
+  'sources': [('Daily Record (Ellensburg)',
+               'https://www.dailyrecordnews.com/breakingnews/escaped-chimp-safe-after-crossing-highway-10/article_934f6bbf-0569-41e5-9a5a-50c9dbb092c3.html'),
+              ('NonStop Local',
+               'https://www.nbcrightnow.com/news/chimpanzee-safely-returns-to-sanctuary-after-brief-escape-from-chimpanzee-sanctuary-northwest/article_a3a87943-84fd-4b61-84a8-352232a4a69d.html'),
+              ('World Animal News',
+               'https://worldanimalnews.com/2025/10/15/from-isolation-to-freedom-chimpanzee-george-begins-a-new-life-at-washington-sanctuary/')],
+  'source_name': 'Daily Record (Ellensburg)',
+  'source_url': 'https://www.dailyrecordnews.com/breakingnews/escaped-chimp-safe-after-crossing-highway-10/article_934f6bbf-0569-41e5-9a5a-50c9dbb092c3.html'},
 {'slug': 'largo-woman-breaks-in-front-door-eats-ramen-on-couch',
   'title': "Florida Woman Accused of Breaking Down a Largo Front Door, Then Eating the Homeowner's Ramen on the Couch",
   'dek': 'The homeowner was in her room yelling at the intruder to leave. Deputies say the intruder made it to the noodles.',

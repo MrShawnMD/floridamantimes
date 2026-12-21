@@ -7,6 +7,48 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+ {'date': '2026-12-20',
+  'place': 'Tampa',
+  'county': 'Hillsborough',
+  'emoji': '🛒',
+  'headline': 'He said he fell asleep in the grocery aisle and got locked in. Deputies say the nap was followed by a drink.',
+  'blurb': 'Deputies with a K-9 found the 36-year-old inside a closed store on East Fowler Avenue around 12:36 a.m. They say he later '
+           'admitted he stayed until closing, then had a drink. He is presumed innocent.',
+  'charge': 'Burglary of an unoccupied structure; possession of a controlled substance',
+  'source_name': 'Patch (South Tampa)',
+  'source_url': 'https://patch.com/florida/southtampa/man-arrested-after-claiming-he-fell-asleep-inside-tampa-grocery-store-sheriff',
+  'story': 'tampa-man-fell-asleep-grocery-aisle-after-closing-had-a-drink'},
+ {'date': '2026-12-20',
+  'place': 'Port Charlotte',
+  'county': 'Charlotte',
+  'emoji': '🏁',
+  'headline': 'Clocked at up to 126 mph in a 50, two drivers were asked why. Both reached for the same word: "stupid."',
+  'blurb': 'A Charlotte County deputy says a black Camaro and an orange Challenger were racing side by side down a busy Tamiami Trail just '
+           'after 8:30 p.m. Sunday. The drivers, a woman of 29 and a man of 39, are presumed innocent.',
+  'charge': 'Racing on a highway; driving 100 mph or more in a way that threatens people or property ("super speeder" law), for each driver',
+  'source_name': "Charlotte County Sheriff's Office",
+  'source_url': 'https://ccsoblog.org/2026/12/21/two-super-speeders-arrested-after-street-race/',
+  'image_prompt': 'Photorealistic, over-the-top night scene on a palm-lined Florida highway: one black and one orange unbranded muscle car '
+                  'stopped nose to nose on the shoulder with smoke curling off the tires, a fictional woman and a fictional man standing '
+                  'beside them with matching sheepish shrugs and hands on their foreheads, a fictional deputy between them holding a '
+                  "smoking radar gun at arm's length, holiday lights wrapped around the palms and a long line of slow snowbird traffic "
+                  'crawling past, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
+ {'date': '2026-12-20',
+  'place': 'Davenport',
+  'county': 'Polk',
+  'emoji': '🚗',
+  'headline': "The deputies wanted the car's owner, whose license was suspended. The driver wasn't the owner. His license was suspended "
+              'too.',
+  'blurb': 'The 20-year-old works at a state juvenile detention center in Clearwater, the Polk sheriff says. Deputies say marijuana was '
+           'sitting in the passenger door handle and that he admitted knowing about his license. He is presumed innocent.',
+  'charge': 'Possession of cannabis; possession of drug paraphernalia; driving with a suspended license',
+  'source_name': 'Tampa Free Press',
+  'source_url': 'https://www.tampafp.com/florida-juvenile-justice-officer-arrested-after-polk-county-deputies-spot-marijuana-in-car-door-handle/',
+  'image_prompt': 'Photorealistic, over-the-top bright Florida morning traffic stop beside a palm-lined suburban road: a fictional young '
+                  'man in a plain polo shirt slumped behind the wheel of an unbranded gray sedan with a hand over his eyes, a fictional '
+                  'deputy leaning in and pointing with exaggerated amazement at the passenger door handle glowing in a beam of sunlight, a '
+                  'second fictional deputy scratching his head over two blank license cards, one in each hand, an unimpressed sandhill '
+                  'crane watching from the grass, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-19',
   'place': 'Largo',
   'county': 'Pinellas',
