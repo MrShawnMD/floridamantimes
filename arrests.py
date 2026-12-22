@@ -7,6 +7,61 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+ {'date': '2026-12-21',
+ 'place': 'Fort Lauderdale',
+ 'county': 'Broward',
+ 'emoji': '🔮',
+ 'headline': 'Police say the "spirits" only took cash, 43 payments and about $88,800 of it. The psychic\'s assistant was the psychic.',
+ 'blurb': 'Fort Lauderdale police say a TikTok "spiritual cleansing" that began at $635 turned into 10 months of payments, and that '
+          '"Christine" never existed. The 36-year-old surrendered Monday and is presumed innocent.',
+ 'charge': 'Organized fraud, $50,000 or more',
+ 'source_name': 'CBS Miami',
+ 'source_url': 'https://www.cbsnews.com/miami/news/fort-lauderdale-tiktok-psychic-scam-negative-spirits-fraud/',
+ 'story': 'fort-lauderdale-tiktok-psychic-negative-spirits-88800-scam'},
+ {'date': '2026-12-20',
+ 'place': 'Winter Haven',
+ 'county': 'Polk',
+ 'emoji': '🪨',
+ 'headline': 'The neighbors argued over a rock in the shared yard. Police say the rock went through a window, then the guns came out.',
+ 'blurb': 'Winter Haven police say a 24-year-old woman viewed the shared green space on Lake Silver Drive as "her yard," threw a rock at '
+          "the neighbors' window, and then she and a 24-year-old man threatened them with guns Sunday morning. Both are presumed innocent.",
+ 'charge': 'Aggravated assault with a deadly weapon (each); the man also faces criminal mischief',
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/winter-haven-couple-charged-with-assault-after-allegedly-threatening-over-rock',
+ 'image_prompt': 'Photorealistic, over-the-top sunny Sunday morning outside a small multi-unit Florida home with a shared patch of lawn: '
+                 'one ordinary gray landscaping rock sitting alone in the grass under a dramatic spotlight beam of sunlight, two groups of '
+                 'fictional neighbors glaring at each other from their doorways on either side of it, a cracked window in the background, '
+                 'a palm tree and a lake glinting behind the building, cinematic news-photo look, no weapons shown, invented fictional '
+                 'people only, no logos, no readable text'},
+ {'date': '2026-12-20',
+ 'place': 'Bunnell',
+ 'county': 'Flagler',
+ 'emoji': '🪳',
+ 'headline': 'Deputies opened the camper door to check on a fight. Deputies say they were greeted by a flying can of bug spray.',
+ 'blurb': 'Flagler County deputies say the 59-year-old yelled at them to leave, threw an insecticide can at them, then screamed and pulled '
+          'away while being handcuffed. Sheriff Rick Staly promised anyone who tries it "a trip to the Green Roof Inn." She is presumed '
+          'innocent.',
+ 'charge': 'Battery on a person 65 or older; aggravated assault on a law enforcement officer; resisting an officer with violence',
+ 'source_name': 'WFTV 9 Orlando',
+ 'source_url': 'https://www.wftv.com/news/local/bunnell-woman-arrested-after-allegedly-throwing-insecticide-deputies-during-camper-disturbance/TZVT2XXCWRHXVN7BP7NV75J4NM/',
+ 'image_prompt': 'Photorealistic, over-the-top night scene at an old camper trailer parked among pine trees on a rural North Florida road: '
+                 'a generic unlabeled can of bug spray tumbling through the air in slow motion out of the camper door, two fictional '
+                 'deputies ducking with exaggerated wide eyes, flashlight beams crossing, moths swirling in the porch light, cinematic '
+                 'news-photo look, invented fictional people only, no logos, no readable text'},
+ {'date': '2026-12-11',
+ 'place': 'Daytona Beach',
+ 'county': 'Volusia',
+ 'emoji': '📦',
+ 'headline': 'Police say a 911 caller spotted a car swerving and running red lights at 1:30 a.m. It was out delivering Christmas packages.',
+ 'blurb': 'Daytona Beach police say the 47-year-old Amazon delivery driver failed a field sobriety test and had a straw with white residue '
+          'in the vehicle. Officers rescued the packages bound for Geneva and Mims and sent them back to Amazon. She is presumed innocent.',
+ 'charge': 'DUI; possession of cocaine; possession of drug paraphernalia',
+ 'source_name': 'FOX 35 Orlando',
+ 'source_url': 'https://www.fox35orlando.com/news/amazon-delivery-driver-arrested-dui-cocaine-charges-daytona-beach',
+ 'image_prompt': 'Photorealistic, over-the-top late-night Daytona Beach traffic stop under neon motel lights: a plain unmarked delivery '
+                 'car stuffed to the roof with cardboard boxes wearing holiday bows, a few boxes spilling onto the road, fictional police '
+                 'officers carefully carrying stacks of packages to safety like rescued puppies, a red traffic light glowing overhead and '
+                 'palm trees swaying, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
  {'date': '2026-12-20',
   'place': 'Tampa',
   'county': 'Hillsborough',

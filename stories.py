@@ -12,6 +12,71 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'fort-lauderdale-tiktok-psychic-negative-spirits-88800-scam',
+ 'title': "Florida Woman Accused of a TikTok Psychic Scam Where the 'Spirits' Wanted Cash: $88,800",
+ 'dek': 'It started as a $635 spiritual cleansing. Police say the spirits kept asking for more, and only took Western Union.',
+ 'category': 'Florida Woman',
+ 'location': 'Fort Lauderdale, Broward County',
+ 'date': '2026-12-22',
+ 'emoji': '🔮',
+ 'color': '#6d28d9',
+ 'image_prompt': 'Photorealistic, over-the-top night scene in a dim South Florida apartment lit purple and green: a glowing crystal ball '
+                 'on a cluttered table sprouting a tornado of floating cash bills that swirl up toward the ceiling like ghosts, '
+                 'cartoonishly translucent spirit shapes reaching greedily for the money, a ring light and a smartphone on a tripod set up '
+                 'for a live stream, a fictional fortune teller in a sequined head scarf holding up a money-transfer envelope with a sly '
+                 'grin, stacks of candles and tarot-style cards with blank faces, palm fronds visible through a rain-streaked window, '
+                 'cinematic tabloid-photo look, invented fictional person only, no logos, no readable text',
+ 'quick': 'A 36-year-old Fort Lauderdale woman is charged with organized fraud after police say she talked a woman into sending about '
+          '$88,800 over 10 months for a spiritual cleansing that started on TikTok, CBS Miami reported. Police say the victim was told the '
+          'negative spirits were attracted to money and cash. The woman surrendered Monday at the Broward County Main Jail and was held '
+          'without bond.',
+ 'body': ['Every Florida psychic eventually faces the same tough question. Not "what does the future hold?" More like: "Why do the spirits '
+          'need it in cash?"',
+          'Fort Lauderdale police say they finally got an answer to that one, and it came with 500 pages of text messages.',
+          '## How it started',
+          'According to a probable cause affidavit cited by CBS Miami, the victim reached out on July 20, 2024, to a TikTok account where '
+          'a woman named "Christine" advertised psychic services. The victim wanted a reading and some spiritual help with her '
+          'relationship.',
+          'She first agreed to pay $635 for a spiritual cleansing. The promise, investigators said, was that it would rid her of negative '
+          'spirits and fix things with her husband.',
+          'Then the chat moved off TikTok and onto text messages. That is where, police say, a new character entered the story: '
+          '"Christine\'s assistant."',
+          '## The spirits have expensive taste',
+          'Here is the part that should set off alarms in any Florida household. Police say the victim was told to send more money to help '
+          'lure the spirits, because the spirits were attracted to money and cash.',
+          'Investigators say the assistant built an elaborate story about performing spells, prayers and other spiritual work on the '
+          "victim's behalf. The payments kept coming. Over 10 months, the affidavit says, the victim made 43 payments totaling about "
+          '$88,800, sent through Western Union or MoneyGram.',
+          'For scale, that is a lot of Publix subs. It is also, by our math, the most expensive cleansing in the history of the state, and '
+          'Florida has a lot of pressure washers.',
+          'The money, police say, was always going to come back. The assistant repeatedly promised to return it. The victim never got any '
+          'of it back.',
+          '## Christine, we hardly knew ye',
+          "Detectives with the Fort Lauderdale Police Department's Economic Crimes Unit say both phone numbers used to talk to the victim "
+          'were linked to the same 36-year-old Fort Lauderdale woman. They also say they found no evidence that anyone named Christine '
+          'ever existed.',
+          'In other words, police believe the psychic and her assistant were the same person. That is a staffing model, we have to admit, '
+          'with very low overhead.',
+          'Investigators said they reviewed more than 500 pages of printed text messages, including 255 sent by the suspect about '
+          'payments, reasons for needing more money, ways to hide why the money was being sent, and promises to pay it back.',
+          '## How it ended',
+          'On Aug. 11, 2026, the victim gave police a sworn statement and said she wanted to press charges, CBS Miami reported. She picked '
+          'the suspect out of a photo lineup as the woman she had seen on TikTok Live and on numerous FaceTime calls.',
+          'More than a month later, the suspect surrendered Monday afternoon at the Broward County Main Jail on a warrant for organized '
+          'fraud involving $50,000 or more, according to court records. She was booked without bond, pending a court hearing.',
+          '## What the charge means',
+          'Under Florida law, organized fraud is a scheme to defraud someone and get property from it. When the total reaches $50,000 or '
+          'more, it is a first-degree felony, the most serious grade below a capital or life felony, and it can carry up to 30 years in '
+          'prison.',
+          'A quick public service note, free of charge: no real spirit, positive or negative, has ever asked for a MoneyGram. If one does, '
+          'that is not a spirit. That is a scam, and the Fort Lauderdale police would like a word.',
+          'The suspect is presumed innocent until proven guilty in court. As for the spirits, investigators did not say where they spent '
+          'the money. Our guess is somewhere with no receipts.'],
+ 'sources': [('CBS Miami', 'https://www.cbsnews.com/miami/news/fort-lauderdale-tiktok-psychic-scam-negative-spirits-fraud/'),
+             ('Florida Statutes, s. 817.034 (organized fraud)',
+              'http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0800-0899/0817/Sections/0817.034.html')],
+ 'source_name': 'CBS Miami',
+ 'source_url': 'https://www.cbsnews.com/miami/news/fort-lauderdale-tiktok-psychic-scam-negative-spirits-fraud/'},
 {'slug': 'southwest-florida-eagle-cam-great-horned-owl-moves-in-lays-egg',
  'title': "Florida's Famous Eagle Cam Has a New Star: A Great Horned Owl Moved Into the Nest and Laid an Egg",
  'dek': 'The eagle who built the place is off constructing a new home on a cell tower. The owl did not wait for the paperwork.',
