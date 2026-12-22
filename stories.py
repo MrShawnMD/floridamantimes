@@ -12,6 +12,303 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'southwest-florida-eagle-cam-great-horned-owl-moves-in-lays-egg',
+ 'title': "Florida's Famous Eagle Cam Has a New Star: A Great Horned Owl Moved Into the Nest and Laid an Egg",
+ 'dek': 'The eagle who built the place is off constructing a new home on a cell tower. The owl did not wait for the paperwork.',
+ 'category': 'Wild Florida',
+ 'location': 'North Fort Myers, Lee County',
+ 'date': '2026-12-22',
+ 'emoji': '🦉',
+ 'color': '#7c2d12',
+ 'image_prompt': 'Photorealistic, over-the-top dawn scene high in a giant Florida pine tree: an enormous stick eagle nest with a '
+                 'smug great horned owl sitting squarely in the middle of it, ear tufts up, wide yellow eyes staring straight at '
+                 'the camera, one oval white egg tucked beneath her, a startled adult bald eagle landing on a nearby branch with '
+                 'wings flared in disbelief, a tall cell tower with a half-built new eagle nest visible in the hazy background '
+                 'over green pasture and a farm pond, pink and orange sunrise, cinematic wildlife-photo look, no people, no '
+                 'logos, no readable text',
+ 'quick': 'A female great horned owl has moved into the nest on the Southwest Florida Eagle Cam in North Fort Myers and laid an '
+          "egg, the cam's Facebook page says. The nest's longtime resident, the bald eagle M15, has been building a new nest on "
+          'a nearby cell tower with a new mate. When M15 landed on the old tree Sunday and startled the owl, the meeting ended '
+          'peacefully.',
+ 'body': ['For nearly 20 years, the most-watched real estate in Southwest Florida has been a pile of sticks in a tree. Fans tune '
+          'in around the clock to see who is sitting in it.',
+          'This winter, the answer is not an eagle. A great horned owl has moved into the nest on the Southwest Florida Eagle '
+          'Cam, and she has already laid an egg.',
+          '## The new tenant',
+          'The 24/7 livestream in North Fort Myers has a devoted fan base, and those fans just watched a plot twist. A female '
+          "great horned owl recently settled into the nest and laid an egg, WFLA reported, citing the cam's Facebook page.",
+          'Great horned owls usually lay two to four eggs per clutch, so this may be only the first.',
+          'Before anybody calls it a home invasion: this is normal owl behavior. Great horned owls do not build their own nests. '
+          'They raise their young in nests built by eagles, crows or squirrels. Sometimes they evict the owners, but they often '
+          'just move into one that looks abandoned.',
+          "Think of it as the bird version of finding a snowbird's condo empty in July.",
+          '## Where the eagle went',
+          'The nest belongs, at least on paper, to M15, the bald eagle who has been the star of the cam for years. But M15 has '
+          'been busy elsewhere.',
+          'He and a new mate, known as F26, have been building a new nest on a cell tower less than a mile away, the Lehigh '
+          'Acres Citizen reported in November. The top of the tower is nearly 150 feet up. Fans named the new nest LEO26.',
+          'Cam co-founder Virginia Pritchett-McSpadden told the paper why the eagles may have moved: "The female usually '
+          'determines the nest location." She also noted that, according to the Audubon Society, many eagles raised on '
+          'artificial structures go on to build their own nests on them.',
+          'In other words, the new girlfriend picked the cell tower. M15 is carrying the sticks.',
+          '## The awkward visit',
+          "M15 hasn't fully let go of the old place. He still stops by now and then, and on Sunday he landed on the tree, "
+          'startling the owl, WFLA reported.',
+          'It could have turned into a scene. It did not. The encounter ended peacefully. Still, with owls seen on the '
+          'livestream and around the area, viewers are bracing for possible territorial squabbles.',
+          "It's the oldest story in Florida: you leave for a few weeks, and someone else is living in your house.",
+          '## A nest with a long history',
+          'The nest sits on a family farm off Bayshore Road and has been used for generations, from the original pair, Ozzie and '
+          'Harriet, to M15 and his mates. Fans have watched heartbreak there too. Harriet vanished and was presumed dead, and '
+          "M15's later mate, F23, was presumed dead after an eagle was found dead near the nest in February.",
+          'So for longtime viewers, a new egg, any egg, is a welcome sight.',
+          '## What happens next',
+          'The cam is expected to keep streaming. The Lehigh Acres Citizen reported that the cameras could follow owls if they '
+          'take over abandoned nests, and that is exactly what is happening.',
+          'If you want to watch, the stream is on the Southwest Florida Eagle Cam YouTube channel.',
+          "The eagle cam is now, unofficially, an owl cam. Nobody asked the owl. Nobody ever does. That's how she got the nest."],
+ 'sources': [('WFLA via Yahoo News',
+              'https://www.yahoo.com/news/science/articles/southwest-florida-owl-cam-species-152540847.html'),
+             ('Lehigh Acres Citizen',
+              'https://www.lehighacrescitizen.com/2026/11/06/southwest-florida-eagle-cam-patriarch-new-mate-building-new-nest-on-nearby-cell-tower/')],
+ 'source_name': 'WFLA via Yahoo News',
+ 'source_url': 'https://www.yahoo.com/news/science/articles/southwest-florida-owl-cam-species-152540847.html'},
+{'slug': 'tallahassee-kim-the-gleaner-50-painted-fire-hydrants-yard',
+ 'title': 'Florida Man Collects More Than 50 Fire Hydrants, Paints Them Like Gnomes and Plants Them in His Yard',
+ 'dek': 'One is said to be made from a Civil War cannon. One is a "hippy hydrant." None of them, as far as we know, is hooked up '
+        'to water.',
+ 'category': 'Florida Man',
+ 'location': 'Tallahassee, Leon County',
+ 'date': '2026-12-22',
+ 'emoji': '🧯',
+ 'color': '#b91c1c',
+ 'image_prompt': 'Photorealistic, over-the-top sunny scene in a lush North Florida woodland yard: dozens of antique fire '
+                 'hydrants of every shape standing in a field of ferns like a crowd of garden gnomes, each painted in wild '
+                 'colors, one in swirling 1960s pop-art rainbow, one black and gold, one bright cartoon yellow, a few wearing '
+                 'pointed caps, a hand-built red brick garden shed with a curved carved wooden door and a rebar gate behind '
+                 'them, a cheerful fictional older man with a white beard and work apron holding a paintbrush and proudly '
+                 'presenting the collection, dappled light through live oaks and Spanish moss, cinematic magazine-photo look, '
+                 'invented fictional person only, no logos, no readable text',
+ 'quick': 'Kim Reimer, 76, known as "Kim the Gleaner," has collected more than 50 fire hydrants from around the country and '
+          'painted them in his yard in the Miccosukee Land Co-op in Tallahassee, the Tallahassee Democrat reported. They include '
+          'a San Francisco "hippy hydrant" and one from 1888 thought to be made from a Civil War cannon. He built his house, '
+          'workshop and garden walls himself, largely from salvaged materials.',
+ 'body': ['Most Floridians see a fire hydrant and think: do not park here. Kim Reimer sees a fire hydrant and thinks: that one '
+          'would look great in the ferns.',
+          'Reimer, 76, has more than 50 of them. They stand around his Tallahassee yard like a little village of painted gnomes, '
+          'and every one has a story.',
+          '## Meet the Gleaner',
+          'Reimer goes by "Kim the Gleaner," the Tallahassee Democrat reported in a profile on Monday. A gleaner is someone who '
+          'gathers what other people leave behind, and that is pretty much his whole philosophy. Where most people see junk, he '
+          'sees potential.',
+          'He lives in the Northwest Kingdom section of the Miccosukee Land Co-op, a neighborhood he says was started in the '
+          'early 1970s by hippies who wanted to live close to the land.',
+          "His resume is not what you would guess from the yard. He has a theater degree from FSU and a master's in computer "
+          'science. He designed sets on Cape Cod, worked with the Boston Opera, ran a construction company and later went into '
+          'IT.',
+          '## The hydrant collection',
+          'He collects hydrants from around the country, paints each one in its own style and sets them out in the yard. The '
+          "Democrat's writer described them as pixies and gnomes in pointed hats, none taller than three feet, standing in a "
+          'field of ferns.',
+          'The lineup, per the paper:',
+          'A San Francisco hydrant, his newest, painted in 1960s pop-art colors. "I call it my hippy hydrant, and therefore the '
+          'colors," he told the Democrat.',
+          'A black-and-gold New Orleans hydrant with a fleur-de-lis. A pot-bellied one. A black one from 1953. One from 1911. '
+          'One from 1888 that is thought to have been made from a Civil War cannon. A yellow "cartoon" hydrant. Several with '
+          'tops shaped like the U.S. Capitol dome.',
+          'And a tiny "yard hydrant," which he says is for rich people who suddenly have a fire in their yard.',
+          'Somewhere, a Tallahassee firefighter driving past is doing a double take.',
+          '## He built the rest, too',
+          'The hydrants are only the beginning. After his first home burned down, Reimer built a two-story brick house, a brick '
+          'workshop, a big garage and a covered walkway modeled on the ones that connect English manor houses to their churches, '
+          'the Democrat reported. He says he did it all himself.',
+          'The hydrant shed is made from bricks salvaged from an old Chick-fil-A, with a carved curved door and a gate made of '
+          'bent rebar. So yes, that shed was once a place where people waited in a very long line for nuggets.',
+          'He also hand-carves long wooden spoons from downed trees and old table legs, about one a night, and builds a new '
+          "replica Ferrari hat, with wheels and wings, for each Formula 1 season. He wore this year's on a cross-country trip to "
+          'F1 races.',
+          '## The takeaway',
+          'Florida produces a lot of stories about people who collect strange things. Many of them end with a code enforcement '
+          'officer. This one ends with a man in the woods, a paintbrush and a Civil War-era hydrant standing proudly among the '
+          'ferns.',
+          'The rest of us throw out old stuff. Kim the Gleaner gives it a paint job and a spot in the garden.'],
+ 'sources': [('Tallahassee Democrat via Yahoo',
+              'https://www.yahoo.com/lifestyle/pets-animals/articles/life-well-built-gleaner-turns-100242411.html')],
+ 'source_name': 'Tallahassee Democrat via Yahoo',
+ 'source_url': 'https://www.yahoo.com/lifestyle/pets-animals/articles/life-well-built-gleaner-turns-100242411.html'},
+{'slug': 'tampa-1979-oldsmobile-cutlass-underwater-howard-frankland-bridge-bumper-stickers',
+ 'title': 'A 1979 Oldsmobile Spent Maybe 30 Years Underwater by a Tampa Bridge. Now Police Want to Know Whose It Was',
+ 'dek': 'No VIN, no owner, no remains. Just a blue two-door Cutlass and a few bumper stickers pointing to North Carolina.',
+ 'category': 'Wild Florida',
+ 'location': 'Tampa, Hillsborough County',
+ 'date': '2026-12-22',
+ 'emoji': '🚗',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a Tampa Bay shoreline beside a long highway bridge: a rusted, '
+                 'barnacle-crusted blue two-door 1970s coupe with no badges dangling from a crane strap as seawater pours from '
+                 'its doors and windows, clumps of seaweed hanging off the bumpers, faded blank bumper stickers on the trunk, '
+                 'fictional police divers in wetsuits and fictional investigators in windbreakers staring up in amazement, a '
+                 'dive boat and patrol boat bobbing nearby, golden late-afternoon light, palm trees, cinematic news-photo look, '
+                 'invented fictional people only, no logos, no readable text',
+ 'quick': 'Tampa police are asking for help identifying the owner of a blue 1979 Oldsmobile Cutlass pulled from the water near '
+          'the Howard Frankland Bridge on Dec. 3. Detectives believe it may have been underwater since the early 1990s and now '
+          'think it is probably not tied to a 1993 Collier County missing-person case. Bumper stickers suggest a link to '
+          'Granville or Vance County, North Carolina.',
+ 'body': ['Somewhere out there is a person who drove a blue 1979 Oldsmobile Cutlass, and at some point, probably in the early '
+          '1990s, stopped driving it. Tampa police would very much like to talk to that person.',
+          'The car has been found. It was at the bottom of Tampa Bay.',
+          '## The find',
+          'A private dive team located the car in late October near the southbound Kennedy Boulevard on-ramp to the Howard '
+          'Frankland Bridge, the Tampa Police Department said.',
+          'Getting it out took several days. Tampa Police Marine Patrol and its dive team worked with the FBI Evidence Response '
+          'Team, and the car came out of the water on Dec. 3. No human remains were found inside.',
+          '## Why the FBI got involved',
+          'At first, investigators thought the car might be connected to an open 1993 missing-person case from Collier County. '
+          'That is why the recovery drew so much attention earlier this month.',
+          'Now, police say, detectives believe the car may not be related. The family in that case has been told.',
+          '## The car that time forgot',
+          "Three decades in salt water is not kind to a Cutlass. Police say the car is so corroded that they don't expect to "
+          'recover a VIN, the number that would normally lead straight to an owner.',
+          "Based on the car's condition and early findings, detectives believe it may have been underwater since the early "
+          '1990s. For context, that is long before anybody carried a phone in their pocket to film a car rolling into the bay.',
+          '## The bumper sticker clue',
+          'So investigators are doing it the old-fashioned way. On Monday, police released photos of pictures, bumper stickers '
+          'and other items recovered from the car.',
+          'The stickers that survived suggest a possible connection to Granville or Vance County, North Carolina, police said. '
+          'Tampa police are keeping North Carolina authorities posted and have shared the images with news outlets in both '
+          'counties.',
+          'It turns out the bumper sticker, mocked for decades as the least effective form of self-expression, may be the only '
+          'thing that still knows who owned this car. Never let anyone tell you your "My Kid Is an Honor Student" sticker serves '
+          'no purpose.',
+          '## How to help',
+          'Police want to hear from anyone who knows who owned or drove the car, anything about the North Carolina connection, '
+          'or how it ended up in the water.',
+          'Call Tampa police at 813-231-6130 and reference report number 26-638392. To stay anonymous, call Crime Stoppers of '
+          'Tampa Bay at 800-873-TIPS or go to crimestopperstb.com. The investigation is active and ongoing.',
+          'Every Florida bridge has its secrets. This one had a Cutlass, a few faded stickers and a question nobody has answered '
+          'in about 30 years.'],
+ 'sources': [('City of Tampa / Tampa Police Department',
+              'https://www.tampa.gov/news/2026-12/tampa-police-work-identify-car-recovered-near-howard-frankland-bridge-199636'),
+             ('Tampa Free Press',
+              'https://www.tampafp.com/who-owned-the-sunken-1979-oldsmobile-bumper-stickers-lead-tampa-police-to-north-carolina/'),
+             ('Tampa Bay 28',
+              'https://www.tampabay28.com/news/region-hillsborough/submerged-car-near-howard-frankland-bridge-could-be-linked-to-1993-missing-person-case')],
+ 'source_name': 'City of Tampa / Tampa Police Department',
+ 'source_url': 'https://www.tampa.gov/news/2026-12/tampa-police-work-identify-car-recovered-near-howard-frankland-bridge-199636'},
+{'slug': 'wyoming-etna-couple-stolen-belongings-facebook-seller-wearing-their-clothes',
+ 'title': "Wyoming Couple Finds Their Stolen Stuff on Facebook Marketplace. The Seller's Profile Photo Shows Him Wearing Their "
+          'Clothes',
+ 'dek': 'He was hired to winterize the house, the couple says. Instead the locks were changed and the laminate flooring went up '
+        'for sale.',
+ 'category': 'Across America',
+ 'state': 'Wyoming',
+ 'location': 'Etna, Wyoming',
+ 'date': '2026-12-22',
+ 'emoji': '👕',
+ 'color': '#374151',
+ 'image_prompt': 'Photorealistic, over-the-top snowy mountain-town scene: a stunned fictional couple in winter coats standing in '
+                 'the doorway of their ransacked log-cabin-style home, the wife holding up a smartphone showing a blurry '
+                 'marketplace listing photo of a fictional man wearing a very familiar plaid flannel shirt, the husband pointing '
+                 'in disbelief at an empty closet, boxes and furniture scattered everywhere, a shiny new lockbox hanging on the '
+                 'front door, snow-capped peaks and pine trees behind, cinematic news-photo look, invented fictional people '
+                 'only, no logos, no readable text',
+ 'quick': 'A couple in Etna, Wyoming, returned on Dec. 6 to find their house ransacked, the locks changed and their belongings '
+          'listed on Facebook Marketplace by a seller whose profile photo showed him wearing their clothes, Cowboy State Daily '
+          'reported. A Big Piney man born in 1987, who the couple says was hired to winterize the home, faces grand theft and '
+          'property destruction charges. He says he had permission to empty the house.',
+ 'body': ['There are many ways to get caught. Fingerprints. Security cameras. A cousin who talks. But a man in western Wyoming '
+          "may have found a new one: selling a couple's belongings online while wearing their shirt in his profile picture.",
+          'Florida would like to note that it did not think of this first, and it is a little jealous.',
+          '## The homecoming',
+          'The couple had moved about an hour away while the husband got medical treatment, and they planned to sell their house '
+          'in Etna, in Lincoln County, Cowboy State Daily reported.',
+          'On Dec. 6, they went back to pick up some belongings. The house had been ransacked. The locks had been replaced, a '
+          'combination lockbox was on the door, and there was a winterization notice from "Cox Brothers."',
+          '"It looked like a bomb went off," the wife told the paper.',
+          '## The listing',
+          "Then they found their things for sale on Facebook Marketplace. And there, in the seller's profile photo, was the man "
+          'they say was hired to winterize their home, wearing their clothes.',
+          'The couple put together a list of $26,439 in missing property, the paper reported. It includes about 1,200 square '
+          'feet of laminate flooring, 10 iPhones, an acoustic guitar, a screen-printing heat press, pots and pans and tools. '
+          'They listed another $12,150 in damage and cleanup and believe the real total is closer to $40,000.',
+          'Yes, someone allegedly took the floor.',
+          "Some losses had no price tag: baby blankets, the wife's wedding dress and family photos. Catalytic converters and a "
+          'stereo were also stripped from their Mercedes, the couple said.',
+          '## The investigation',
+          "Lincoln County sheriff's investigators got a warrant charging a Big Piney man born in 1987 with grand theft and "
+          'property destruction. Bedroom furniture, a guitar, clothing and a package addressed to the homeowner were found at '
+          'his home and in his pickup and trailer, according to the report.',
+          'His explanation: he had permission to empty the house. But a representative of the property-maintenance company told '
+          'a detective that the work order did not authorize removing anything. The detective wrote that nowhere in the order '
+          'did it say personal items were to be taken.',
+          '## Meanwhile, in Casper',
+          'The story has a sequel. On Dec. 15, Casper police found the same man and two others inside a house they had no '
+          'permission to enter, with work orders he said came from the maintenance company, the paper reported. A muddy boot '
+          'print on the broken door matched his boots. One of the others later claimed two of the men had swapped boots.',
+          'All three face misdemeanor criminal entry and trespass charges there, and he is also under investigation in two other '
+          'Wyoming counties.',
+          '## What happens next',
+          'The Lincoln County theft case is pending. These are accusations, and he is presumed innocent unless proven guilty.',
+          "And a free tip for anyone planning a life of crime: if you are going to model the merchandise, maybe don't use it as "
+          'your profile picture.'],
+ 'sources': [('Cowboy State Daily',
+              'https://cowboystatedaily.com/2026/12/21/etna-couple-finds-their-stolen-tools-on-facebook-sold-by-man-wearing-their-clothes/')],
+ 'source_name': 'Cowboy State Daily',
+ 'source_url': 'https://cowboystatedaily.com/2026/12/21/etna-couple-finds-their-stolen-tools-on-facebook-sold-by-man-wearing-their-clothes/'},
+{'slug': 'california-man-santa-suit-arrested-dui-checkpoint-norco',
+ 'title': 'California Man in a Full Santa Suit Arrested at a DUI Checkpoint, One Week Before His Big Night',
+ 'dek': 'Deputies screened 700 cars on a Friday night in Norco. One of the drivers was, apparently, Santa.',
+ 'category': 'Across America',
+ 'state': 'California',
+ 'location': 'Norco, California',
+ 'date': '2026-12-22',
+ 'emoji': '🎅',
+ 'color': '#991b1b',
+ 'image_prompt': 'Photorealistic, over-the-top night scene at a roadside DUI checkpoint in a Southern California horse town: a '
+                 'fictional man in a complete red Santa suit, white beard and hat sitting sheepishly behind the wheel of a plain '
+                 "sedan, a fictional sheriff's deputy in a reflective vest leaning toward his window with a flashlight and an "
+                 'expression of pure disbelief, orange traffic cones and glowing flares stretching down the road, a line of '
+                 'waiting cars, string lights on a nearby ranch fence and palm trees silhouetted against the sky, cinematic '
+                 'news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': "A man wearing a full Santa costume was arrested at a Riverside County Sheriff's DUI checkpoint on Hamner Avenue in "
+          'Norco, California, on Friday night, Dec. 18, the California Post and TMZ reported. Deputies screened 700 vehicles '
+          'between 8 p.m. and 2 a.m. and made three impaired-driving arrests. Reports did not name the man or list his specific '
+          'charge.',
+ 'body': ['Children of Southern California, please remain calm. The Christmas Eve schedule is, as far as anyone knows, still on.',
+          "But on Friday night in Norco, a man in a full Santa suit pulled up to a sheriff's DUI checkpoint and did not drive "
+          'away from it.',
+          '## The checkpoint',
+          "The Riverside County Sheriff's Department's Norco station set up the checkpoint on Hamner Avenue from 8 p.m. Friday, "
+          'Dec. 18, to 2 a.m. Saturday, the California Post reported.',
+          'Deputies screened 700 vehicles and gave five field sobriety tests. Three drivers were arrested for impaired driving, '
+          'two for alcohol and one for drugs. Another person was arrested on an outstanding warrant for driving on a suspended '
+          'license.',
+          'Deputies also wrote 15 tickets for driving without a valid license and seven others, and three vehicles were towed or '
+          'impounded.',
+          '## The suit',
+          'One of the people arrested that night was wearing a full Santa costume, according to the reports. The California Post '
+          'headline called him a "drunk Santa," and TMZ said he was busted at the checkpoint.',
+          "What the reports didn't include: his name, his age or the exact charge. So we'll stick to what we know. Santa suit, "
+          'yes. Arrest, yes. Reindeer, not mentioned.',
+          'The station\'s social media post used the slogan "Sober or hand \'em over." Commenters had their own ideas, including '
+          "one who hoped Santa could make bail before Christmas and another predicting coal in someone's stocking.",
+          '## Why there',
+          'Checkpoint locations are picked based on where DUI crashes and arrests have happened before, and this one was paid '
+          'for with a grant from the California Office of Traffic Safety, the paper reported.',
+          'In other words, deputies chose that stretch of road on purpose. They did not choose the outfit. That was a bonus.',
+          '## The Florida angle',
+          'Florida has seen its share of holiday characters in handcuffs, and every December some local sheriff "arrests" the '
+          'Grinch at a parade for the kids. But a real arrest of a man dressed as the main event? California may have this one.',
+          '## What happens next',
+          "The man's case will go through the Riverside County courts. He was arrested, not convicted, and he is presumed "
+          'innocent unless proven guilty.',
+          'For everyone else in the red suit this week: the big man works one night a year, and he has a designated driver with '
+          'antlers. Follow his lead.'],
+ 'sources': [('California Post via Yahoo News',
+              'https://www.yahoo.com/news/articles/drunk-santa-busted-dui-wearing-193245246.html'),
+             ('TMZ via Yahoo News', 'https://www.yahoo.com/news/articles/socal-man-dressed-santa-busted-225057180.html')],
+ 'source_name': 'California Post via Yahoo News',
+ 'source_url': 'https://www.yahoo.com/news/articles/drunk-santa-busted-dui-wearing-193245246.html'},
  {'slug': 'tampa-man-fell-asleep-grocery-aisle-after-closing-had-a-drink',
   'title': 'Florida Man Found in a Closed Tampa Grocery Store Says He Fell Asleep in the Aisle. Then Came the Part About the Drink',
   'dek': 'The first story had a nap in it. The second one, deputies say, had a beverage and a lot more planning.',
