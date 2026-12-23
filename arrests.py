@@ -7,6 +7,58 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-22',
+ 'place': 'Cape Coral',
+ 'county': 'Lee',
+ 'emoji': '🕺',
+ 'headline': 'Police say a palm tree stopped her car. Then, during the walk-and-turn test, she started to moonwalk.',
+ 'blurb': 'Cape Coral police say the 25-year-old hit a palm tree on Cape Coral Parkway, had a mixed drink in a Stanley bottle, and blew '
+          '0.162 and 0.167. She is presumed innocent.',
+ 'charge': 'DUI (0.15 or higher); DUI with property damage',
+ 'source_name': 'WBBH / Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/cape-coral-pkwy-dui-palm-tree-crash-moonwalk/74772087',
+ 'story': 'cape-coral-woman-moonwalks-during-dui-sobriety-test-palm-tree'},
+{'date': '2026-12-20',
+ 'place': 'Pinellas Park',
+ 'county': 'Pinellas',
+ 'emoji': '📺',
+ 'headline': "TV night got awkward when her boyfriend brought up the time she called him by her ex's name. Police say the doors paid for "
+             'it.',
+ 'blurb': 'Pinellas Park police say the 23-year-old attacked her boyfriend and broke ceramic decorations, a soap dispenser and two '
+          'interior doors, more than $1,400 in damage. She was released on $7,500 bond and is presumed innocent.',
+ 'charge': 'Domestic battery; criminal mischief',
+ 'source_name': 'WTSP 10 Tampa Bay via Yahoo News',
+ 'source_url': 'https://www.yahoo.com/news/us/articles/florida-woman-accused-attacking-boyfriend-154051460.html',
+ 'image_prompt': 'Photorealistic, over-the-top living room scene in a small Florida home at night lit by the blue glow of a big TV: a '
+                 'couch with a scattered bowl of popcorn, shattered ceramic seashell decorations and a broken soap dispenser on the floor, '
+                 'an interior door hanging crooked off one hinge, a TV remote frozen mid-air in a dramatic spotlight, palm frond shadows '
+                 'on the wall, nobody injured shown, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-19',
+ 'place': 'Cape Coral',
+ 'county': 'Lee',
+ 'emoji': '🅿️',
+ 'headline': "Two men, one parking space at Hobby Lobby. Police say one ended up hanging from the other's SUV door handle.",
+ 'blurb': 'Cape Coral police say the pedestrian grabbed the SUV door handle after the argument and fell when it sped off; the 45-year-old '
+          'driver, who says he was scared, left and later came back. He is presumed innocent.',
+ 'charge': 'Leaving the scene of a crash involving injury',
+ 'source_name': 'WBBH / Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/cape-coral-hobby-lobby-pedestrian-crash/74771658',
+ 'image_prompt': 'Photorealistic, over-the-top sunny afternoon in a Florida craft-store shopping plaza parking lot: one single empty '
+                 'parking space glowing under a heavenly spotlight beam like a holy relic, a white SUV and a fictional man in shorts and '
+                 'flip-flops facing off on either side of it with exaggerated glares, shopping carts full of plastic flowers and holiday '
+                 'garlands, palm trees and puffy clouds, cinematic news-photo look, no one hurt shown, invented fictional people only, no '
+                 'logos, no readable text'},
+{'date': '2026-11-03',
+ 'place': 'Leesburg',
+ 'county': 'Lake',
+ 'emoji': '📜',
+ 'headline': 'Investigators say the dying man signed his house away from the ICU. The notary on the deed was in prison at the time.',
+ 'blurb': "Lake County investigators say a forged transfer-on-death deed gave the 50-year-old a 64-year-old man's home, notarized with a "
+          "jailed notary's stamp. A judge voided it; she pleaded not guilty and is presumed innocent.",
+ 'charge': 'Exploitation of an elderly person',
+ 'source_name': 'WKMG News 6',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/21/woman-accused-of-fraudulently-taking-dying-mans-lake-county-home-investigators-say/',
+ 'story': 'leesburg-dying-mans-home-deed-jailed-notary-stamp'},
  {'date': '2026-12-21',
  'place': 'Fort Lauderdale',
  'county': 'Broward',

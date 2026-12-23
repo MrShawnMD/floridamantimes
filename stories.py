@@ -12,6 +12,287 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'cape-coral-woman-moonwalks-during-dui-sobriety-test-palm-tree',
+ 'title': 'Florida Woman Moonwalks During Her DUI Sobriety Test After a Palm Tree Ends Her Drive, Police Say',
+ 'dek': 'The walk-and-turn test asks you to walk forward. Police say she chose a different direction, and the Stanley cup in the car did '
+        'not help.',
+ 'category': 'Florida Woman',
+ 'location': 'Cape Coral, Lee County',
+ 'date': '2026-12-23',
+ 'emoji': '🕺',
+ 'color': '#7c3aed',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a palm-lined Florida parkway: a fictional young woman in a sparkly going-out '
+                 'top gliding backward on the asphalt in a perfect moonwalk pose, one foot pointed, under the crossing beams of police '
+                 'flashlights, a stunned fictional officer holding a notepad with his jaw dropped, a small sedan with a crumpled front end '
+                 'resting against a leaning palm tree behind them, a giant insulated tumbler glowing on the car hood like a trophy, blue '
+                 'and red light washing over a quiet strip mall, cinematic tabloid news-photo look, invented fictional people only, no '
+                 'logos, no readable text',
+ 'quick': 'A 25-year-old woman is charged with DUI after Cape Coral police say she sped off Cape Coral Parkway, hit a palm tree in front '
+          'of Bimini Square, then started to moonwalk during the walk-and-turn part of her field sobriety test. Officers say they found a '
+          'mixed drink in a Stanley bottle in her car, and her breath tests came back at 0.162 and 0.167, about double the legal limit. '
+          'She faces DUI with a blood-alcohol level of 0.15 or higher and DUI with property damage.',
+ 'body': ['Some people freeze under pressure. Some people cry. And some people, police say, reach deep into 1983 and pull out the single '
+          'most famous dance move in the history of the world.',
+          'Cape Coral police say that is what happened during a roadside DUI test on Cape Coral Parkway, right after a palm tree in front '
+          'of Bimini Square took the hit of its life.',
+          '## The crash',
+          'According to Cape Coral police, a witness saw a car speeding before it left the road, hit a curb and the sidewalk area, and '
+          'slammed into a palm tree outside Bimini Square.',
+          'A caller described serious front-end damage. Then, the witness said, the driver got back on the road, crossed three lanes of '
+          'traffic and came to rest on the median curb. Not a great parking job, but in fairness, the palm tree had already taken the good '
+          'spot.',
+          'Officers found a 25-year-old woman alone in the car. She told them she had been trying to make a U-turn when another vehicle '
+          'cut her off and made her lose control. Police say they believe she was at fault.',
+          '## The officer takes notes',
+          'The officer wrote that her speech was slurred, she was slow to respond and she seemed very confused, according to WBBH. Her '
+          'eyes were described as droopy, watery and bloodshot, and the officer said he smelled alcohol on her breath.',
+          'She agreed to field sobriety exercises. That is where the night took a turn. Or, more precisely, a glide.',
+          '## The moonwalk',
+          'The walk-and-turn test is simple on paper: walk a straight line, heel to toe, turn, and walk back. It is built to test balance '
+          'and whether you can follow directions.',
+          'Police say she started to moonwalk during it.',
+          'We are not legal experts, but we are fairly sure the walk-and-turn does not award style points. There is no judge holding up a '
+          '9.5. The officer is not going to toss a single sequined glove onto the median.',
+          'Mock-serious note for every driver in Lee County: if a police officer asks you to walk forward, the backward version, however '
+          'smooth, does not count as extra credit.',
+          '## The Stanley cup',
+          'While inventorying the car, officers found a mixed drink inside a Stanley water bottle, police said. The tumbler that launched '
+          'a thousand TikToks has now officially appeared in a Southwest Florida arrest report, which is somehow the least surprising part '
+          'of this story.',
+          "At the Cape Coral police station, she gave two breath samples. They came back at 0.162 and 0.167. Florida's legal limit is "
+          '0.08.',
+          '## What the charges mean',
+          'She is charged with DUI with a blood-alcohol level of 0.15 or higher and DUI with property damage, according to WBBH.',
+          "Under Florida's DUI law, a first conviction with a blood-alcohol level of 0.15 or higher carries a fine of $1,000 to $2,000 and "
+          'up to nine months in jail, compared with $500 to $1,000 and up to six months for a standard first DUI. A DUI that damages '
+          "someone else's property is a first-degree misdemeanor on its own.",
+          'Florida, of course, has a long tradition of creative sobriety tests. Drivers around the state have been caught on camera doing '
+          'cartwheels, ballet and Irish jigs for deputies. The moonwalk now joins the routine.',
+          'She is presumed innocent, and the palm tree, while shaken, is expected to keep standing. Which, on that particular night, made '
+          'it the steadiest thing on Cape Coral Parkway.'],
+ 'sources': [('WBBH / Gulf Coast News', 'https://www.gulfcoastnewsnow.com/article/cape-coral-pkwy-dui-palm-tree-crash-moonwalk/74772087'),
+             ('Florida Statutes 316.193 (Florida Senate)', 'https://m.flsenate.gov/statutes/316.193')],
+ 'source_name': 'WBBH / Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/cape-coral-pkwy-dui-palm-tree-crash-moonwalk/74772087'},
+{'slug': 'leesburg-dying-mans-home-deed-jailed-notary-stamp',
+ 'title': "Florida Woman Accused of Taking a Dying Man's Home With a Deed Stamped by a Notary Who Was in Prison",
+ 'dek': 'The deed says he signed it from the ICU. The notary says he was a year into a five-year sentence at the time. His stamp, '
+        'apparently, was not.',
+ 'category': 'Florida Woman',
+ 'location': 'Leesburg, Lake County',
+ 'date': '2026-12-23',
+ 'emoji': '📜',
+ 'color': '#92400e',
+ 'image_prompt': 'Photorealistic, over-the-top courtroom-drama scene in a dim Florida county records office: a single official-looking '
+                 'deed document floating in a dramatic spotlight above a cluttered counter, a giant shiny notary stamp hovering beside it '
+                 'trailing a chain that leads off toward a shadowy jail-cell doorway in the background, a small modest ranch house glowing '
+                 'inside a snow globe on the counter, a fictional clerk peering over her glasses in disbelief, dust motes in the light, '
+                 'cinematic noir news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A 50-year-old Leesburg woman is charged with exploitation of an elderly person after Lake County investigators say a forged '
+          '"transfer on death" deed handed her a 64-year-old man\'s home while he was dying in intensive care. The deed was notarized '
+          'under the name and stamp of a notary who was in state prison at the time and says he never saw it. A judge voided the deed in '
+          'October, and she has pleaded not guilty.',
+ 'body': ['In Florida you can buy a house with cash, with a mortgage, or with a winning scratch-off. Investigators in Lake County say they '
+          "found a fourth method, and it requires only one piece of paper and somebody else's notary stamp.",
+          'The trouble is whose stamp it was. According to records cited by Realtor.com and WKMG, the notary listed on the deed was '
+          'sitting in a state prison on the day he supposedly watched it being signed.',
+          '## The paperwork',
+          'The house is a modest three-bedroom, two-bath home on Treasure Island Road in Leesburg, bought in 2006 for $84,900, Realtor.com '
+          'reported. Its owner, a 64-year-old man, was admitted to UF Health Leesburg Hospital on Jan. 21, 2025, and moved to intensive '
+          'care about two days later.',
+          'On Jan. 28, 2025, five days into his ICU stay, a "Transfer on Death Deed" was purportedly signed. That kind of deed names '
+          'someone to receive a property when the owner dies, usually skipping probate. This one named a 50-year-old Leesburg woman.',
+          'Three days later, his doctor noted he was very frail and could not answer questions, according to the records. He moved to '
+          'hospice on Feb. 3 and died Feb. 4. The deed was recorded with the Lake County Clerk of Court the next morning, at 11:47 a.m. '
+          'The recording fee was $27.',
+          'His sister has said he could not have signed anything.',
+          '## The notary who was otherwise engaged',
+          'The deed was notarized under the name and official seals of a Florida notary. There was just one scheduling conflict. Records '
+          'show he had been sentenced in March 2024 to five years in prison for resisting an officer with violence in Suwannee County, so '
+          'on the day of the signing he was about a year into that sentence.',
+          'In a sworn statement, the notary said he did not witness the signing and that the signature on the deed was not his. He told '
+          'investigators he did not know his notary stamp was missing. State investigators say the stamp was obtained and used unlawfully '
+          'by a third party, and he is not accused of any role.',
+          'Florida notaries are supposed to watch people sign. Watching from a prison bunk is, as far as we can tell, not covered in the '
+          'handbook.',
+          '## Her side',
+          "According to WKMG, the woman told investigators a mobile notary who identified himself by that notary's name showed up with "
+          'credentials she believed were authentic, plus two witnesses she said she did not know. It is still unclear who actually '
+          'notarized the deed.',
+          '## Getting the house back',
+          "The man's family went to court. On Oct. 6, 2026, Lake County Circuit Judge Brian Welke ruled for the estate, voided the deed, "
+          'ordered the home returned and barred the defendants from trying to take it again. The judge found the defendants committed '
+          'fraud in the execution of the document.',
+          'It took roughly 20 months. His sister summed it up to Realtor.com: "One piece of paper has caused a lot of problems."',
+          '## What happens next',
+          'The woman was booked into the Lake County jail on Nov. 3 on a charge of exploitation of an elderly person, with bond set at '
+          "$10,000. She has pleaded not guilty, and her attorney did not respond to WKMG's request for comment.",
+          'Under Florida law, exploitation of an elderly person is a third-degree felony when less than $10,000 is involved, a '
+          'second-degree felony from $10,000 to $50,000, and a first-degree felony at $50,000 or more. The reports do not say which level '
+          'prosecutors are pursuing.',
+          'Florida has tried to make this kind of scheme harder: a 2023 law requires county clerks to offer free alerts when a deed is '
+          'recorded on your property. Consider this your reminder to sign up.',
+          'She is presumed innocent until proven guilty. The notary, meanwhile, is due out in 2028, and he would probably like his stamp '
+          'back.'],
+ 'sources': [('Realtor.com via Yahoo News', 'https://www.yahoo.com/news/us/articles/florida-woman-accused-stealing-dying-204005296.html'),
+             ('WKMG News 6',
+              'https://www.clickorlando.com/news/local/2026/12/21/woman-accused-of-fraudulently-taking-dying-mans-lake-county-home-investigators-say/'),
+             ('Florida Statutes 825.103 (Florida Senate)', 'https://m.flsenate.gov/statutes/825.103')],
+ 'source_name': 'Realtor.com via Yahoo News',
+ 'source_url': 'https://www.yahoo.com/news/us/articles/florida-woman-accused-stealing-dying-204005296.html'},
+{'slug': 'keystone-heights-giant-danish-trolls-harald-larah-smith-lake-preserve',
+ 'title': 'Two Giant Trolls From Denmark Are Now Hiding in the Woods Near Keystone Heights. Yes, You Can Go Find Them',
+ 'dek': 'They are 11 and 16 feet tall, built from reclaimed wood, and their names make a palindrome. The only clues are tiny birdhouses.',
+ 'category': 'Wild Florida',
+ 'location': 'Keystone Heights, Clay County',
+ 'date': '2026-12-23',
+ 'emoji': '🧌',
+ 'color': '#166534',
+ 'image_prompt': 'Photorealistic, over-the-top scene deep in a sunny North Florida pine and oak forest draped in Spanish moss: two '
+                 'enormous whimsical wooden giants made of reclaimed planks and branches, one sitting cross-legged and one peeking from '
+                 'behind longleaf pines, towering over a sandy hiking trail, a pair of tiny fictional hikers with backpacks staring up '
+                 'with mouths open, a small handmade birdhouse nailed to a tree as a clue, golden afternoon light, palmettos and a glimpse '
+                 'of a lake, cinematic travel-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Two giant wooden trolls named Harald and Larah, built by Danish artist Thomas Dambo from reclaimed materials, now stand along '
+          "the Florida Trail in the North Florida Land Trust's Smith Lake Preserve near Keystone Heights. They are 11 to 16 feet tall, "
+          'arrived after Thanksgiving and are expected to stay about 10 years. Their exact spot is a secret, so visitors follow a map and '
+          'birdhouse clues on a 2-mile or 6.5-mile round-trip hike.',
+ 'body': ['Florida has a skunk ape, a lake monster or two and at least one guy in every county who swears he saw a panther on the golf '
+          'course. As of this month, Clay County has something new lurking in the woods. Two of them, actually. And they are made of old '
+          'lumber.',
+          'Meet Harald and Larah, a pair of giant trolls who traveled from Denmark to hide along the Florida Trail near Keystone Heights.',
+          '## Who are these guys?',
+          'They are the work of Danish artist Thomas Dambo, who has been building giant trolls out of recycled materials since 2014, with '
+          'works in more than 20 countries on five continents, according to Clay Today. Harald and Larah are trolls No. 193 and 194, and '
+          'the first in Northeast Florida.',
+          'They stand 11 to 16 feet tall, with Larah the taller of the two. Read their names together and you get a palindrome: '
+          'HaraldLarah. Someone in Denmark had fun with that one.',
+          '## The long trip south',
+          "The trolls were built in Dambo's studio in Denmark, broken into pieces and shipped by boat and rail, leaving in early November "
+          'and arriving the week after Thanksgiving. Crews used heavy equipment to get the pieces into place.',
+          'Which means two giant wooden trolls made the same trip as half the snowbirds in Florida, just without the minivan full of golf '
+          'clubs.',
+          'Getting them here took about three years of planning, and the North Florida Land Trust reached out to Dambo directly. A '
+          'community fundraising campaign launched Oct. 22 with a $25,000 matching gift from local donors Sondie and John Frus.',
+          '## Where they are (sort of)',
+          "The trolls live in the land trust's Smith Lake Preserve, along the Florida Trail, the only part of the preserve open to the "
+          "public. Their exact location is kept secret on purpose. You start with Dambo's online Trollmap, then watch for miniature "
+          'birdhouses along the trail. Those are your clues.',
+          'In other words: a real-life treasure hunt in which the treasure is roughly the size of a two-story house and still somehow hard '
+          'to spot. Only in Florida could something that big hide that well. (See also: every iguana on your pool screen.)',
+          '## How to get there',
+          'The short route starts at the Smith Lake Preserve Eastern Access trailhead at 4908 County Road 214, with roadside parking and '
+          'about a mile each way. The long route starts at Mike Roess Gold Head Branch State Park, 6239 State Road 21, where entry is $5 '
+          'per vehicle and the trek is about 3.3 miles each way. There is no public parking at the preserve entrance.',
+          'Bring water and comfortable shoes, stay on the Florida Trail, and leashed dogs are welcome on that stretch, according to Clay '
+          'Today and Action News Jax.',
+          '## How long they will stay',
+          'Harald and Larah are expected to stand in the preserve for about 10 years. That is a long time for anything made of wood to '
+          'survive Florida humidity, termites and hurricane season, but trolls are famously stubborn.',
+          'So lace up and go say hello. Just remember the first rule of troll-spotting in the Florida woods: if it is 16 feet tall and '
+          'made of pallets, it is art. If it is 16 feet long and has teeth, call FWC.'],
+ 'sources': [('Clay Today', 'https://clayflnews.com/harald-larah-giant-trolls-keystone-heights-clay-county/'),
+             ('Action News Jax',
+              'https://www.actionnewsjax.com/news/local/these-trolls-not-rage-baiters-x-make-getting-outdoors-fun/DV6SRGBDJVFHPIPTQ4NNYBHI64/')],
+ 'source_name': 'Clay Today',
+ 'source_url': 'https://clayflnews.com/harald-larah-giant-trolls-keystone-heights-clay-county/'},
+{'slug': 'washington-man-falls-asleep-crawl-space-bites-k9-storm',
+ 'title': 'Washington Man Hides From Deputies Under His House, Falls Asleep, Snores, Then Allegedly Bites the K-9',
+ 'dek': 'The hiding spot was fine. The snoring gave it away. Then came a police dog named Storm, and a reversal of the usual roles.',
+ 'category': 'Across America',
+ 'state': 'Washington',
+ 'location': 'Royal Camp, Washington',
+ 'date': '2026-12-23',
+ 'emoji': '🐕',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top night scene at a rural farmhouse in eastern Washington farm country: a fictional deputy '
+                 'kneeling at the open hatch of a dusty crawl space with a flashlight, cartoonishly large Z-shaped breath clouds of '
+                 'snoring drifting out of the dark opening, an alert German shepherd police dog with its ears perked staring into the hole '
+                 'with a deeply offended expression, a second deputy waiting by an open back window, frosty ground and a starry sky, '
+                 'cinematic tabloid news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Grant County deputies went to a home in Royal Camp, Washington, to arrest a 30-year-old man on an outstanding felony warrant. '
+          "The sheriff's office says he tried to climb out a back window, retreated, crawled under the house and fell asleep, and deputies "
+          'heard him snoring. When K-9 Storm was sent in, the man allegedly bit the dog; he was booked on suspicion of resisting arrest '
+          'and harming a police dog.',
+ 'body': ['Every hide-and-seek champion knows the two rules: pick a good spot, and stay quiet. A man in eastern Washington, deputies say, '
+          'nailed the first rule and then fell asleep on the second.',
+          "And when the police dog showed up to end the game, the sheriff's office says, the man flipped the usual script and did the "
+          'biting himself.',
+          '## The warrant',
+          "According to the Grant County Sheriff's Office, deputies went to a home in the 400 block of Christensen Road Southeast in Royal "
+          'Camp to arrest a 30-year-old man on an outstanding felony warrant.',
+          'He tried the classic move first: out the back window. Unfortunately for him, deputies were already waiting outside it.',
+          '## The nap',
+          'So he went back inside and tried plan B. He crawled under the house.',
+          'Then, the sheriff\'s office says, he got comfortable. "He crawled under the house and fell asleep," sheriff\'s spokesperson '
+          'Kyle Foreman said, according to the Columbia Basin Herald.',
+          'Deputies found him the old-fashioned way. They heard him snoring.',
+          'In fairness, crawl spaces are dark, quiet and cool, and being chased is exhausting. But as hiding strategies go, sawing logs '
+          'while the law stands on your floorboards is a bold one.',
+          '## Enter Storm',
+          'Deputies then sent in K-9 Storm. Police dogs are trained to find people and hold them. What they are generally not prepared for '
+          'is the person biting first.',
+          "That, the sheriff's office says, is what happened when the man and Storm met in the crawl space. After that, he was arrested "
+          'without further incident. The report does not describe any injuries to Storm, who is presumably fine and owed a very large '
+          'treat.',
+          '## The charges',
+          'He was booked into the Grant County Jail on Sunday on suspicion of resisting arrest and harming a police dog, plus outstanding '
+          'warrants from Grant County Superior Court and Grant County District Court, according to jail records cited by the Herald.',
+          'Down here in Florida, we have seen people hide in attics, dumpsters, canals and one memorable time inside a sofa. But we tip '
+          'our hat to Washington state: falling asleep mid-manhunt and then biting the dog is a two-part move even Florida Man would need '
+          'to rehearse.',
+          'He is presumed innocent. Storm, for the record, is presumed a very good boy.'],
+ 'sources': [('Columbia Basin Herald via The Chronicle',
+              'https://www.chronline.com/stories/washington-man-arrested-after-allegedly-biting-sheriffs-office-k-9,413821')],
+ 'source_name': 'Columbia Basin Herald via The Chronicle',
+ 'source_url': 'https://www.chronline.com/stories/washington-man-arrested-after-allegedly-biting-sheriffs-office-k-9,413821'},
+{'slug': 'delaware-painters-basement-staircase-fake-nyc-subway-entrance',
+ 'title': 'Delaware Painters Turn a Basement Staircase Into a Fake NYC Subway Entrance. The Client Wanted It a Little Seedy',
+ 'dek': 'A, C and E trains, a yellow platform stripe and "tile" that is really paint, all leading down to a private cigar lounge.',
+ 'category': 'Across America',
+ 'state': 'Delaware',
+ 'location': 'Delaware (town not disclosed), Delaware',
+ 'date': '2026-12-23',
+ 'emoji': '🚇',
+ 'color': '#0f766e',
+ 'image_prompt': 'Photorealistic, over-the-top view down a suburban home basement staircase transformed into a gritty big-city subway '
+                 'entrance: grimy-looking faux tile walls, green-painted railings, round colored transit-style signs with blank faces, '
+                 'harsh industrial caged lights, a bold yellow platform-edge stripe at the bottom of the stairs, and at the bottom a cozy '
+                 'leather-chair cigar lounge glowing amber with a puff of smoke, a fictional homeowner in a cardigan at the top of the '
+                 'stairs holding a coffee mug and grinning, cinematic interior design photo look, invented fictional people only, no '
+                 'logos, no readable text',
+ 'quick': "A Delaware painting company, RSP Painting, turned a client's basement staircase into a hyperrealistic New York City subway "
+          'entrance leading to his private cigar lounge, People reported. Two painters finished it in about five days, using finishes that '
+          'make the walls feel like real tile and grout, plus subway-style signs and a yellow platform stripe. The project went viral on '
+          'Facebook with more than 7,000 likes.',
+ 'body': ['Most people want their basement to feel cozy. A homeowner in Delaware wanted his to feel like 34th Street at rush hour.',
+          'And a local painting crew, People reported, built him exactly that: a hyperrealistic New York City subway entrance that leads '
+          'straight down into his private cigar lounge.',
+          '## The request',
+          'Scott Powell owns RSP Painting, a Delaware painting company. According to People, his client showed him an AI-generated image '
+          'as inspiration and asked for something to remember.',
+          'The client wanted the stairs from his main floor to the lounge to look different, a little seedy and off the wall, Powell said.',
+          'You have to respect a man who looks at his own home and thinks: what this needs is the ambiance of a transit hub.',
+          '## The build',
+          'The finished staircase mimics the 34th Street subway entrance, with signs for the A, C and E trains and the B, D and F lines, '
+          'People reported. There is industrial-style lighting, plaques urging riders to ride with respect and directions on which way not '
+          'to enter.',
+          'The walls look and feel like tile and grout, but Powell says they are actually special finishes and high-build products. And at '
+          'the bottom of the stairs, a thick yellow platform-edge stripe makes it look like a train could pull in any second.',
+          'Two painters, Tony and Joe, did it in about five days, Powell said, with Shawn and Jose also part of the main team.',
+          '## The internet reacts',
+          'When the company posted photos, the project went viral on Facebook with more than 7,000 likes and over 400 comments. One '
+          'commenter wanted to know whether the signs were authentic.',
+          '"We love doing themes and this was right up our alley," Powell told People.',
+          '## The Florida angle',
+          'Look, Florida has no subway to copy, unless you count the Miami Metromover or the line at the Publix deli on a Sunday. If a '
+          'client down here asked for a little seedy, the painter would just leave the walls alone.',
+          'Still, we admire the commitment. Somewhere in Delaware, a man walks down his own basement stairs every night, under the glow of '
+          'fake subway signs, to smoke a cigar. The best part: no delays, no transfers, and the train never actually comes.'],
+ 'sources': [('People via Yahoo Life',
+              'https://www.yahoo.com/lifestyle/food-drink/articles/man-created-hyperrealistic-nyc-subway-121500398.html')],
+ 'source_name': 'People via Yahoo Life',
+ 'source_url': 'https://www.yahoo.com/lifestyle/food-drink/articles/man-created-hyperrealistic-nyc-subway-121500398.html'},
 {'slug': 'fort-lauderdale-tiktok-psychic-negative-spirits-88800-scam',
  'title': "Florida Woman Accused of a TikTok Psychic Scam Where the 'Spirits' Wanted Cash: $88,800",
  'dek': 'It started as a $635 spiritual cleansing. Police say the spirits kept asking for more, and only took Western Union.',

@@ -6,6 +6,17 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2026-12-24',
+ 'end': '2026-12-24',
+ 'name': 'Surfing Santas',
+ 'city': 'Cocoa Beach',
+ 'emoji': '🎅',
+ 'tags': ['Holiday', 'Surfing', 'Only in Florida'],
+ 'blurb': 'Thousands of Santas, elves and the occasional surfing reindeer paddle out off Cocoa Beach every Christmas Eve morning for '
+          'charity. Snow is optional. Wax is not.',
+ 'link': 'https://surfingsantas.org/',
+ 'confirmed': True,
+ 'date_note': 'Christmas Eve morning, Dec. 24, 2026, at Cocoa Beach; local TV confirms it is on for this year.'},
 {'start': '2027-03-13',
   'end': '2027-03-21',
   'name': 'The Great Imaginarium: A Fantasy Festival (first year)',
