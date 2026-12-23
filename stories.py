@@ -12,6 +12,70 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'jupiter-bagel-heist-golf-cart-getaway-four-arrested',
+ 'title': 'Florida Men Accused of a $133 Bagel Heist, Then a Golf Cart Getaway Down the Sidewalk With No Lights',
+ 'dek': 'Police say one of them was still holding a bagel at the traffic stop. Another bagel, half-eaten, was lying next to the cart.',
+ 'category': 'Florida Man',
+ 'location': 'Jupiter, Palm Beach County',
+ 'date': '2026-12-23',
+ 'emoji': '🥯',
+ 'color': '#d97706',
+ 'image_prompt': 'Photorealistic, over-the-top pre-dawn scene on a quiet suburban Florida sidewalk lined with palm trees: four fictional '
+                 'young men in hoodies and flip-flops crammed onto a small white golf cart with its headlights off, one of them frozen '
+                 'mid-bite on a giant bagel, another hugging two overstuffed brown paper bags with bagels spilling out, a lone half-eaten '
+                 'bagel lying on the pavement in a dramatic spotlight, police lights washing everything in blue and red, a delivery worker '
+                 'in an apron stepping out of a dark sedan and pointing, early morning mist, cinematic tabloid news-photo look, invented '
+                 'fictional people only, no logos, no readable text',
+ 'quick': 'Jupiter police say four men, ages 20 and 21, were arrested Sunday after bags of bagels worth $133.20 went missing from a Bagel '
+          "Boyz delivery van. Officers had been called to a disturbance at a McDonald's on Military Trail around 5 a.m., then stopped a "
+          'golf cart carrying four men down a sidewalk with no lights, where police say one man was holding a bagel and another had two '
+          'big paper bags. All four face a felony charge of burglary of an unoccupied conveyance.',
+ 'body': ['Every great heist movie has a getaway car. This one, Jupiter police say, had a golf cart. With the lights off. On the sidewalk. '
+          'Carrying four grown men and a load of carbs.',
+          'It all happened before sunrise on Sunday, and by the time it was over, four young men were headed to the Palm Beach County Jail '
+          'on a felony charge, and a bagel delivery driver had the most satisfying morning of his career.',
+          "## It started at McDonald's",
+          'According to a Jupiter Police Department arrest affidavit described by CBS12, officers were called shortly after 5 a.m. to the '
+          "McDonald's at 5480 Military Trail. The report: four men causing a disturbance inside.",
+          'By the time police got there, the group was gone. They had left, police say, in a golf cart.',
+          'Nothing says "early Sunday in Palm Beach County" quite like a four-man golf cart rolling away from the Golden Arches before '
+          'dawn. It is basically the official state vehicle of bad decisions.',
+          '## The traffic stop',
+          'An officer later spotted a golf cart with four men aboard, cruising along a sidewalk near South Central Boulevard and '
+          'Innovation Way with no lights on, police said. So the officer pulled it over.',
+          'That is when, in the words of the affidavit summary, things got unusual. Police say a 21-year-old in the cart was holding a '
+          'bagel. A 20-year-old had two large paper bags.',
+          'Mock-serious note to the jury of public opinion: holding a bagel is not a crime. Holding a bagel during a traffic stop, while '
+          'sitting next to two giant bags of more bagels, at 5 in the morning, is what lawyers call "a bad look."',
+          '## The bagel man arrives',
+          'Then, moments later, a black Honda Accord pulled up. Out stepped a man wearing a Bagel Boyz shirt, police said, and he had a '
+          'story to tell.',
+          'He told officers he had been loading a delivery van outside the bagel shop when he noticed several bags were missing. He saw a '
+          'golf cart heading away, so he followed it, all the way to the spot where police had just pulled it over.',
+          'Imagine the timing. You chase your stolen bagels through Jupiter in the dark, and the police have already done the hard part '
+          'for you. That is not a pursuit. That is room service.',
+          '## The evidence',
+          'Police said the bags in the golf cart carried the same "main dining" label as the bags missing from the van. An officer also '
+          'noticed a half-eaten bagel lying on the ground right next to the cart.',
+          'Detectives have cracked cases with less. A half-eaten bagel at the scene is the breakfast version of a smoking gun, if the gun '
+          'were toasted and had a schmear.',
+          'The employee put the value of the missing bagels at $133.20 and told police he was willing to press charges on behalf of Bagel '
+          'Boyz, according to the report.',
+          '## What the charge means',
+          'All four men, ages 20 and 21, from Jupiter, Palm Beach Gardens and Tequesta, were arrested on a felony charge of burglary of an '
+          'unoccupied conveyance, police said. A delivery van counts as a conveyance under Florida law.',
+          "Under Florida's burglary statute, burglary of an unoccupied conveyance is a third-degree felony, which carries up to five years "
+          'in prison and a fine of up to $5,000. That is a lot of exposure for roughly $133 worth of everything bagels, or whatever was in '
+          'those bags.',
+          'Florida, of course, has a long and proud history of food-related arrests, from fights over drive-thru orders to people chased '
+          'down over stolen seafood. The bagel now takes its seat at the table.',
+          'All four are presumed innocent. The golf cart has not been charged, and the half-eaten bagel, sadly, did not survive the '
+          'investigation.'],
+ 'sources': [('CBS12 News (WPEC)',
+              'https://cbs12.com/news/local/bagel-bandits-four-arrested-in-jupiter-after-alleged-bagel-heist-golf-cart-getaway'),
+             ('Florida Statutes § 810.02 (Burglary)', 'https://www.flsenate.gov/Laws/Statutes/2024/810.02')],
+ 'source_name': 'CBS12 News (WPEC)',
+ 'source_url': 'https://cbs12.com/news/local/bagel-bandits-four-arrested-in-jupiter-after-alleged-bagel-heist-golf-cart-getaway'},
 {'slug': 'cape-coral-woman-moonwalks-during-dui-sobriety-test-palm-tree',
  'title': 'Florida Woman Moonwalks During Her DUI Sobriety Test After a Palm Tree Ends Her Drive, Police Say',
  'dek': 'The walk-and-turn test asks you to walk forward. Police say she chose a different direction, and the Stanley cup in the car did '

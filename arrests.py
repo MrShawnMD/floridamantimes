@@ -7,6 +7,18 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-20',
+ 'place': 'Jupiter',
+ 'county': 'Palm Beach',
+ 'emoji': '🥯',
+ 'headline': 'Four men, one golf cart, no headlights and $133 worth of bagels. Police say the bagel guy followed them right to the traffic '
+             'stop.',
+ 'blurb': 'Jupiter police say one man was holding a bagel and another had two big bags when officers stopped the cart on a sidewalk before '
+          'dawn; a Bagel Boyz employee said the bags came from his delivery van. All four, ages 20 and 21, are presumed innocent.',
+ 'charge': 'Burglary of an unoccupied conveyance (felony)',
+ 'source_name': 'CBS12 News (WPEC)',
+ 'source_url': 'https://cbs12.com/news/local/bagel-bandits-four-arrested-in-jupiter-after-alleged-bagel-heist-golf-cart-getaway',
+ 'story': 'jupiter-bagel-heist-golf-cart-getaway-four-arrested'},
 {'date': '2026-12-22',
  'place': 'Cape Coral',
  'county': 'Lee',
