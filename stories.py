@@ -12,6 +12,282 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'florida-emergency-order-santa-no-permits-renews-itself-every-year',
+ 'title': "Florida Declares a Christmas Eve Emergency for Santa, and This Year's Order Renews Itself Forever",
+ 'dek': 'No permits, no inspections, no paperwork. And Santa never has to reapply, which is more than anyone at the DMV can say.',
+ 'category': 'Wild Florida',
+ 'location': 'Tallahassee, Leon County',
+ 'date': '2026-12-24',
+ 'emoji': '🎅',
+ 'color': '#b91c1c',
+ 'image_prompt': 'Photorealistic, over-the-top night scene at a Florida agricultural inspection station on a palm-lined highway: a '
+                 'gleaming red wooden sleigh piled high with wrapped presents and crates of oranges cruising straight through an open '
+                 'checkpoint gate a few feet off the ground, nine reindeer in mid-air above the lanes, a fictional inspector in a khaki '
+                 'uniform and Santa hat waving it through with a giant ceremonial rubber stamp, a stack of official-looking paperwork '
+                 'blowing away in the wind, warm sodium lights, a full moon over the palms, cinematic news-photo look, invented fictional '
+                 'people only, no logos, no readable text',
+ 'quick': 'Florida Agriculture Commissioner Wilton Simpson issued Emergency Order 2026-CHRISTMAS, which lets Santa make his Christmas Eve '
+          'deliveries without permits, inspections, paperwork or other government approval. The order takes effect Dec. 24 and, according '
+          "to reports, applies automatically every year after this, so Santa never has to renew it. Simpson's office is also offering free "
+          'personalized "Certificates of Clearance" for Florida kids.',
+ 'body': ['Every state has a Christmas tradition. Some light a tree. Some sing carols. Florida declares a state of emergency so a man can '
+          'land a sleigh on your roof without filling out a form.',
+          'It is the most Florida thing the government does all year, and this year it went one step further: the paperwork now renews '
+          'itself. Forever.',
+          '## The order',
+          'Florida Agriculture Commissioner Wilton Simpson announced Emergency Order 2026-CHRISTMAS this week, WFLA reported. The point, '
+          "according to the commissioner's office, is to make sure Santa is not slowed down by permits, paperwork, inspections, approvals "
+          'or any other government red tape on his way through the state.',
+          "In plain English: the man in the red suit has the full support of the State of Florida and does not need anyone's permission to "
+          'do his job. Try telling that to your HOA.',
+          'Simpson put it simply in a statement: "we\'re happy to make sure he\'s welcome here."',
+          '## The twist: no renewal required',
+          "Here is the part that makes this year's version special. The order takes effect Thursday, Dec. 24, and applies automatically "
+          'every year after that, according to WFLA and the Tampa Free Press. Santa does not have to renew his authorization.',
+          "Think about what that means. Floridians renew their driver's licenses, boat registrations, fishing licenses, hurricane shutters "
+          'permits and patience on I-4 on a regular schedule. Santa just got a lifetime pass. Experts agree: this is the single greatest '
+          'government efficiency move in state history.',
+          '## A long paper trail of holiday whimsy',
+          "This is not the first time Tallahassee has rolled out the red carpet. The department's 2023 order, signed by Simpson, declared "
+          'Florida the "Free State of Christmas." It waived the state\'s certificate-of-animal-movement rule for Santa\'s nine flying '
+          'reindeer, waived weight and size limits on "magical flying sleighs," and let Santa skip all 23 of Florida\'s agricultural '
+          'inspection stations.',
+          'That 2023 order also invited him to Florida\'s state forests with fees waived and encouraged families to leave out "Fresh From '
+          'Florida" snacks. Somewhere, a reindeer is still thinking about a strawberry.',
+          'It goes back further. In 2020, under then-Commissioner Nikki Fried, the department issued Mr. and Mrs. Claus a Certificate of '
+          "Animal Movement, CBS Miami reported. The state veterinarian even said Rudolph's red nose was not a health concern. Florida, it "
+          'turns out, has been doing reindeer paperwork longer than some people have been doing their taxes.',
+          '## Certificates for the kids',
+          'Simpson\'s office also began offering personalized "Certificates of Clearance" for Florida children last week, according to the '
+          'reports. Families can request one through the Florida Department of Agriculture and Consumer Services. It is official proof '
+          "that Santa is cleared to land, which should settle a few backseat arguments on the drive home from Grandma's.",
+          '## What happens next',
+          'Tonight, Santa crosses into Florida airspace, skips the inspection stations, ignores the sleigh weight limit and lands on roofs '
+          'from Pensacola to Key West without a single stamp. The state is fine with it. The order says so.',
+          'And next year? Same thing. No forms, no renewal, no waiting on hold. Florida finally found a way to make government paperwork '
+          'disappear. It only took a man who lives at the North Pole.'],
+ 'sources': [('WFLA (Tampa)',
+              'https://www.wfla.com/news/florida/emergency-order-issued-to-clear-the-way-for-santa-to-deliver-presents-to-florida/'),
+             ('Tampa Free Press',
+              'https://www.tampafp.com/no-permits-no-paperwork-florida-clears-santa-claus-for-christmas-eve-deliveries/'),
+             ('Florida Department of Agriculture, Emergency Order 2023-CHRISTMAS (PDF)',
+              'https://ccmedia.fdacs.gov/content/download/115056/file/Santa-EO-2023.pdf'),
+             ('CBS Miami (2020)', 'https://www.cbsnews.com/miami/news/florida-clears-santas-visit-issues-permit-for-animal-movement/')],
+ 'source_name': 'WFLA (Tampa)',
+ 'source_url': 'https://www.wfla.com/news/florida/emergency-order-issued-to-clear-the-way-for-santa-to-deliver-presents-to-florida/'},
+{'slug': 'georgia-cold-stunned-manatee-875-pounds-truck-ride-seaworld-orlando',
+ 'title': 'An 875-Pound Manatee Got Too Cold in Georgia. So He Got a Truck Ride to Orlando',
+ 'dek': 'He was found in a power plant outflow near Savannah. Now he is snacking on romaine lettuce at SeaWorld.',
+ 'category': 'Wild Florida',
+ 'location': 'Orlando, Orange County',
+ 'date': '2026-12-24',
+ 'emoji': '🦭',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a Florida interstate at dusk: the open back of a plain white box truck revealing a '
+                 'huge gray manatee resting on a padded stretcher in a shallow tub, wearing a tiny knit winter scarf, a wet towel over its '
+                 'back, two fictional rescuers in rain jackets giving it a thumbs-up, palm trees and an orange sunset ahead, a frosty '
+                 'Georgia sign-free riverbank fading in the rearview, warm cinematic news-photo look, invented fictional people only, no '
+                 'logos, no readable text',
+ 'quick': 'A young male manatee weighing 875 pounds was pulled out of 62-degree water at the warm-water outflow of a plant on the Savannah '
+          'River near Port Wentworth, Georgia, showing signs of cold stress. Rescuers drove him roughly four hours to SeaWorld Orlando, '
+          'where he is stable and eating romaine lettuce. He will be released once he recovers.',
+ 'body': ['Every winter, Florida gets a flood of visitors from up north who are sick of the cold. Most of them drive down I-95 in a '
+          'minivan. This one weighed 875 pounds and rode in a box truck.',
+          'Meet patient 26-39, a young male manatee who made the most Floridian decision possible: he got too chilly in Georgia and caught '
+          'a ride to Orlando.',
+          '## Trouble on the Savannah River',
+          'The manatee was found in muddy water at the warm-water outflow of the Savannah Plant, which connects to the Savannah River near '
+          'Port Wentworth, Georgia, according to FOX Weather and FOX 35 Orlando. The water there was about 62 degrees.',
+          'That is a problem. Manatees need water of at least 68 degrees, and below that they can suffer cold stress, which is exactly '
+          'what rescuers say he was showing.',
+          'In other words, he did what a lot of us would do in a cold snap: he parked himself next to the heater. It just was not enough.',
+          '## The road trip',
+          'The Georgia Department of Natural Resources and the SeaWorld Orlando rescue team pulled him out, with the U.S. Fish and '
+          "Wildlife Service coordinating, FOX Weather reported. Florida's FWC, Clearwater Marine Aquarium Research Institute, the "
+          'Jacksonville Zoo and Botanical Gardens and Savannah State University helped too.',
+          'Crews loaded him into a box truck for a trip of roughly four hours south to SeaWorld Orlando. Picture the most expensive, most '
+          'carefully driven snowbird commute in history, with no stops for boiled peanuts.',
+          '## Recovering in Orlando',
+          'SeaWorld says he is stable and eating. FOX 35 reported he is working through romaine lettuce while staff keep an eye on how '
+          'much he takes in.',
+          'Rescuer Candy Moore noted that a manatee with his build should weigh closer to 1,000 pounds, so he has some catching up to do. '
+          'Her update on his progress: "So far, so good."',
+          "He is SeaWorld Orlando's 39th animal rescue of 2026, which is where the very unglamorous name 26-39 comes from. He does not "
+          'have a real name yet. According to FOX 35, the team plans to vote on one once he is healthy, probably inspired by where or how '
+          'he was rescued.',
+          'We would like to formally nominate "Snowbird."',
+          '## What happens next',
+          'If his recovery stays on track, he will move to a bigger pool, then be tagged and released back into the wild, according to '
+          'SeaWorld and Georgia DNR.',
+          'Until then, he is doing what every Georgian who has ever retired to Florida does: resting in warm water, eating salad and '
+          'wondering why he did not come down sooner.',
+          'If you see a manatee in trouble in Florida, call the FWC Wildlife Alert Hotline at 888-404-3922.'],
+ 'sources': [('FOX 35 Orlando', 'https://www.fox35orlando.com/news/manatee-rescued-from-ga-now-recovering-seaworld-orlando'),
+             ('FOX Weather', 'https://www.foxweather.com/earth-space/cold-stunned-manatee-discovered-georgia-river-recovering-seaworld')],
+ 'source_name': 'FOX 35 Orlando',
+ 'source_url': 'https://www.fox35orlando.com/news/manatee-rescued-from-ga-now-recovering-seaworld-orlando'},
+{'slug': 'burmese-python-33-feet-up-cabbage-palm-usgs-tree-climbing-study',
+ 'title': 'A Young Burmese Python Kept Showing Up 33 Feet Up a Florida Palm Tree. Scientists Have Questions',
+ 'dek': 'Researchers radio-tracked 356 pythons in Big Cypress for seven years. Some of them were basically sunbathing in the treetops.',
+ 'category': 'Wild Florida',
+ 'location': 'Big Cypress National Preserve, Collier County',
+ 'date': '2026-12-24',
+ 'emoji': '🐍',
+ 'color': '#4d7c0f',
+ 'image_prompt': 'Photorealistic, over-the-top Everglades scene on a bright winter morning: a long patterned Burmese python draped '
+                 'casually across the top of a very tall cabbage palm, coiled in the fronds like it is lounging on a pool float, sunbeams '
+                 'hitting it, far below in a sawgrass marsh a fictional biologist in a wide-brim hat and waders holding up a '
+                 'radio-tracking antenna and staring straight up in disbelief, a white egret flying past at eye level with the snake, '
+                 'misty cypress domes in the distance, cinematic wildlife-photo look, invented fictional people only, no logos, no '
+                 'readable text',
+ 'quick': 'A U.S. Geological Survey-led study radio-tracked 356 Burmese pythons in Big Cypress National Preserve from 2017 to 2024 and '
+          'found they sometimes climb trees, mostly in December and January, likely to bask. One half-pound juvenile was found about 33 '
+          'feet up a cabbage palm on seven checks in 2021. Researchers say knowing when pythons climb could help removal efforts.',
+ 'body': ['Florida has spent years teaching people to look down when they hike the Everglades. Check the trail. Check the water. Check the '
+          'boots.',
+          'Turns out you should also look up. Way up.',
+          '## The study',
+          'Researchers from the U.S. Geological Survey, the University of Florida and the National Park Service radio-tracked 356 Burmese '
+          'pythons, 188 adults and 168 juveniles, in Big Cypress National Preserve from November 2017 to December 2024, according to a '
+          'USGS summary of the work. The study, led by USGS biologist Lisa McBride, was published in the Journal of Herpetology.',
+          'The team logged more than 4,000 location checks. Most of the time, the snakes were where you would expect an invasive swamp '
+          'monster to be. But every so often, they were in the trees.',
+          '## The palm-tree python',
+          "The headliner is a young female, roughly half a pound, A-Z Animals reported from the study's data tables. Researchers found her "
+          'about 33 feet up a cabbage palm on seven separate checks between Feb. 9 and May 5, 2021. All told, she was in a tree on 24 of '
+          '71 checks.',
+          'Thirty-three feet is about three stories. That is higher than most Florida condos are allowed to build near the beach. This '
+          'snake had a better view than the penthouse.',
+          'An adult male weighing 35.5 pounds was found about 26 feet up a willow in December 2023, and the data show him at 23 to 26 feet '
+          'across three winters, according to the same analysis.',
+          '## Winter sunbathers',
+          'Climbing was not common. USGS says it showed up in fewer than 3% of observations, but about 14% of adults and 17% of juveniles '
+          'were seen in a tree or shrub at least once.',
+          'The timing is the interesting part. Both adults and juveniles were most likely to be up high in the cooler, dry months, '
+          'especially December and January, and most adults seen in trees then were basking. In other words, while you are wearing a '
+          'hoodie to Publix, pythons are climbing toward the sun like retirees chasing the last warm spot on the pool deck.',
+          'Smaller snakes climbed more, and the odds of finding a python in a tree dropped as the snake got heavier. The biggest snake '
+          'tracked weighed 177 pounds. The heaviest one ever found in a tree was 67, and the big ones favored sturdy trees like Brazilian '
+          'peppertrees and live oaks. Physics still applies in the Everglades.',
+          '## Why it matters',
+          'Pythons are famously hard to find. USGS says the chance of detecting any one python can be under 5%. Knowing that they head up '
+          'into the trees in the dead of winter could help crews searching for them.',
+          'There is also a bird angle. Researchers did not see a python eat a bird in a tree during the study, USGS says. But earlier '
+          'Everglades research documented pythons eating nests of birds like great egrets and white ibises, and adult tree use overlaps '
+          'with wading-bird nesting season. USGS stresses the climbing has not been shown to cause bird declines and calls it a topic for '
+          'more research.',
+          '## The takeaway',
+          'So the next time you are paddling Big Cypress and something long and patterned is draped over a palm frond, do not assume it is '
+          'a garden hose a hurricane left behind.',
+          'In Florida, even the trees need a second look.'],
+ 'sources': [('A-Z Animals', 'https://a-z-animals.com/articles/burmese-pythons-trees-big-cypress-33-feet-palm-study/'),
+             ('U.S. Geological Survey',
+              'https://www.usgs.gov/centers/fort-collins-science-center/news/branching-out-new-study-reveals-when-invasive-pythons-take'),
+             ('USGS publication: Arboreal habitat use of invasive Burmese pythons',
+              'https://www.usgs.gov/publications/arboreal-habitat-use-invasive-burmese-pythons-southern-florida')],
+ 'source_name': 'A-Z Animals',
+ 'source_url': 'https://a-z-animals.com/articles/burmese-pythons-trees-big-cypress-33-feet-palm-study/'},
+{'slug': 'california-deer-tags-reprinted-on-work-printer-three-arrested-fresno',
+ 'title': 'California Man Accused of Reprinting Deer Tags on His Work Printer. Three Arrested',
+ 'dek': 'Wildlife officers say the office printer was doing more than quarterly reports. Nine deer and a pile of tags were seized.',
+ 'category': 'Across America',
+ 'state': 'California',
+ 'location': 'Fresno, California',
+ 'date': '2026-12-24',
+ 'emoji': '🦌',
+ 'color': '#92400e',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a drab fluorescent-lit office copy room late at night: a big beige office printer '
+                 'spewing an endless stream of bright orange hunting tags that pile up on the floor like confetti, a mounted deer head '
+                 'peeking in from the doorway with a suspicious expression, a fictional man in a camo jacket and office lanyard frozen '
+                 'mid-reach for the paper tray, a game warden flashlight beam cutting through the dark from the hallway, cinematic tabloid '
+                 'news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'California Department of Fish and Wildlife officers say one suspect used his workplace printer to reprint valid deer tags and '
+          'handed them to associates so they could kill more than the two deer allowed per licensed hunter each year. Three people were '
+          'arrested after search warrants were served in Fresno and Clovis, and officers seized at least nine illegally taken deer.',
+ 'body': ['Every office has a printer story. Somebody printed 400 pages of a recipe blog. Somebody jammed it with cardstock. Somebody left '
+          'their tax return in the tray.',
+          'In Fresno County, wildlife officers say somebody used theirs to print deer.',
+          '## The scheme',
+          'According to the California Department of Fish and Wildlife, one suspect used a printer at his workplace to reprint valid deer '
+          'tags and passed them out to associates, For The Win (USA Today) reported. The extra tags let them take more deer than the legal '
+          'limit of two per licensed hunter each year.',
+          'Investigators believe the operation had been running since 2021.',
+          'Mock-serious note to every IT department in America: please check your print logs. You may be running a hunting lodge.',
+          '## The bust',
+          'CDFW officers served search warrants in Fresno and Clovis on the Friday before the reports came out, according to the coverage. '
+          'Three people were arrested and booked into the Fresno County Jail.',
+          'Officers seized at least nine illegally taken deer and several reprinted tags they believe are tied to the scheme, along with '
+          'firearms, hunting gear and deer meat.',
+          'The charges include felony wildlife violations, and more could be filed, according to the reports.',
+          '## Why it matters',
+          'Tags are how states keep hunting sustainable. They cap how many animals come out of the woods each season. Copying them is like '
+          'photocopying concert wristbands, except the band is the deer population.',
+          'The California Statewide Law Enforcement Association, which publicized the arrests, said going over the legal limit hurts '
+          'conservation. Its president, Alan Barcelona, said it "limits opportunities for law-abiding hunters."',
+          '## Florida, take notes',
+          'Florida has seen its share of wildlife paperwork schemes, from fake fishing licenses to creative boat registrations. But '
+          'reprinting big-game tags on the company printer, for years, is a level of commitment usually reserved for people stealing '
+          'office supplies.',
+          'All three suspects are presumed innocent until proven guilty. The printer, sadly, has not been asked for comment, and it is '
+          'probably out of toner.'],
+ 'sources': [('For The Win (USA Today) via Yahoo News',
+              'https://www.yahoo.com/news/us/articles/poachers-allegedly-bizarre-scheme-fake-223320724.html'),
+             ('KMPH Fox 26', 'https://kmph.com/news/local/three-arrested-in-illegal-deer-tag-reprint-scheme')],
+ 'source_name': 'For The Win (USA Today) via Yahoo News',
+ 'source_url': 'https://www.yahoo.com/news/us/articles/poachers-allegedly-bizarre-scheme-fake-223320724.html'},
+{'slug': 'kentucky-loose-emu-captured-murray-headphone-bag-blanket',
+ 'title': 'Kentucky Emu Runs Loose Through Murray Until Officers Cover Its Head With a Headphone Bag',
+ 'dek': 'Four officers, three deputies, an off-duty animal control director, some rope and a blanket. Twenty minutes, start to finish.',
+ 'category': 'Across America',
+ 'state': 'Kentucky',
+ 'location': 'Murray, Kentucky',
+ 'date': '2026-12-24',
+ 'emoji': '🐦',
+ 'color': '#78350f',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a small-town Kentucky shopping-center parking lot on a gray winter afternoon: a '
+                 'tall shaggy emu sprinting between parked cars with its long legs mid-stride, a fictional police officer diving after it '
+                 'holding a small zip-up headphone pouch like a lasso, a sheriff deputy with a coil of rope and a woman in a fleece jacket '
+                 'holding out a plaid blanket like a matador, a livestock trailer waiting nearby, shoppers watching with phones up, '
+                 'cinematic tabloid news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'An emu that apparently escaped from a Graves County home was caught Sunday afternoon on the north side of Murray, Kentucky, '
+          'about 20 minutes after police got the call. Officers covered its head with a headphone storage bag, tied its legs with rope and '
+          'wrapped it in a blanket. Its owners, who bought three emus about two weeks earlier, picked it up Monday.',
+ 'body': ['In Florida, when a large bird goes rogue, it is usually a sandhill crane holding up traffic in The Villages. Kentucky decided '
+          'to go bigger.',
+          'On Sunday, an emu went sprinting through Murray, and it took a small army and one headphone case to stop it.',
+          '## The call',
+          'Murray police got the call around 1:42 p.m. Sunday, Dec. 20, the Murray Ledger & Times reported. The first sighting put the emu '
+          'near Sherri Lane and North 19th Street. Before anyone caught up with it, the bird had been running down the roads.',
+          'Officials believed it was the same emu reported loose in neighboring Graves County earlier that week. So this was not a quick '
+          'jog. This was a tour.',
+          '## The capture',
+          "Responders cornered it on the north side of town near Lowe's Drive and Transit Way, according to the Ledger. About four Murray "
+          "officers, three Calloway County sheriff's deputies and Calloway County Animal Control Director Emily Cook, who was off duty and "
+          'came anyway, were part of the effort.',
+          'Nobody had a tranquilizer gun. What they had was improvisation. Cook described an officer using a headphone storage bag to '
+          "cover the emu's head, which tends to calm a bird down. Animal control brought ropes for its legs, and the bird was wrapped in a "
+          'blanket.',
+          'Total time from call to capture: about 20 minutes. Some of the crew got minor cuts on their hands, but everyone was mostly '
+          'fine, the paper reported.',
+          'Mock-serious public safety note: emus are large, flightless and, as Cook pointed out, very powerful in the legs. Do not try the '
+          'headphone-bag trick on your own. Leave it to professionals and their accessories.',
+          '## The ride home',
+          'Bethany Wilhelm-Atkins, owner of A Place to Be Farm Sanctuary, showed up with her trailer to haul the bird to the Calloway '
+          'County Animal Shelter. She warned that the birds need serious fencing. In her words: "They\'re so tall and they can jump '
+          'relatively high."',
+          'Wilhelm-Atkins has history here. Back in November 2015, a different emu got loose and roamed southern Murray, and she was '
+          'charged and bruised during that capture, the Ledger noted. Murray, it seems, is a two-emu town.',
+          '## Case closed',
+          'The emu spent the night in a concrete enclosure at the shelter. Officials tracked down the owners, who had bought three emus '
+          'about two weeks earlier and did not realize one was missing. They picked it up Monday morning and are working on better '
+          'fencing.',
+          'Florida, consider this a friendly challenge. You have the iguanas, the pythons and the occasional kangaroo. But Kentucky just '
+          'subdued an emu with a headphone case.'],
+ 'sources': [('Murray Ledger & Times',
+              'https://www.murrayledger.com/news/loose-emu-captured-after-multi-agency-effort/article_802fb441-db44-44e0-8c6f-203d83621b82.html'),
+             ('KFVS12', 'https://www.kfvs12.com/2026/12/21/western-ky-animal-shelter-searching-captured-emus-owner/')],
+ 'source_name': 'Murray Ledger & Times',
+ 'source_url': 'https://www.murrayledger.com/news/loose-emu-captured-after-multi-agency-effort/article_802fb441-db44-44e0-8c6f-203d83621b82.html'},
 {'slug': 'jupiter-bagel-heist-golf-cart-getaway-four-arrested',
  'title': 'Florida Men Accused of a $133 Bagel Heist, Then a Golf Cart Getaway Down the Sidewalk With No Lights',
  'dek': 'Police say one of them was still holding a bagel at the traffic stop. Another bagel, half-eaten, was lying next to the cart.',

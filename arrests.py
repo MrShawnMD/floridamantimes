@@ -7,6 +7,51 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-21',
+ 'place': 'Lehigh Acres',
+ 'county': 'Lee',
+ 'emoji': '🐕',
+ 'headline': 'Deputies say he tried to break into the wrong house. The two Dobermans who lived there chased him down the street.',
+ 'blurb': "Lee County deputies say the man tried to break into a home on Sixth Street West and damaged the property; a neighbor's video "
+          "shows the family's two Dobermans chasing him before he ran out of the backyard and shut the fence. He is presumed innocent.",
+ 'charge': 'Burglary; animal cruelty',
+ 'source_name': 'WBBH / Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/video-dog-chase-arrest-burglary-cruelty-florida/74775266',
+ 'image_prompt': 'Photorealistic, over-the-top suburban Lehigh Acres street scene in harsh midday sun: a fictional man in a hoodie '
+                 'sprinting down the middle of a sandy residential road with two sleek black-and-tan Dobermans in full gallop right behind '
+                 'him, ears up, a chain-link fence gate swinging open, a neighbor filming from a driveway with a phone, palm trees and '
+                 'ranch houses, motion blur, cinematic phone-snapshot look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-22',
+ 'place': 'Hollywood',
+ 'county': 'Broward',
+ 'emoji': '⛳',
+ 'headline': 'He was mad about stray golf balls flying over the road. Police say his Facebook comment about city leaders got him arrested.',
+ 'blurb': 'Police say the 67-year-old, upset that golf balls were hitting people walking on North 17th Avenue, posted a comment '
+          "threatening Hollywood's mayor and commissioners in a thread about the city's flood response. He was held on $5,000 bond and is "
+          'presumed innocent.',
+ 'charge': 'Arrested over a threatening Facebook post (specific charge not listed in reports)',
+ 'source_name': 'Local 10 News (WPLG)',
+ 'source_url': 'https://www.local10.com/news/local/2026/12/23/we-need-to-kill-them-man-upset-about-stray-golf-balls-threatens-hollywood-officials-cops-say/',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a sunny South Florida residential street beside a golf course: dozens of white '
+                 'golf balls raining down over a chain-link fence onto the sidewalk like hail, a fictional older man in a visor and polo '
+                 'shirt glaring at his phone and typing furiously in all caps, palm trees and a city hall dome in the far distance, nobody '
+                 'hurt, cinematic phone-snapshot look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-22',
+ 'place': 'Miami Beach',
+ 'county': 'Miami-Dade',
+ 'emoji': '🧾',
+ 'headline': 'Stopped in a crosswalk on Collins Avenue. Police say the trunk held 736 fake checks and a notebook of signature practice.',
+ 'blurb': 'Miami Beach police say the 12:50 a.m. stop turned up about $996,787 in suspected fake checks, 23 suspect credit cards, six fake '
+          'passport cards and two handguns; police say the driver was asked for her license seven times. Both women are presumed innocent.',
+ 'charge': 'Driver: large-scale fraud, check forgery, using another person’s ID, resisting without violence and more; passenger: gun '
+           'possession by a convicted felon',
+ 'source_name': 'CBS Miami',
+ 'source_url': 'https://www.cbsnews.com/miami/news/miami-beach-traffic-stop-two-arrested-fake-checks-guns-fake-ids/',
+ 'image_prompt': 'Photorealistic, over-the-top late-night scene on a neon-lit Miami Beach street: the open trunk of a gray sedan with '
+                 'dark-tinted windows overflowing with hundreds of blank paper checks spilling onto the asphalt and fluttering in the '
+                 'ocean breeze, a spiral notebook on top filled with looping practice scribbles that are not readable, police lights '
+                 'washing everything pink and blue, art deco hotels glowing behind, cinematic news-photo look, invented fictional people '
+                 'only, no logos, no readable text'},
 {'date': '2026-12-20',
  'place': 'Jupiter',
  'county': 'Palm Beach',

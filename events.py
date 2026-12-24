@@ -6,6 +6,18 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2026-12-26',
+ 'end': '2026-12-27',
+ 'name': 'Miccosukee Indian Arts & Crafts Festival',
+ 'city': 'Miami (Miccosukee Indian Village, Tamiami Trail)',
+ 'emoji': '🪶',
+ 'tags': ['Culture', 'Everglades', 'Only in Florida'],
+ 'blurb': 'The Miccosukee Tribe hosts its annual arts and crafts festival at the Miccosukee Indian Village out on the Tamiami Trail, deep '
+          'in the Everglades. A post-Christmas road trip where the scenery includes actual sawgrass, not a mall parking lot.',
+ 'link': 'https://www.eventbrite.com/e/miccosukee-indian-arts-crafts-festival-2026-tickets-2002941141873',
+ 'confirmed': True,
+ 'date_note': 'Dec. 26-27, 2026 at Miccosukee Indian Village, Mile Marker 36, U.S. 41, per the tribe’s Eventbrite listing. Times not '
+              'posted; check before you go.'},
 {'start': '2026-12-24',
  'end': '2026-12-24',
  'name': 'Surfing Santas',
