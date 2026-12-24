@@ -12,6 +12,140 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'fort-pierce-missing-man-found-motorcycle-theft-k9-mak-pond',
+ 'title': 'Florida Man Reported Missing Turns Up Mid-Motorcycle Theft, Then Dunks a K-9 in a Pond',
+ 'dek': 'Good news: the missing person has been found. Less good news: deputies say he was trying to steal a motorcycle at the time.',
+ 'category': 'Florida Man',
+ 'location': 'Fort Pierce, St. Lucie County',
+ 'date': '2026-12-24',
+ 'emoji': '🐕',
+ 'color': '#1d4ed8',
+ 'image_prompt': 'Photorealistic, over-the-top late-afternoon scene in a flat Florida cow pasture beside a murky green pond ringed with cattails and '
+                 "palmettos: a heroic German shepherd police dog in a sheriff's vest paddling through the water with a determined face, a fictional soaked man "
+                 'in a tank top wading away chest-deep with an alarmed expression, a fictional deputy in uniform charging into the pond up to his waist with '
+                 'arms outstretched, a second deputy on the bank, a lone motorcycle parked in a distant driveway, a few unimpressed cows watching from the '
+                 'fence line, golden backlight and splashing spray, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'St. Lucie County deputies say a 31-year-old man tried to steal a motorcycle outside a home on Dunn Road in Fort Pierce on Wednesday, fought with a '
+          "resident, then ran into a pond when deputies arrived and held K-9 Mak's head underwater several times. Mak was not seriously hurt. It turned out "
+          'the man had been reported missing by Fort Pierce police, so he was officially recovered as a missing person and booked into jail on the same '
+          'afternoon.',
+ 'body': ['Every missing-person case hopes for a happy ending. This one got an ending, at least, and it involved a pond, a police dog and a motorcycle that '
+          'never left the driveway.',
+          'St. Lucie County deputies say the man had been reported missing by the Fort Pierce Police Department. They found him Wednesday the way nobody wants '
+          "to find a missing person: allegedly in the middle of a burglary, two days before Christmas, waist-deep in a pasture pond with a sheriff's K-9 named "
+          'Mak.',
+          '## The motorcycle',
+          "According to the sheriff's office, deputies were called to a burglary in progress in the 4800 block of Dunn Road in Fort Pierce. Investigators say "
+          'a 31-year-old man was trying to steal a motorcycle parked outside a home when a resident came out and confronted him.',
+          "That conversation went about as well as you'd expect. Deputies say it turned into a physical fight, and the man then tried to get inside the house. "
+          "A second person in the home met him with a firearm, which, in Florida, is roughly the moment most people decide the motorcycle wasn't worth it.",
+          '## The pond',
+          "When deputies pulled up, the sheriff's office says, he ran into a nearby pasture and straight into a pond. Running into standing water in rural St. "
+          'Lucie County is a bold escape plan. Gators live there. Snakes live there. Cows judge you from the fence.',
+          "Deputies sent in K-9 Mak, who reached him in waist-deep water. Investigators say the man then backed into deeper water and held Mak's head "
+          'underwater several times.',
+          'K-9 Deputy R. Hunter went into the pond after them, with Deputy C. Bell helping, and both the dog and the man were hauled back to shore. The '
+          "sheriff's office says Mak came out of it without serious injuries. Expect a very good boy to get an extra-large Christmas treat.",
+          '## Found, then booked',
+          "Here's the twist that makes this a Florida story: the sheriff's office says the man had previously been reported missing by Fort Pierce police, and "
+          'he was officially "recovered" as a missing person after the pond incident. The report doesn\'t say why he had been reported missing.',
+          'After he was cleared at a local hospital, deputies booked him into the St. Lucie County Jail on charges of battery causing bodily harm, resisting '
+          'an officer without violence, criminal attempt to commit a third-degree felony and interference with a police animal. Florida law treats messing '
+          'with a police dog as its own separate crime, so Mak gets his own line on the paperwork.',
+          '## What happens next',
+          'The case now moves through the St. Lucie County courts. For his family, the search is technically over. For the motorcycle owner, the bike is still '
+          "in the driveway. For Mak, it's back to work, slightly damp.",
+          'He is presumed innocent until proven guilty, and the pond is presumed guilty of nothing except being in the wrong pasture at the wrong time.'],
+ 'sources': [('CBS12 News', 'https://cbs12.com/news/crime/missing-man-arrested-after-submerging-sheriffs-k-9-in-pond-during-burglary-pursuit-slcso')],
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/crime/missing-man-arrested-after-submerging-sheriffs-k-9-in-pond-during-burglary-pursuit-slcso'},
+{'slug': 'throwback-tampa-man-dirt-angels-christmas-eve-crash-hcso-aviation',
+ 'title': "Throwback: Florida Man Fled a Christmas Eve Crash, Then Made Dirt Angels While the Sheriff's Aircraft Watched",
+ 'dek': 'Throwback: Some people make snow angels on Christmas Eve. In Tampa in 2023, deputies say one man made do with a construction site.',
+ 'category': 'Florida Man',
+ 'location': 'Tampa, Hillsborough County',
+ 'date': '2026-12-24',
+ 'emoji': '😇',
+ 'color': '#a16207',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime aerial-camera-style scene of a fenced Florida construction site lit by a bright searchlight beam from '
+                 'above: a fictional man in jeans and a hoodie lying on his back in a big pile of sandy dirt, sweeping his arms and legs to make a dirt angel, '
+                 'a phone glowing in one hand, bulldozers and rebar stacks around him, a chain-link fence in the background with three fictional deputies and '
+                 'a German shepherd K-9 waiting patiently on the other side, a string of Christmas lights on a distant palm tree, thermal-camera glow mixed '
+                 'with cinematic color, invented fictional people only, no logos, no readable text',
+ 'quick': "Throwback to Christmas Eve 2023: the Hillsborough County Sheriff's Office says a 34-year-old man crashed his car at East Bearss Avenue and North "
+          "Nebraska Avenue in Tampa, ran from deputies and climbed into a construction site. The sheriff's aviation unit found him lying in a pile of dirt "
+          'making "dirt angels" and chatting on his phone, and three deputies and a K-9 were waiting when he climbed back over the fence.',
+ 'body': ["Florida doesn't get snow for Christmas. Florida gets fill dirt, and on one Christmas Eve, deputies say a man in Tampa made the absolute most of it.",
+          'This is a throwback. It happened on Christmas Eve 2023, just after 7 p.m., and it remains one of the most festive escape attempts the Hillsborough '
+          "County Sheriff's Office has ever filmed from the sky.",
+          '## The crash',
+          "According to the sheriff's office, deputies were called to a one-vehicle crash at East Bearss Avenue and North Nebraska Avenue in north Tampa. The "
+          "driver, a 34-year-old man, spoke with deputies and then decided he'd rather not continue the conversation. He ran.",
+          'Investigators say he climbed a fence into a large construction site. In the dark. On Christmas Eve. Which is a bold place to hide when the sheriff '
+          'owns an aircraft with a camera that can see body heat.',
+          '## The angels',
+          "The Sheriff's Aviation Unit found him quickly. The footage, posted by the sheriff's office, shows him lying in a pit of soil, sweeping his arms and "
+          'legs in what officials described as "dirt angels." He was also making phone calls, because a man on the run still has to return his messages.',
+          'The pilot narrated the scene for the deputies on the ground, noting he was "casually laying there with his arms behind his head," according to Fox '
+          "News. It's the most relaxed anyone in Florida has looked on Christmas Eve since the invention of last-minute shopping.",
+          '## The fence',
+          "Eventually he got up and climbed back over the fence. Waiting for him on the other side, deputies say: three deputies and a K-9. Santa's elves, but "
+          'with handcuffs.',
+          'He was charged with leaving the scene of a crash, trespassing on a construction site, and driving with a canceled, suspended or revoked license, '
+          "among other charges, according to the sheriff's office and news reports at the time.",
+          "## Why we're bringing it back",
+          "Because it's Christmas Eve again, and every year someone in Florida has to keep the holiday weird. Consider this your reminder: if you crash, stay "
+          "put. If you hide, remember the sky has eyes. And if you must make an angel, maybe wait for the snow that's never coming.",
+          'He was presumed innocent at the time of his arrest, and the dirt angel remains unindicted.'],
+ 'sources': [('Patch (South Tampa)', 'https://patch.com/florida/southtampa/fl-man-made-dirt-angels-construction-site-after-crash-watch'),
+             ('FOX 13 Tampa Bay',
+              'https://www.fox13news.com/news/watch-florida-man-spotted-making-dirt-angels-arrested-after-leaving-hillsborough-crash-scene'),
+             ('Fox News', 'https://www.foxnews.com/us/florida-man-caught-video-making-dirt-angels-running-deputies-christmas-eve')],
+ 'source_name': 'Patch (South Tampa)',
+ 'source_url': 'https://patch.com/florida/southtampa/fl-man-made-dirt-angels-construction-site-after-crash-watch'},
+{'slug': 'oregon-man-35-christmas-trees-boy-scout-lot-portland-arrested',
+ 'title': 'Oregon Man Accused of Swiping 35 Christmas Trees From a Boy Scout Lot. Police Found Them at His Place',
+ 'dek': 'The trees vanished at 6 a.m. on a Saturday after Thanksgiving. Police say they turned up, weeks later, in one backyard forest.',
+ 'category': 'Across America',
+ 'state': 'Oregon',
+ 'location': 'Portland, Oregon',
+ 'date': '2026-12-24',
+ 'emoji': '🎄',
+ 'color': '#166534',
+ 'image_prompt': 'Photorealistic, over-the-top overcast Pacific Northwest scene in a cramped suburban backyard packed wall to wall with dozens of netted, '
+                 'freshly cut Christmas trees leaning against a fence, a shed and each other like a tiny stolen forest, a fictional man in a beanie peeking '
+                 'out guiltily from between the branches, two fictional police officers in rain jackets and a police K-9 standing at the gate with deadpan '
+                 'expressions, a small drone hovering overhead, drizzle and moody grey light, cinematic news-photo look, invented fictional people only, no '
+                 'logos, no readable text',
+ 'quick': 'Portland police say 35 Christmas trees were stolen around 6 a.m. on Nov. 28 from a Boy Scout-run lot at Southeast 45th Avenue and Southeast Powell '
+          'Boulevard. After weeks of investigating, officers got a tip on Dec. 22, found a 36-year-old man at a home on Southeast Henderson Street, caught him '
+          'when he ran, and recovered the stolen trees on the property. He was booked on theft charges and warrants.',
+ 'body': ['There are two ways to get a Christmas tree. You can pay the Boy Scouts, or, according to Portland police, you can take 35 of them before sunrise '
+          'and hope nobody counts.',
+          'Somebody counted.',
+          '## The heist',
+          'The Portland Police Bureau says the trees disappeared at about 6 a.m. on Saturday, Nov. 28, from a Boy Scout-run tree lot at Southeast 45th Avenue '
+          "and Southeast Powell Boulevard. Police were notified the next day. That's a lot of trees to move at dawn on a holiday weekend. That's not a heist. "
+          "That's a landscaping contract.",
+          'The case landed with the East Precinct Neighborhood Response Team, which spent the next several weeks working to identify a suspect while the '
+          'Scouts presumably restocked and eyed every pickup truck with suspicion.',
+          '## The tip',
+          'On Dec. 22, police say, investigators got word that the man they were looking for was at a home in the 8100 block of Southeast Henderson Street. '
+          'Officers showed up with a police K-9 and drone operators, which is more air support than most Christmas tree lots ever get.',
+          'According to the bureau, the 36-year-old ran on foot but was quickly caught. A search of the property turned up the stolen trees. Thirty-five trees '
+          "is not something you hide under the bed. It's an entire Hallmark movie set.",
+          '## The charges',
+          'Police say he was taken to a hospital first for an unrelated condition, then booked into the Multnomah County Detention Center on theft charges and '
+          'outstanding warrants. Police Chief Bob Day put it plainly: "Stealing from a community organization is disappointing, especially during the holiday '
+          'season."',
+          '## Meanwhile, in Florida',
+          'Down here, our Christmas tree crimes usually involve one tree, a porch and a doorbell camera. Oregon went for volume. Florida, consider yourself '
+          'warned: the competition is buying in bulk.',
+          "He is presumed innocent until proven guilty. The trees, at least, are going home for the holidays, or what's left of it."],
+ 'sources': [('Portland Police Bureau', 'https://portland.gov/police/news/2026/12/23/suspect-theft-christmas-trees-arrested'),
+             ('KOIN 6', 'https://www.koin.com/news/portland/stolen-christmas-trees-boy-scout-lot/')],
+ 'source_name': 'Portland Police Bureau',
+ 'source_url': 'https://portland.gov/police/news/2026/12/23/suspect-theft-christmas-trees-arrested'},
 {'slug': 'florida-emergency-order-santa-no-permits-renews-itself-every-year',
  'title': "Florida Declares a Christmas Eve Emergency for Santa, and This Year's Order Renews Itself Forever",
  'dek': 'No permits, no inspections, no paperwork. And Santa never has to reapply, which is more than anyone at the DMV can say.',

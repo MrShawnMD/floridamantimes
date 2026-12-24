@@ -7,6 +7,32 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-24',
+ 'place': 'Fort Pierce',
+ 'county': 'St. Lucie',
+ 'emoji': '🪙',
+ 'headline': 'A Christmas Eve hunt for loose change at 2 a.m. Deputies say the victim wrote down his license plate.',
+ 'blurb': 'St. Lucie County deputies say a 42-year-old man went through two vehicles parked in a driveway on Winter Garden Parkway around 2 a.m. Christmas '
+          "Eve, taking loose change, then drove off in a white SUV. The victim got the plate, deputies went to the owner's address and made the arrest. He is "
+          'presumed innocent.',
+ 'charge': 'Burglary (2 counts); theft',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/crime/christmas-eve-coin-theft-land-fort-pierce-man-behind-bars',
+ 'image_prompt': 'Photorealistic, over-the-top 2 a.m. scene in a quiet Florida driveway lit by porch light and Christmas lights: a fictional man in a hoodie '
+                 'leaning deep into an open car door, pockets bulging and coins spilling onto the pavement, a white SUV idling at the curb, and in the '
+                 'foreground a fictional homeowner in a robe and slippers squinting through a window and writing on a notepad, inflatable snowman glowing on '
+                 'the lawn, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-23',
+ 'place': 'Fort Pierce',
+ 'county': 'St. Lucie',
+ 'emoji': '🐕',
+ 'headline': 'He had been reported missing. Deputies say they found him trying to steal a motorcycle, then dunking K-9 Mak in a pond.',
+ 'blurb': "St. Lucie County deputies say a 31-year-old man fought a resident over a motorcycle on Dunn Road, ran into a pasture pond and held K-9 Mak's head "
+          "underwater several times. Mak wasn't seriously hurt, and the man was officially recovered as a missing person. He is presumed innocent.",
+ 'charge': 'Battery causing bodily harm; resisting an officer without violence; criminal attempt; interference with a police animal',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/crime/missing-man-arrested-after-submerging-sheriffs-k-9-in-pond-during-burglary-pursuit-slcso',
+ 'story': 'fort-pierce-missing-man-found-motorcycle-theft-k9-mak-pond'},
 {'date': '2026-12-21',
  'place': 'Lehigh Acres',
  'county': 'Lee',
