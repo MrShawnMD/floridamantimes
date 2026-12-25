@@ -1,261 +1,261 @@
-# 1079 Florida event headlines (last 30 days). Format: number | published | source | headline. Full link + summary: scan/events.json items[number]. Always confirm dates on the official event site.
+# 1080 Florida event headlines (last 30 days). Format: number | published | source | headline. Full link + summary: scan/events.json items[number]. Always confirm dates on the official event site.
 0 | 2026-12-25 | PBS | Where the Wild Pythons Are: A Night in the Everglades
-1 | 2026-12-25 | www.tampabaybeacons.com | Live entertainment unveiled for Busch Gardens Food & Wine Music Festival
-2 | 2026-12-25 | Nacionale | Is the Disney Christmas Day parade live? No, it was filmed weeks ago at the parks
-3 | 2026-12-25 | The Big Lead | Live stream 2026 Disney Christmas Parade free: Start time & viewing info
-4 | 2026-12-25 | The Economic Times | Christmas Day Parade 2026: What time is the Disney Christmas Day Parade? Kelly Clarkson, Alanis Morissette
-5 | 2026-12-25 | https://thegreenline.to/ | Make the city fun again with these Toronto jobs
-6 | 2026-12-25 | Observer | Observer’s January 2027 Art Fair Calendar
-7 | 2026-12-25 | The Defense Post | Chengdu J-36: What to Know About China’s Sixth-Generation Fighter
-8 | 2026-12-25 | https://travelhost.com/ | Guest Incident Raises Questions as Universal Reopens Hulk Coaster
-9 | 2026-12-25 | Pensacola News Journal | Four presented with Blue Angels crest 'now forever part of our family'
-10 | 2026-12-25 | TicketNews | Ultra Music Festival Announces 2027 Lineup With Calvin Harris, Martin Garrix and Dom Dolla
-11 | 2026-12-25 | Orlando Weekly | Girls Rock Fest starts the new year right with crucial Central Florida sounds
-12 | 2026-12-25 | Mid Florida Newspapers | Stanford routs Oregon State in Poinsettia Bowl
-13 | 2026-12-25 | SRQ Magazine | SRQ DAILY Dec 25, 2026
-14 | 2026-12-25 | Florida Weekly | ArtiGras seeks volunteers for 42nd annual festival in 2027
-15 | 2026-12-25 | DD News | Cultural programmes at Jyotisar to be key attraction in this year’s Gita Festival in Kurukshetra
-16 | 2026-12-25 | Caribbean National Weekly | Chef Kwame Onwuachi To Host Afro-Caribbean Culinary Celebration At South Beach Wine & Food Festival
-17 | 2026-12-25 | The Hype Magazine | Minnesota Country Club Festival 2027 Lineup
-18 | 2026-12-25 | The News-Press | Detroit Mike Hepner: Trey Wanvig Band Live @ Bonita Springs Seafood and Music Festival 2027
-19 | 2026-12-24 | News4JAX | Electric Winter Wonderland heads north to Duval County for 2027
-20 | 2026-12-24 | Jacksonville Journal-Courier | Photos: Lighting the holidays
-21 | 2026-12-24 | Jacksonville Daily Progress | Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world, in photos
-22 | 2026-12-24 | Depor | Where Can You See Christmas Lights for Free in New York, Florida, Texas and California?
-23 | 2026-12-24 | https://www.fpren.org/ | Cold front ushers in holiday chill
-24 | 2026-12-24 | Hoodline | Chesterton Art Fair Returns to Thomas Centennial Park in 2027
-25 | 2026-12-24 | Sarasota Herald-Tribune | Sarasota’s Christmas Day parade returns to Pinecraft
-26 | 2026-12-24 | WorldAtlas | 11 Small Towns In The Southeast With The Best Downtowns
-27 | 2026-12-24 | Sarasota Herald-Tribune | 20 memorable photos from Sarasota's Pinecraft Christmas parades
-28 | 2026-12-24 | Hoodline | Whiskey, Wine & Wildlife 2027: Vilano Beach Festival Dates
-29 | 2026-12-24 | The Business Journals | SJC Cultural Events generated millions with almost 200 ticketed events in 2026
-30 | 2026-12-24 | Tallahassee Democrat | Donalds to reopen Governor's Mansion to public for inauguration
-31 | 2026-12-24 | ABC News - Breaking News, Latest News and Videos | Disney's Christmas parade returns: See who is performing
-32 | 2026-12-24 | WPTV | Ilumina lantern festival lights up Mounts Botanical Garden with a 195-foot dragon this holiday season
-33 | 2026-12-24 | The Real Deal | Steve Ross’ 254K Boca lease leads South Florida’s biggest office deals
-34 | 2026-12-24 | Full Access Magazine | Starkill Preview New Album at Sea Before Tampa’s Orpheum Show
-35 | 2026-12-24 | NewsBreak: Local News & Alerts | Richmond Boat Parade shines bright on James River
-36 | 2026-12-24 | Country 99.1 WQIK | MLB Claims Seven Years Of Financial Losses Amid Lockout
-37 | 2026-12-24 | Secret Miami | The South Beach Jazz Festival returns to Miami Beach for its 11th year, with Grammy-Award-winning performers, music talks, and free jazz concerts
-38 | 2026-12-24 | Creative Loafing Tampa Bay | Tampa’s Counter Culture restaurant will close after January 3
-39 | 2026-12-24 | stupidDOPE | Untitled Art Miami Beach 2027 Dates, Preview and Exhibitors
-40 | 2026-12-24 | Secret Miami | Free all-day jazz events on Lincoln Road: 7 bands, ASL-interpreted sets, and an art walk wrap up South Beach Jazz Festival on January 17
-41 | 2026-12-24 | cwibc.co.id | Florida Faces Five Criminal Justice Challenges in 2027
-42 | 2026-12-24 | Bradenton Herald | Florida must fix five legal concerns in 2027 | Opinion
-43 | 2026-12-24 | Sarasota Herald-Tribune | Top Sarasota area concerts this week include venue's final shows
-44 | 2026-12-24 | Treasure Coast News | Looking for fun things to do this weekend? Here are our Top 5 events
-45 | 2026-12-24 | Rave Jungle | Ultra Music Festival 2027 Unveils Star-Studded Phase 2 Lineup
-46 | 2026-12-24 | The Suncoast Post | Last Minute Things to Do on Christmas Eve
-47 | 2026-12-24 | Full Access Magazine | Florida Gators volleyball transfer Jaidyn Jager Archives
-48 | 2026-12-24 | NewsBreak: Local News & Alerts | Mile 0 Fest Key West celebrates 10th festival
-49 | 2026-12-24 | WPLG Local 10 | Bailey family lights up South Florida with colorful holiday display
-50 | 2026-12-24 | Yahoo | ’70s Rock Legends Add New Dates to ‘Closer to Home Tour,’ 56 Years After Landmark Album
-51 | 2026-12-24 | NewsBreak: Local News & Alerts | Publix's Sales Continue to Decline as Winn-Dixie Executes its Florida Comeback
-52 | 2026-12-24 | NewsBreak: Local News & Alerts | Grand Funk Railroad’s 2027 “Closer to Home” Tour: New Vocals, Same Thunder
-53 | 2026-12-23 | Parade Magazine | Is Universal Studios Open on Christmas Day? What to Know About 2026 Holiday Hours and Grinchmas
-54 | 2026-12-23 | Hoodline | Pinecrest Gardens Art & Design Fair Returns Jan. 23-24
-55 | 2026-12-23 | Coastal Breeze News | Bird Rookery Swamp Trail Boardwalk Reopens
-56 | 2026-12-23 | Coastal Breeze News | Press Club of Southwest Florida to Host Conversation on the Future of Local Journalism
-57 | 2026-12-23 | Hoodline | Union County Fair Returns June 2027 at Knoxville Dragway
-58 | 2026-12-23 | Beinsure | California tightens FAIR Plan rules for new insurance policies and renewals in March 2027
-59 | 2026-12-23 | Facebook | Three people were killed and two others were hospitalized after a warehouse under construction collapsed north of Laredo, Texas, authorities said. Specialized equipment was brought in to help crews recover the victims fr
-60 | 2026-12-23 | NewsBreak: Local News & Alerts | 📅 17th Annual Chili Cook-Off at Cutler Ridge Park
-61 | 2026-12-23 | Secret Miami | Mr. Eats 305 has curated an entire culinary festival celebrating the food and culture of Miami – bringing the likes of Cowy Burger, Miami Slice, Tina In The Gables, and more together at the start of 2027
-62 | 2026-12-23 | keysnews.com | Bagley-Sohn says she is 'ethically clean' for city attorney job
-63 | 2026-12-23 | TicketNews | Gulf Coast Jam Reveals Full 2027 Lineup Led by Luke Bryan, Jason Aldean and Zach Top
-64 | 2026-12-23 | Sarasota Herald-Tribune | Sarasota's Newtown celebrates Kwanzaa with 7 days of free events
-65 | 2026-12-23 | Boston Magazine | A New England Traveler’s Guide to Key West, Florida
-66 | 2026-12-23 | www.tampabaybeacons.com | Looking ahead: A&E concerts and events
-67 | 2026-12-23 | Screen Daily | 2027 film festivals and markets calendar: latest dates
-68 | 2026-12-23 | lbknews.com | Winter Skyline Igloo Experience
-69 | 2026-12-23 | Sun Sentinel | South Florida doesn’t slow down in January: Here’s what to put on your calendar
-70 | 2026-12-23 | Bungalower | Tickets Now Available for IMMERSE 2027 in Downtown Orlando
-71 | 2026-12-23 | BlogMickey.com | Universal Adds Chest Restraints to Stardust Racers at Epic Universe
-72 | 2026-12-23 | Country 99.1 WQIK | Coaches Criticize Player Cap In College Sports Act
-73 | 2026-12-23 | That Eric Alper | Grand Funk Railroad Announce 2027 ‘Closer To Home’ U.S. Tour Dates
-74 | 2026-12-23 | Florida Today | ‘Niqipiaq: To Eat Real Food’ Earns Top Documentary Honors in Anchorage and Hollywood
-75 | 2026-12-23 | Folio Weekly | The Jacksonville We Lost — and the Jacksonville We’re Lucky to Still Have.
-76 | 2026-12-23 | That Eric Alper | Molly Hatchet Announce 2027 U.S. Tour Dates Following New Album ‘Lost Horizon’
-77 | 2026-12-23 | Florida’s Voice | Donalds recommends keeping revenue chief, names new disabilities agency director
-78 | 2026-12-23 | Creative Loafing Tampa Bay | A citywide Kwanzaa celebration kicks off this weekend at the St. Pete Youth Farm
-79 | 2026-12-23 | WESH | This Oviedo neighborhood has a must-see holiday light tour
-80 | 2026-12-23 | EBONY Magazine | Nelly's Florida Inaugural Show Sparks Debate
-81 | 2026-12-23 | Voyage Jacksonville Magazine | Rising Stars: Meet Elizabeth Wildes of Jacksonville, FL
-82 | 2026-12-23 | www.tampabaybeacons.com | Music scene: a quick look at concerts and music festivals on the way to the Tampa Bay area
-83 | 2026-12-23 | TicketNews | Vans Warped Tour Confirms Four-City 2027 Schedule
-84 | 2026-12-23 | Hoodline | Orlando Holiday Light Display Draws A Crowd
-85 | 2026-12-23 | News4JAX | Devastating fire at family-owned nail salon on Belfort Road damages neighboring Casa Maria and Broadway deli
-86 | 2026-12-23 | NewsBreak: Local News & Alerts | Port Huron Chilly Fest Returns Jan. 22–24 With Chili Cook-Off, Skating and Music
-87 | 2026-12-23 | Orlando Sentinel | 2026 in review: The year on the Orlando arts scene
-88 | 2026-12-23 | Treasure Coast News | Visual journalist Kaila Jones' 2026 photos of the year
-89 | 2026-12-23 | Treasure Coast News | Visual journalist Crystal Vander Weit's 2026 photos of the year
-90 | 2026-12-23 | Treasure Coast News | TCPalm photographers choose their favorite Florida photos of 2026
-91 | 2026-12-23 | Mid Florida Newspapers | Operator of boat that capsized near Statue of Liberty, killing mother and infant, pleads guilty
-92 | 2026-12-23 | Mid Florida Newspapers | Greater Mt. Zion AME presents Jaliyah Mitchell with scholarship
-93 | 2026-12-23 | Mid Florida Newspapers | In the lands of Hitler, Mussolini and Franco, the far right is rising again
-94 | 2026-12-23 | yespress.io | Sixthman - Floating music festivals
-95 | 2026-12-23 | The Times of India | Burmese python Harriet kept producing eggs when scientists expected her to take a break; after tracking t
-96 | 2026-12-23 | SRQ Magazine | SRQ DAILY Dec 23, 2026
-97 | 2026-12-23 | mypanhandle.com | Arnold Schwarzenegger, Steven Spielberg, Viola Davis tribute to Clint Eastwood after his death at 96
-98 | 2026-12-23 | The Miami Guide | Miami Music Week 2027: Dates, Ultra, Parties, Venues & Local Guide
-99 | 2026-12-23 | Full Access Magazine | Cross Canadian Ragweed at Mile 0 Fest – Key West
-100 | 2026-12-23 | WPEC | Florida cities rethink community event funding as new DEI law looms
-101 | 2026-12-23 | NewsBreak: Local News & Alerts | South Dakota’s only rodeo museum seeks donations
-102 | 2026-12-22 | News4JAX | Jacksonville holiday events make schedule adjustments amid severe weather forecast
-103 | 2026-12-22 | The Miami Guide | GTA VI in Miami: News, Real Locations & Vice City Updates
-104 | 2026-12-22 | HELLO! | Tom Cruise’s daughter Bella, 34, debuts gorgeous transformation in rare picture
-105 | 2026-12-22 | Country 99.1 WQIK | Duke Hoops Debuts Lucrative Jersey Patch Deal
-106 | 2026-12-22 | Florida Department of Health in Miami-Dade County (.gov) | DOH-Miami-Dade Celebrates the Community Through Care this Holiday Season
-107 | 2026-12-22 | Orlando Date Night Guide | Celebrate Christmas in Orlando: Holiday Events, Lights, and More!
-108 | 2026-12-22 | KSEN AM 1150 | Grand Funk Railroad's 2027 Tour: Where They're Playing and When
-109 | 2026-12-22 | EDM Life | Ultra Music Festival Unveils Phase 2 Lineup With 2manydjs, Pretty Lights, Kaskade, ROMY and a Wave of World-Debut B2Bs
-110 | 2026-12-22 | Observer Local News | Security First participates in Christmas parade, contributes to annual toy drive
-111 | 2026-12-22 | Newsweek | List of Cities Canceling Christmas, New Year’s Eve Celebrations
-112 | 2026-12-22 | Tampa Free Press | Minnesota Man Accused Of Threatening Kansas Dance Festival Attendees And Sponsors
-113 | 2026-12-22 | Bradenton Herald | SeaQuest wins Harbor Lighted Boat Parade in Destin
-114 | 2026-12-22 | That Eric Alper | Watch Swedish House Mafia And Friends’ Full 2026 Ultra Music Festival Miami Set
-115 | 2026-12-22 | Yahoo | Florida detectives arrest man accused in 'jury duty' scam
-116 | 2026-12-22 | Shelby County Reporter | Sons of the American Legion Chili Cook Off set for Jan. 16
-117 | 2026-12-22 | News4JAX | Laura Street Trio to open for public holiday celebration after vandalism
-118 | 2026-12-22 | Whiskey Riff | Cross Canadian Ragweed Will Not Hold “Boys From Oklahoma” Concert In Stillwater In 2027: “None Of That Sits Well With Us”
-119 | 2026-12-22 | Full Access Magazine | Cross Canadian Ragweed Says The Boys From Oklahoma Will Take 2027 Off
-120 | 2026-12-22 | Country 99.1 WQIK | LeBron Ends Youth League Ties To Keep Nike Deal
-121 | 2026-12-22 | The Business Journals | Jamaican fast food concept Juici Patties to open Jacksonville location
-122 | 2026-12-22 | WGCU | There are three outdoor art festivals in Southwest Florida over New Year's weekend
-123 | 2026-12-22 | NewsBreak: Local News & Alerts | Clermont Woman Whose Jeep Has Glowed With 11,000 Holiday Lights For Over A Decade Is Pulled Over On Her First Drive After Thanksgiving And Handed Two Tickets, Until Her Town Rallies And The Sheriff Moves To Drop Them - N
-124 | 2026-12-22 | WiLD 94.1 | Things To Do in Tampa This Weekend: Dec. 25-27
-125 | 2026-12-22 | Oregon ArtsWatch | Registration is now open for the 2027 Road Trip to Southern Oregon!
-126 | 2026-12-22 | NewsBreak: Local News & Alerts | 15 Wacky and Wonderful Summer Festivals in The US
-127 | 2026-12-22 | Autonocion.com | A 12-bunk 3D-printed concrete bunker built out of sand, gravel and cement in about five days took an explosion that left a crater in the ground at a Florida air base, and it was still standing when the fireball cleared -
-128 | 2026-12-22 | BlogMickey.com | Morning Brief: Epic Universe Passes, NYE Schedules, Figment Festival Merch
-129 | 2026-12-22 | The Northwest Florida Daily News | Mary Gauthier: 30A Songwriters Festival 2027
-130 | 2026-12-22 | Bradenton Herald | Palm Beach Food & Wine Festival wraps up 4 days of festivities
-131 | 2026-12-22 | WFTV | Weblinks
-132 | 2026-12-22 | Ones To Watch | Best Things to Do in Toronto: Dec. 25–27, 2026
-133 | 2026-12-22 | ClickOnDetroit | WDIV Local 4 | Trump to meet Israel’s new prime minister Eisenkot in Florida, and other Mideast news
-134 | 2026-12-22 | Audacy | Trump due to meet with new Israeli leader Eisenkot in Florida, and other Mideast news
-135 | 2026-12-22 | Formula 1 | Brawn: Miami race would be spectacular
-136 | 2026-12-22 | Time Out Worldwide | These are the best things to do in Miami this weekend
-137 | 2026-12-22 | Disney Tourist Blog | 2027 EPCOT Festival of the Arts Guide
-138 | 2026-12-22 | WSVN | South Florida restaurant forced to close after funds were frozen
-139 | 2026-12-22 | Florida Hockey Now | Power Play Holiday Parade: Blues Take a Wild One from the Panthers
-140 | 2026-12-22 | www.mysanfordherald.com | Community Events for Dec. 23, 2026 Edition
-141 | 2026-12-22 | NewsBreak: Local News & Alerts | Sopranos star Richard Portnow found dead at 79 in Hollywood home
-142 | 2026-12-22 | Formula 1 | Miami turns out in force for live F1 car run
-143 | 2026-12-21 | Hyperallergic | Printed Matters Cancels 2027 LA Book Fair Amid Search for New NYC Home
-144 | 2026-12-21 | ForumDaily | Artificial Intelligence, Opera and the Loss of One’s Sense of Self: An Exploration of Sophia Romma’s Award-Winning Film TRANS-FICTION: Digital Friends
-145 | 2026-12-21 | News4JAX | Deadly e-bike crash in Jacksonville Beach raises road safety concerns
-146 | 2026-12-21 | AOL.com | Interactive map of local county fairs 2027
-147 | 2026-12-21 | Tampa Bay Date Night Guide | 2026 Valentine's Day in Tampa Bay - Ultimate Guide with Romantic Ideas
-148 | 2026-12-21 | AOL.ca | Christmas boat parade disguise fails as Coast Guard intercepts 19 suspected illegal immigrants
-149 | 2026-12-21 | Antique Trader | Antiques Show Calendar
-150 | 2026-12-21 | NewsBreak: Local News & Alerts | my girl doin her thing 😎👑 #rodeo #paysliemartine #polebending #redroan #horses
-151 | 2026-12-21 | WINK News | Fort Myers chili cook-off raises $10,282 for Toys for Tots
-152 | 2026-12-21 | ABC7 WWSB | Sarasota students take to the skies for Sailor Circus holiday show
-153 | 2026-12-21 | Holler Country | The Jack Wharff Band Tour 2027: Dates, Tickets & Setlist
-154 | 2026-12-21 | WBIR | Florida Gators STUD LB Ty Jackson Announces Return for 2027 Season, Potential Starter?
-155 | 2026-12-21 | WBIR | Florida Gators Starting LB Aaron Chiles Announces RETURN for 2027 Season
-156 | 2026-12-21 | WPBF | WPBF 25 Holiday Special: 'Tis the Season in South Florida
-157 | 2026-12-21 | 13newsnow.com | Florida Gators Sign ENTIRE 2027 Recruiting Class Under Jon Sumrall
-158 | 2026-12-21 | Orlando Date Night Guide | 50+ Best Things to do in Orlando this month: Events and More!
-159 | 2026-12-21 | WNEP | Florida Gators Roster Retention Sets Them Up for 2027 Success Before Transfer Portal!
-160 | 2026-12-21 | kare11.com | Florida Gators Completely DOMINATE 2027 Signing Day With Every Commit Joining Jon Sumrall
-161 | 2026-12-21 | WorldAtlas | 10 Best Places To Live In North Florida
-162 | 2026-12-21 | Tejano Nation | Tejano Takeover Fan Fair 2027 Announces Star-Studded Summer Lineup for Tampa
-163 | 2026-12-21 | Florida Weekly | Florida wine festivals worth traveling for this year
-164 | 2026-12-21 | Mid Florida Newspapers | Four Corners News-Sun Events - Jordan Mohr: Ole Red Orlando- DUO
-165 | 2026-12-21 | News4JAX | Man shot on Jacksonville’s Northside during meetup to buy PlayStation: JSO
-166 | 2026-12-21 | TAPinto | Boca Raton Seafood Festival Brings Live Music, Sushi to Mizner Park
-167 | 2026-12-21 | Florida Today | Things To Do in Melbourne, FL
-168 | 2026-12-21 | Naples Daily News | Ukulele takes center stage in SW Florida in late January
-169 | 2026-12-21 | Tallahassee Democrat | Historic first, daunting agenda: Byron Donalds prepares to lead Florida
-170 | 2026-12-21 | Travel + Leisure | America’s Largest Blackwater Swamp Is Now a UNESCO World Heritage Site—and It’s Home to About 15,000 Alligators
-171 | 2026-12-21 | That's So Tampa | Things To Do In Tampa This Weekend: Fun Festivals & Events In Tampa This Weekend
-172 | 2026-12-21 | That's So Tampa | The world’s biggest bounce house returns to Tampa in March
-173 | 2026-12-21 | WPEC | Want a free e-bike? Jupiter police are giving riders a chance to win one
-174 | 2026-12-21 | Space Coast Daily | 36th Annual Fellsmere Frog Leg Festival Returns January 21–24, 2027, With Famous Frog Legs, Gator Tail Dinners and Family Fun
-175 | 2026-12-21 | Secret Miami | Named one of HGTV’s ‘favorite small towns to visit for Christmas,’ this historic Florida city glows with 3 million lights along palm-lined streets
-176 | 2026-12-21 | SRQ Magazine | SRQ DAILY Dec 21, 2026
-177 | 2026-12-21 | WPLG Local 10 | Check out the holiday lights set up by the Fuccile Family!
-178 | 2026-12-20 | Yahoo | ‘Christmas is saved!’: Florida police ‘arrest’ Grinch during holiday parade
-179 | 2026-12-20 | ClickOnDetroit | WDIV Local 4 | New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump
-180 | 2026-12-20 | 904 Happy Hour | weekend Guide 10+ Things to do in Jax this Weekend
-181 | 2026-12-20 | Full Access Magazine | Florida Southern women’s basketball vs. Western Oregon Archives
-182 | 2026-12-20 | Yahoo | This former Buc says Guy Fieri was the push behind his Florida steakhouse
-183 | 2026-12-20 | Hoodline | Sailor Circus Holiday Show Returns to Sarasota Dec. 26-29
-184 | 2026-12-20 | News4JAX | Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate
-185 | 2026-12-20 | Bradenton Herald | Rains damage holiday lights in Palm Beach County. How to keep them on
-186 | 2026-12-20 | That Eric Alper | Micky Dolenz Extends ‘60 Years Of The Monkees’ Tour Through June 2027
-187 | 2026-12-20 | 13newsnow.com | SpaceX eyes January for first Starship launch from Florida
-188 | 2026-12-20 | BlogMickey.com | JetBlue to Expand LaGuardia Flights to Orlando Starting April 2027
-189 | 2026-12-20 | The Miami Guide | Best Festivals & Annual Events in Miami 2027: Month-by-Month Calendar
-190 | 2026-12-20 | Keys Weekly Newspapers | What’s cooking, Key West? Choose edible and experiential gifts this holiday
-191 | 2026-12-20 | Country Thang Daily | Things You Didn’t Know About Jessica Aldean
-192 | 2026-12-20 | Country Thang Daily | Nature Check: Can you still Feel the "Seminole Wind" Blowin'?
-193 | 2026-12-20 | Fox News | HOA ‘grinches’ squelch Florida family’s Christmas lights display and holiday traditions, homeowners say
-194 | 2026-12-20 | WorldAtlas | 10 Best Places To Live In Southwest Florida
-195 | 2026-12-20 | Daytona Beach News-Journal | Taylor Earnhardt: Dale Earnhardt's daughter, pro rodeo competitor
-196 | 2026-12-20 | yoursun.com | Dearborn Street parking garage is officially a go
-197 | 2026-12-20 | Yahoo | Florida python hunter leaps off boat, unsure if he'll land in deep water or waist-high mud, to catch snake
-198 | 2026-12-20 | Mommy Poppins | What's Open on Christmas Day in Orlando: A List of Awesome Things To Do
-199 | 2026-12-20 | newscentermaine.com | Harlem Globetrotters: Rivalry Tour Presented By Sprite
-200 | 2026-12-20 | FOX 13 Tampa Bay | Friends of the Riverwalk hosts 25th annual Tampa boat parade
-201 | 2026-12-20 | New York Post | Attorney for family killed in Florida Learjet crash blasts FAA flight data recorder rules
-202 | 2026-12-20 | Treasure Coast News | TCPalm - Treasure Coast Events - Tate Carter: Will McLean Music Festival
-203 | 2026-12-19 | The Cool Down | Aptera delivers its first solar-powered three-wheeler, promising up to 400 miles per charge
-204 | 2026-12-19 | That Eric Alper | Cross Canadian Ragweed, Ryan Bingham, Wyatt Flores, Kaitlin Butts And Old Crow Medicine Show Headline 2027 Mile 0 Fest
-205 | 2026-12-19 | The Cool Down | South Carolina's federal refuges span tens of thousands of acres with a handful of full-time staff
-206 | 2026-12-19 | Bay News 9 | Treasure Island reschedules holiday boat parade for Sunday, but Riverwalk went on Saturday
-207 | 2026-12-19 | 104.5 WOKV | Jacksonville Fire Rescue opens new Marine Station 39 to improve emergency response times
-208 | 2026-12-19 | The Cool Down | Sharks are targeting hooked fish in the Gulf of Mexico — a concerning sign, scientists say
-209 | 2026-12-19 | The Cool Down | Texas flood-hit workers must call for disaster aid after cyber incident takes claims site offline
-210 | 2026-12-19 | The Cool Down | Massachusetts has some of the nation's priciest power — and a $16 billion data center proposal backed by NFL owner
-211 | 2026-12-19 | Hoodline | 7 Creeks Fest Jacksonville 2027: Date, Activities, Location
-212 | 2026-12-19 | Legacy | Obituary | Nora Lynne Akin Obituary (2026) - LaBelle FL, FL - Akin Davis Funeral Home - LaBelle
-213 | 2026-12-19 | Yahoo | Check out five of the best holiday light displays in Florida
-214 | 2026-12-19 | Naples Daily News | Naples Botanical Garden glows with Christmas spirit for Night Lights
-215 | 2026-12-19 | WPEC | Florida Python Challenge begins today with $25,000 in prizes up for grabs
-216 | 2026-12-19 | BroadwayWorld | ‘Romeo and Juliet: Time Enough for Love’ at Atwater Village Theatre Los Angeles (Nov 13 – Dec 19, 2026)
-217 | 2026-12-19 | FOX 13 Tampa Bay | St. Patrick's Day Festival may be renamed
-218 | 2026-12-19 | FOX 13 Tampa Bay | Indian Shores St. Patrick's Day festival: Town considers name change over Florida anti-DEI law
-219 | 2026-12-19 | Full Access Magazine | Ultra Miami Expands March 2027 Lineup With Kaskade, Pretty Lights and More
-220 | 2026-12-19 | NewsBreak: Local News & Alerts | 2027 Crawford County Fair Dates Announced
-221 | 2026-12-19 | Hoodline | Jamie Miller to Open Tampa Bay Bull Bash in Dover, FL
-222 | 2026-12-18 | Tampa Bay 28 | Gasparilla Bowl brings fans, tourism boost and pirate spirit to Tampa as Alabama meets Cincinnati
-223 | 2026-12-18 | FilmFestivals.com | EAST WEST INDEX 2026 RESULTS OF AN EXCLUSIVE SURVEY OF KEY EUROPEAN DOCUMENTARY FILM FESTIVALS
-224 | 2026-12-18 | NBC 6 South Florida | OUR COMMUNITY: Get your calendars ready! 2027 is bringing the fun!
-225 | 2026-12-18 | Hoodline | Nelly Set to Headline San Diego Rodeo Concert at Petco Park in January
-226 | 2026-12-18 | WGCU | The Sarasota Fine Art Show is this weekend in J.D. Hamel Park
-227 | 2026-12-18 | ForumDaily | Florida to host pirate festival with ship hijacking and 7-mile parade
-228 | 2026-12-18 | Keys Weekly Newspapers | Hurricanes wrestlers defeat Key West in dual meet for first time in program history
-229 | 2026-12-18 | Naples Daily News | Ave Maria loves to celebrate with festivals throughout the year
-230 | 2026-12-18 | Yahoo Sports | FSU defensive back declares for 2027 NFL Draft
-231 | 2026-12-18 | Holler Country | Hudson Westbrook 2027 Tour: Red Rocks, Dates & Tickets
-232 | 2026-12-18 | Secret Miami | 19 best spots to admire dazzling holiday lights in Miami this winter
-233 | 2026-12-18 | Full Access Magazine | Florida Opens on a 19–0 Run, Embry-Riddle Pulls Away From No. 14 Bentley
-234 | 2026-12-18 | The Miami Guide | Best Hotels for Ultra Music Festival Miami 2027: Where to Stay
-235 | 2026-12-18 | TicketNews | Tampa Pig Jig Tampa tickets on sale for Thomas Rhett, Midland
-236 | 2026-12-18 | Keys Weekly Newspapers | In pictures: Holiday boat parades light up the Middle Keys
-237 | 2026-12-18 | wtsp.com | Indie Flea Hosting Its Annual Waterfront Holiday Festival
-238 | 2026-12-18 | Travel + Leisure | This Florida City Throws a Pirate Festival Every Winter, Complete With a Ship Invasion and a 4.5-mile Parade
-239 | 2026-12-18 | BlogMickey.com | FAA Plans Modernized Air Traffic Control Facility at Orlando Airport
-240 | 2026-12-18 | The Laker/Lutz News | Arts Briefs: Florida Strawberry Festival announces concert lineup
-241 | 2026-12-18 | Parade Magazine | A Florida Sea Turtle Is Back in the Ocean After a Boat Strike
-242 | 2026-12-18 | Tampa Bay Times | Indian Shores renames St. Patrick’s Festival to comply with anti-DEI law
-243 | 2026-12-18 | Tampa Bay 28 | The Florida Strawberry Festival: A Timeless Tradition with Something New in 2027
-244 | 2026-12-18 | morning-times.com | Southern Tier artist wins Strawberry Festival logo contest
-245 | 2026-12-18 | loveexploring.com | How 19 famous US streets have changed over time | loveexploring.com
-246 | 2026-12-18 | Lakeland Ledger | The Ledger Events - Hudson Westbrook: Florida Strawberry Festival 2027
-247 | 2026-12-18 | Gulf News | Dubai-based filmmaker Daney Varghese wins best AI Animation Award for Candy Cane at International Film Festival in Orlando
-248 | 2026-12-18 | The Times of India | Burmese python Harriet is being tracked by Conservancy of Southwest Florida since January 2019, how she c
-249 | 2026-12-18 | 24Hip-Hop | David and Kevin Earn Spot in 2027 South Florida Fair Top Talent Showdown
-250 | 2026-12-18 | NewsBreak: Local News & Alerts | three buddies one rodeo
-251 | 2026-12-18 | Aero-News Network | Airborne 12.10.26: MH370 Search Resumes, 210 C919 Jets Sold, OSH27 TKTS
-252 | 2026-12-18 | Hoodline | Holiday Lights in the Gardens Returns to Largo, Florida
-253 | 2026-12-18 | AOL.com | Nelly to headline San Diego Rodeo Country Concert: See who will join him on stage
-254 | 2026-12-18 | WPLG Local 10 | South Florida holiday home lights up the season
-255 | 2026-12-18 | Essence | Inside McDonald’s Our Haus At Miami Art Week
-256 | 2026-12-18 | NewsBreak: Local News & Alerts | Checotah’s Riley Duvall makes strong showing at 2026 National Finals Rodeo
+1 | 2026-12-25 | WKMG | Universal Orlando’s Mardi Gras 2027 brings international flavors, parade fun
+2 | 2026-12-25 | Daily Ridge | Things to do in Polk County this weekend: Dec. 25–27, 2026
+3 | 2026-12-25 | Yahoo | Nesting python surprises Florida hunters by fleeing instead of defending her eggs
+4 | 2026-12-25 | Caribbean National Weekly | Best SOBEWFF 2027 events to attend if you love Caribbean food
+5 | 2026-12-25 | www.tampabaybeacons.com | Live entertainment unveiled for Busch Gardens Food & Wine Music Festival
+6 | 2026-12-25 | The Big Lead | Live stream 2026 Disney Christmas Parade free: Start time & viewing info
+7 | 2026-12-25 | https://thegreenline.to/ | Make the city fun again with these Toronto jobs
+8 | 2026-12-25 | Observer | Observer’s January 2027 Art Fair Calendar
+9 | 2026-12-25 | https://travelhost.com/ | Guest Incident Raises Questions as Universal Reopens Hulk Coaster
+10 | 2026-12-25 | edmnomad | Tulum’s Biggest Day Festival Enters a New Era on the Beach with Its Largest Edition Yet
+11 | 2026-12-25 | Pensacola News Journal | Four presented with Blue Angels crest 'now forever part of our family'
+12 | 2026-12-25 | ABC News - Breaking News, Latest News and Videos | Learjet with 9 aboard crashes in Palm Beach County, Florida: FAA
+13 | 2026-12-25 | Orlando Weekly | Girls Rock Fest starts the new year right with crucial Central Florida sounds
+14 | 2026-12-25 | Mid Florida Newspapers | Stanford routs Oregon State in Poinsettia Bowl
+15 | 2026-12-25 | SRQ Magazine | SRQ DAILY Dec 25, 2026
+16 | 2026-12-25 | Florida Weekly | ArtiGras seeks volunteers for 42nd annual festival in 2027
+17 | 2026-12-25 | DD News | Cultural programmes at Jyotisar to be key attraction in this year’s Gita Festival in Kurukshetra
+18 | 2026-12-25 | Caribbean National Weekly | Chef Kwame Onwuachi To Host Afro-Caribbean Culinary Celebration At South Beach Wine & Food Festival
+19 | 2026-12-25 | The Hype Magazine | Minnesota Country Club Festival 2027 Lineup
+20 | 2026-12-25 | The News-Press | Detroit Mike Hepner: Trey Wanvig Band Live @ Bonita Springs Seafood and Music Festival 2027
+21 | 2026-12-24 | News4JAX | Electric Winter Wonderland heads north to Duval County for 2027
+22 | 2026-12-24 | Jacksonville Journal-Courier | Photos: Lighting the holidays
+23 | 2026-12-24 | Jacksonville Daily Progress | Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world, in photos
+24 | 2026-12-24 | Depor | Where Can You See Christmas Lights for Free in New York, Florida, Texas and California?
+25 | 2026-12-24 | https://www.fpren.org/ | Cold front ushers in holiday chill
+26 | 2026-12-24 | Sarasota Herald-Tribune | Sarasota’s Christmas Day parade returns to Pinecraft
+27 | 2026-12-24 | WorldAtlas | 11 Small Towns In The Southeast With The Best Downtowns
+28 | 2026-12-24 | Sarasota Herald-Tribune | 20 memorable photos from Sarasota's Pinecraft Christmas parades
+29 | 2026-12-24 | Hoodline | Whiskey, Wine & Wildlife 2027: Vilano Beach Festival Dates
+30 | 2026-12-24 | WKMG | Man arrested after pointing laser at Osceola County sheriff’s pilot
+31 | 2026-12-24 | The Business Journals | SJC Cultural Events generated millions with almost 200 ticketed events in 2026
+32 | 2026-12-24 | Tallahassee Democrat | Donalds to reopen Governor's Mansion to public for inauguration
+33 | 2026-12-24 | ABC News - Breaking News, Latest News and Videos | Disney's Christmas parade returns: See who is performing
+34 | 2026-12-24 | WPTV | Ilumina lantern festival lights up Mounts Botanical Garden with a 195-foot dragon this holiday season
+35 | 2026-12-24 | The Real Deal | Steve Ross’ 254K Boca lease leads South Florida’s biggest office deals
+36 | 2026-12-24 | Full Access Magazine | Starkill Preview New Album at Sea Before Tampa’s Orpheum Show
+37 | 2026-12-24 | NewsBreak: Local News & Alerts | Richmond Boat Parade shines bright on James River
+38 | 2026-12-24 | Country 99.1 WQIK | MLB Claims Seven Years Of Financial Losses Amid Lockout
+39 | 2026-12-24 | Secret Miami | The South Beach Jazz Festival returns to Miami Beach for its 11th year, with Grammy-Award-winning performers, music talks, and free jazz concerts
+40 | 2026-12-24 | Creative Loafing Tampa Bay | Tampa’s Counter Culture restaurant will close after January 3
+41 | 2026-12-24 | stupidDOPE | Untitled Art Miami Beach 2027 Dates, Preview and Exhibitors
+42 | 2026-12-24 | cwibc.co.id | Florida Faces Five Criminal Justice Challenges in 2027
+43 | 2026-12-24 | Bradenton Herald | Florida must fix five legal concerns in 2027 | Opinion
+44 | 2026-12-24 | Sarasota Herald-Tribune | Top Sarasota area concerts this week include venue's final shows
+45 | 2026-12-24 | Treasure Coast News | Looking for fun things to do this weekend? Here are our Top 5 events
+46 | 2026-12-24 | Rave Jungle | Ultra Music Festival 2027 Unveils Star-Studded Phase 2 Lineup
+47 | 2026-12-24 | Mid Florida Newspapers | Judge gives Roes pre-trial release
+48 | 2026-12-24 | The Suncoast Post | Last Minute Things to Do on Christmas Eve
+49 | 2026-12-24 | Full Access Magazine | Florida Gators volleyball transfer Jaidyn Jager Archives
+50 | 2026-12-24 | NewsBreak: Local News & Alerts | Mile 0 Fest Key West celebrates 10th festival
+51 | 2026-12-24 | WPLG Local 10 | Bailey family lights up South Florida with colorful holiday display
+52 | 2026-12-24 | Yahoo | ’70s Rock Legends Add New Dates to ‘Closer to Home Tour,’ 56 Years After Landmark Album
+53 | 2026-12-24 | NewsBreak: Local News & Alerts | Grand Funk Railroad’s 2027 “Closer to Home” Tour: New Vocals, Same Thunder
+54 | 2026-12-23 | Parade Magazine | Is Universal Studios Open on Christmas Day? What to Know About 2026 Holiday Hours and Grinchmas
+55 | 2026-12-23 | Hoodline | Pinecrest Gardens Art & Design Fair Returns Jan. 23-24
+56 | 2026-12-23 | Coastal Breeze News | Bird Rookery Swamp Trail Boardwalk Reopens
+57 | 2026-12-23 | Coastal Breeze News | Press Club of Southwest Florida to Host Conversation on the Future of Local Journalism
+58 | 2026-12-23 | Hoodline | Union County Fair Returns June 2027 at Knoxville Dragway
+59 | 2026-12-23 | Beinsure | California tightens FAIR Plan rules for new insurance policies and renewals in March 2027
+60 | 2026-12-23 | Facebook | Three people were killed and two others were hospitalized after a warehouse under construction collapsed north of Laredo, Texas, authorities said. Specialized equipment was brought in to help crews recover the victims fr
+61 | 2026-12-23 | NewsBreak: Local News & Alerts | 📅 17th Annual Chili Cook-Off at Cutler Ridge Park
+62 | 2026-12-23 | Secret Miami | Mr. Eats 305 has curated an entire culinary festival celebrating the food and culture of Miami – bringing the likes of Cowy Burger, Miami Slice, Tina In The Gables, and more together at the start of 2027
+63 | 2026-12-23 | keysnews.com | Bagley-Sohn says she is 'ethically clean' for city attorney job
+64 | 2026-12-23 | TicketNews | Gulf Coast Jam Reveals Full 2027 Lineup Led by Luke Bryan, Jason Aldean and Zach Top
+65 | 2026-12-23 | Sarasota Herald-Tribune | Sarasota's Newtown celebrates Kwanzaa with 7 days of free events
+66 | 2026-12-23 | Boston Magazine | A New England Traveler’s Guide to Key West, Florida
+67 | 2026-12-23 | www.tampabaybeacons.com | Looking ahead: A&E concerts and events
+68 | 2026-12-23 | Screen Daily | 2027 film festivals and markets calendar: latest dates
+69 | 2026-12-23 | lbknews.com | Winter Skyline Igloo Experience
+70 | 2026-12-23 | Sun Sentinel | South Florida doesn’t slow down in January: Here’s what to put on your calendar
+71 | 2026-12-23 | TicketNews | Ultra Music Festival Announces 2027 Lineup With Calvin Harris, Martin Garrix and Dom Dolla
+72 | 2026-12-23 | BlogMickey.com | Universal Adds Chest Restraints to Stardust Racers at Epic Universe
+73 | 2026-12-23 | Country 99.1 WQIK | Coaches Criticize Player Cap In College Sports Act
+74 | 2026-12-23 | That Eric Alper | Grand Funk Railroad Announce 2027 ‘Closer To Home’ U.S. Tour Dates
+75 | 2026-12-23 | Florida Today | ‘Niqipiaq: To Eat Real Food’ Earns Top Documentary Honors in Anchorage and Hollywood
+76 | 2026-12-23 | Folio Weekly | The Jacksonville We Lost — and the Jacksonville We’re Lucky to Still Have.
+77 | 2026-12-23 | That Eric Alper | Molly Hatchet Announce 2027 U.S. Tour Dates Following New Album ‘Lost Horizon’
+78 | 2026-12-23 | Florida’s Voice | Donalds recommends keeping revenue chief, names new disabilities agency director
+79 | 2026-12-23 | Creative Loafing Tampa Bay | A citywide Kwanzaa celebration kicks off this weekend at the St. Pete Youth Farm
+80 | 2026-12-23 | WESH | This Oviedo neighborhood has a must-see holiday light tour
+81 | 2026-12-23 | EBONY Magazine | Nelly's Florida Inaugural Show Sparks Debate
+82 | 2026-12-23 | Voyage Jacksonville Magazine | Rising Stars: Meet Elizabeth Wildes of Jacksonville, FL
+83 | 2026-12-23 | www.tampabaybeacons.com | Music scene: a quick look at concerts and music festivals on the way to the Tampa Bay area
+84 | 2026-12-23 | TicketNews | Vans Warped Tour Confirms Four-City 2027 Schedule
+85 | 2026-12-23 | Hoodline | Orlando Holiday Light Display Draws A Crowd
+86 | 2026-12-23 | News4JAX | Devastating fire at family-owned nail salon on Belfort Road damages neighboring Casa Maria and Broadway deli
+87 | 2026-12-23 | NewsBreak: Local News & Alerts | Port Huron Chilly Fest Returns Jan. 22–24 With Chili Cook-Off, Skating and Music
+88 | 2026-12-23 | Orlando Sentinel | 2026 in review: The year on the Orlando arts scene
+89 | 2026-12-23 | Treasure Coast News | Visual journalist Kaila Jones' 2026 photos of the year
+90 | 2026-12-23 | Treasure Coast News | TCPalm photographers choose their favorite photos of 2026
+91 | 2026-12-23 | Treasure Coast News | Visual journalist Crystal Vander Weit's 2026 photos of the year
+92 | 2026-12-23 | Pinellas County (.gov) | Fort De Soto Park Repairs and Improvements
+93 | 2026-12-23 | I Love the Burg | The St. Pete guide to Gasparilla 2027: How to get there, where to park and where to party
+94 | 2026-12-23 | Mid Florida Newspapers | Operator of boat that capsized near Statue of Liberty, killing mother and infant, pleads guilty
+95 | 2026-12-23 | Mid Florida Newspapers | Greater Mt. Zion AME presents Jaliyah Mitchell with scholarship
+96 | 2026-12-23 | yespress.io | Sixthman - Floating music festivals
+97 | 2026-12-23 | The Times of India | Burmese python Harriet kept producing eggs when scientists expected her to take a break; after tracking t
+98 | 2026-12-23 | SRQ Magazine | SRQ DAILY Dec 23, 2026
+99 | 2026-12-23 | mypanhandle.com | Arnold Schwarzenegger, Steven Spielberg, Viola Davis tribute to Clint Eastwood after his death at 96
+100 | 2026-12-23 | The Miami Guide | Miami Music Week 2027: Dates, Ultra, Parties, Venues & Local Guide
+101 | 2026-12-23 | Full Access Magazine | Cross Canadian Ragweed at Mile 0 Fest – Key West
+102 | 2026-12-23 | WPEC | Florida cities rethink community event funding as new DEI law looms
+103 | 2026-12-23 | NewsBreak: Local News & Alerts | South Dakota’s only rodeo museum seeks donations
+104 | 2026-12-22 | The Miami Guide | GTA VI in Miami: News, Real Locations & Vice City Updates
+105 | 2026-12-22 | HELLO! | Tom Cruise’s daughter Bella, 34, debuts gorgeous transformation in rare picture
+106 | 2026-12-22 | Country 99.1 WQIK | Duke Hoops Debuts Lucrative Jersey Patch Deal
+107 | 2026-12-22 | Florida Department of Health in Miami-Dade County (.gov) | DOH-Miami-Dade Celebrates the Community Through Care this Holiday Season
+108 | 2026-12-22 | Orlando Date Night Guide | Celebrate Christmas in Orlando: Holiday Events, Lights, and More!
+109 | 2026-12-22 | KSEN AM 1150 | Grand Funk Railroad's 2027 Tour: Where They're Playing and When
+110 | 2026-12-22 | ClickOnDetroit | WDIV Local 4 | Florida chimpanzee becomes the first to receive a lifesaving pacemaker
+111 | 2026-12-22 | EDM Life | Ultra Music Festival Unveils Phase 2 Lineup With 2manydjs, Pretty Lights, Kaskade, ROMY and a Wave of World-Debut B2Bs
+112 | 2026-12-22 | Observer Local News | Security First participates in Christmas parade, contributes to annual toy drive
+113 | 2026-12-22 | Newsweek | List of Cities Canceling Christmas, New Year’s Eve Celebrations
+114 | 2026-12-22 | Tampa Free Press | Minnesota Man Accused Of Threatening Kansas Dance Festival Attendees And Sponsors
+115 | 2026-12-22 | Bradenton Herald | SeaQuest wins Harbor Lighted Boat Parade in Destin
+116 | 2026-12-22 | That Eric Alper | Watch Swedish House Mafia And Friends’ Full 2026 Ultra Music Festival Miami Set
+117 | 2026-12-22 | Yahoo | Florida detectives arrest man accused in 'jury duty' scam
+118 | 2026-12-22 | Shelby County Reporter | Sons of the American Legion Chili Cook Off set for Jan. 16
+119 | 2026-12-22 | News4JAX | Laura Street Trio to open for public holiday celebration after vandalism
+120 | 2026-12-22 | Whiskey Riff | Cross Canadian Ragweed Will Not Hold “Boys From Oklahoma” Concert In Stillwater In 2027: “None Of That Sits Well With Us”
+121 | 2026-12-22 | Full Access Magazine | Cross Canadian Ragweed Says The Boys From Oklahoma Will Take 2027 Off
+122 | 2026-12-22 | Country 99.1 WQIK | LeBron Ends Youth League Ties To Keep Nike Deal
+123 | 2026-12-22 | The Business Journals | Jamaican fast food concept Juici Patties to open Jacksonville location
+124 | 2026-12-22 | WGCU | There are three outdoor art festivals in Southwest Florida over New Year's weekend
+125 | 2026-12-22 | NewsBreak: Local News & Alerts | Clermont Woman Whose Jeep Has Glowed With 11,000 Holiday Lights For Over A Decade Is Pulled Over On Her First Drive After Thanksgiving And Handed Two Tickets, Until Her Town Rallies And The Sheriff Moves To Drop Them - N
+126 | 2026-12-22 | 92.5 maxima | Things To Do in Tampa This Weekend: Dec. 25-27
+127 | 2026-12-22 | Oregon ArtsWatch | Registration is now open for the 2027 Road Trip to Southern Oregon!
+128 | 2026-12-22 | NewsBreak: Local News & Alerts | 15 Wacky and Wonderful Summer Festivals in The US
+129 | 2026-12-22 | Autonocion.com | A 12-bunk 3D-printed concrete bunker built out of sand, gravel and cement in about five days took an explosion that left a crater in the ground at a Florida air base, and it was still standing when the fireball cleared -
+130 | 2026-12-22 | BlogMickey.com | Morning Brief: Epic Universe Passes, NYE Schedules, Figment Festival Merch
+131 | 2026-12-22 | The Northwest Florida Daily News | Mary Gauthier: 30A Songwriters Festival 2027
+132 | 2026-12-22 | Bradenton Herald | Palm Beach Food & Wine Festival wraps up 4 days of festivities
+133 | 2026-12-22 | WFTV | Weblinks
+134 | 2026-12-22 | Ones To Watch | Best Things to Do in Toronto: Dec. 25–27, 2026
+135 | 2026-12-22 | ClickOnDetroit | WDIV Local 4 | Trump to meet Israel’s new prime minister Eisenkot in Florida, and other Mideast news
+136 | 2026-12-22 | Audacy | Trump due to meet with new Israeli leader Eisenkot in Florida, and other Mideast news
+137 | 2026-12-22 | Formula 1 | Brawn: Miami race would be spectacular
+138 | 2026-12-22 | Time Out Worldwide | These are the best things to do in Miami this weekend
+139 | 2026-12-22 | Disney Tourist Blog | 2027 EPCOT Festival of the Arts Guide
+140 | 2026-12-22 | WSVN | South Florida restaurant forced to close after funds were frozen
+141 | 2026-12-22 | NewsBreak: Local News & Alerts | 🎁 Freebies Up for Grabs Around Fort Pierce Today
+142 | 2026-12-22 | Florida Hockey Now | Power Play Holiday Parade: Blues Take a Wild One from the Panthers
+143 | 2026-12-22 | www.mysanfordherald.com | Community Events for Dec. 23, 2026 Edition
+144 | 2026-12-22 | NewsBreak: Local News & Alerts | Sopranos star Richard Portnow found dead at 79 in Hollywood home
+145 | 2026-12-22 | Formula 1 | Miami turns out in force for live F1 car run
+146 | 2026-12-21 | Hyperallergic | Printed Matters Cancels 2027 LA Book Fair Amid Search for New NYC Home
+147 | 2026-12-21 | ForumDaily | Artificial Intelligence, Opera and the Loss of One’s Sense of Self: An Exploration of Sophia Romma’s Award-Winning Film TRANS-FICTION: Digital Friends
+148 | 2026-12-21 | News4JAX | Deadly e-bike crash in Jacksonville Beach raises road safety concerns
+149 | 2026-12-21 | AOL.com | Interactive map of local county fairs 2027
+150 | 2026-12-21 | Tampa Bay Date Night Guide | 2026 Valentine's Day in Tampa Bay - Ultimate Guide with Romantic Ideas
+151 | 2026-12-21 | AOL.ca | Christmas boat parade disguise fails as Coast Guard intercepts 19 suspected illegal immigrants
+152 | 2026-12-21 | Antique Trader | Antiques Show Calendar
+153 | 2026-12-21 | NewsBreak: Local News & Alerts | my girl doin her thing 😎👑 #rodeo #paysliemartine #polebending #redroan #horses
+154 | 2026-12-21 | WINK News | Fort Myers chili cook-off raises $10,282 for Toys for Tots
+155 | 2026-12-21 | ABC7 WWSB | Sarasota students take to the skies for Sailor Circus holiday show
+156 | 2026-12-21 | Holler Country | The Jack Wharff Band Tour 2027: Dates, Tickets & Setlist
+157 | 2026-12-21 | WBIR | Florida Gators STUD LB Ty Jackson Announces Return for 2027 Season, Potential Starter?
+158 | 2026-12-21 | WBIR | Florida Gators Starting LB Aaron Chiles Announces RETURN for 2027 Season
+159 | 2026-12-21 | WPBF | WPBF 25 Holiday Special: 'Tis the Season in South Florida
+160 | 2026-12-21 | 13newsnow.com | Florida Gators Sign ENTIRE 2027 Recruiting Class Under Jon Sumrall
+161 | 2026-12-21 | Orlando Date Night Guide | 50+ Best Things to do in Orlando this month: Events and More!
+162 | 2026-12-21 | WNEP | Florida Gators Roster Retention Sets Them Up for 2027 Success Before Transfer Portal!
+163 | 2026-12-21 | TicketNews | Reggae Rise Up Arizona Unveils 2027 Lineup With Damian & Stephen Marley, Rebelution, Slightly Stoopid
+164 | 2026-12-21 | kare11.com | Florida Gators Completely DOMINATE 2027 Signing Day With Every Commit Joining Jon Sumrall
+165 | 2026-12-21 | WorldAtlas | 10 Best Places To Live In North Florida
+166 | 2026-12-21 | Tejano Nation | Tejano Takeover Fan Fair 2027 Announces Star-Studded Summer Lineup for Tampa
+167 | 2026-12-21 | Florida Weekly | Florida wine festivals worth traveling for this year
+168 | 2026-12-21 | Mid Florida Newspapers | Four Corners News-Sun Events - Jordan Mohr: Ole Red Orlando- DUO
+169 | 2026-12-21 | News4JAX | Man shot on Jacksonville’s Northside during meetup to buy PlayStation: JSO
+170 | 2026-12-21 | TAPinto | Boca Raton Seafood Festival Brings Live Music, Sushi to Mizner Park
+171 | 2026-12-21 | Florida Today | Things To Do in Melbourne, FL
+172 | 2026-12-21 | Naples Daily News | Ukulele takes center stage in SW Florida in late January
+173 | 2026-12-21 | Tallahassee Democrat | Historic first, daunting agenda: Byron Donalds prepares to lead Florida
+174 | 2026-12-21 | Travel + Leisure | America’s Largest Blackwater Swamp Is Now a UNESCO World Heritage Site—and It’s Home to About 15,000 Alligators
+175 | 2026-12-21 | That's So Tampa | Things To Do In Tampa This Weekend: Fun Festivals & Events In Tampa This Weekend
+176 | 2026-12-21 | I Love the Burg | Things To Do In St Pete This Weekend: Best Festivals & Events Going On In St Petersburg
+177 | 2026-12-21 | That's So Tampa | The world’s biggest bounce house returns to Tampa in March
+178 | 2026-12-21 | WPEC | Want a free e-bike? Jupiter police are giving riders a chance to win one
+179 | 2026-12-21 | Space Coast Daily | 36th Annual Fellsmere Frog Leg Festival Returns January 21–24, 2027, With Famous Frog Legs, Gator Tail Dinners and Family Fun
+180 | 2026-12-21 | Secret Miami | Named one of HGTV’s ‘favorite small towns to visit for Christmas,’ this historic Florida city glows with 3 million lights along palm-lined streets
+181 | 2026-12-21 | SRQ Magazine | SRQ DAILY Dec 21, 2026
+182 | 2026-12-21 | WPLG Local 10 | Check out the holiday lights set up by the Fuccile Family!
+183 | 2026-12-20 | Yahoo | ‘Christmas is saved!’: Florida police ‘arrest’ Grinch during holiday parade
+184 | 2026-12-20 | ClickOnDetroit | WDIV Local 4 | New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump
+185 | 2026-12-20 | 904 Happy Hour | weekend Guide 10+ Things to do in Jax this Weekend
+186 | 2026-12-20 | Full Access Magazine | Florida Southern women’s basketball vs. Western Oregon Archives
+187 | 2026-12-20 | Yahoo | This former Buc says Guy Fieri was the push behind his Florida steakhouse
+188 | 2026-12-20 | Hoodline | Sailor Circus Holiday Show Returns to Sarasota Dec. 26-29
+189 | 2026-12-20 | News4JAX | Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate
+190 | 2026-12-20 | Bradenton Herald | Rains damage holiday lights in Palm Beach County. How to keep them on
+191 | 2026-12-20 | That Eric Alper | Micky Dolenz Extends ‘60 Years Of The Monkees’ Tour Through June 2027
+192 | 2026-12-20 | 13newsnow.com | SpaceX eyes January for first Starship launch from Florida
+193 | 2026-12-20 | BlogMickey.com | JetBlue to Expand LaGuardia Flights to Orlando Starting April 2027
+194 | 2026-12-20 | The Miami Guide | Best Festivals & Annual Events in Miami 2027: Month-by-Month Calendar
+195 | 2026-12-20 | Keys Weekly Newspapers | What’s cooking, Key West? Choose edible and experiential gifts this holiday
+196 | 2026-12-20 | Country Thang Daily | Things You Didn’t Know About Jessica Aldean
+197 | 2026-12-20 | Country Thang Daily | Nature Check: Can you still Feel the "Seminole Wind" Blowin'?
+198 | 2026-12-20 | Fox News | HOA ‘grinches’ squelch Florida family’s Christmas lights display and holiday traditions, homeowners say
+199 | 2026-12-20 | WorldAtlas | 10 Best Places To Live In Southwest Florida
+200 | 2026-12-20 | Travel Pulse | What’s New on Deck in the Florida Keys & Key West for 2027
+201 | 2026-12-20 | Daytona Beach News-Journal | Taylor Earnhardt: Dale Earnhardt's daughter, pro rodeo competitor
+202 | 2026-12-20 | yoursun.com | Dearborn Street parking garage is officially a go
+203 | 2026-12-20 | Yahoo | Florida python hunter leaps off boat, unsure if he'll land in deep water or waist-high mud, to catch snake
+204 | 2026-12-20 | newscentermaine.com | Harlem Globetrotters: Rivalry Tour Presented By Sprite
+205 | 2026-12-20 | FOX 13 Tampa Bay | Friends of the Riverwalk hosts 25th annual Tampa boat parade
+206 | 2026-12-20 | New York Post | Attorney for family killed in Florida Learjet crash blasts FAA flight data recorder rules
+207 | 2026-12-20 | Treasure Coast News | TCPalm - Treasure Coast Events - Tate Carter: Will McLean Music Festival
+208 | 2026-12-19 | The Cool Down | Aptera delivers its first solar-powered three-wheeler, promising up to 400 miles per charge
+209 | 2026-12-19 | That Eric Alper | Cross Canadian Ragweed, Ryan Bingham, Wyatt Flores, Kaitlin Butts And Old Crow Medicine Show Headline 2027 Mile 0 Fest
+210 | 2026-12-19 | The Cool Down | South Carolina's federal refuges span tens of thousands of acres with a handful of full-time staff
+211 | 2026-12-19 | Bay News 9 | Treasure Island reschedules holiday boat parade for Sunday, but Riverwalk went on Saturday
+212 | 2026-12-19 | 104.5 WOKV | Jacksonville Fire Rescue opens new Marine Station 39 to improve emergency response times
+213 | 2026-12-19 | The Cool Down | Sharks are targeting hooked fish in the Gulf of Mexico — a concerning sign, scientists say
+214 | 2026-12-19 | The Cool Down | Texas flood-hit workers must call for disaster aid after cyber incident takes claims site offline
+215 | 2026-12-19 | Hoodline | 7 Creeks Fest Jacksonville 2027: Date, Activities, Location
+216 | 2026-12-19 | Legacy | Obituary | Nora Lynne Akin Obituary (2026) - LaBelle FL, FL - Akin Davis Funeral Home - LaBelle
+217 | 2026-12-19 | Yahoo | Check out five of the best holiday light displays in Florida
+218 | 2026-12-19 | Naples Daily News | Naples Botanical Garden glows with Christmas spirit for Night Lights
+219 | 2026-12-19 | WPEC | Florida Python Challenge begins today with $25,000 in prizes up for grabs
+220 | 2026-12-19 | BroadwayWorld | ‘Romeo and Juliet: Time Enough for Love’ at Atwater Village Theatre Los Angeles (Nov 13 – Dec 19, 2026)
+221 | 2026-12-19 | FOX 13 Tampa Bay | St. Patrick's Day Festival may be renamed
+222 | 2026-12-19 | Hoodline | Holiday Lights in the Gardens Returns to Largo, Florida
+223 | 2026-12-19 | FOX 13 Tampa Bay | Indian Shores St. Patrick's Day festival: Town considers name change over Florida anti-DEI law
+224 | 2026-12-19 | Full Access Magazine | Ultra Miami Expands March 2027 Lineup With Kaskade, Pretty Lights and More
+225 | 2026-12-18 | Tampa Bay 28 | Gasparilla Bowl brings fans, tourism boost and pirate spirit to Tampa as Alabama meets Cincinnati
+226 | 2026-12-18 | NBC 6 South Florida | OUR COMMUNITY: Get your calendars ready! 2027 is bringing the fun!
+227 | 2026-12-18 | Hoodline | Nelly Set to Headline San Diego Rodeo Concert at Petco Park in January
+228 | 2026-12-18 | WGCU | The Sarasota Fine Art Show is this weekend in J.D. Hamel Park
+229 | 2026-12-18 | Demokratis.co.id | Jacob Elordi Debuts New Mullet During Aspen Holiday Outing
+230 | 2026-12-18 | ForumDaily | Florida to host pirate festival with ship hijacking and 7-mile parade
+231 | 2026-12-18 | Keys Weekly Newspapers | Hurricanes wrestlers defeat Key West in dual meet for first time in program history
+232 | 2026-12-18 | Yahoo Sports | FSU defensive back declares for 2027 NFL Draft
+233 | 2026-12-18 | Holler Country | Hudson Westbrook 2027 Tour: Red Rocks, Dates & Tickets
+234 | 2026-12-18 | Secret Miami | 19 best spots to admire dazzling holiday lights in Miami this winter
+235 | 2026-12-18 | The Miami Guide | Best Hotels for Ultra Music Festival Miami 2027: Where to Stay
+236 | 2026-12-18 | TicketNews | Tampa Pig Jig Tampa tickets on sale for Thomas Rhett, Midland
+237 | 2026-12-18 | Keys Weekly Newspapers | In pictures: Holiday boat parades light up the Middle Keys
+238 | 2026-12-18 | wtsp.com | Indie Flea Hosting Its Annual Waterfront Holiday Festival
+239 | 2026-12-18 | Travel + Leisure | This Florida City Throws a Pirate Festival Every Winter, Complete With a Ship Invasion and a 4.5-mile Parade
+240 | 2026-12-18 | BlogMickey.com | FAA Plans Modernized Air Traffic Control Facility at Orlando Airport
+241 | 2026-12-18 | The Laker/Lutz News | Arts Briefs: Florida Strawberry Festival announces concert lineup
+242 | 2026-12-18 | Parade Magazine | A Florida Sea Turtle Is Back in the Ocean After a Boat Strike
+243 | 2026-12-18 | Tampa Bay Times | Indian Shores renames St. Patrick’s Festival to comply with anti-DEI law
+244 | 2026-12-18 | Tampa Bay 28 | The Florida Strawberry Festival: A Timeless Tradition with Something New in 2027
+245 | 2026-12-18 | morning-times.com | Southern Tier artist wins Strawberry Festival logo contest
+246 | 2026-12-18 | loveexploring.com | How 19 famous US streets have changed over time | loveexploring.com
+247 | 2026-12-18 | Lakeland Ledger | The Ledger Events - Hudson Westbrook: Florida Strawberry Festival 2027
+248 | 2026-12-18 | News4JAX | 21-year-old woman driving wrong way on Arlington Expressway dies after hitting semi head-on: FHP
+249 | 2026-12-18 | Gulf News | Dubai-based filmmaker Daney Varghese wins best AI Animation Award for Candy Cane at International Film Festival in Orlando
+250 | 2026-12-18 | The Times of India | Burmese python Harriet is being tracked by Conservancy of Southwest Florida since January 2019, how she c
+251 | 2026-12-18 | 24Hip-Hop | David and Kevin Earn Spot in 2027 South Florida Fair Top Talent Showdown
+252 | 2026-12-18 | NewsBreak: Local News & Alerts | three buddies one rodeo
+253 | 2026-12-18 | Aero-News Network | Airborne 12.10.26: MH370 Search Resumes, 210 C919 Jets Sold, OSH27 TKTS
+254 | 2026-12-18 | AOL.com | Nelly to headline San Diego Rodeo Country Concert: See who will join him on stage
+255 | 2026-12-18 | WPLG Local 10 | South Florida holiday home lights up the season
+256 | 2026-12-18 | Essence | Inside McDonald’s Our Haus At Miami Art Week
 257 | 2026-12-18 | Cincinnati Enquirer | What's the meaning behind Gasparilla Bowl? It's linked to pirates
 258 | 2026-12-18 | SwimSwam | #20 Ranked Trent Allen Flips Commitment From Florida To Indiana For Fall 2027
 259 | 2026-12-18 | Full Access Magazine | Florida Grand Opera Brings Three-Night OperaFest to Miami’s Waterfront in January
@@ -267,59 +267,59 @@
 265 | 2026-12-17 | EDM House Network | The 10 Most Watched DJ Sets of 2026, Ranked
 266 | 2026-12-17 | WKMG | 🎄6 things to do this weekend in Central Florida: lights, space and giving back
 267 | 2026-12-17 | Gainesville Sun | Eastside High theater troupe selected to perform at state festival
-268 | 2026-12-17 | Florida Weekly | What to do, Where to go
-269 | 2026-12-17 | Yahoo | Body found in vehicle in Florida parking garage, police investigating
-270 | 2026-12-17 | Alachua Chronicle | Eastside High School thespians selected to perform on MainStage at Florida State Thespian Festival
-271 | 2026-12-17 | Orlando Date Night Guide | 50+ Things to do for New Year's Eve in Orlando 2025-2026
-272 | 2026-12-17 | AOL.com | Man accused of sexually assaulting juvenile he was with at county fair
-273 | 2026-12-17 | Action Network | Friday Bowl Picks: Alabama vs Cincinnati, UConn vs FAU
+268 | 2026-12-17 | keysnews.com | 10th year of Mile 0 Fest Key West coming Jan. 26-30
+269 | 2026-12-17 | Florida Weekly | What to do, Where to go
+270 | 2026-12-17 | Yahoo | Body found in vehicle in Florida parking garage, police investigating
+271 | 2026-12-17 | Alachua Chronicle | Eastside High School thespians selected to perform on MainStage at Florida State Thespian Festival
+272 | 2026-12-17 | Orlando Date Night Guide | 50+ Things to do for New Year's Eve in Orlando 2025-2026
+273 | 2026-12-17 | AOL.com | Man accused of sexually assaulting juvenile he was with at county fair
 274 | 2026-12-17 | citybiz | Back on the Waterfront: All My Sons Moving & Storage Returns for the 32nd Annual Palm Beach Holiday Boat Parade
-275 | 2026-12-17 | Dezeen | Art Palm Beach 2027
-276 | 2026-12-17 | Parade Magazine | Shaquille O’Neal Among DJs Set to Perform at Popular Miami Festival in the New Year
-277 | 2026-12-17 | WorldAtlas | 10 Florida Beach Towns With No High-Rises
-278 | 2026-12-17 | Florida Today | Victor Carrillo Crowned Chili Champion at Matrix Basement Finishing’s Annual Chicago Chili Cook-Off
-279 | 2026-12-17 | Clay Today | This Week in History
-280 | 2026-12-17 | DJ Mag | Ultra Music Festival expands 2027 line-up with 80+ new names
-281 | 2026-12-17 | NewsBreak: Local News & Alerts | Tampa’s Holiday Lighted Boat Parade is THIS WEEKEND! ✨ Saturday, Dec 19 It’s Tampa’s largest lighted boat parade and one of the city’s most beloved waterfront traditions. Decorated boats travel from the southern tip of D
-282 | 2026-12-17 | Plant City Observer | News Briefs 12.17.26
-283 | 2026-12-17 | Clifford Law Offices | NTSB Releases Preliminary Report in Learjet 60 N722BD Crash in Florida
-284 | 2026-12-17 | The Miami Guide | Ultra Miami 2027 Phase 2 Lineup: 2manydjs, Pretty Lights, James Hype B2B Oliver Heldens & More
-285 | 2026-12-17 | Florida TaxWatch | What’s LUCA? County-Level Preparations for the 2027 Local Update of Census Addresses
-286 | 2026-12-17 | Sun Sentinel | Broward airline employment fell 50% in wake of Spirit’s collapse, FAU data shows
-287 | 2026-12-17 | Cineuropa | Ji.hlava’s eighth East West Index reveals persistent geographical imbalances at European documentary festivals
-288 | 2026-12-17 | Syracuse.com | Longtime Dickens Christmas character says goodbye after 27 years in the role
-289 | 2026-12-17 | EDM House Network | Sphere Orlando: New Immersive Venue Planned in Florida
-290 | 2026-12-17 | News4JAX | The Buoy Bringing the Coast to Fairfax Neighborhood
-291 | 2026-12-17 | Mid Florida Newspapers | Illuminated boats parade across Lake Jackson
-292 | 2026-12-17 | Pine Island Eagle | Holiday Boat-A-Long a Cape tradition
-293 | 2026-12-17 | Facebook | NBC 6. . Heavy rain and flooding are impacting South Florida, creating travel headaches for residents and visitors. The severe weather has disrupted air travel, with delays and temporary ground stops reported at major ai
-294 | 2026-12-17 | Aero-News Network | Airborne 12.09.26: ROTOR Act Deal, Roman Telescope Images, SeaRey Overflies Cuba
-295 | 2026-12-17 | Orlando Sentinel | Where to see holiday lights in Orlando: 30 Twinkly Award-winning homes
-296 | 2026-12-17 | The Miami Laker | 40th Annual Main Street Festival of Lights set for Saturday, Nov. 22
-297 | 2026-12-17 | edmnomad | Ultra Music Festival Releases Titanic Phase 2 Lineup, Adding Over 80 Acts
-298 | 2026-12-17 | News4JAX | 6 arrested, cash seized in Jacksonville Beach illegal gambling raids, gaming officials announce
-299 | 2026-12-17 | OperaWire | Florida Grand Opera Announces 2027 Miami International Festival of the Voice
-300 | 2026-12-17 | Florida Today | 'Christmas Is Saved!' Florida Police Arrest Grinch During Parade
-301 | 2026-12-17 | keysnews.com | Holiday Fest draws crowds to Islamorada for 22nd year
-302 | 2026-12-17 | Florida Weekly | Mallory Square hosts a winter solstice celebration
-303 | 2026-12-17 | Coastal Breeze News | Scholarships Help Two FGCU Students Chase Ocean Dreams
-304 | 2026-12-17 | Coastal Breeze News | Physicians Regional Healthcare System Celebrates 25 Years of Acute Care Services in Southwest Florida
-305 | 2026-12-16 | Billboard | Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup
-306 | 2026-12-16 | Chicago Tribune | Of Notoriety: Felines feted in January exhibit, free holiday concert Sunday
-307 | 2026-12-16 | WUSF | Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report
-308 | 2026-12-16 | Action News Jax | Clay County Fair announces 2027 entertainment lineup for April 1-11
-309 | 2026-12-16 | Audacy | US man accused of planting bomb at Florida air base pleads not guilty after China kicks him out
-310 | 2026-12-16 | EDM Identity | Ultra Music Festival Adds Over 80 Acts To 2027 Lineup
-311 | 2026-12-16 | That Eric Alper | Watch Zedd Bring Out Alessia Cara For “Stay” At Ultra Music Festival In 2017
-312 | 2026-12-16 | EDM.com | Ultra Miami Adds Pretty Lights, Romy, Kaskade and More to 2027 Lineup
-313 | 2026-12-16 | deeparrival.com | Orlando Haitian Independence Festival Sets 18+ Entry Jan. 1
-314 | 2026-12-16 | The Suncoast Post | Sarasota’s Jack’D Up Band Launches New Website With Show Dates, Videos and a Podcast
-315 | 2026-12-16 | Gainesville Sun | UF Facilities Services brings holiday cheer to Baby Gator centers
-316 | 2026-12-16 | EDM House Network | Ultra Miami 2027 Reveals Phase 2 Lineup With 80+ Acts
-317 | 2026-12-16 | Trucks, Parts, Service | Florida Tech Wins 21st Rush Tech Skills Rodeo Championship
-318 | 2026-12-16 | wtsp.com | Tampa Bay Wine & Food Festival
-319 | 2026-12-16 | Canton Repository | Josh Ross to open for Florida Georgia Line at HOF Fest show in Canton
-320 | 2026-12-16 | Country 99.1 WQIK | Yeeehaw! Hondo Rodeo Fest debuts February 26-28th at Raymond James Stadium!
+275 | 2026-12-17 | TicketNews | Ultra Music Festival Adds Pretty Lights, Romy, Kaskade and More to 2027 Lineup
+276 | 2026-12-17 | Dezeen | Art Palm Beach 2027
+277 | 2026-12-17 | Parade Magazine | Shaquille O’Neal Among DJs Set to Perform at Popular Miami Festival in the New Year
+278 | 2026-12-17 | WorldAtlas | 10 Florida Beach Towns With No High-Rises
+279 | 2026-12-17 | Florida Today | Victor Carrillo Crowned Chili Champion at Matrix Basement Finishing’s Annual Chicago Chili Cook-Off
+280 | 2026-12-17 | Clay Today | This Week in History
+281 | 2026-12-17 | DJ Mag | Ultra Music Festival expands 2027 line-up with 80+ new names
+282 | 2026-12-17 | NewsBreak: Local News & Alerts | Tampa’s Holiday Lighted Boat Parade is THIS WEEKEND! ✨ Saturday, Dec 19 It’s Tampa’s largest lighted boat parade and one of the city’s most beloved waterfront traditions. Decorated boats travel from the southern tip of D
+283 | 2026-12-17 | Plant City Observer | News Briefs 12.17.26
+284 | 2026-12-17 | Clifford Law Offices | NTSB Releases Preliminary Report in Learjet 60 N722BD Crash in Florida
+285 | 2026-12-17 | The Miami Guide | Ultra Miami 2027 Phase 2 Lineup: 2manydjs, Pretty Lights, James Hype B2B Oliver Heldens & More
+286 | 2026-12-17 | Florida TaxWatch | What’s LUCA? County-Level Preparations for the 2027 Local Update of Census Addresses
+287 | 2026-12-17 | Sun Sentinel | Broward airline employment fell 50% in wake of Spirit’s collapse, FAU data shows
+288 | 2026-12-17 | Cineuropa | Ji.hlava’s eighth East West Index reveals persistent geographical imbalances at European documentary festivals
+289 | 2026-12-17 | Syracuse.com | Longtime Dickens Christmas character says goodbye after 27 years in the role
+290 | 2026-12-17 | EDM House Network | Sphere Orlando: New Immersive Venue Planned in Florida
+291 | 2026-12-17 | News4JAX | The Buoy Bringing the Coast to Fairfax Neighborhood
+292 | 2026-12-17 | WKMG | 🎄Here’s where to eat on Christmas Day in Central Florida
+293 | 2026-12-17 | Mid Florida Newspapers | Illuminated boats parade across Lake Jackson
+294 | 2026-12-17 | Pine Island Eagle | Holiday Boat-A-Long a Cape tradition
+295 | 2026-12-17 | Facebook | NBC 6. . Heavy rain and flooding are impacting South Florida, creating travel headaches for residents and visitors. The severe weather has disrupted air travel, with delays and temporary ground stops reported at major ai
+296 | 2026-12-17 | Aero-News Network | Airborne 12.09.26: ROTOR Act Deal, Roman Telescope Images, SeaRey Overflies Cuba
+297 | 2026-12-17 | Orlando Sentinel | Where to see holiday lights in Orlando: 30 Twinkly Award-winning homes
+298 | 2026-12-17 | The Miami Laker | 40th Annual Main Street Festival of Lights set for Saturday, Nov. 22
+299 | 2026-12-17 | edmnomad | Ultra Music Festival Releases Titanic Phase 2 Lineup, Adding Over 80 Acts
+300 | 2026-12-17 | News4JAX | ‘We’ve got it from here’: Children of fallen St. Johns County deputy remember father at celebration of life service
+301 | 2026-12-17 | OperaWire | Florida Grand Opera Announces 2027 Miami International Festival of the Voice
+302 | 2026-12-17 | Florida Today | 'Christmas Is Saved!' Florida Police Arrest Grinch During Parade
+303 | 2026-12-17 | keysnews.com | Holiday Fest draws crowds to Islamorada for 22nd year
+304 | 2026-12-17 | Florida Weekly | Mallory Square hosts a winter solstice celebration
+305 | 2026-12-17 | Coastal Breeze News | Scholarships Help Two FGCU Students Chase Ocean Dreams
+306 | 2026-12-17 | Coastal Breeze News | Physicians Regional Healthcare System Celebrates 25 Years of Acute Care Services in Southwest Florida
+307 | 2026-12-16 | Chicago Tribune | Of Notoriety: Felines feted in January exhibit, free holiday concert Sunday
+308 | 2026-12-16 | WUSF | Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report
+309 | 2026-12-16 | Action News Jax | Clay County Fair announces 2027 entertainment lineup for April 1-11
+310 | 2026-12-16 | Audacy | US man accused of planting bomb at Florida air base pleads not guilty after China kicks him out
+311 | 2026-12-16 | EDM Identity | Ultra Music Festival Adds Over 80 Acts To 2027 Lineup
+312 | 2026-12-16 | That Eric Alper | Watch Zedd Bring Out Alessia Cara For “Stay” At Ultra Music Festival In 2017
+313 | 2026-12-16 | EDM.com | Ultra Miami Adds Pretty Lights, Romy, Kaskade and More to 2027 Lineup
+314 | 2026-12-16 | deeparrival.com | Orlando Haitian Independence Festival Sets 18+ Entry Jan. 1
+315 | 2026-12-16 | The Suncoast Post | Sarasota’s Jack’D Up Band Launches New Website With Show Dates, Videos and a Podcast
+316 | 2026-12-16 | Gainesville Sun | UF Facilities Services brings holiday cheer to Baby Gator centers
+317 | 2026-12-16 | EDM House Network | Ultra Miami 2027 Reveals Phase 2 Lineup With 80+ Acts
+318 | 2026-12-16 | Trucks, Parts, Service | Florida Tech Wins 21st Rush Tech Skills Rodeo Championship
+319 | 2026-12-16 | wtsp.com | Tampa Bay Wine & Food Festival
+320 | 2026-12-16 | Canton Repository | Josh Ross to open for Florida Georgia Line at HOF Fest show in Canton
 321 | 2026-12-16 | deeparrival.com | Naples Bay Boat Parade Is Free at Bayview Park Dec. 19
 322 | 2026-12-16 | Full Access Magazine | Horst Festival Unveils 2027 Lineup and Riverfront Expansion
 323 | 2026-12-16 | The News-Press | 7 fun things to do this weekend in Fort Myers, Bonita Springs
@@ -329,15 +329,15 @@
 327 | 2026-12-16 | The Palm Beach Post | ABT: Program IV: Spring Gala: The Rite of Spring
 328 | 2026-12-16 | WFTV | Florida Grand Opera celebrates 85 years with new outdoor festival
 329 | 2026-12-16 | That's So Tampa | The best New Year’s Eve events in Tampa to ring in 2027
-330 | 2026-12-16 | Disney Food Blog | What is the Best Time of Year to Go to Disney World in 2026 and 2027?
-331 | 2026-12-16 | FloSoftball | The Greatest Walk Up Songs of All Time
-332 | 2026-12-16 | The Boston Globe | Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence
-333 | 2026-12-16 | A-Z Animals | Opponents of Florida's black bear hunt entered the permit lottery to win tags they'll never use. They say they now hold more than half of the 193 permits
-334 | 2026-12-16 | NBC News | Christmas clash over holiday lights
-335 | 2026-12-16 | CBS News | Holiday lights are shining at the Berry Farm for the whole family
-336 | 2026-12-16 | Mommy Poppins | Jingle Bell Jog, Christmas Singalong, and More Great Things to Do with Kids in Miami this Weekend
-337 | 2026-12-16 | Mommy Poppins | Elf Fest Weekend, Reindeer Run, Holiday Movie Nights, and More Things To Do in Orlando this Weekend
-338 | 2026-12-16 | WESH | Frontyard Holiday Festival returns to downtown Orlando
+330 | 2026-12-16 | FloSoftball | The Greatest Walk Up Songs of All Time
+331 | 2026-12-16 | The Boston Globe | Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence
+332 | 2026-12-16 | A-Z Animals | Opponents of Florida's black bear hunt entered the permit lottery to win tags they'll never use. They say they now hold more than half of the 193 permits
+333 | 2026-12-16 | NBC News | Christmas clash over holiday lights
+334 | 2026-12-16 | CBS News | Holiday lights are shining at the Berry Farm for the whole family
+335 | 2026-12-16 | Mommy Poppins | Jingle Bell Jog, Christmas Singalong, and More Great Things to Do with Kids in Miami this Weekend
+336 | 2026-12-16 | Mommy Poppins | Elf Fest Weekend, Reindeer Run, Holiday Movie Nights, and More Things To Do in Orlando this Weekend
+337 | 2026-12-16 | WESH | Frontyard Holiday Festival returns to downtown Orlando
+338 | 2026-12-16 | Billboard | Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup
 339 | 2026-12-16 | OpGov.News | Christmas Isn’t Over Yet: Four Holiday Experiences to Enjoy in Dublin
 340 | 2026-12-16 | NewsBreak: Local News & Alerts | 7 Foods North Florida Families Cooked at Home in the 1950s and 60s
 341 | 2026-12-16 | Coastal Point | John Haywood
@@ -359,34 +359,34 @@
 357 | 2026-12-15 | Yahoo | Gretchen Wilson, Clay Walker coming to Clay County Fair in 2027
 358 | 2026-12-15 | CBS News | Florida GOP leaders warn cities that leaving ICE agreements with police will have consequences
 359 | 2026-12-15 | Dignity Memorial | Court Slabaugh Obituary - Phoenix, AZ
-360 | 2026-12-15 | Pinellas County (.gov) | Fort De Soto Park Repairs and Improvements
-361 | 2026-12-15 | Creative Loafing Tampa Bay | Welcome to the ‘Bookdega,’ where Creative Loafing's favorite Florida books of 2026 are always in stock
-362 | 2026-12-15 | Patch | Bradenton Cafe, Music Venue Closing After New Year’s Eve
-363 | 2026-12-15 | Mid Florida Newspapers | Former professor suing college in Federal court | News
-364 | 2026-12-15 | Haunted Attraction Network | SeaWorld Concerts 2027: Every Lineup at SeaWorld and Busch Gardens, Included With Admission
-365 | 2026-12-15 | BroadwayWorld | Orlando Fringe Reveals Lineup for 2027 Winter Mini-Fest
-366 | 2026-12-15 | Miami New Times | Where to see Christmas lights and holiday displays in Miami
-367 | 2026-12-15 | SMH.com.au | G20 was supposed to be a festival of Trump, but Putin stole the show
-368 | 2026-12-15 | The Suncoast Post | Astronaut William Shepherd to Headline Sarasota Cancer Fundraiser in February 2027
-369 | 2026-12-15 | Flagler News Weekly | That Ain’t My Truck! Rhett Akins Joins Star-Studded Lineup for 2027 Palm Coast Songwriters Festival
-370 | 2026-12-14 | Florida Today | ProTributeBands.com Calendar Shows Who Books Tribute Concerts Across Performing Arts Centers and Casinos
-371 | 2026-12-14 | Sun Sentinel | Sleigh your December with these festive South Florida holiday events
-372 | 2026-12-14 | NewsBreak: Local News & Alerts | NFR ROUND 5 WINNER FOR THE BARREL RACING 😍 #rodeo
-373 | 2026-12-14 | azcentral.com and The Arizona Republic | Global Art Call: TERAVARNA Returns to the Art Fair San Francisco 2027
-374 | 2026-12-14 | Business of Home | January’s can’t-miss design events
-375 | 2026-12-14 | Haaretz | Trump Says U.S. Has Reached F-35 Deal With Turkey as Saudi Sale Advances
-376 | 2026-12-14 | Hoodline | Tampa Bay Caribbean Carnival 2027: Dates, J’ouvert Details
-377 | 2026-12-14 | WorldAtlas | 10 Of The Friendliest Towns To Retire In Florida
-378 | 2026-12-14 | Gayety | Folsom Street Fair 2027 Dates, Dress Code, Rules and Map
-379 | 2026-12-14 | Yahoo News UK | Winterfest Boat Parade lights up Florida with 'Party in the USA' theme
-380 | 2026-12-14 | New York Post | ‘Scrooge’ HOA bans family’s beloved Christmas decorations — and sics lawyer on them over eye-rolling issue
-381 | 2026-12-14 | Sarasota Magazine | Bradenton’s Oscura Is Closing on New Year’s Eve
-382 | 2026-12-14 | AOL.com | Bay Area rap icon confirmed as beloved music festival’s first headliner
-383 | 2026-12-14 | BroadwayWorld | Sun & Stars International Film Festival to Present 27 Premiere Films in West Palm Beach
-384 | 2026-12-14 | The Detroit News | Central Florida Price Cuts Total 982 Listings With 61.81% at 60 or More Days
-385 | 2026-12-13 | Authentic Florida | Top Florida Holiday Boat Parades of 2026
-386 | 2026-12-13 | The Patriot Ledger | Woody’s River Roo Takes First Place in Manatee River Holiday Boat Parade
-387 | 2026-12-13 | Nacionale | Are Orlando holiday events canceled today? Lake Eola and Frontyard Festival are off Sunday for storms
+360 | 2026-12-15 | Patch | Bradenton Cafe, Music Venue Closing After New Year’s Eve
+361 | 2026-12-15 | Mid Florida Newspapers | Former professor suing college in Federal court | News
+362 | 2026-12-15 | Haunted Attraction Network | SeaWorld Concerts 2027: Every Lineup at SeaWorld and Busch Gardens, Included With Admission
+363 | 2026-12-15 | BroadwayWorld | Orlando Fringe Reveals Lineup for 2027 Winter Mini-Fest
+364 | 2026-12-15 | Miami New Times | Where to see Christmas lights and holiday displays in Miami
+365 | 2026-12-15 | SMH.com.au | G20 was supposed to be a festival of Trump, but Putin stole the show
+366 | 2026-12-15 | The Suncoast Post | Astronaut William Shepherd to Headline Sarasota Cancer Fundraiser in February 2027
+367 | 2026-12-15 | Flagler News Weekly | That Ain’t My Truck! Rhett Akins Joins Star-Studded Lineup for 2027 Palm Coast Songwriters Festival
+368 | 2026-12-14 | Florida Today | ProTributeBands.com Calendar Shows Who Books Tribute Concerts Across Performing Arts Centers and Casinos
+369 | 2026-12-14 | Sun Sentinel | Sleigh your December with these festive South Florida holiday events
+370 | 2026-12-14 | NewsBreak: Local News & Alerts | NFR ROUND 5 WINNER FOR THE BARREL RACING 😍 #rodeo
+371 | 2026-12-14 | azcentral.com and The Arizona Republic | Global Art Call: TERAVARNA Returns to the Art Fair San Francisco 2027
+372 | 2026-12-14 | Business of Home | January’s can’t-miss design events
+373 | 2026-12-14 | Haaretz | Trump Says U.S. Has Reached F-35 Deal With Turkey as Saudi Sale Advances
+374 | 2026-12-14 | Hoodline | Tampa Bay Caribbean Carnival 2027: Dates, J’ouvert Details
+375 | 2026-12-14 | WorldAtlas | 10 Of The Friendliest Towns To Retire In Florida
+376 | 2026-12-14 | Gayety | Folsom Street Fair 2027 Dates, Dress Code, Rules and Map
+377 | 2026-12-14 | Yahoo News UK | Winterfest Boat Parade lights up Florida with 'Party in the USA' theme
+378 | 2026-12-14 | New York Post | ‘Scrooge’ HOA bans family’s beloved Christmas decorations — and sics lawyer on them over eye-rolling issue
+379 | 2026-12-14 | Sarasota Magazine | Bradenton’s Oscura Is Closing on New Year’s Eve
+380 | 2026-12-14 | AOL.com | Bay Area rap icon confirmed as beloved music festival’s first headliner
+381 | 2026-12-14 | BroadwayWorld | Sun & Stars International Film Festival to Present 27 Premiere Films in West Palm Beach
+382 | 2026-12-14 | The Detroit News | Central Florida Price Cuts Total 982 Listings With 61.81% at 60 or More Days
+383 | 2026-12-13 | Authentic Florida | Top Florida Holiday Boat Parades of 2026
+384 | 2026-12-13 | The Patriot Ledger | Woody’s River Roo Takes First Place in Manatee River Holiday Boat Parade
+385 | 2026-12-13 | Nacionale | Are Orlando holiday events canceled today? Lake Eola and Frontyard Festival are off Sunday for storms
+386 | 2026-12-13 | Writeups 24 | Tampa Bay Caribbean Carnival announces three-day celebration for April 2027
+387 | 2026-12-13 | WINK News | Fort Myers defunds Celtic Festival, St. Patrick's Day event
 388 | 2026-12-13 | Jamaicans.com | Jamaicans Remember the Night Patti LaBelle Took Over the Air Jamaica Jazz Festival : Why Jamaicans in South Florida Are Looking Forward to Her Return
 389 | 2026-12-13 | WBBJ-TV | East Tennessee nonprofit sends 9-year-old with brain cancer on Florida theme park trip
 390 | 2026-12-13 | Dignity Memorial | Teddy Mosteller Obituary - Tallahassee, FL
@@ -395,473 +395,473 @@
 393 | 2026-12-13 | WSVN | 55th Seminole Hard Rock Winterfest Parade brings excitement to participants through dazzling boats and festive experience
 394 | 2026-12-13 | WKMG | Southeast Volusia Holiday Boat Parade
 395 | 2026-12-13 | Daytona Beach News-Journal | Florida teen hit by a car at Christmas parade, suffers leg injury
-396 | 2026-12-13 | Secret Miami | The #1 ‘Best Holiday Tree Display’ in the U.S. is a walk-through 100-foot landmark with 217,000 lights in Delray Beach — also known as Florida’s largest Christmas tree
-397 | 2026-12-13 | WorldAtlas | Gulf Coast's 10 Most Festive Downtowns For The Holidays
-398 | 2026-12-13 | Hoodline | New Tampa/Wesley Chapel Film Festival Draws 144 Submissions for 2027 Debut
-399 | 2026-12-13 | EDM Identity | We Belong Here Tampa Bay Evacuates Venue Due To Weather
-400 | 2026-12-13 | BroadwayWorld | Bookish Bingo & Author Chat with Allie Shante (New Port Richey Book Festival) at Richey Suncoast Theatre
-401 | 2026-12-13 | News4JAX | Jacksonville emergency officials prepare for flooding, severe weather ahead of Monday night Jaguars game
-402 | 2026-12-12 | Space Coast Daily | Space Coast Van Fest 2027 to Bring Vanlife Community to Viera in February
-403 | 2026-12-12 | ntneighborhoodnews.com | Introducing: The New Tampa & Wesley Chapel Film Festival!
-404 | 2026-12-12 | City of Orlando (.gov) | Faded Kingdom Beer Fest
-405 | 2026-12-12 | NewsBreak: Local News & Alerts | Florida Man Arrested After Disrupting Parade Has Eight Criminal Cases This Year, Including Conviction for Wearing a Mask Outside Starbucks
-406 | 2026-12-12 | WKMG | Orlando holiday events canceled Sunday due to weather concerns
-407 | 2026-12-12 | wtsp.com | Bill proposes $13.5 million payout to family of teen killed after Florida State Fair ejection
-408 | 2026-12-12 | Mid Florida Newspapers | Florida Lottery celebrates Bright Futures Scholars at Polk State College
-409 | 2026-12-12 | The Team Roping Journal | Behind the Top 15: Dustin Egusquiza, NFR Header
-410 | 2026-12-12 | The Team Roping Journal | Behind the Top 15: Lightning Aguilera
-411 | 2026-12-12 | Cowboy Lifestyle Network | Montana Silversmiths Honors Veterans and Celebrates Rodeo Community During NFR Week
-412 | 2026-12-12 | TAPinto | (PHOTOS) 64th Pompano Beach Boat Parade Celebrates America's 250th Anniversary on the Water
-413 | 2026-12-12 | DVIDS | Video - Cockpit Footage: F-22 Raptor Pedal Turn at Miami Beach
-414 | 2026-12-12 | A-Z Animals | A Burmese python tracked in Florida since 2019 laid eggs in six of her first seven seasons, far more often than scientists thought
-415 | 2026-12-12 | The Cool Down | Alabama city fights water board overhaul that cut its appointments from six to two
-416 | 2026-12-12 | Florida Politics | Earl the Squirrel joins Santa and Shrek for Universal’s holiday parade
-417 | 2026-12-12 | Hoodline | Florida Cities Scramble Over Anti-DEI Law as Delray Beach Cancels Parade, Tampa Reviews Events
-418 | 2026-12-12 | Anash.org | From Inverrary to Boca Raton, Thousands See 35-Mile Parade
-419 | 2026-12-12 | Naples Daily News | The stories behind two dazzling Christmas light displays in SW Florida
-420 | 2026-12-12 | Yahoo | Top Sarasota arts events this week include ballet, book talk
-421 | 2026-12-12 | Cowboy Lifestyle Network | Hold Your (Sea)Horses, The Hondo Rodeo Fest Is Coming to Tampa, Florida!
-422 | 2026-12-12 | WPLG Local 10 | Port St. Lucie home lights up South Florida with spectacular holiday display
-423 | 2026-12-12 | WFLA | Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature
-424 | 2026-12-12 | Spectrum News | Hindu groups deliver 1,000 pounds of food to Jewish Family Services Orlando
-425 | 2026-12-11 | Axios | Tower Theater Miami celebrates 100 years with relaunch of daily film screenings
-426 | 2026-12-11 | WFLA | Mother of girl who disappeared on family vacation 20 years ago pens essay of loss: ‘We miss her every day’
-427 | 2026-12-11 | Naples Daily News | Live Fest in Naples: Info on parking, bag policy, more
-428 | 2026-12-11 | Hoodline | North Port Ukrainian Festival Loses City Funding Over DEI Law
-429 | 2026-12-11 | The News-Press | SW Florida TikTok star announced for Edison Parade grand marshal
-430 | 2026-12-11 | We Rave You | David Guetta’s Ultra 2014 set passes 153 million YouTube views: Watch
-431 | 2026-12-11 | yoursun.com | DEI law ends city funding of annual fest
-432 | 2026-12-11 | WIOD | 2027 Florida Strawberry Festival Concert Tickets Now on Sale
-433 | 2026-12-11 | WUSF | Your 2027 Florida State Fair food guide
-434 | 2026-12-11 | Creative Loafing Tampa Bay | The 24 wildest things to eat at the 2027 Florida State Fair
-435 | 2026-12-11 | wtsp.com | 10 new food creations coming to the Florida State Fair in 2027
-436 | 2026-12-11 | KFYR-TV | Nelly and Jordan Davis to perform at 2027 North Dakota State Fair
-437 | 2026-12-11 | Florida Phoenix | Food financing could be off the table for Florida Legislature in 2027 under SNAP compromise
-438 | 2026-12-11 | Town-Crier Newspaper | First 30 Nonprofits Chosen For The 2027 Great Charity Challenge
-439 | 2026-12-11 | Duke Energy | News Center | Duke Energy Foundation invests $200,000 to strengthen Florida’s coastlines, lands and communities
-440 | 2026-12-11 | wtsp.com | NWS confirms tornado touched down in Pasco County
-441 | 2026-12-11 | Yahoo | Visit Lauderdale Food & Wine Festival 2027
-442 | 2026-12-11 | Flamingo Magazine | 11 Places to See Holiday Lights in Florida
-443 | 2026-12-11 | Miami New Times | Viral New York coffee chain reportedly opening its first Florida location
-444 | 2026-12-11 | Orlando Weekly | The 20 best places to see Christmas lights in Orlando in 2026
-445 | 2026-12-11 | Treasure Coast News | Florida air show announces Air Force F-22 Raptor and F-16 Thunderbird
-446 | 2026-12-11 | WPEC | Mo & Sally sign off from KOOL 105.5 after 23 years
-447 | 2026-12-11 | New Hampshire Union Leader | NH Guide to Winter: From sled dogs to snow planes, winter delivers in the Lakes Region
-448 | 2026-12-11 | wtsp.com | 3rd annual Brandon Parade of Lights: How to watch live
-449 | 2026-12-11 | WSVN | Organizers and sponsors reveal details about 55th Seminole Hard Rock Winterfest Parade
-450 | 2026-12-11 | WPBF | 2nd Annual Boat Parade of Greater Palm Beaches gets ready to set sail
-451 | 2026-12-11 | DVIDS | The City of Jacksonville Holds Annual Veterans Parade [Image 39 of 49]
-452 | 2026-12-11 | WKRG | Destin Christmas festivities face cancellations, possible boat parade changes
-453 | 2026-12-11 | WCJB | TV20 | Rotary Christmas Parade coming to Lake City
-454 | 2026-12-11 | Town-Crier Newspaper | 42nd Annual Wellington Holiday Parade Set For Sunday, Dec. 13
-455 | 2026-12-11 | News4JAX | Mandarin Christmas parade denied permit after nearly a year of planning
-456 | 2026-12-11 | Pensacola News Journal | Budweiser Clydesdales arrive in Pensacola for Lewis Bear Co. 150th birthday
-457 | 2026-12-11 | Realtor.com | Florida HOA Tries To Ban Family’s Beloved Christmas Display, Dubbing it ‘Obnoxious’
-458 | 2026-12-11 | Time Out Worldwide | The best Christmas light shows in Miami for a dazzling holiday season
-459 | 2026-12-11 | WGCU | Sarasota Schools built its own police force. Now it may have an edge
-460 | 2026-12-11 | www.tampabaybeacons.com | Holiday Happenings around Tampa Bay
-461 | 2026-12-11 | Tampa Bay Date Night Guide | 40+ Best Things to Do in Tampa Bay this Month: Events and MORE!
-462 | 2026-12-11 | Orlando Weekly | Where to see snow, go ice skating, pick a tree and find more holiday activities in Orlando
-463 | 2026-12-11 | EDGE Media Network | Winter Party Festival Returns to Miami Beach in March 2027 for Five Days of Music and Community
-464 | 2026-12-11 | Entrepreneur | Up to 30 Driverless Waymos Swarmed a Quiet Miami Street Overnight. The Company Just Explained Why.
-465 | 2026-12-11 | The Tennessean | Miami Art Week™ Announces Its 2027 Dates and March Dates for Wynwood Art Week™ and photoWYNWOOD
-466 | 2026-12-11 | News4JAX | How USPS gears up for holiday rush at Jacksonville processing center
-467 | 2026-12-11 | Town-Crier Newspaper | Mythical World Will Come To Life At South Florida Fair
-468 | 2026-12-10 | Marco Eagle | SWFLA To Do List: Events in Bonita, Estero, Naples, Marco Island
-469 | 2026-12-10 | Spectrum News | Geneva residents wait for water to recede to start next step in recovery
-470 | 2026-12-10 | City of Melbourne, FL | Street Event Traffic Advisory: American Air Christmas Parade, Dec. 12
-471 | 2026-12-10 | WKMG | Cold Air Arrives in Central Florida Before Next System Moves In
-472 | 2026-12-10 | www.tampabaybeacons.com | Happenings: A&E news and events
-473 | 2026-12-10 | WUSF | Bright lights and big beats: Weekend happenings around the Tampa Bay area
-474 | 2026-12-10 | Orlando-News.com | Orlando Renaissance Festival returns for two more weekends
-475 | 2026-12-10 | WFLA | Florida’s last scheduled execution in a record year is a man convicted of killing a 7-year-old girl
-476 | 2026-12-10 | FOX 13 Tampa Bay | Florida Strawberry Festival: 2027 concert tickets go on sale Thursday in Plant City
-477 | 2026-12-10 | wtsp.com | Florida Strawberry Festival 2027 concert tickets are now on sale
-478 | 2026-12-10 | Gulf Coast News and Weather | 4th family says woman accused of kidnapping also tried to take their child at Fort Myers festival
-479 | 2026-12-10 | Yahoo | Florida Strawberry Festival concert tickets go on sale
-480 | 2026-12-10 | COLlive | Live: 47th Annual Chanukah Festival in South Florida
-481 | 2026-12-10 | WKMG | Essence Festival of Culture moves to Atlanta in 2027 after 30 years in New Orleans
-482 | 2026-12-10 | FOX 13 Tampa Bay | Florida State Fair: 2027 Best New Bites menu revealed
-483 | 2026-12-10 | WGCU | Flamingos, prisons and tax breaks: Florida's first wave of 2027 bills
-484 | 2026-12-10 | Florida Today | LMCU Invests in Art, Community and Giving Back as Title Sponsor of 42nd Cape Coral Art Festival
-485 | 2026-12-10 | Disney Food Blog | Universal's Epic Universe Restaurants, Menus, and FOOD PHOTOS — Universal Orlando Resort
-486 | 2026-12-10 | Osceola News Gazette | St. Cloud’s Josie Cain, Farrah Lawson named to 2027 Miss Rodeo Florida royalty court
-487 | 2026-12-10 | Osceola News Gazette | Submitted By Miss Rodeo Florida
-488 | 2026-12-10 | Coral Springs News | Top 5 Things to Do this weekend (Dec. 11-13) in Palm Beach County
-489 | 2026-12-10 | Sun Sentinel | Morning Update: South Florida’s top stories for Thursday, Dec. 10, 2026
-490 | 2026-12-10 | The Palm Beach Post | Blue Angels will return to Jacksonville for 2027 and 2028 air shows
-491 | 2026-12-10 | American Kennel Club | How to Watch the 2026 AKC National Championship, Presented by Royal Canin
-492 | 2026-12-10 | USA Today | Liberty Air and Electric announces Wedgefield, Florida location offering AC repair and electrical services
-493 | 2026-12-10 | ABC7 WWSB | 7 bears killed during opening weekend of Florida’s bear hunt
-494 | 2026-12-10 | WUFT | Fair Game
-495 | 2026-12-10 | The Cool Down | 10 Pennsylvania utility companies hike electricity rates just as winter heating season begins
-496 | 2026-12-10 | Disney Parks Blog | Details Announced for the 2026 Disney Parks Magical Christmas Day Parade
-497 | 2026-12-10 | Observer Local News | Events calendar: Don't miss the Christmas parades in Ormond Beach, Palm Coast
-498 | 2026-12-10 | Nacionale | Is the Sarasota boat parade still on Saturday after the storms? Yes, and the forecast is dry
-499 | 2026-12-10 | Marco Eagle | Holiday lights – Take a tour of displays in Naples, Marco and Bonita
-500 | 2026-12-10 | NBC 6 South Florida | HAPPY HOLIDAYS: Let it snow, Miami! A holiday light spectacular is back!
-501 | 2026-12-10 | Mid Florida Newspapers | Murder may have been over drugs
-502 | 2026-12-10 | Tampa Bay Times | New book festival brings dozens of authors, vendors to New Port Richey
-503 | 2026-12-10 | Watermark Out News | Unity Jalal, TIGLFF president
-504 | 2026-12-10 | Orlando Sentinel | Explore Epcot for traditions of holidays from around the world
-505 | 2026-12-10 | WLRN | Miami withdraws anti-DEI ordinance as City Attorney is put in hot seat
-506 | 2026-12-10 | Advocate.com | Winter Party moves forward in Miami despite loss in funds over anti-DEI law
-507 | 2026-12-10 | KOBI-TV NBC5 / KOTI-TV NBC2 | Britt Festival reveals early look at 2027 season
-508 | 2026-12-10 | JaxToday | WHAT TO DO | Light the Night; VDOMA: Ukrainian Holiday Market; Dickens on Centre
-509 | 2026-12-10 | News4JAX | Jacksonville-area events to check out Dec. 11-13
-510 | 2026-12-10 | News4JAX | ‘Phenomenal human being’: Family remembers Jacksonville man killed in crash after SUV fled ICE stop
-511 | 2026-12-10 | News4JAX | Two crashes snarl Jacksonville commute near Dames Point, Fuller Warren bridges
-512 | 2026-12-10 | Full Access Magazine | Zayden High leads USF past Jacksonville in overtime to reach 6–0 at home
-513 | 2026-12-10 | Keys Weekly Newspapers | Key West menorah lighting celebrates the season
-514 | 2026-12-10 | The Citizen | Florida family hosts Malay Festival to fund Amalia’s round-the-clock care
-515 | 2026-12-10 | keysnews.com | Stock Island Lighted Boat Parade and Carnival returns Dec. 13
-516 | 2026-12-10 | keysnews.com | A Tropical Twist on Tradition: Florida Keys crank up holiday cheer
-517 | 2026-12-10 | keysnews.com | County schedules holiday parade dates
-518 | 2026-12-10 | Coastal Breeze News | David J. Pattison
-519 | 2026-12-10 | Mid Florida Newspapers | Florida Strawberry Festival ticket sales open Thursday
-520 | 2026-12-09 | Panhandle News Channel Nebraska | Kearney's Holiday Light Festival returns to Yanney Park
-521 | 2026-12-09 | National Security Journal | Trump Says Shooting Down Russian Missiles Over Ukraine Is Poland’s Call. Russia Threatens ‘Symmetrical Actions’ if Warsaw Tries
-522 | 2026-12-09 | WFLA | Texas lawmaker proposes vasectomies for frequent child support delinquents
-523 | 2026-12-09 | Florida Atlantic University Athletics | Men’s Basketball Featured on Thursday’s Weekly Radio Show
-524 | 2026-12-09 | lbknews.com | Festive Flowers: A Holiday Workshop
-525 | 2026-12-09 | Bradenton Herald | Blue Angels returning to Jacksonville for air shows in 2027, 2028
-526 | 2026-12-09 | Morningstar | Music Roadtrip Designates Jacksonville, Florida, as a Certified Music City
-527 | 2026-12-09 | Jitney Books | Miami Jewish Film Festival Announces 30th Anniversary Lineup
-528 | 2026-12-09 | Naples Daily News | Naples Christmas Parade draws thousands to downtown. See photos, video
-529 | 2026-12-09 | Axios | What Florida's DEI ban means for Tampa events
-530 | 2026-12-09 | The Suncoast Post | 2027 Florida Strawberry Festival Dates Tickets and Concert Schedule
-531 | 2026-12-09 | Daytona Beach News-Journal | Florida city among list of 10 'most friendly' US towns for retirees
-532 | 2026-12-09 | Gulf Coast News and Weather | Fort Myers defunds Celtic Festival and St. Patrick’s Day event amid DEI law and Amendment 3
-533 | 2026-12-09 | Rockum | Quiet Riot Expand 2027 Tour With New Singer John Torra, Adding U.S. Shows and International Festival Dates
-534 | 2026-12-09 | Central Florida Ag News | President’s Column: December 2026
-535 | 2026-12-09 | Yahoo Sports | ESPN Early Bracketology Doesn't Do Baylor Basketball Any Favors, But it Seems Fair
-536 | 2026-12-09 | Positively Osceola | New Career Hub at Northbridge University Expands Employment Opportunities for Osceola County Residents
-537 | 2026-12-09 | Coastal Breeze News | Swamp Heritage Festival Celebrates Big Cypress Wildlife and Wonders
-538 | 2026-12-09 | Golf Digest | A first look at Old Shores: The craziest piece of golf land in America might be in the Florida Panhandle
-539 | 2026-12-09 | Golf Course Industry | Old Shores opening five holes for preview play
-540 | 2026-12-09 | Yahoo Sports | Tristen Hutchings Slays the Dragon in Red Demon's Final NFR Appearance
-541 | 2026-12-09 | Holler Country | Bailey Zimmerman Concert Tour 2025 & 2026: Dates, Setlist, Tickets & Support
-542 | 2026-12-09 | WPBF | Watch dozens of decorated vessels at the 32nd Annual Palm Beach Holiday Boat Parade
-543 | 2026-12-09 | WSVN | Seminole Hard Rock Winterfest Boat Parade preparations begin; Jimmy Buffett’s former boat to honor his legacy in attendance
-544 | 2026-12-09 | Capital Analytics Associates | How Fort Lauderdale’s Winterfest boat parade gives cruise passengers a reason to stay
-545 | 2026-12-09 | mypanhandle.com | 40th annual Boat Parade of Lights returns to Panama City this weekend
-546 | 2026-12-09 | The Suncoast Post | Sarasota Holiday Boat Parade 2026: Start Time, Viewing Spots and Parking
-547 | 2026-12-09 | Pensacola News Journal | Blue Angels release 2027, 2028 schedules. Here's when they fly in Pensacola
-548 | 2026-12-09 | News4JAX | Two rounds of rain, a strong cold front and some colder air headed our way
-549 | 2026-12-09 | Palatka Daily News | Lifelong Melrose resident tapped as parade marshal
-550 | 2026-12-09 | Central Florida Ag News | Fall Into Success: Members Explore Citrus Innovations, Earn Top Honors in Competitions, and Give Back
-551 | 2026-12-09 | The Times of India | USGS releases two decades of Burmese python tracking data from Florida's Everglades; records from 2005-26
-552 | 2026-12-09 | Coastal Breeze News | Cars Off Fifth
-553 | 2026-12-09 | Mainstreet Daily News Gainesville | UF Facilities Services to host Children’s Christmas Parade on Dec. 15
-554 | 2026-12-09 | Sun Sentinel | Weekend Top 10: A Whoville spot even the Grinch would love, plus Miracle, Janet Jackson & Winterfest
-555 | 2026-12-09 | Southern Living | 15 Must-See Christmas Light Displays Across The South To Brighten Your Holidays
-556 | 2026-12-09 | WPTV | Jupiter Army veteran surprised with thousands of Christmas lights in tribute to his service
-557 | 2026-12-09 | That's So Tampa | Gasparilla Pirate Fest: A guide to Tampa’s biggest annual event
-558 | 2026-12-09 | AOL.com | Gulf Coast residents react to Navy’s Mardi Gras ship not visiting in 2027
-559 | 2026-12-09 | lbknews.com | Behemoth!
-560 | 2026-12-09 | lbknews.com | Spider-Man: ‘Brand New’ Brand New Day
-561 | 2026-12-09 | FOX 13 Tampa Bay | Fyre Festival announces 2027 comeback in Fiji
-562 | 2026-12-09 | RouteNote | Breakaway Tampa 2027 Lineup: David Guetta, Chris Lake and Sammy Virji
-563 | 2026-12-09 | EDM Identity | Wasteland Orlando Drops Lineup By Day For Debut Edition
-564 | 2026-12-09 | WKMG | New Orleans announces new event replacing Essence Music Festival of Culture after fallout
-565 | 2026-12-09 | WKMG | Fyre Festival is back. Again. And this time, it's scheduled for Fiji
-566 | 2026-12-09 | Hoodline | Orlando Zine Fest 2026: New Winter Park Venue, Dec. 12
-567 | 2026-12-09 | Dance Music NW | All Of The Ultra 2015 Sets From Your Paradiso Headliners
-568 | 2026-12-09 | News4JAX | Jacksonville proposal would expand notice for neighborhood development projects
-569 | 2026-12-09 | Full Access Magazine | USF puts 11-game home winning streak on the line against Jacksonville
-570 | 2026-12-09 | Zanesville Times Recorder | From Barbie to bourbon, Festival of Trees brings in big bucks
-571 | 2026-12-09 | Western Australian Government | New Industries and Innovation Fund
-572 | 2026-12-09 | mypanhandle.com | ‘More than just the trees,’ The Forgotten Coast Festival of Trees wraps up this week
-573 | 2026-12-09 | Legacy | Obituary | Kevin Hughes Corrigan Obituary (2026) - Dade City, FL - Hodges Family Funeral Home - Dade City
-574 | 2026-12-09 | News-Leader, Fernandina Beach | Youth soccer club turns parade into demonstration
-575 | 2026-12-08 | The Times of India | CM to be in Darj to inaugurate Teesta Fest, key devpt projects
-576 | 2026-12-08 | South Florida Caribbean News | Montreux Jazz Festival Miami 2027 Lineup: Juanes, Jon Batiste and The Roots Headline
-577 | 2026-12-08 | Positively Osceola | Two St. Cloud Young Women Crowned as Part of 2027 Miss Rodeo Florida Royalty Court
-578 | 2026-12-08 | WFLA | Police put convict who swapped places with daughter in prison escape on most-wanted list
-579 | 2026-12-08 | Space Coast Daily | WATCH: Space Coast Renaissance Fair Returns to Viera for Two Weekends in January 2027
-580 | 2026-12-08 | WFLA | Microsoft president: AI is ‘slipping beyond our control’
-581 | 2026-12-08 | the University of South Florida | Photo Gallery: Honors Students Explore Morocco’s Culture and Tourism Industry at Miami Morocco Days
-582 | 2026-12-08 | Miami’s Community News | Miami Film Festival Announces Tower Theater Miami Reopening Lineup
-583 | 2026-12-08 | 352Today.com | Multi-vehicle crash with rollover near SE Maricamp Road and SE 44th Avenue Road
-584 | 2026-12-08 | 352Today.com | 30 years of dust, dollars, and doing good: Citrus Stampede Rodeo keeps riding for local 4-H
-585 | 2026-12-08 | Legacy | Obituary | Laura Lee Van Meter Rogers Tinkle Obituary (1932 - 2026) - Russellville, AR - The Courier
-586 | 2026-12-08 | deeparrival.com | We Belong Here Tampa Returns Dec. 11 With Three Days of Sets
-587 | 2026-12-08 | Taste of Country | These Five Country Music Festivals Crushed the Lineup Game
-588 | 2026-12-08 | Gayety | Florida Pride Funding Cuts: What SB 1134 Means for 2027
-589 | 2026-12-08 | WFTV | Gigantic Garage Sale flea market debuts at South Florida Fairgrounds
-590 | 2026-12-08 | Hoodline | Gigantic Garage Sale Flea Market Debuts in West Palm Beach
-591 | 2026-12-08 | WPTV | EcoFloat: Martin County student develops floating wetlands to combat algae blooms in Florida waterways
-592 | 2026-12-08 | deeparrival.com | Central Florida Zoo Closed by Flooding With No Reopening Date
-593 | 2026-12-08 | Hoodline | Christmas Lane 2026: Plant City Holiday Light Show Guide
-594 | 2026-12-08 | Florida Today | Rodeo Realty’s Jimmy Heckenberg to Bring $11.895 Million Bel Air Estate to Market
-595 | 2026-12-08 | Keys Weekly Newspapers | Lighted boats and fireworks illuminate Key Largo’s Blackwater Sound this Saturday
-596 | 2026-12-08 | FlaglerLive | Forty Decorated Vessels Illuminate the Intracoastal Waterway In Palm Coast's 43rd Holiday Boat Parade
-597 | 2026-12-08 | Yahoo | Florida man dead after motorcycle crash reported in early morning
-598 | 2026-12-08 | 19FortyFive | An F-16 Fighter Jet Carried a Pod Version of the A-10 Warthog's 30mm Gatling Gun in Desert Storm. It Shook Too Violently to Control
-599 | 2026-12-08 | Mullet Wrapper | Dolphin & Mako play-off runs come up just short in Gulf Shores & Orange Beach
-600 | 2026-12-08 | WDW News Today | Earl the Squirrel Macy's Balloon Debuts During Tonight's Holiday Parade at Universal Studios Florida
-601 | 2026-12-08 | The Main Street Mouse | Watch Universal’s Holiday Parade Featuring Macy’s 2026, Now With the Brand New Earl the Squirrel Balloon
-602 | 2026-12-08 | Parade Magazine | A Florida Airport Will Soon Host a New Animal Rescue Plane
-603 | 2026-12-08 | yoursun.com | 2026 Venice Christmas Boat Parade delights thousands
-604 | 2026-12-08 | WGCU | Erin Go Bye-Bye -- Fort Myers cancels St. Patrick's, Celtic events as Amendment 3 casualties
-605 | 2026-12-08 | Detroit Free Press | Epicurean Hotel to Host Preview of 2027 Raymond James Gasparilla Festival of the Arts Local Artists Spotlight Honorees
-606 | 2026-12-08 | WESH | Globetrotting gaming festival DreamHack to make Orlando debut
-607 | 2026-12-08 | South Lake Tablet | Looking For Things To Do? Enjoy A Holiday Event In Orlando
-608 | 2026-12-08 | News4JAX | Could Jacksonville’s family-favorite events face cuts in a future budget? Here’s what city officials said
-609 | 2026-12-08 | News4JAX | Could Jacksonville’s family-favorite events face cuts in a future budget?
-610 | 2026-12-08 | News4JAX | Jacksonville to send staff to Keystone Terminal to monitor coal ash operations
-611 | 2026-12-08 | News4JAX | City Council approves using $625K from general fund to help Jacksonville residents struggling to pay utility bills
-612 | 2026-12-08 | Hoodline | Fort Myers Cancels St. Patrick's Day, Celtic Festival Events
-613 | 2026-12-08 | Yahoo | ‘Beneath The Blue Suburban Skies’: Watch First Trailer For Edward Burns & Jennifer Ehle Drama Which Has Waited Seven Years For Release
-614 | 2026-12-08 | Cape Coral Breeze | Cape Coral Festival of Lights heralds in the holidays
-615 | 2026-12-07 | Tallahassee Democrat | Florida TODAY: Governor's race, Python Challenge, favorite campground
-616 | 2026-12-07 | WFLA | 17-year-old to face murder charge in connection with Jacky Liang’s death
-617 | 2026-12-07 | keysnews.com | Taking it to the Streets
-618 | 2026-12-07 | KSAT | Illinois jumps to No. 2 behind Houston, 3 new teams in top 10 as AP Top 25 gets a wild shakeup
-619 | 2026-12-07 | 352Today.com | Marion Firefighters donate pallet of food at 17th annual Bring the Harvest Home Drive
-620 | 2026-12-07 | NewsRadio WFLA | 2027 Florida State Fair Announces Entertainment Lineup, 10 New Attractions
-621 | 2026-12-07 | That's So Tampa | Tickets sales for star-studded Florida Strawberry Festival headliner concerts begin this week
-622 | 2026-12-07 | WFTV | Holiday events in Central Florida 2026: Lights, festivals and family celebrations
-623 | 2026-12-07 | WiLD 94.1 | Listen To Win A 4 Pack Of Tickets To The Florida Strawberry Festival
-624 | 2026-12-07 | GlobeNewswire | Florida’s Historic Coast Opens 2027 with Jazz & Blues at Fort Mose, Spanish Wine and a Celtic Festival Revival
-625 | 2026-12-07 | Reggae Festival Guide | Palm Beach Reggae Music & Arts Festival April 2–4, 2027 Delray Beach, FL With Amazing Lineup
-626 | 2026-12-07 | Space Coast Daily | Blue Moon Rising Band To Play In Concert At Van Fest 2027 In Viera on February 6
-627 | 2026-12-07 | Civic Media | Ice Cube, Creed to the 2027 Iowa State Fair Grandstand
-628 | 2026-12-07 | WRUF | QB Aaron Philo, WR Bailey Stockton Returning To Florida For 2027 Season
-629 | 2026-12-07 | 98.1 KHAK | The First Two Grandstand Acts Have Been Announced for the 2027 Iowa State Fair
-630 | 2026-12-07 | Ad Astra Radio | Flo Rida Is Coming to the 2027 Kansas State Fair
-631 | 2026-12-07 | The Miami Times | Help wanted: Incoming Donalds administration seeks new talent
-632 | 2026-12-07 | Golfweek | Golf course on dying Florida citrus grove gets county commission approval — again
-633 | 2026-12-07 | Florida Today | See photos from the joy-filled Hanukkah festival in Viera
-634 | 2026-12-07 | Full Access Magazine | Florida draws Nebraska for New Year’s Eve ReliaQuest Bowl in Tampa
-635 | 2026-12-07 | Tampa Bay 28 | Christmas Lane in Plant City is one man's epic dream to illuminate the yuletide season
-636 | 2026-12-07 | 1290 WJNO | Wet Weather from El Niño Jeopardizing State's Strawberry Crop
-637 | 2026-12-07 | Country 99.1 WQIK | Jon Pardi Reveals Lineup, Dates On 2027 Tour — Get The Details
-638 | 2026-12-07 | I Love the Burg | 5 holiday boat parades coming to St. Pete and the beaches this weekend
-639 | 2026-12-07 | Secret Miami | The 'Best Show on H2O' sails 12 miles of Fort Lauderdale waterways this weekend
-640 | 2026-12-07 | FOX 13 Tampa Bay | Sarasota Holiday Boat Parade of Lights: 38-foot flamingo float returns Saturday
-641 | 2026-12-07 | Aero-News Network | Florida International Air Show Needs Military Jet Team To Continue
-642 | 2026-12-07 | News4JAX | China displays its growing military capabilities at its largest air show
-643 | 2026-12-07 | Vermont Community Newspaper Group | Gourds fly again at annual Pumpkin Chuckin’ Festival
-644 | 2026-12-07 | 352Today.com | Lady Lake Christmas parade returns thanks to community sponsorship
-645 | 2026-12-07 | BroBible | This Massive 16-Foot Burmese Python Found In A South Miami Neighborhood Looks Like A Real-Life Dinosaur
-646 | 2026-12-07 | A-Z Animals | Man Discovers Its Not Safe to Walk his Dog. 16 Foot Python Found Slithering Near Florida Home, Largest in Miami This Year.
-647 | 2026-12-07 | The Times of India | Researchers tracked 28 baby Burmese pythons for three years, and only two were confirmed to have survived
-648 | 2026-12-07 | The Laker/Lutz News | Rep. Castor names 2026 Congressional App Challenge winners
-649 | 2026-12-07 | Florida Phoenix | Commentary: Florida can't escape its Southern heritage
-650 | 2026-12-07 | Tampa Bay Times | St. Pete lands on ‘Where to Go in 2027′ list
-651 | 2026-12-07 | Madison Courier | William (Bill) H. Dossey
-652 | 2026-12-07 | Facebook | MCSO - Florida Keys. . The Key West Christmas Parade is one of our favorite events every year! Thank you to everyone for all your support! Happy Holidays!
-653 | 2026-12-07 | NBC 6 South Florida | A parade of driverless cars took over their street. Neighbors say they couldn't leave
-654 | 2026-12-07 | CBS News | Holiday boat parade lights up Biscayne Bay
-655 | 2026-12-07 | WPEC | Chime In: South Florida & Treasure Coast residents, show off your holiday lights!
-656 | 2026-12-07 | South Lake Tablet | The Citrus Tower Lights Up the Holiday Season With A Magical Winter Wonderland
-657 | 2026-12-07 | https://www.islands.com/ | 5 Christmas Towns In Florida That Have Major Hallmark Movie Vibes
-658 | 2026-12-07 | That's So Tampa | Deadmau5, Disclosure, Illenium and more coming to Tampa this weekend
-659 | 2026-12-07 | BroadwayWorld | Works & Process to Present David Dorfman Dance and Orlando Hernández in Underground Uptown Dance Festival
-660 | 2026-12-07 | Orlando Weekly | Central Florida Zoo could face $1 million loss after closure due to flooding
-661 | 2026-12-07 | Watermark Out News | PHOTOS: Dr. Phillips Center enchanting Frontyard Holiday Festival returns
-662 | 2026-12-07 | Billboard | Usher Gifts Yung Miami a Luxury Bag & Makes It Rain ‘Usher Bucks’ During ‘Spend Dat’ at Miami Show
-663 | 2026-12-07 | Miami Herald | Florida attorney general: We’re investigating the A3 Foundation’s public funding
-664 | 2026-12-07 | News4JAX | Jacksonville woman accused of throwing boiling water to break up fight charged with child abuse: JSO
-665 | 2026-12-07 | News4JAX | Jacksonville man killed while riding bicycle on Beach Boulevard was on a mission to replace neighbors’ flag
-666 | 2026-12-07 | wdwmagic | Disney's Old Key West Resort Room Refurbishment Begins February 2027
-667 | 2026-12-07 | Caribbean National Weekly | Miami-Dade seeks to recover $303,000 in taxpayer funds following CountryFest audit
-668 | 2026-12-07 | TicketNews | Styx Plant City tickets: Strawberry Festival concert sale Dec. 10
-669 | 2026-12-06 | yoursun.com | Thousands attend North Port's annual Poinsettia Parade and Festival
-670 | 2026-12-06 | Ones To Watch | Best Concerts and Festivals in the Southeast: April 2027
-671 | 2026-12-06 | The Miami Guide | Best Miami Events Happening This January 2027
-672 | 2026-12-06 | https://www.islands.com/ | Forget Florida, Retire To This Appalachian Border Gem With Affordable Living, Mountain Trails, And Quiet Charm
-673 | 2026-12-06 | Live 5 News | I Serve with Joy marks 10 years with chili cook-off fundraiser
-674 | 2026-12-06 | Treasure Coast News | Vero Beach Christmas Parade 2026 brightens Ocean Drive
-675 | 2026-12-06 | Mainstreet Daily News Gainesville | Crowd gathers for 4th annual A Very GNV Holiday Parade
-676 | 2026-12-06 | WPLG Local 10 | 78th Junior Orange Bowl Parade takes place in Coral Gables
-677 | 2026-12-06 | Parade Magazine | Puppy Returned to Florida Shelter by Owner for Frustrating Reason
-678 | 2026-12-06 | Business Insider | We spent hundreds on Christmas decorations to win our HOA's contest. Our prize was a $100 grocery gift card.
-679 | 2026-12-06 | ABC7 WWSB | Families celebrate Hanukkah at Sarasota’s Phillippi Estate Park
-680 | 2026-12-06 | Mommy Poppins | Christmas Attractions in Orlando, Rated: What’s Actually Worth It with Kids
-681 | 2026-12-06 | Dezeen | Built Miami Design Week 2026
-682 | 2026-12-06 | The Resident Community News | When Jacksonville Built Outside the Box
-683 | 2026-12-05 | Gainesville Sun | A Very GNV Holiday Parade brings festive cheer to downtown Gainesville
-684 | 2026-12-05 | https://www.islands.com/ | Forget Florida, Retire To This Blue Ridge Gem With Affordable Living, Mountain Trails, And Lake Fun
-685 | 2026-12-05 | Travel Weekly - Home | What to see in Tampa beyond Gasparilla, Florida's pirate festival
-686 | 2026-12-05 | WKMG | Christmas descends on Central Florida with multiple events Saturday night
-687 | 2026-12-05 | 352Today.com | Step back in time at Ocala’s festival at Fort King
-688 | 2026-12-05 | WFLA | Florida State Fair releases entertainment lineup
-689 | 2026-12-05 | Bakersfield.com | Concession obsession: Food remains a big draw at Kern County Fair
-690 | 2026-12-05 | WFLA | Warren Buffett was buried in a small ceremony, his son tells the AP
-691 | 2026-12-05 | Florida Politics | Rodeo charity missing records for Miami-Dade funds now has James Uthmeier’s attention
-692 | 2026-12-05 | Dignity Memorial | Jane Prentice Obituary - Macon, GA
-693 | 2026-12-05 | WPTV | Jupiter holiday boat parade lights up Intracoastal, brings community together for Toys for Tots
-694 | 2026-12-05 | https://deeparrival.com/ | Three Pompano Beach Boat Parade Bridges Close Dec. 11
-695 | 2026-12-05 | NewsBreak: Local News & Alerts | Dunedin's 69th Holiday Boat Parade returns after two-year hiatus as hurricane recovery and funding questions continue
-696 | 2026-12-05 | The Times of India | Florida protects 2,200 acres by expanding wildlife corridors to save a rare native snake as Burmese pytho
-697 | 2026-12-05 | Tampa Bay 28 | Suspected DUI driver stopped just before reaching crowded Stuart Christmas Parade
-698 | 2026-12-05 | FOX 13 Tampa Bay | Video: Suspected drunk driver arrested after police chase toward crowded Christmas parade in Florida
-699 | 2026-12-05 | NBC 6 South Florida | Video shows PIT Maneuver on suspected drunk driver before reaching Florida Christmas parade
-700 | 2026-12-05 | Treasure Coast News | 65th annual Stuart Christmas parade brightens the season
-701 | 2026-12-05 | Bungalower | In Photos: Winter Park’s 74th Annual Christmas Parade
-702 | 2026-12-05 | Mid Bay News | Niceville Christmas Parade 2026
-703 | 2026-12-05 | Treasure Coast News | Florida police stop suspected drunk driver near Christmas parade crowd
-704 | 2026-12-05 | Yahoo | Florida deputies stop drunk driver ‘headed straight toward’ Christmas parade route: MCSO
-705 | 2026-12-05 | BocaNewsNow.com | Boynton Beach Combines Holiday Parade and Tree Lighting for First Time Tonight
-706 | 2026-12-05 | FOX 13 Tampa Bay | Police stop suspected DUI driver near parade
-707 | 2026-12-05 | Bungalower | In Photos: Orlando Lights Up for the Holidays at Lake Eola
-708 | 2026-12-05 | Orlando Weekly | Frontyard Holiday Festival supported by AdventHealth
-709 | 2026-12-05 | deeparrival.com | Vans Warped Tour Orlando Has Free Shuttle Access Nov. 14 and 15
-710 | 2026-12-05 | Miami New Times | III Points brings Kaytranada and Arca to Hialeah for Miami Art Week
-711 | 2026-12-05 | mypanhandle.com | Panama City holds heated town hall on pride festival
-712 | 2026-12-05 | Florida Keys & Key West | Deck the Hulls Holiday Boat Parade at Papa Joe's
-713 | 2026-12-05 | LaughingPlace.com | Photos/Video: Earl the Squirrel Balloon Debuts in Universal’s Holiday Parade featuring Macy’s
-714 | 2026-12-05 | Your Oregon News | Winter Lights Festival set for Medford’s Pear Blossom Park
-715 | 2026-12-05 | TicketNews | Reggae Rise Up Expands Into Texas With Inaugural Dallas, Austin Festivals
-716 | 2026-12-04 | NewsBreak: Local News & Alerts | Small-Town South Dakota Rancher Sets All-Time Pro Rodeo Record
-717 | 2026-12-04 | Osprey Observer | Screens Off, Fun On: Florida State Fair Unveils 2027 Theme
-718 | 2026-12-04 | 352Today.com | Cleared for landing: U.S. Navy Blue Angels prepare for wings over Ocala
-719 | 2026-12-04 | WPBF | Holiday boats take over the South Florida waterfront Dec. 5
-720 | 2026-12-04 | NewsBreak: Local News & Alerts | Two Christmas parades in NSB and Port Orange
-721 | 2026-12-04 | Daily Times | Cardi B faces $10 million lawsuit over cancelled Jamaica concert
-722 | 2026-12-04 | TicketNews | Reggae Rise Up Florida Reveals 2027 Lineup With Stick Figure, Dirty Heads, Big Boi
-723 | 2026-12-04 | Jacksonville Journal-Courier | ‘It’s such a blessing’: Jacksonville churches to host city’s first Nativity festival featuring over 100 sets
-724 | 2026-12-04 | Spectrum News 13 | Flooding forcing closure of Central Florida Zoo, annual Asian Lantern Festival
-725 | 2026-12-04 | Patch | 51 Can’t-Miss Holiday Events In And Around Tampa Bay
-726 | 2026-12-04 | The Boca Raton Tribune | Cue The Chutzpah! Boca International Jewish Film Festival Announces 2027 Dates and Special Events
-727 | 2026-12-04 | FOX 35 Orlando | Frontyard Holiday Festival Returns to Orlando’s Dr. Phillips Center
-728 | 2026-12-04 | WTXL ABC 27 Tallahassee News | Tallahassee's 40th Annual Winter Festival returns this weekend with road closures downtown
-729 | 2026-12-04 | Essence | The Evolution Of Tyra Banks’ Top Model Beauty
-730 | 2026-12-04 | Yahoo | Right By Fort Lauderdale Is A Hidden Beach Town To Escape Crowds On Your Florida Vacation
-731 | 2026-12-04 | Glide Magazine | LISTEN: Diamond Spur Rodeo’s “Python” Finds a Fresh Americana Sound in Expansive Vocal Harmonies
-732 | 2026-12-04 | Treasure Coast News | 10 Christmas parades on the Treasure Coast from Dec. 4-12
-733 | 2026-12-04 | FlaglerLive | Back in the Splash, Boat Parade Overcomes Doldrums with New Partnership Between Palm Coast and Mariners
-734 | 2026-12-04 | Ocala Gazette | Preview flyby
-735 | 2026-12-04 | Yahoo | Florida woman apprehended after alleged hit-and-run pedestrian crash
-736 | 2026-12-04 | The Times of India | Florida’s Burmese pythons 'living' on trees; seven years of radio tracking tells on what researchers insi
-737 | 2026-12-04 | The Times of India | Florida scientists are exploring CRISPR gene editing to control invasive Burmese pythons; the proposed me
-738 | 2026-12-04 | Lakeland Ledger | Lights, faces and spirit at Lakeland's 45th annual Christmas parade
-739 | 2026-12-04 | WESH | Florida detective stops drunken driver headed 'straight toward' Christmas parade route, sheriff's office says
-740 | 2026-12-04 | firstcoastnews.com | Mandarin Christmas Parade canceled due to permit issues with the route
-741 | 2026-12-04 | deeparrival.com | Leesburg’s Christmas Parade Starts at 6 P.M. Dec. 12
-742 | 2026-12-04 | TV Insider | 'Nocturne' Heats Up, 'Rudolph' Leads Holiday Parade, Florida Shenanigans, Final Season of 'P-Valley'
-743 | 2026-12-04 | WPEC | Suspected DUI driver arrested after police stop him before Christmas parade
-744 | 2026-12-04 | Out South Florida | Don’t Rain on Our Artist’s Parade: An Open Letter to the ‘Concerned Members of the Broward County Arts Community’
-745 | 2026-12-04 | WKMG | 🎩6 things to do in Central Florida this weekend: lights, magic, elf on the shelf and more
-746 | 2026-12-04 | Sarasota Herald-Tribune | See Selby Gardens glow with 2 million lights in Sarasota
-747 | 2026-12-04 | WGCU | Amendment 3 could add millions to local governments’ borrowing costs
-748 | 2026-12-04 | Creative Loafing Tampa Bay | Tampa Bay Wine & Food Festival returns this spring
-749 | 2026-12-04 | Axios | Here's how to celebrate Hanukkah in Tampa Bay
-750 | 2026-12-04 | wtsp.com | List: Holiday markets across Tampa Bay for 2026
-751 | 2026-12-04 | FOX One | Watch Frontyard Holiday Festival Returns to Orlando’s Dr. Phillips Center - FOX LOCAL Orlando
-752 | 2026-12-04 | Orlando Sentinel | Pictures: Waiting for floodwaters to recede at the Central Florida Zoo
-753 | 2026-12-04 | deeparrival.com | Avalon Park’s Free Fireworks Start at 9 P.M. Dec. 5
-754 | 2026-12-04 | Complex | Family Style Miami Will Feature These Top Restaurants & Brand Collabs
-755 | 2026-12-04 | www.ski-nordique.net | Festival of Lights 5K 2026 Jacksonville: Results and Live Tracking
-756 | 2026-12-04 | Hoodline | St. Augustine Celtic Festival & Parade Set for March 2027
-757 | 2026-12-04 | Keys Weekly Newspapers | Key West to light city menorah Dec. 6
-758 | 2026-12-04 | Keys Weekly Newspapers | MARC Christmas tree lot is open daily until sold out
-759 | 2026-12-04 | Whiskey Riff | The Biggest Country Music Festivals Set For 2027
-760 | 2026-12-04 | Time Out Worldwide | Mark your calendars: 27 of the most exciting events taking over Australia in 2027
-761 | 2026-12-04 | The Panhandle News Network | ‘Tis The Season To Take Part in Lots of Festive Events Around The Region
-762 | 2026-12-04 | Billy Graham Evangelistic Association | Fall Special Prayer Letter 2025
-763 | 2026-12-03 | Cape Coral Breeze | Southwest Florida holiday events on tap through December and January
-764 | 2026-12-03 | The Columbus Dispatch | Miami Beach Unwraps Holiday Experiences with Festive Celebrations, Oceanfront Escapes and Special Hotel Savings
-765 | 2026-12-03 | Local 3 News | Floyd County Police looking for missing teen who may be headed to Florida
-766 | 2026-12-03 | The Florida Times-Union | Holiday shopping? Vintage Market Days returns with 120+ vendors
-767 | 2026-12-03 | Tampa Bay 28 | Tampa Bay Underground Film Festival returns for its 13th year!
-768 | 2026-12-03 | The Business Journals | Sundry Group looks beyond nightlife with spa, lounge and speakeasy plans for downtown Jacksonville
-769 | 2026-12-03 | www.tampabaybeacons.com | ‘American Pickers’ returning to Florida this January
-770 | 2026-12-03 | Florida Politics | Merry Christmas! Dr. Phillips Center’s free December holiday festival is back
-771 | 2026-12-03 | Daytona Beach News-Journal | Florida cities slash festival funds ahead of Amendment 3, anti-DEI law
-772 | 2026-12-03 | The Pride LA | Santa Barbara International Film Festival taps Andrew Scott for 2027 Hammond Cinema Vanguard Award
-773 | 2026-12-03 | www.acrossthecountry.com | St. Pete Country Fest: Lineup, Tickets & Festival Information
-774 | 2026-12-03 | Boston's ROCK 92.9 | Blue Angels Visit Westover Ahead of 2027 Great New England Air Show
-775 | 2026-12-03 | WUSF | Ugly sweaters, sugar plum fairies and Santa are coming to Tampa Bay this weekend
-776 | 2026-12-03 | NBC 6 South Florida | Audit raises questions over nonprofit behind rodeo festival
-777 | 2026-12-03 | WGCU | Two outdoor art fairs visit Southwest Florida this weekend
-778 | 2026-12-03 | Naples Daily News | New country music fest in SW Florida. How to buy tickets
-779 | 2026-12-03 | Orlando Sentinel | Central Florida celebrates Christmas: Holiday events in Orlando and beyond
-780 | 2026-12-03 | deeparrival.com | Lake Apopka Birding Festival Brings 60+ Guided Trips to Florida
-781 | 2026-12-03 | That's So Tampa | David Guetta among headliners for 2027 Breakaway Music Fest in Tampa, tickets on sale soon
-782 | 2026-12-03 | Rockum | Oro Open Air Festival 2027 Brings 100+ Rock and Metal Bands to Canada as Danny Wimmer Presents Expands Internationally
-783 | 2026-12-03 | Nassau County Record | Parade Saturday morning
-784 | 2026-12-03 | Miramar News | Dec.'s 1st weekend roundup!
-785 | 2026-12-03 | Full Access Magazine | Slayyyter Announces 2027 Arena Tour With Florida Dates
-786 | 2026-12-03 | Disney Food Blog | The Perch at Disney World’s Grand Floridian Resort & Spa
-787 | 2026-12-03 | WFLA | NSA calls for encryption update after AI security risk discoveries
-788 | 2026-12-03 | PBR | Professional Bull Riders | Where to Watch: PBR Florida State
-789 | 2026-12-03 | PBR | Professional Bull Riders | Stop No. 13: PBR Unleash The Beast heads to Florida for the biggest regular-season event of 2026
-790 | 2026-12-03 | PBR | Professional Bull Riders | PBR Bulls & Beats to debut at Colorado State, headlined by collegiate all-star rodeo and opening the 2026 PBR Teams season
-791 | 2026-12-03 | Florida Weekly | Deck the Hulls for a Season of Holiday Boat Parade Magic
-792 | 2026-12-03 | Vero News | Ho-Ho-Ho! Beachside Christmas Parade is a ‘Go’
-793 | 2026-12-03 | Yahoo | The Watery Florida Holiday Tradition More People Should Know About
-794 | 2026-12-03 | WSVN | US Navy Blue Angels practice ahead of Air Dot Show Fort Lauderdale in May
-795 | 2026-12-03 | shattered.io | Air Products Rocket Oxygen: Up to 4,000 Tons a Launch
-796 | 2026-12-03 | TAPinto | Coconut Creek Women Can Get a Free Mammogram Dec. 12 — No Appointment Needed
-797 | 2026-12-03 | The Times of India | Florida has removed nearly 28,000 Burmese pythons since 2000, but underground burrows could help the gian
-798 | 2026-12-03 | WESH | Signs of relief in Geneva as water levels begin to fall after record flooding, residents say
-799 | 2026-12-03 | Oviedo Community News | ‘Where’s FEMA?’: Historic flooding, but no assistance for displaced Seminole County residents
-800 | 2026-12-03 | Pensacola News Journal | Budweiser Clydesdales coming to Florida. See schedule
-801 | 2026-12-03 | Lakeland Ledger | See the sights and sounds from Lakeland's 2026 Christmas parade
-802 | 2026-12-03 | Daytona Beach News-Journal | Budweiser Clydesdales coming to Volusia Christmas parades
-803 | 2026-12-03 | 13WMAZ | Macon Christmas Light Extravaganza named best holiday lights display by USA Today
-804 | 2026-12-03 | Mommy Poppins | Christmas Towns & Festive Hotels Near Orlando that Will Blow Your Mind!
-805 | 2026-12-03 | Sarasota Herald-Tribune | See what's opening next on St. Armands Circle in Sarasota
-806 | 2026-12-03 | Sarasota Herald-Tribune | Downtown Sarasota holiday parade returns Saturday. See festive scenes
-807 | 2026-12-03 | SRQ Magazine | Thursday Family and Recreation Edition
-808 | 2026-12-03 | The Suncoast Post | Florida Suncoast Live Music Guide for December 4 – 6, 2026
-809 | 2026-12-03 | FOX 13 Tampa Bay | Fort Myers Festival of Trees
-810 | 2026-12-03 | Orlando Sentinel | Pictures: Frontyard Holiday Festival at Dr. Phillips Center returns
-811 | 2026-12-03 | Orlando Sentinel | Frontyard Holiday Festival levels up its food, beverage game
-812 | 2026-12-03 | Secret Miami | Ty Dolla $ign, BB Trickz, top restaurants and exclusive merch are taking over Miami for one day this Saturday
-813 | 2026-12-03 | The Drum | The Drum and Jupiter Festival join forces for 2027 global creative festival in Miami
-814 | 2026-12-03 | The Business Journals | Organizers look to keep Saint Augustine Film Festival a 'little diamond'
-815 | 2026-12-03 | JaxToday | ON VIEW | 20 art exhibitions to see in Jacksonville right now
-816 | 2026-12-03 | News4JAX | Jacksonville-area events to check out Dec. 4-6, 2026
-817 | 2026-12-03 | The Ponte Vedra Recorder | Gala supports Gulani Vision Global Foundation’s mission
-818 | 2026-12-03 | Cape Coral Breeze | Holiday Festival of Lights a Cape Coral tradition
-819 | 2026-12-03 | Keys Weekly Newspapers | Scenic trek: Key Largo Bridge Run is this Saturday
-820 | 2026-12-03 | BlogMickey.com | Disney Vacation Club Releases 2028 Points Charts: Here’s What Changed
-821 | 2026-12-03 | Hoodline | Experience Incendia Art Festival Hits Virginia Key Beach
-822 | 2026-12-03 | Authentic Florida | 21+ Best Places to See Flamingos in Florida in 2026
-823 | 2026-12-03 | My Buckhannon | Three Eastern Panhandle agencies get $500,000 in federal grants to hire officers
-824 | 2026-12-02 | Coastal Breeze News | Building Momentum: Democratic Gains and Grassroots Power in Florida
-825 | 2026-12-02 | Florida Hospital News and Healthcare Report | Tampa Medical & Research District Announces CONVERGE Tampa Bay 2027
-826 | 2026-12-02 | Haute Living | A Cork vs. Screw Cap Seminar from the PlumpJack Collection in Boca Raton
-827 | 2026-12-02 | The Palm Beach Post | DeSantis, Florida laws put local festivals, fun in jeopardy | Opinion
-828 | 2026-12-02 | Florida Politics | Buddy Dyer says downtown Orlando is preparing for its next chapter
-829 | 2026-12-02 | IMDb | ‘Live’: Kelly Ripa & Mark Consuelos Announce Next Show Trip After Florida Episodes
-830 | 2026-12-02 | NewsNation | Florida tax revolt backfires? Parades, festivals get axed
-831 | 2026-12-02 | Miami Herald | Music festivals may be only the first casualty of Florida property-tax relief | Opinion
-832 | 2026-12-02 | The Palm Beach Post | Local Festivals cut here's why
-833 | 2026-12-02 | The News-Press | 10 fun things to do this weekend in Fort Myers, Cape Coral, Bonita
-834 | 2026-12-02 | The Nerd Stash | 'Idiotic People Moving in From Other States Are Ruining Florida' Voters Face Growing List of Canceled Events After DeSantis-Backed Tax Cuts
-835 | 2026-12-02 | The Westside Gazette | Miami Gardens Cancels 2027 Jazz in the Gardens Festival Amid Projected Revenue Losses
-836 | 2026-12-02 | Hail Florida Hail | Three strengths and one lingering concern from Florida’s 2027 recruiting class
-837 | 2026-12-02 | El Cronista | Confirmed by the school calendar: Public schools at all levels start vacation on Friday, Dec. 18, and will be closed until January in Hillsborough County
-838 | 2026-12-02 | Wine Industry Advisor | Napa Valley's Newest Wine & Food Festival Debuts 2027
-839 | 2026-12-02 | Florida Today | DITP Celebrates the Success of Thai SELECT Festival Los Angeles 2026, Welcoming Over 700 Attendees and Strengthening the Presence of Thai Cuisine in the U.S. Market
-840 | 2026-12-02 | DVIDS | CENTCOM International Night Brings Nations Together Through Culture and Partnership [Image 11 of 26]
-841 | 2026-12-02 | Full Access Magazine | ZZ Top Announce The Hot One Tour With Florida Dates
-842 | 2026-12-02 | Tampa Bay Times | David Guetta tops lineup for Tampa’s Breakaway Music Festival
-843 | 2026-12-02 | WFLA | Trump administration proposes new school lunch rules, definition of ultraprocessed food
-844 | 2026-12-02 | WFLA | Sen. Bernie Sanders to declare AI national emergency
-845 | 2026-12-02 | The Fayetteville Observer | CHILDREN'S CHARITY PAID $1 MILLION FOR CANCELED BENEFIT CONCERT; ASKS DEF LEPPARD TO RESCHEDULE
-846 | 2026-12-02 | Far Out Magazine | ZZ Top announce 22-date 2027 tour across the US
-847 | 2026-12-02 | deeparrival.com | Dunedin’s Holiday Boat Parade Returns After Two Years
-848 | 2026-12-02 | Jupiter Magazine | The Holiday Hit List
-849 | 2026-12-02 | Mount Desert Islander | Acadia Chamber to host annual chili cookoff
-850 | 2026-12-02 | Whiskey Riff | Fearless Bobcat Raids Burmese Python Nest, Goes Face-To-Face With The Angry Mother On Florida Trail Cam
-851 | 2026-12-02 | Coastal Breeze News | Record-Breaking Sea Turtle Nesting Season on Keewaydin Island
-852 | 2026-12-02 | The News-Press | Popular burger joint resurfaces on Matlacha after Cape Coral closure
-853 | 2026-12-02 | Florida Today | Flood warning issued for Brevard area around St. Johns
-854 | 2026-12-02 | WKRG | Pensacola Christmas Parade set for Dec. 12 as WKRG News 5 joins the celebration
+396 | 2026-12-13 | Sun Sentinel | Gallery: 2026 Winterfest Boat Parade in Fort Lauderdale | PHOTOS
+397 | 2026-12-13 | Secret Miami | The #1 ‘Best Holiday Tree Display’ in the U.S. is a walk-through 100-foot landmark with 217,000 lights in Delray Beach — also known as Florida’s largest Christmas tree
+398 | 2026-12-13 | WorldAtlas | Gulf Coast's 10 Most Festive Downtowns For The Holidays
+399 | 2026-12-13 | Hoodline | New Tampa/Wesley Chapel Film Festival Draws 144 Submissions for 2027 Debut
+400 | 2026-12-13 | EDM Identity | We Belong Here Tampa Bay Evacuates Venue Due To Weather
+401 | 2026-12-13 | BroadwayWorld | Bookish Bingo & Author Chat with Allie Shante (New Port Richey Book Festival) at Richey Suncoast Theatre
+402 | 2026-12-13 | News4JAX | Jacksonville emergency officials prepare for flooding, severe weather ahead of Monday night Jaguars game
+403 | 2026-12-13 | Florida Today | Florida Today Events - Space Coast Seashell Festival - Jan 16 & 17, 2027
+404 | 2026-12-13 | Westside Seattle | Deadline Dec. 18: West Seattle rallies to name new neighborhood park in honor of community legend Chas Redmond
+405 | 2026-12-12 | Space Coast Daily | Space Coast Van Fest 2027 to Bring Vanlife Community to Viera in February
+406 | 2026-12-12 | ntneighborhoodnews.com | Introducing: The New Tampa & Wesley Chapel Film Festival!
+407 | 2026-12-12 | City of Orlando (.gov) | Faded Kingdom Beer Fest
+408 | 2026-12-12 | NewsBreak: Local News & Alerts | Florida Man Arrested After Disrupting Parade Has Eight Criminal Cases This Year, Including Conviction for Wearing a Mask Outside Starbucks
+409 | 2026-12-12 | WKMG | Orlando holiday events canceled Sunday due to weather concerns
+410 | 2026-12-12 | wtsp.com | Bill proposes $13.5 million payout to family of teen killed after Florida State Fair ejection
+411 | 2026-12-12 | Mid Florida Newspapers | Florida Lottery celebrates Bright Futures Scholars at Polk State College
+412 | 2026-12-12 | The Team Roping Journal | Behind the Top 15: Dustin Egusquiza, NFR Header
+413 | 2026-12-12 | The Team Roping Journal | Behind the Top 15: Lightning Aguilera
+414 | 2026-12-12 | Cowboy Lifestyle Network | Montana Silversmiths Honors Veterans and Celebrates Rodeo Community During NFR Week
+415 | 2026-12-12 | TAPinto | (PHOTOS) 64th Pompano Beach Boat Parade Celebrates America's 250th Anniversary on the Water
+416 | 2026-12-12 | DVIDS | Video - Cockpit Footage: F-22 Raptor Pedal Turn at Miami Beach
+417 | 2026-12-12 | A-Z Animals | A Burmese python tracked in Florida since 2019 laid eggs in six of her first seven seasons, far more often than scientists thought
+418 | 2026-12-12 | The Cool Down | Alabama city fights water board overhaul that cut its appointments from six to two
+419 | 2026-12-12 | Florida Politics | Earl the Squirrel joins Santa and Shrek for Universal’s holiday parade
+420 | 2026-12-12 | Hoodline | Florida Cities Scramble Over Anti-DEI Law as Delray Beach Cancels Parade, Tampa Reviews Events
+421 | 2026-12-12 | Anash.org | From Inverrary to Boca Raton, Thousands See 35-Mile Parade
+422 | 2026-12-12 | Naples Daily News | The stories behind two dazzling Christmas light displays in SW Florida
+423 | 2026-12-12 | Yahoo | Top Sarasota arts events this week include ballet, book talk
+424 | 2026-12-12 | Cowboy Lifestyle Network | Hold Your (Sea)Horses, The Hondo Rodeo Fest Is Coming to Tampa, Florida!
+425 | 2026-12-12 | WPLG Local 10 | Port St. Lucie home lights up South Florida with spectacular holiday display
+426 | 2026-12-12 | WFLA | Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature
+427 | 2026-12-12 | Spectrum News | Hindu groups deliver 1,000 pounds of food to Jewish Family Services Orlando
+428 | 2026-12-11 | Axios | Tower Theater Miami celebrates 100 years with relaunch of daily film screenings
+429 | 2026-12-11 | WFLA | Mother of girl who disappeared on family vacation 20 years ago pens essay of loss: ‘We miss her every day’
+430 | 2026-12-11 | Naples Daily News | Live Fest in Naples: Info on parking, bag policy, more
+431 | 2026-12-11 | Hoodline | North Port Ukrainian Festival Loses City Funding Over DEI Law
+432 | 2026-12-11 | The News-Press | SW Florida TikTok star announced for Edison Parade grand marshal
+433 | 2026-12-11 | We Rave You | David Guetta’s Ultra 2014 set passes 153 million YouTube views: Watch
+434 | 2026-12-11 | yoursun.com | DEI law ends city funding of annual fest
+435 | 2026-12-11 | WIOD | 2027 Florida Strawberry Festival Concert Tickets Now on Sale
+436 | 2026-12-11 | WUSF | Your 2027 Florida State Fair food guide
+437 | 2026-12-11 | Creative Loafing Tampa Bay | The 24 wildest things to eat at the 2027 Florida State Fair
+438 | 2026-12-11 | wtsp.com | 10 new food creations coming to the Florida State Fair in 2027
+439 | 2026-12-11 | KFYR-TV | Nelly and Jordan Davis to perform at 2027 North Dakota State Fair
+440 | 2026-12-11 | Florida Phoenix | Food financing could be off the table for Florida Legislature in 2027 under SNAP compromise
+441 | 2026-12-11 | Town-Crier Newspaper | First 30 Nonprofits Chosen For The 2027 Great Charity Challenge
+442 | 2026-12-11 | Duke Energy | News Center | Duke Energy Foundation invests $200,000 to strengthen Florida’s coastlines, lands and communities
+443 | 2026-12-11 | Yahoo | Visit Lauderdale Food & Wine Festival 2027
+444 | 2026-12-11 | Flamingo Magazine | 11 Places to See Holiday Lights in Florida
+445 | 2026-12-11 | Miami New Times | Viral New York coffee chain reportedly opening its first Florida location
+446 | 2026-12-11 | Orlando Weekly | The 20 best places to see Christmas lights in Orlando in 2026
+447 | 2026-12-11 | Treasure Coast News | Florida air show announces Air Force F-22 Raptor and F-16 Thunderbird
+448 | 2026-12-11 | WPEC | Mo & Sally sign off from KOOL 105.5 after 23 years
+449 | 2026-12-11 | New Hampshire Union Leader | NH Guide to Winter: From sled dogs to snow planes, winter delivers in the Lakes Region
+450 | 2026-12-11 | wtsp.com | 3rd annual Brandon Parade of Lights: How to watch live
+451 | 2026-12-11 | WSVN | Organizers and sponsors reveal details about 55th Seminole Hard Rock Winterfest Parade
+452 | 2026-12-11 | WPBF | 2nd Annual Boat Parade of Greater Palm Beaches gets ready to set sail
+453 | 2026-12-11 | DVIDS | The City of Jacksonville Holds Annual Veterans Parade [Image 39 of 49]
+454 | 2026-12-11 | WKRG | Destin Christmas festivities face cancellations, possible boat parade changes
+455 | 2026-12-11 | WCJB | TV20 | Rotary Christmas Parade coming to Lake City
+456 | 2026-12-11 | News4JAX | Mandarin Christmas parade denied permit after nearly a year of planning
+457 | 2026-12-11 | Pensacola News Journal | Budweiser Clydesdales arrive in Pensacola for Lewis Bear Co. 150th birthday
+458 | 2026-12-11 | Town-Crier Newspaper | 42nd Annual Wellington Holiday Parade Set For Sunday, Dec. 13
+459 | 2026-12-11 | Realtor.com | Florida HOA Tries To Ban Family’s Beloved Christmas Display, Dubbing it ‘Obnoxious’
+460 | 2026-12-11 | Time Out Worldwide | The best Christmas light shows in Miami for a dazzling holiday season
+461 | 2026-12-11 | WGCU | Sarasota Schools built its own police force. Now it may have an edge
+462 | 2026-12-11 | www.tampabaybeacons.com | Holiday Happenings around Tampa Bay
+463 | 2026-12-11 | Tampa Bay Date Night Guide | 40+ Best Things to Do in Tampa Bay this Month: Events and MORE!
+464 | 2026-12-11 | Orlando Weekly | Where to see snow, go ice skating, pick a tree and find more holiday activities in Orlando
+465 | 2026-12-11 | EDGE Media Network | Winter Party Festival Returns to Miami Beach in March 2027 for Five Days of Music and Community
+466 | 2026-12-11 | Entrepreneur | Up to 30 Driverless Waymos Swarmed a Quiet Miami Street Overnight. The Company Just Explained Why.
+467 | 2026-12-11 | The Tennessean | Miami Art Week™ Announces Its 2027 Dates and March Dates for Wynwood Art Week™ and photoWYNWOOD
+468 | 2026-12-11 | News4JAX | How USPS gears up for holiday rush at Jacksonville processing center
+469 | 2026-12-11 | News4JAX | Jacksonville CFO Anna Brosche to step down Jan. 31
+470 | 2026-12-11 | Town-Crier Newspaper | Mythical World Will Come To Life At South Florida Fair
+471 | 2026-12-10 | Marco Eagle | SWFLA To Do List: Events in Bonita, Estero, Naples, Marco Island
+472 | 2026-12-10 | Spectrum News | Geneva residents wait for water to recede to start next step in recovery
+473 | 2026-12-10 | City of Melbourne, FL | Street Event Traffic Advisory: American Air Christmas Parade, Dec. 12
+474 | 2026-12-10 | WKMG | Cold Air Arrives in Central Florida Before Next System Moves In
+475 | 2026-12-10 | www.tampabaybeacons.com | Happenings: A&E news and events
+476 | 2026-12-10 | WUSF | Bright lights and big beats: Weekend happenings around the Tampa Bay area
+477 | 2026-12-10 | Orlando-News.com | Orlando Renaissance Festival returns for two more weekends
+478 | 2026-12-10 | WFLA | Florida’s last scheduled execution in a record year is a man convicted of killing a 7-year-old girl
+479 | 2026-12-10 | FOX 13 Tampa Bay | Florida Strawberry Festival: 2027 concert tickets go on sale Thursday in Plant City
+480 | 2026-12-10 | wtsp.com | Florida Strawberry Festival 2027 concert tickets are now on sale
+481 | 2026-12-10 | Gulf Coast News and Weather | 4th family says woman accused of kidnapping also tried to take their child at Fort Myers festival
+482 | 2026-12-10 | Yahoo | Florida Strawberry Festival concert tickets go on sale
+483 | 2026-12-10 | COLlive | Live: 47th Annual Chanukah Festival in South Florida
+484 | 2026-12-10 | WKMG | Essence Festival of Culture moves to Atlanta in 2027 after 30 years in New Orleans
+485 | 2026-12-10 | FOX 13 Tampa Bay | Florida State Fair: 2027 Best New Bites menu revealed
+486 | 2026-12-10 | WGCU | Flamingos, prisons and tax breaks: Florida's first wave of 2027 bills
+487 | 2026-12-10 | Disney Food Blog | Universal's Epic Universe Restaurants, Menus, and FOOD PHOTOS — Universal Orlando Resort
+488 | 2026-12-10 | Florida Today | LMCU Invests in Art, Community and Giving Back as Title Sponsor of 42nd Cape Coral Art Festival
+489 | 2026-12-10 | Osceola News Gazette | St. Cloud’s Josie Cain, Farrah Lawson named to 2027 Miss Rodeo Florida royalty court
+490 | 2026-12-10 | Osceola News Gazette | Submitted By Miss Rodeo Florida
+491 | 2026-12-10 | Ranker | Discover The Hottest Heartthrobs Of Professional Bull Riding Everyone's Talking About
+492 | 2026-12-10 | Coral Springs News | Top 5 Things to Do this weekend (Dec. 11-13) in Palm Beach County
+493 | 2026-12-10 | Sun Sentinel | Morning Update: South Florida’s top stories for Thursday, Dec. 10, 2026
+494 | 2026-12-10 | The Palm Beach Post | Blue Angels will return to Jacksonville for 2027 and 2028 air shows
+495 | 2026-12-10 | American Kennel Club | How to Watch the 2026 AKC National Championship, Presented by Royal Canin
+496 | 2026-12-10 | USA Today | Liberty Air and Electric announces Wedgefield, Florida location offering AC repair and electrical services
+497 | 2026-12-10 | ABC7 WWSB | 7 bears killed during opening weekend of Florida’s bear hunt
+498 | 2026-12-10 | WUFT | Fair Game
+499 | 2026-12-10 | The Cool Down | 10 Pennsylvania utility companies hike electricity rates just as winter heating season begins
+500 | 2026-12-10 | Disney Parks Blog | Details Announced for the 2026 Disney Parks Magical Christmas Day Parade
+501 | 2026-12-10 | Observer Local News | Events calendar: Don't miss the Christmas parades in Ormond Beach, Palm Coast
+502 | 2026-12-10 | Nacionale | Is the Sarasota boat parade still on Saturday after the storms? Yes, and the forecast is dry
+503 | 2026-12-10 | Marco Eagle | Holiday lights – Take a tour of displays in Naples, Marco and Bonita
+504 | 2026-12-10 | NBC 6 South Florida | HAPPY HOLIDAYS: Let it snow, Miami! A holiday light spectacular is back!
+505 | 2026-12-10 | Mid Florida Newspapers | Murder may have been over drugs
+506 | 2026-12-10 | Tampa Bay Times | New book festival brings dozens of authors, vendors to New Port Richey
+507 | 2026-12-10 | Orlando Sentinel | Explore Epcot for traditions of holidays from around the world
+508 | 2026-12-10 | WLRN | Miami withdraws anti-DEI ordinance as City Attorney is put in hot seat
+509 | 2026-12-10 | Advocate.com | Winter Party moves forward in Miami despite loss in funds over anti-DEI law
+510 | 2026-12-10 | KOBI-TV NBC5 / KOTI-TV NBC2 | Britt Festival reveals early look at 2027 season
+511 | 2026-12-10 | JaxToday | WHAT TO DO | Light the Night; VDOMA: Ukrainian Holiday Market; Dickens on Centre
+512 | 2026-12-10 | News4JAX | ‘Phenomenal human being’: Family remembers Jacksonville man killed in crash after SUV fled ICE stop
+513 | 2026-12-10 | News4JAX | Two crashes snarl Jacksonville commute near Dames Point, Fuller Warren bridges
+514 | 2026-12-10 | Full Access Magazine | Zayden High leads USF past Jacksonville in overtime to reach 6–0 at home
+515 | 2026-12-10 | Keys Weekly Newspapers | Key West menorah lighting celebrates the season
+516 | 2026-12-10 | The Citizen | Florida family hosts Malay Festival to fund Amalia’s round-the-clock care
+517 | 2026-12-10 | keysnews.com | Stock Island Lighted Boat Parade and Carnival returns Dec. 13
+518 | 2026-12-10 | keysnews.com | A Tropical Twist on Tradition: Florida Keys crank up holiday cheer
+519 | 2026-12-10 | keysnews.com | County schedules holiday parade dates
+520 | 2026-12-10 | Coastal Breeze News | David J. Pattison
+521 | 2026-12-10 | Mid Florida Newspapers | Florida Strawberry Festival ticket sales open Thursday
+522 | 2026-12-09 | Panhandle News Channel Nebraska | Kearney's Holiday Light Festival returns to Yanney Park
+523 | 2026-12-09 | National Security Journal | Trump Says Shooting Down Russian Missiles Over Ukraine Is Poland’s Call. Russia Threatens ‘Symmetrical Actions’ if Warsaw Tries
+524 | 2026-12-09 | WFLA | Texas lawmaker proposes vasectomies for frequent child support delinquents
+525 | 2026-12-09 | Florida Atlantic University Athletics | Men’s Basketball Featured on Thursday’s Weekly Radio Show
+526 | 2026-12-09 | lbknews.com | Festive Flowers: A Holiday Workshop
+527 | 2026-12-09 | Bradenton Herald | Blue Angels returning to Jacksonville for air shows in 2027, 2028
+528 | 2026-12-09 | Morningstar | Music Roadtrip Designates Jacksonville, Florida, as a Certified Music City
+529 | 2026-12-09 | Jitney Books | Miami Jewish Film Festival Announces 30th Anniversary Lineup
+530 | 2026-12-09 | Naples Daily News | Naples Christmas Parade draws thousands to downtown. See photos, video
+531 | 2026-12-09 | Axios | What Florida's DEI ban means for Tampa events
+532 | 2026-12-09 | The Suncoast Post | 2027 Florida Strawberry Festival Dates Tickets and Concert Schedule
+533 | 2026-12-09 | Daytona Beach News-Journal | Florida city among list of 10 'most friendly' US towns for retirees
+534 | 2026-12-09 | Gulf Coast News and Weather | Fort Myers defunds Celtic Festival and St. Patrick’s Day event amid DEI law and Amendment 3
+535 | 2026-12-09 | Rockum | Quiet Riot Expand 2027 Tour With New Singer John Torra, Adding U.S. Shows and International Festival Dates
+536 | 2026-12-09 | Central Florida Ag News | President’s Column: December 2026
+537 | 2026-12-09 | Yahoo Sports | ESPN Early Bracketology Doesn't Do Baylor Basketball Any Favors, But it Seems Fair
+538 | 2026-12-09 | Positively Osceola | New Career Hub at Northbridge University Expands Employment Opportunities for Osceola County Residents
+539 | 2026-12-09 | Coastal Breeze News | Swamp Heritage Festival Celebrates Big Cypress Wildlife and Wonders
+540 | 2026-12-09 | Golf Digest | A first look at Old Shores: The craziest piece of golf land in America might be in the Florida Panhandle
+541 | 2026-12-09 | Golf Course Industry | Old Shores opening five holes for preview play
+542 | 2026-12-09 | roundtable.io | Tristen Hutchings Slays the Dragon in Red Demon's Final NFR Appearance
+543 | 2026-12-09 | Holler Country | Bailey Zimmerman Concert Tour 2025 & 2026: Dates, Setlist, Tickets & Support
+544 | 2026-12-09 | WPBF | Watch dozens of decorated vessels at the 32nd Annual Palm Beach Holiday Boat Parade
+545 | 2026-12-09 | WSVN | Seminole Hard Rock Winterfest Boat Parade preparations begin; Jimmy Buffett’s former boat to honor his legacy in attendance
+546 | 2026-12-09 | Capital Analytics Associates | How Fort Lauderdale’s Winterfest boat parade gives cruise passengers a reason to stay
+547 | 2026-12-09 | mypanhandle.com | 40th annual Boat Parade of Lights returns to Panama City this weekend
+548 | 2026-12-09 | The Suncoast Post | Sarasota Holiday Boat Parade 2026: Start Time, Viewing Spots and Parking
+549 | 2026-12-09 | Pensacola News Journal | Blue Angels release 2027, 2028 schedules. Here's when they fly in Pensacola
+550 | 2026-12-09 | News4JAX | Two rounds of rain, a strong cold front and some colder air headed our way
+551 | 2026-12-09 | Palatka Daily News | Lifelong Melrose resident tapped as parade marshal
+552 | 2026-12-09 | Central Florida Ag News | Fall Into Success: Members Explore Citrus Innovations, Earn Top Honors in Competitions, and Give Back
+553 | 2026-12-09 | The Times of India | USGS releases two decades of Burmese python tracking data from Florida's Everglades; records from 2005-26
+554 | 2026-12-09 | Coastal Breeze News | Cars Off Fifth
+555 | 2026-12-09 | Mainstreet Daily News Gainesville | UF Facilities Services to host Children’s Christmas Parade on Dec. 15
+556 | 2026-12-09 | Sun Sentinel | Weekend Top 10: A Whoville spot even the Grinch would love, plus Miracle, Janet Jackson & Winterfest
+557 | 2026-12-09 | Southern Living | 15 Must-See Christmas Light Displays Across The South To Brighten Your Holidays
+558 | 2026-12-09 | WPTV | Jupiter Army veteran surprised with thousands of Christmas lights in tribute to his service
+559 | 2026-12-09 | That's So Tampa | Gasparilla Pirate Fest: A guide to Tampa’s biggest annual event
+560 | 2026-12-09 | AOL.com | Gulf Coast residents react to Navy’s Mardi Gras ship not visiting in 2027
+561 | 2026-12-09 | lbknews.com | Behemoth!
+562 | 2026-12-09 | lbknews.com | Spider-Man: ‘Brand New’ Brand New Day
+563 | 2026-12-09 | FOX 13 Tampa Bay | Fyre Festival announces 2027 comeback in Fiji
+564 | 2026-12-09 | RouteNote | Breakaway Tampa 2027 Lineup: David Guetta, Chris Lake and Sammy Virji
+565 | 2026-12-09 | EDM Identity | Wasteland Orlando Drops Lineup By Day For Debut Edition
+566 | 2026-12-09 | WKMG | New Orleans announces new event replacing Essence Music Festival of Culture after fallout
+567 | 2026-12-09 | WKMG | Fyre Festival is back. Again. And this time, it's scheduled for Fiji
+568 | 2026-12-09 | Hoodline | Orlando Zine Fest 2026: New Winter Park Venue, Dec. 12
+569 | 2026-12-09 | Dance Music NW | All Of The Ultra 2015 Sets From Your Paradiso Headliners
+570 | 2026-12-09 | News4JAX | Jacksonville proposal would expand notice for neighborhood development projects
+571 | 2026-12-09 | News4JAX | Jacksonville honors 28 fallen JFRD firefighters at annual memorial
+572 | 2026-12-09 | Full Access Magazine | USF puts 11-game home winning streak on the line against Jacksonville
+573 | 2026-12-09 | Zanesville Times Recorder | From Barbie to bourbon, Festival of Trees brings in big bucks
+574 | 2026-12-09 | Western Australian Government | New Industries and Innovation Fund
+575 | 2026-12-09 | mypanhandle.com | ‘More than just the trees,’ The Forgotten Coast Festival of Trees wraps up this week
+576 | 2026-12-09 | Legacy | Obituary | Kevin Hughes Corrigan Obituary (2026) - Dade City, FL - Hodges Family Funeral Home - Dade City
+577 | 2026-12-09 | News-Leader, Fernandina Beach | Youth soccer club turns parade into demonstration
+578 | 2026-12-08 | The Times of India | CM to be in Darj to inaugurate Teesta Fest, key devpt projects
+579 | 2026-12-08 | South Florida Caribbean News | Montreux Jazz Festival Miami 2027 Lineup: Juanes, Jon Batiste and The Roots Headline
+580 | 2026-12-08 | Positively Osceola | Two St. Cloud Young Women Crowned as Part of 2027 Miss Rodeo Florida Royalty Court
+581 | 2026-12-08 | WFLA | Police put convict who swapped places with daughter in prison escape on most-wanted list
+582 | 2026-12-08 | Space Coast Daily | WATCH: Space Coast Renaissance Fair Returns to Viera for Two Weekends in January 2027
+583 | 2026-12-08 | WFLA | Microsoft president: AI is ‘slipping beyond our control’
+584 | 2026-12-08 | University of South Florida | Photo Gallery: Honors Students Explore Morocco’s Culture and Tourism Industry at Miami Morocco Days
+585 | 2026-12-08 | Miami’s Community News | Miami Film Festival Announces Tower Theater Miami Reopening Lineup
+586 | 2026-12-08 | 352Today.com | Multi-vehicle crash with rollover near SE Maricamp Road and SE 44th Avenue Road
+587 | 2026-12-08 | 352Today.com | 30 years of dust, dollars, and doing good: Citrus Stampede Rodeo keeps riding for local 4-H
+588 | 2026-12-08 | Legacy | Obituary | Laura Lee Van Meter Rogers Tinkle Obituary (1932 - 2026) - Russellville, AR - The Courier
+589 | 2026-12-08 | deeparrival.com | We Belong Here Tampa Returns Dec. 11 With Three Days of Sets
+590 | 2026-12-08 | Taste of Country | These Five Country Music Festivals Crushed the Lineup Game
+591 | 2026-12-08 | Gayety | Florida Pride Funding Cuts: What SB 1134 Means for 2027
+592 | 2026-12-08 | WFTV | Gigantic Garage Sale flea market debuts at South Florida Fairgrounds
+593 | 2026-12-08 | FOX10 News | Mobile Convention Center hosts job fair ahead of 2027 Mardi Gras season
+594 | 2026-12-08 | Hoodline | Gigantic Garage Sale Flea Market Debuts in West Palm Beach
+595 | 2026-12-08 | WPTV | EcoFloat: Martin County student develops floating wetlands to combat algae blooms in Florida waterways
+596 | 2026-12-08 | deeparrival.com | Central Florida Zoo Closed by Flooding With No Reopening Date
+597 | 2026-12-08 | Hoodline | Christmas Lane 2026: Plant City Holiday Light Show Guide
+598 | 2026-12-08 | Florida Today | Rodeo Realty’s Jimmy Heckenberg to Bring $11.895 Million Bel Air Estate to Market
+599 | 2026-12-08 | Keys Weekly Newspapers | Lighted boats and fireworks illuminate Key Largo’s Blackwater Sound this Saturday
+600 | 2026-12-08 | FlaglerLive | Forty Decorated Vessels Illuminate the Intracoastal Waterway In Palm Coast's 43rd Holiday Boat Parade
+601 | 2026-12-08 | Yahoo | Florida man dead after motorcycle crash reported in early morning
+602 | 2026-12-08 | 19FortyFive | An F-16 Fighter Jet Carried a Pod Version of the A-10 Warthog's 30mm Gatling Gun in Desert Storm. It Shook Too Violently to Control
+603 | 2026-12-08 | Mullet Wrapper | Dolphin & Mako play-off runs come up just short in Gulf Shores & Orange Beach
+604 | 2026-12-08 | WDW News Today | Earl the Squirrel Macy's Balloon Debuts During Tonight's Holiday Parade at Universal Studios Florida
+605 | 2026-12-08 | The Main Street Mouse | Watch Universal’s Holiday Parade Featuring Macy’s 2026, Now With the Brand New Earl the Squirrel Balloon
+606 | 2026-12-08 | Parade Magazine | A Florida Airport Will Soon Host a New Animal Rescue Plane
+607 | 2026-12-08 | yoursun.com | 2026 Venice Christmas Boat Parade delights thousands
+608 | 2026-12-08 | WGCU | Erin Go Bye-Bye -- Fort Myers cancels St. Patrick's, Celtic events as Amendment 3 casualties
+609 | 2026-12-08 | Detroit Free Press | Epicurean Hotel to Host Preview of 2027 Raymond James Gasparilla Festival of the Arts Local Artists Spotlight Honorees
+610 | 2026-12-08 | WESH | Globetrotting gaming festival DreamHack to make Orlando debut
+611 | 2026-12-08 | South Lake Tablet | Looking For Things To Do? Enjoy A Holiday Event In Orlando
+612 | 2026-12-08 | News4JAX | Could Jacksonville’s family-favorite events face cuts in a future budget? Here’s what city officials said
+613 | 2026-12-08 | News4JAX | Could Jacksonville’s family-favorite events face cuts in a future budget?
+614 | 2026-12-08 | News4JAX | Jacksonville to send staff to Keystone Terminal to monitor coal ash operations
+615 | 2026-12-08 | News4JAX | City Council approves using $625K from general fund to help Jacksonville residents struggling to pay utility bills
+616 | 2026-12-08 | Hoodline | Fort Myers Cancels St. Patrick's Day, Celtic Festival Events
+617 | 2026-12-08 | Yahoo | ‘Beneath The Blue Suburban Skies’: Watch First Trailer For Edward Burns & Jennifer Ehle Drama Which Has Waited Seven Years For Release
+618 | 2026-12-08 | Cape Coral Breeze | Cape Coral Festival of Lights heralds in the holidays
+619 | 2026-12-07 | Tallahassee Democrat | Florida TODAY: Governor's race, Python Challenge, favorite campground
+620 | 2026-12-07 | WFLA | 17-year-old to face murder charge in connection with Jacky Liang’s death
+621 | 2026-12-07 | keysnews.com | Taking it to the Streets
+622 | 2026-12-07 | KSAT | Illinois jumps to No. 2 behind Houston, 3 new teams in top 10 as AP Top 25 gets a wild shakeup
+623 | 2026-12-07 | 352Today.com | Marion Firefighters donate pallet of food at 17th annual Bring the Harvest Home Drive
+624 | 2026-12-07 | NewsRadio WFLA | 2027 Florida State Fair Announces Entertainment Lineup, 10 New Attractions
+625 | 2026-12-07 | That's So Tampa | Tickets sales for star-studded Florida Strawberry Festival headliner concerts begin this week
+626 | 2026-12-07 | WiLD 94.1 | Listen To Win A 4 Pack Of Tickets To The Florida Strawberry Festival
+627 | 2026-12-07 | Yahoo | Holiday events in Central Florida 2026: Lights, festivals and family celebrations
+628 | 2026-12-07 | GlobeNewswire | Florida’s Historic Coast Opens 2027 with Jazz & Blues at Fort Mose, Spanish Wine and a Celtic Festival Revival
+629 | 2026-12-07 | Reggae Festival Guide | Palm Beach Reggae Music & Arts Festival April 2–4, 2027 Delray Beach, FL With Amazing Lineup
+630 | 2026-12-07 | Space Coast Daily | Blue Moon Rising Band To Play In Concert At Van Fest 2027 In Viera on February 6
+631 | 2026-12-07 | Civic Media | Ice Cube, Creed to the 2027 Iowa State Fair Grandstand
+632 | 2026-12-07 | WRUF | QB Aaron Philo, WR Bailey Stockton Returning To Florida For 2027 Season
+633 | 2026-12-07 | 98.1 KHAK | The First Two Grandstand Acts Have Been Announced for the 2027 Iowa State Fair
+634 | 2026-12-07 | Ad Astra Radio | Flo Rida Is Coming to the 2027 Kansas State Fair
+635 | 2026-12-07 | The Miami Times | Help wanted: Incoming Donalds administration seeks new talent
+636 | 2026-12-07 | Golfweek | Golf course on dying Florida citrus grove gets county commission approval — again
+637 | 2026-12-07 | Florida Today | See photos from the joy-filled Hanukkah festival in Viera
+638 | 2026-12-07 | Full Access Magazine | Florida draws Nebraska for New Year’s Eve ReliaQuest Bowl in Tampa
+639 | 2026-12-07 | 1290 WJNO | Wet Weather from El Niño Jeopardizing State's Strawberry Crop
+640 | 2026-12-07 | Country 99.1 WQIK | Jon Pardi Reveals Lineup, Dates On 2027 Tour — Get The Details
+641 | 2026-12-07 | I Love the Burg | 5 holiday boat parades coming to St. Pete and the beaches this weekend
+642 | 2026-12-07 | Secret Miami | The 'Best Show on H2O' sails 12 miles of Fort Lauderdale waterways this weekend
+643 | 2026-12-07 | FOX 13 Tampa Bay | Sarasota Holiday Boat Parade of Lights: 38-foot flamingo float returns Saturday
+644 | 2026-12-07 | Aero-News Network | Florida International Air Show Needs Military Jet Team To Continue
+645 | 2026-12-07 | News4JAX | China displays its growing military capabilities at its largest air show
+646 | 2026-12-07 | Vermont Community Newspaper Group | Gourds fly again at annual Pumpkin Chuckin’ Festival
+647 | 2026-12-07 | 352Today.com | Lady Lake Christmas parade returns thanks to community sponsorship
+648 | 2026-12-07 | BroBible | This Massive 16-Foot Burmese Python Found In A South Miami Neighborhood Looks Like A Real-Life Dinosaur
+649 | 2026-12-07 | A-Z Animals | Man Discovers Its Not Safe to Walk his Dog. 16 Foot Python Found Slithering Near Florida Home, Largest in Miami This Year.
+650 | 2026-12-07 | The Times of India | Researchers tracked 28 baby Burmese pythons for three years, and only two were confirmed to have survived
+651 | 2026-12-07 | Florida Phoenix | Commentary: Florida can't escape its Southern heritage
+652 | 2026-12-07 | Tampa Bay Times | St. Pete lands on ‘Where to Go in 2027′ list
+653 | 2026-12-07 | Madison Courier | William (Bill) H. Dossey
+654 | 2026-12-07 | Facebook | MCSO - Florida Keys. . The Key West Christmas Parade is one of our favorite events every year! Thank you to everyone for all your support! Happy Holidays!
+655 | 2026-12-07 | NBC 6 South Florida | A parade of driverless cars took over their street. Neighbors say they couldn't leave
+656 | 2026-12-07 | CBS News | Holiday boat parade lights up Biscayne Bay
+657 | 2026-12-07 | WPEC | Chime In: South Florida & Treasure Coast residents, show off your holiday lights!
+658 | 2026-12-07 | Tampa Bay 28 | Christmas Lane in Plant City is one man's epic dream to illuminate the yuletide season
+659 | 2026-12-07 | South Lake Tablet | The Citrus Tower Lights Up the Holiday Season With A Magical Winter Wonderland
+660 | 2026-12-07 | https://www.islands.com/ | 5 Christmas Towns In Florida That Have Major Hallmark Movie Vibes
+661 | 2026-12-07 | That's So Tampa | Deadmau5, Disclosure, Illenium and more coming to Tampa this weekend
+662 | 2026-12-07 | BroadwayWorld | Works & Process to Present David Dorfman Dance and Orlando Hernández in Underground Uptown Dance Festival
+663 | 2026-12-07 | Orlando Weekly | Central Florida Zoo could face $1 million loss after closure due to flooding
+664 | 2026-12-07 | Watermark Out News | PHOTOS: Dr. Phillips Center enchanting Frontyard Holiday Festival returns
+665 | 2026-12-07 | Billboard | Usher Gifts Yung Miami a Luxury Bag & Makes It Rain ‘Usher Bucks’ During ‘Spend Dat’ at Miami Show
+666 | 2026-12-07 | Miami Herald | Florida attorney general: We’re investigating the A3 Foundation’s public funding
+667 | 2026-12-07 | News4JAX | Jacksonville woman accused of throwing boiling water to break up fight charged with child abuse: JSO
+668 | 2026-12-07 | wdwmagic | Disney's Old Key West Resort Room Refurbishment Begins February 2027
+669 | 2026-12-07 | Caribbean National Weekly | Miami-Dade seeks to recover $303,000 in taxpayer funds following CountryFest audit
+670 | 2026-12-07 | TicketNews | Styx Plant City tickets: Strawberry Festival concert sale Dec. 10
+671 | 2026-12-06 | yoursun.com | Thousands attend North Port's annual Poinsettia Parade and Festival
+672 | 2026-12-06 | Ones To Watch | Best Concerts and Festivals in the Southeast: April 2027
+673 | 2026-12-06 | The Miami Guide | Best Miami Events Happening This January 2027
+674 | 2026-12-06 | https://www.islands.com/ | Forget Florida, Retire To This Appalachian Border Gem With Affordable Living, Mountain Trails, And Quiet Charm
+675 | 2026-12-06 | Live 5 News | I Serve with Joy marks 10 years with chili cook-off fundraiser
+676 | 2026-12-06 | Treasure Coast News | Vero Beach Christmas Parade 2026 brightens Ocean Drive
+677 | 2026-12-06 | Mainstreet Daily News Gainesville | Crowd gathers for 4th annual A Very GNV Holiday Parade
+678 | 2026-12-06 | WPLG Local 10 | 78th Junior Orange Bowl Parade takes place in Coral Gables
+679 | 2026-12-06 | Parade Magazine | Puppy Returned to Florida Shelter by Owner for Frustrating Reason
+680 | 2026-12-06 | Business Insider | We spent hundreds on Christmas decorations to win our HOA's contest. Our prize was a $100 grocery gift card.
+681 | 2026-12-06 | ABC7 WWSB | Families celebrate Hanukkah at Sarasota’s Phillippi Estate Park
+682 | 2026-12-06 | Mommy Poppins | Christmas Attractions in Orlando, Rated: What’s Actually Worth It with Kids
+683 | 2026-12-06 | Dezeen | Built Miami Design Week 2026
+684 | 2026-12-06 | The Resident Community News | When Jacksonville Built Outside the Box
+685 | 2026-12-05 | Gainesville Sun | A Very GNV Holiday Parade brings festive cheer to downtown Gainesville
+686 | 2026-12-05 | https://www.islands.com/ | Forget Florida, Retire To This Blue Ridge Gem With Affordable Living, Mountain Trails, And Lake Fun
+687 | 2026-12-05 | Travel Weekly - Home | What to see in Tampa beyond Gasparilla, Florida's pirate festival
+688 | 2026-12-05 | WKMG | Christmas descends on Central Florida with multiple events Saturday night
+689 | 2026-12-05 | 352Today.com | Step back in time at Ocala’s festival at Fort King
+690 | 2026-12-05 | WFLA | Florida State Fair releases entertainment lineup
+691 | 2026-12-05 | Bakersfield.com | Concession obsession: Food remains a big draw at Kern County Fair
+692 | 2026-12-05 | WFLA | Warren Buffett was buried in a small ceremony, his son tells the AP
+693 | 2026-12-05 | Florida Politics | Rodeo charity missing records for Miami-Dade funds now has James Uthmeier’s attention
+694 | 2026-12-05 | Dignity Memorial | Jane Prentice Obituary - Macon, GA
+695 | 2026-12-05 | WPTV | Jupiter holiday boat parade lights up Intracoastal, brings community together for Toys for Tots
+696 | 2026-12-05 | https://deeparrival.com/ | Three Pompano Beach Boat Parade Bridges Close Dec. 11
+697 | 2026-12-05 | NewsBreak: Local News & Alerts | Dunedin's 69th Holiday Boat Parade returns after two-year hiatus as hurricane recovery and funding questions continue
+698 | 2026-12-05 | The Times of India | Florida protects 2,200 acres by expanding wildlife corridors to save a rare native snake as Burmese pytho
+699 | 2026-12-05 | Tampa Bay 28 | Suspected DUI driver stopped just before reaching crowded Stuart Christmas Parade
+700 | 2026-12-05 | FOX 13 Tampa Bay | Video: Suspected drunk driver arrested after police chase toward crowded Christmas parade in Florida
+701 | 2026-12-05 | NBC 6 South Florida | Video shows PIT Maneuver on suspected drunk driver before reaching Florida Christmas parade
+702 | 2026-12-05 | WFLA | Florida deputies stop drunk driver ‘headed straight toward’ Christmas parade route: MCSO
+703 | 2026-12-05 | Treasure Coast News | 65th annual Stuart Christmas parade brightens the season
+704 | 2026-12-05 | Bungalower | In Photos: Winter Park’s 74th Annual Christmas Parade
+705 | 2026-12-05 | Mid Bay News | Niceville Christmas Parade 2026
+706 | 2026-12-05 | Treasure Coast News | Florida police stop suspected drunk driver near Christmas parade crowd
+707 | 2026-12-05 | BocaNewsNow.com | Boynton Beach Combines Holiday Parade and Tree Lighting for First Time Tonight
+708 | 2026-12-05 | FOX 13 Tampa Bay | Police stop suspected DUI driver near parade
+709 | 2026-12-05 | Bungalower | In Photos: Orlando Lights Up for the Holidays at Lake Eola
+710 | 2026-12-05 | Orlando Weekly | Frontyard Holiday Festival supported by AdventHealth
+711 | 2026-12-05 | deeparrival.com | Vans Warped Tour Orlando Has Free Shuttle Access Nov. 14 and 15
+712 | 2026-12-05 | Miami New Times | III Points brings Kaytranada and Arca to Hialeah for Miami Art Week
+713 | 2026-12-05 | mypanhandle.com | Panama City holds heated town hall on pride festival
+714 | 2026-12-05 | Florida Keys & Key West | Deck the Hulls Holiday Boat Parade at Papa Joe's
+715 | 2026-12-05 | LaughingPlace.com | Photos/Video: Earl the Squirrel Balloon Debuts in Universal’s Holiday Parade featuring Macy’s
+716 | 2026-12-05 | Your Oregon News | Winter Lights Festival set for Medford’s Pear Blossom Park
+717 | 2026-12-04 | NewsBreak: Local News & Alerts | Small-Town South Dakota Rancher Sets All-Time Pro Rodeo Record
+718 | 2026-12-04 | Osprey Observer | Screens Off, Fun On: Florida State Fair Unveils 2027 Theme
+719 | 2026-12-04 | 352Today.com | Cleared for landing: U.S. Navy Blue Angels prepare for wings over Ocala
+720 | 2026-12-04 | TicketNews | Reggae Rise Up Expands Into Texas With Inaugural Dallas, Austin Festivals
+721 | 2026-12-04 | WPBF | Holiday boats take over the South Florida waterfront Dec. 5
+722 | 2026-12-04 | NewsBreak: Local News & Alerts | Two Christmas parades in NSB and Port Orange
+723 | 2026-12-04 | Daily Times | Cardi B faces $10 million lawsuit over cancelled Jamaica concert
+724 | 2026-12-04 | TicketNews | Reggae Rise Up Florida Reveals 2027 Lineup With Stick Figure, Dirty Heads, Big Boi
+725 | 2026-12-04 | Jacksonville Journal-Courier | ‘It’s such a blessing’: Jacksonville churches to host city’s first Nativity festival featuring over 100 sets
+726 | 2026-12-04 | Spectrum News 13 | Flooding forcing closure of Central Florida Zoo, annual Asian Lantern Festival
+727 | 2026-12-04 | Patch | 51 Can’t-Miss Holiday Events In And Around Tampa Bay
+728 | 2026-12-04 | The Boca Raton Tribune | Cue The Chutzpah! Boca International Jewish Film Festival Announces 2027 Dates and Special Events
+729 | 2026-12-04 | FOX 35 Orlando | Frontyard Holiday Festival Returns to Orlando’s Dr. Phillips Center
+730 | 2026-12-04 | WTXL ABC 27 Tallahassee News | Tallahassee's 40th Annual Winter Festival returns this weekend with road closures downtown
+731 | 2026-12-04 | Essence | The Evolution Of Tyra Banks’ Top Model Beauty
+732 | 2026-12-04 | Yahoo | Right By Fort Lauderdale Is A Hidden Beach Town To Escape Crowds On Your Florida Vacation
+733 | 2026-12-04 | Glide Magazine | LISTEN: Diamond Spur Rodeo’s “Python” Finds a Fresh Americana Sound in Expansive Vocal Harmonies
+734 | 2026-12-04 | Treasure Coast News | 10 Christmas parades on the Treasure Coast from Dec. 4-12
+735 | 2026-12-04 | FlaglerLive | Back in the Splash, Boat Parade Overcomes Doldrums with New Partnership Between Palm Coast and Mariners
+736 | 2026-12-04 | Ocala Gazette | Preview flyby
+737 | 2026-12-04 | CNN | Canadian pilot who dropped leaflets over Cuba believed to be in Florida’s Everglades after emergency landing
+738 | 2026-12-04 | Yahoo | Florida woman apprehended after alleged hit-and-run pedestrian crash
+739 | 2026-12-04 | The Times of India | Florida’s Burmese pythons 'living' on trees; seven years of radio tracking tells on what researchers insi
+740 | 2026-12-04 | The Times of India | Florida scientists are exploring CRISPR gene editing to control invasive Burmese pythons; the proposed me
+741 | 2026-12-04 | Lakeland Ledger | Lights, faces and spirit at Lakeland's 45th annual Christmas parade
+742 | 2026-12-04 | WESH | Florida detective stops drunken driver headed 'straight toward' Christmas parade route, sheriff's office says
+743 | 2026-12-04 | firstcoastnews.com | Mandarin Christmas Parade canceled due to permit issues with the route
+744 | 2026-12-04 | deeparrival.com | Leesburg’s Christmas Parade Starts at 6 P.M. Dec. 12
+745 | 2026-12-04 | WPEC | Suspected DUI driver arrested after police stop him before Christmas parade
+746 | 2026-12-04 | TV Insider | 'Nocturne' Heats Up, 'Rudolph' Leads Holiday Parade, Florida Shenanigans, Final Season of 'P-Valley'
+747 | 2026-12-04 | Out South Florida | Don’t Rain on Our Artist’s Parade: An Open Letter to the ‘Concerned Members of the Broward County Arts Community’
+748 | 2026-12-04 | WKMG | 🎩6 things to do in Central Florida this weekend: lights, magic, elf on the shelf and more
+749 | 2026-12-04 | Sarasota Herald-Tribune | See Selby Gardens glow with 2 million lights in Sarasota
+750 | 2026-12-04 | WGCU | Amendment 3 could add millions to local governments’ borrowing costs
+751 | 2026-12-04 | Creative Loafing Tampa Bay | Tampa Bay Wine & Food Festival returns this spring
+752 | 2026-12-04 | Axios | Here's how to celebrate Hanukkah in Tampa Bay
+753 | 2026-12-04 | wtsp.com | List: Holiday markets across Tampa Bay for 2026
+754 | 2026-12-04 | FOX One | Watch Frontyard Holiday Festival Returns to Orlando’s Dr. Phillips Center - FOX LOCAL Orlando
+755 | 2026-12-04 | deeparrival.com | Avalon Park’s Free Fireworks Start at 9 P.M. Dec. 5
+756 | 2026-12-04 | Complex | Family Style Miami Will Feature These Top Restaurants & Brand Collabs
+757 | 2026-12-04 | www.ski-nordique.net | Festival of Lights 5K 2026 Jacksonville: Results and Live Tracking
+758 | 2026-12-04 | Hoodline | St. Augustine Celtic Festival & Parade Set for March 2027
+759 | 2026-12-04 | Keys Weekly Newspapers | Key West to light city menorah Dec. 6
+760 | 2026-12-04 | Keys Weekly Newspapers | MARC Christmas tree lot is open daily until sold out
+761 | 2026-12-04 | Whiskey Riff | The Biggest Country Music Festivals Set For 2027
+762 | 2026-12-04 | Time Out Worldwide | Mark your calendars: 27 of the most exciting events taking over Australia in 2027
+763 | 2026-12-04 | The Panhandle News Network | ‘Tis The Season To Take Part in Lots of Festive Events Around The Region
+764 | 2026-12-04 | Billy Graham Evangelistic Association | Fall Special Prayer Letter 2025
+765 | 2026-12-03 | Cape Coral Breeze | Southwest Florida holiday events on tap through December and January
+766 | 2026-12-03 | The Columbus Dispatch | Miami Beach Unwraps Holiday Experiences with Festive Celebrations, Oceanfront Escapes and Special Hotel Savings
+767 | 2026-12-03 | Local 3 News | Floyd County Police looking for missing teen who may be headed to Florida
+768 | 2026-12-03 | The Florida Times-Union | Holiday shopping? Vintage Market Days returns with 120+ vendors
+769 | 2026-12-03 | Tampa Magazine | TAMPA Magazines 2027 Best Restaurants: Best Barbecue
+770 | 2026-12-03 | Tampa Bay 28 | Tampa Bay Underground Film Festival returns for its 13th year!
+771 | 2026-12-03 | The Business Journals | Sundry Group looks beyond nightlife with spa, lounge and speakeasy plans for downtown Jacksonville
+772 | 2026-12-03 | www.tampabaybeacons.com | ‘American Pickers’ returning to Florida this January
+773 | 2026-12-03 | Florida Politics | Merry Christmas! Dr. Phillips Center’s free December holiday festival is back
+774 | 2026-12-03 | Daytona Beach News-Journal | Florida cities slash festival funds ahead of Amendment 3, anti-DEI law
+775 | 2026-12-03 | The Pride LA | Santa Barbara International Film Festival taps Andrew Scott for 2027 Hammond Cinema Vanguard Award
+776 | 2026-12-03 | Boston's ROCK 92.9 | Blue Angels Visit Westover Ahead of 2027 Great New England Air Show
+777 | 2026-12-03 | WUSF | Ugly sweaters, sugar plum fairies and Santa are coming to Tampa Bay this weekend
+778 | 2026-12-03 | NBC 6 South Florida | Audit raises questions over nonprofit behind rodeo festival
+779 | 2026-12-03 | WGCU | Two outdoor art fairs visit Southwest Florida this weekend
+780 | 2026-12-03 | Naples Daily News | New country music fest in SW Florida. How to buy tickets
+781 | 2026-12-03 | Orlando Sentinel | Central Florida celebrates Christmas: Holiday events in Orlando and beyond
+782 | 2026-12-03 | deeparrival.com | Lake Apopka Birding Festival Brings 60+ Guided Trips to Florida
+783 | 2026-12-03 | That's So Tampa | David Guetta among headliners for 2027 Breakaway Music Fest in Tampa, tickets on sale soon
+784 | 2026-12-03 | Rockum | Oro Open Air Festival 2027 Brings 100+ Rock and Metal Bands to Canada as Danny Wimmer Presents Expands Internationally
+785 | 2026-12-03 | www.acrossthecountry.com | St. Pete Country Fest: Lineup, Tickets & Festival Information
+786 | 2026-12-03 | Nassau County Record | Parade Saturday morning
+787 | 2026-12-03 | Miramar News | Dec.'s 1st weekend roundup!
+788 | 2026-12-03 | Full Access Magazine | Slayyyter Announces 2027 Arena Tour With Florida Dates
+789 | 2026-12-03 | Disney Food Blog | The Perch at Disney World’s Grand Floridian Resort & Spa
+790 | 2026-12-03 | WFLA | NSA calls for encryption update after AI security risk discoveries
+791 | 2026-12-03 | PBR | Professional Bull Riders | Where to Watch: PBR Florida State
+792 | 2026-12-03 | PBR | Professional Bull Riders | Stop No. 13: PBR Unleash The Beast heads to Florida for the biggest regular-season event of 2026
+793 | 2026-12-03 | PBR | Professional Bull Riders | PBR Bulls & Beats to debut at Colorado State, headlined by collegiate all-star rodeo and opening the 2026 PBR Teams season
+794 | 2026-12-03 | Florida Weekly | Deck the Hulls for a Season of Holiday Boat Parade Magic
+795 | 2026-12-03 | Vero News | Ho-Ho-Ho! Beachside Christmas Parade is a ‘Go’
+796 | 2026-12-03 | Yahoo | The Watery Florida Holiday Tradition More People Should Know About
+797 | 2026-12-03 | Tampa Bay Times | Our ultimate guide to 2026 Tampa Bay winter activities
+798 | 2026-12-03 | WSVN | US Navy Blue Angels practice ahead of Air Dot Show Fort Lauderdale in May
+799 | 2026-12-03 | shattered.io | Air Products Rocket Oxygen: Up to 4,000 Tons a Launch
+800 | 2026-12-03 | TAPinto | Coconut Creek Women Can Get a Free Mammogram Dec. 12 — No Appointment Needed
+801 | 2026-12-03 | The Times of India | Florida has removed nearly 28,000 Burmese pythons since 2000, but underground burrows could help the gian
+802 | 2026-12-03 | WESH | Signs of relief in Geneva as water levels begin to fall after record flooding, residents say
+803 | 2026-12-03 | Oviedo Community News | ‘Where’s FEMA?’: Historic flooding, but no assistance for displaced Seminole County residents
+804 | 2026-12-03 | Pensacola News Journal | Budweiser Clydesdales coming to Florida. See schedule
+805 | 2026-12-03 | Lakeland Ledger | See the sights and sounds from Lakeland's 2026 Christmas parade
+806 | 2026-12-03 | Daytona Beach News-Journal | Budweiser Clydesdales coming to Volusia Christmas parades
+807 | 2026-12-03 | 13WMAZ | Macon Christmas Light Extravaganza named best holiday lights display by USA Today
+808 | 2026-12-03 | Mommy Poppins | Christmas Towns & Festive Hotels Near Orlando that Will Blow Your Mind!
+809 | 2026-12-03 | Sarasota Herald-Tribune | See what's opening next on St. Armands Circle in Sarasota
+810 | 2026-12-03 | Sarasota Herald-Tribune | Downtown Sarasota holiday parade returns Saturday. See festive scenes
+811 | 2026-12-03 | SRQ Magazine | Thursday Family and Recreation Edition
+812 | 2026-12-03 | The Suncoast Post | Florida Suncoast Live Music Guide for December 4 – 6, 2026
+813 | 2026-12-03 | FOX 13 Tampa Bay | Fort Myers Festival of Trees
+814 | 2026-12-03 | Orlando Sentinel | Pictures: Frontyard Holiday Festival at Dr. Phillips Center returns
+815 | 2026-12-03 | Orlando Sentinel | Frontyard Holiday Festival levels up its food, beverage game
+816 | 2026-12-03 | The Drum | The Drum and Jupiter Festival join forces for 2027 global creative festival in Miami
+817 | 2026-12-03 | The Business Journals | Organizers look to keep Saint Augustine Film Festival a 'little diamond'
+818 | 2026-12-03 | JaxToday | ON VIEW | 20 art exhibitions to see in Jacksonville right now
+819 | 2026-12-03 | The Ponte Vedra Recorder | Gala supports Gulani Vision Global Foundation’s mission
+820 | 2026-12-03 | Cape Coral Breeze | Holiday Festival of Lights a Cape Coral tradition
+821 | 2026-12-03 | Keys Weekly Newspapers | Scenic trek: Key Largo Bridge Run is this Saturday
+822 | 2026-12-03 | BlogMickey.com | Disney Vacation Club Releases 2028 Points Charts: Here’s What Changed
+823 | 2026-12-03 | Hoodline | Experience Incendia Art Festival Hits Virginia Key Beach
+824 | 2026-12-03 | Authentic Florida | 21+ Best Places to See Flamingos in Florida in 2026
+825 | 2026-12-03 | My Buckhannon | Three Eastern Panhandle agencies get $500,000 in federal grants to hire officers
+826 | 2026-12-02 | Coastal Breeze News | Building Momentum: Democratic Gains and Grassroots Power in Florida
+827 | 2026-12-02 | Florida Hospital News and Healthcare Report | Tampa Medical & Research District Announces CONVERGE Tampa Bay 2027
+828 | 2026-12-02 | Haute Living | A Cork vs. Screw Cap Seminar from the PlumpJack Collection in Boca Raton
+829 | 2026-12-02 | The Palm Beach Post | DeSantis, Florida laws put local festivals, fun in jeopardy | Opinion
+830 | 2026-12-02 | Florida Politics | Buddy Dyer says downtown Orlando is preparing for its next chapter
+831 | 2026-12-02 | IMDb | ‘Live’: Kelly Ripa & Mark Consuelos Announce Next Show Trip After Florida Episodes
+832 | 2026-12-02 | NewsNation | Florida tax revolt backfires? Parades, festivals get axed
+833 | 2026-12-02 | Miami Herald | Music festivals may be only the first casualty of Florida property-tax relief | Opinion
+834 | 2026-12-02 | The Palm Beach Post | Local Festivals cut here's why
+835 | 2026-12-02 | The News-Press | 10 fun things to do this weekend in Fort Myers, Cape Coral, Bonita
+836 | 2026-12-02 | The Nerd Stash | 'Idiotic People Moving in From Other States Are Ruining Florida' Voters Face Growing List of Canceled Events After DeSantis-Backed Tax Cuts
+837 | 2026-12-02 | The Westside Gazette | Miami Gardens Cancels 2027 Jazz in the Gardens Festival Amid Projected Revenue Losses
+838 | 2026-12-02 | Hail Florida Hail | Three strengths and one lingering concern from Florida’s 2027 recruiting class
+839 | 2026-12-02 | El Cronista | Confirmed by the school calendar: Public schools at all levels start vacation on Friday, Dec. 18, and will be closed until January in Hillsborough County
+840 | 2026-12-02 | Wine Industry Advisor | Napa Valley's Newest Wine & Food Festival Debuts 2027
+841 | 2026-12-02 | Florida Today | DITP Celebrates the Success of Thai SELECT Festival Los Angeles 2026, Welcoming Over 700 Attendees and Strengthening the Presence of Thai Cuisine in the U.S. Market
+842 | 2026-12-02 | Full Access Magazine | ZZ Top Announce The Hot One Tour With Florida Dates
+843 | 2026-12-02 | DVIDS | CENTCOM International Night Brings Nations Together Through Culture and Partnership [Image 11 of 26]
+844 | 2026-12-02 | Tampa Bay Times | David Guetta tops lineup for Tampa’s Breakaway Music Festival
+845 | 2026-12-02 | WFLA | Trump administration proposes new school lunch rules, definition of ultraprocessed food
+846 | 2026-12-02 | WFLA | Sen. Bernie Sanders to declare AI national emergency
+847 | 2026-12-02 | The Fayetteville Observer | CHILDREN'S CHARITY PAID $1 MILLION FOR CANCELED BENEFIT CONCERT; ASKS DEF LEPPARD TO RESCHEDULE
+848 | 2026-12-02 | Far Out Magazine | ZZ Top announce 22-date 2027 tour across the US
+849 | 2026-12-02 | deeparrival.com | Dunedin’s Holiday Boat Parade Returns After Two Years
+850 | 2026-12-02 | Jupiter Magazine | The Holiday Hit List
+851 | 2026-12-02 | Mount Desert Islander | Acadia Chamber to host annual chili cookoff
+852 | 2026-12-02 | Coastal Breeze News | Record-Breaking Sea Turtle Nesting Season on Keewaydin Island
+853 | 2026-12-02 | The News-Press | Popular burger joint resurfaces on Matlacha after Cape Coral closure
+854 | 2026-12-02 | Florida Today | Flood warning issued for Brevard area around St. Johns
 855 | 2026-12-02 | Florida Today | Lights, Sirens, and Love: Parade of Hope Brings Joy to Children Battling Cancer
 856 | 2026-12-02 | Your Observer | Sponsored: 20th Anniversary Forks & Corks Food and Wine Festival, Winemaker Dinners and Master Classes
 857 | 2026-12-02 | The Suncoast Post | Lakewood Ranch Holiday of the Arts Brings Holiday Shopping to Main Street
 858 | 2026-12-02 | SRQ Magazine | SRQ DAILY Dec 2, 2026
 859 | 2026-12-02 | City of Tampa (.gov) | Traffic / Event Advisory: 2026 Santa Fest and Tampa Tree Lighting🎅🎄
 860 | 2026-12-02 | EDM House Network | Breakaway Tampa 2027 Reveals David Guetta-Led Lineup
-861 | 2026-12-02 | EDM Identity | Breakaway Tampa 2027 Lineup: Odd Mob, Mary Droppinz, And More
-862 | 2026-12-02 | Tampa Bay Times | Slayyyter is bringing her new tour to Tampa
+861 | 2026-12-02 | Tampa Bay Times | Slayyyter is bringing her new tour to Tampa
+862 | 2026-12-02 | EDM Identity | Breakaway Tampa 2027 Lineup: Odd Mob, Mary Droppinz, And More
 863 | 2026-12-02 | Hoodline | David Guetta Tops Breakaway Festival Lineup in Tampa 2027
 864 | 2026-12-02 | Tampa Bay Date Night Guide | Busch Gardens Christmas Town: A Dazzling Holiday Date Night
 865 | 2026-12-02 | WiLD 94.1 | Listen For Your Chance To Win A Pair Of Tickets To Jook Fest
@@ -880,12 +880,12 @@
 878 | 2026-12-02 | keysnews.com | End of Prohibition celebration coming to Sloppy Joe's
 879 | 2026-12-02 | The Palm Beach Post | Art Palm Beach 2027 Brings International Galleries and Five Days of Art to South Florida
 880 | 2026-12-01 | Hoodline | Florida International Air Show Skips 2027, Future in Doubt
-881 | 2026-12-01 | Caribbean National Weekly | Miami Gardens cancels 2027 Jazz in the Gardens music festival amid budget cuts
-882 | 2026-12-01 | WINK News | Festival of Trees celebrates 20 years of holiday creativity in Fort Myers
-883 | 2026-12-01 | WV News | Garrett County Fair Board members named
-884 | 2026-12-01 | nrtoday.com | Douglas County Christmas Craft Fair at the fairgrounds Dec. 4 through Dec. 6
-885 | 2026-12-01 | Flamingo Magazine | What To Do This December in Florida
-886 | 2026-12-01 | Newsweek | List of Florida Events, Programs Canceled After Amendment 3 Passes
+881 | 2026-12-01 | WINK News | Festival of Trees celebrates 20 years of holiday creativity in Fort Myers
+882 | 2026-12-01 | WV News | Garrett County Fair Board members named
+883 | 2026-12-01 | nrtoday.com | Douglas County Christmas Craft Fair at the fairgrounds Dec. 4 through Dec. 6
+884 | 2026-12-01 | Flamingo Magazine | What To Do This December in Florida
+885 | 2026-12-01 | Newsweek | List of Florida Events, Programs Canceled After Amendment 3 Passes
+886 | 2026-12-01 | Caribbean National Weekly | Miami Gardens cancels 2027 Jazz in the Gardens music festival amid budget cuts
 887 | 2026-12-01 | Treasure Coast News | Florida Christmas bucket list events, shows, lights, parades, bazaars
 888 | 2026-12-01 | That Eric Alper | David Guetta Makes His Breakaway Festival Debut As Tampa Unveils Massive 2027 Electronic Music Lineup
 889 | 2026-12-01 | NJ Family | Carrie Underwood, Riley Green, Tim McGraw Will Return to NJ for Wildwood's Barefoot Country Music Fest 2027
@@ -899,10 +899,10 @@
 897 | 2026-12-01 | Newsweek | Florida County May Face $195M Revenue Hit, Weighs Park and Library Fees
 898 | 2026-12-01 | Florida Today | All food $5 or less? This holiday festival is returning to Melbourne
 899 | 2026-12-01 | Southern Living | This Florida City Will Pay You To Eat Donuts And Shrimp
-900 | 2026-12-01 | Disney Food Blog | 6 NEW Florida Laws To Know Before Your Next Disney World Trip
-901 | 2026-12-01 | Visit Orlando | Monthly Must-Do’s: Top Orlando Events for December 2026
-902 | 2026-12-01 | The News-Press | Things to do this December in Fort Myers: Christmas, concerts and more
-903 | 2026-12-01 | BlogMickey.com | CONFIRMED: Universal Ends FlexPay for Out-of-State Guests Buying New Annual Passes
+900 | 2026-12-01 | Visit Orlando | Monthly Must-Do’s: Top Orlando Events for December 2026
+901 | 2026-12-01 | Disney Food Blog | 6 NEW Florida Laws To Know Before Your Next Disney World Trip
+902 | 2026-12-01 | BlogMickey.com | CONFIRMED: Universal Ends FlexPay for Out-of-State Guests Buying New Annual Passes
+903 | 2026-12-01 | The News-Press | Things to do this December in Fort Myers: Christmas, concerts and more
 904 | 2026-12-01 | Tampa Bay Times | 2026 holiday light displays in Tampa, St. Pete and more
 905 | 2026-12-01 | Tampa Bay Date Night Guide | Gasparilla Brunches You Can’t Miss in 2027 – Last Minute Ideas
 906 | 2026-12-01 | WFLA | Haloti Ngata, All-Pro defensive tackle and Super Bowl champion for the Ravens, dies at 42
@@ -922,56 +922,56 @@
 920 | 2026-12-01 | Tampa Bay Date Night Guide | Holiday Events, Lights & Fun Celebrations in Tampa, Clearwater & St Pete
 921 | 2026-12-01 | WGCU | WGCU's guide to holiday concerts
 922 | 2026-12-01 | FOX 13 Tampa Bay | Tampa Bay's Festival of Lights in Dover
-923 | 2026-12-01 | Hoodline | Tampa Pulls Plug on Pride Funding, Cites New State Anti-DEI Law
-924 | 2026-12-01 | Tampa Bay Times | Tampa cites anti-DEI bill in pulling support for Pride, other events
-925 | 2026-12-01 | Hoodline | Tampa's Santa Fest Returns to Curtis Hixon Park With Parade, Tree Lighting, Movie
-926 | 2026-12-01 | EDM Identity | Skyline Festival 2027 Lineup: Honey Dijon, Kettama, And More
-927 | 2026-12-01 | Strike Magazines | Festival Math: EDC Orlando or Ultra Miami?
-928 | 2026-12-01 | Music Festival Wizard | Vans Warped Tour Orlando: A Festival Review 2026
-929 | 2026-12-01 | Orlando Magazine | Orlando Event Calendar For December 2026
-930 | 2026-12-01 | BlogMickey.com | BREAKING: Universal Orlando Raises Every Annual Pass Price
-931 | 2026-12-01 | BlogMickey.com | BREAKING: Epic Universe Annual Pass Prices Revealed, Upgrade Dates Set
-932 | 2026-12-01 | CBS News | Miami Fire-Rescue hosting annual Fire Expo & Festival on Saturday
-933 | 2026-12-01 | News4JAX | Harbor Freight plans Jacksonville Beach store opening in winter 2027
-934 | 2026-12-01 | The Resident Community News | New Energy in the Heart of Downtown
-935 | 2026-12-01 | Demokratis.co.id | Jacksonville Bank Unveils 110-Foot Advent Calendar December 1
-936 | 2026-12-01 | Keys Weekly Newspapers | Snow and Santa: Islamorada’s Holiday Fest set for Dec. 4 at Founders Park
-937 | 2026-12-01 | keysnews.com | Islamorada Holiday Fest coming Friday in the park
-938 | 2026-12-01 | Noozhawk | Hammond Cinema Vanguard Award Goes to Actor Andrew Scott
-939 | 2026-12-01 | Telegraph and Argus | Britpop legend to play major role in festival returning to West Yorkshire
-940 | 2026-12-01 | Amarillo Globe-News | WT’s Festival of Lights to kick off holiday season in Canyon
-941 | 2026-12-01 | NewsBreak: Local News & Alerts | Heading to the Ravalli County Fair in 2027? There's a Big Change!
-942 | 2026-11-30 | DVIDS | 6MCD EMV team brings the ISMT to the Florida International Airshow 2026 [Image 5 of 5]
-943 | 2026-11-30 | Gulfshore Business | Southwest Florida’s holiday lighting boom is starting earlier
-944 | 2026-11-30 | The Cool Down | Florida's invasive pythons find clever way around freezing temperatures expected to kill them
-945 | 2026-11-30 | Sports Travel Magazine | DreamHack to Make Florida Debut With 2027 Gaming Festival in Orlando
-946 | 2026-11-30 | NBC 6 South Florida | Miami Gardens cancels Jazz in the Gardens, slashes special events budget by 91%
-947 | 2026-11-30 | WPBF | Winter Festival brings holiday fun to Commons Park in Royal Palm Beach
-948 | 2026-11-30 | The Business Journals | Global gaming festival DreamHack picks Orlando for Florida debut
-949 | 2026-11-30 | Lake Okeechobee News | Everglades Roots Festival features music and camping
-950 | 2026-11-30 | Ones To Watch | Best Concerts in Tampa This Weekend: Jan 1–3, 2027
-951 | 2026-11-30 | wtwcfox | North Florida Fair wraps 84th year after 11 days, thousands attend and youth programs grow
-952 | 2026-11-30 | Florida Today | FoodieLand Comes to Oklahoma City for the First Time in 2027 with 250+ Tastemakers, Live Music, Merch and More
-953 | 2026-11-30 | WIOD | Martin County Approves Plan For New Fairgrounds Site In Indiantown
-954 | 2026-11-30 | WFLA | AI shopping assistants promise savings. Are they worth the cost?
-955 | 2026-11-30 | Florida Today | Morocco’s Official Oscar Submission Strawberries to Premiere in New York at ADIFF 2026
-956 | 2026-11-30 | PennLive.com | Beloved country musician shot and killed at 39. Here’s the latest
-957 | 2026-11-30 | NBC 6 South Florida | Boynton Beach to kick off holiday season with tree lighting, parade, boat parade
-958 | 2026-11-30 | DVIDS | News - NAMI hosts medical exhibit at Blue Angels Airshow STEAM Day
-959 | 2026-11-30 | Tampa Bay Times | 2026 Tampa Bay holiday boat parades guide
-960 | 2026-11-30 | WorldAtlas | The Everglades Road Where Pythons Are Caught Every Night
-961 | 2026-11-30 | WorldAtlas | The Most Snake-Infested Towns In America
-962 | 2026-11-30 | MoneyPantry.com | Get Paid to Train AI: Earn $25+/Hour From Home (Beginner’s Guide)
-963 | 2026-11-30 | Spectrum News | Seminole County crews assess flood damage near Lake Harney
-964 | 2026-11-30 | WPTV | More than 2 miles of holiday lights at Okeeheelee Park help local families in need
-965 | 2026-11-30 | Southern Living | Amelia Island Might Be Florida’s Most Charming Christmas Getaway
-966 | 2026-11-30 | deeparrival.com | Citrus Tower Runs Free Holiday Lights Nightly Through Dec. 31
-967 | 2026-11-30 | Creative Loafing Tampa Bay | Tampa Bay’s best things to do, December 3-10, including Enchant St. Pete holiday lights
-968 | 2026-11-30 | AOL.com | Fiesta de Guadalupe returns to Tortugas Pueblo
-969 | 2026-11-30 | Jewish Press of Tampa | The 2026 Tampa Jewish Book Festival Comes to a Close… But Just for Now!
-970 | 2026-11-30 | Creative Loafing Tampa Bay | Tom G, DJ Chipman, Trina and more are part of ‘Jook Fest’ arena show coming to Tampa this spring
-971 | 2026-11-30 | FOX One | Watch Shopapalooza Festival draws crowds to Vinoy Park - FOX LOCAL Tampa Bay
-972 | 2026-11-30 | ntneighborhoodnews.com | Learn The Name Of Tampa’s New Women’s Pro Hoops Team At Fan Fest Dec. 1!
+923 | 2026-12-01 | Tampa Bay 28 | Flamingo Festival
+924 | 2026-12-01 | Hoodline | Tampa Pulls Plug on Pride Funding, Cites New State Anti-DEI Law
+925 | 2026-12-01 | Tampa Bay Times | Tampa cites anti-DEI bill in pulling support for Pride, other events
+926 | 2026-12-01 | Hoodline | Tampa's Santa Fest Returns to Curtis Hixon Park With Parade, Tree Lighting, Movie
+927 | 2026-12-01 | EDM Identity | Skyline Festival 2027 Lineup: Honey Dijon, Kettama, And More
+928 | 2026-12-01 | Strike Magazines | Festival Math: EDC Orlando or Ultra Miami?
+929 | 2026-12-01 | Music Festival Wizard | Vans Warped Tour Orlando: A Festival Review 2026
+930 | 2026-12-01 | Orlando Magazine | Orlando Event Calendar For December 2026
+931 | 2026-12-01 | BlogMickey.com | BREAKING: Universal Orlando Raises Every Annual Pass Price
+932 | 2026-12-01 | BlogMickey.com | BREAKING: Epic Universe Annual Pass Prices Revealed, Upgrade Dates Set
+933 | 2026-12-01 | CBS News | Miami Fire-Rescue hosting annual Fire Expo & Festival on Saturday
+934 | 2026-12-01 | News4JAX | Harbor Freight plans Jacksonville Beach store opening in winter 2027
+935 | 2026-12-01 | The Resident Community News | New Energy in the Heart of Downtown
+936 | 2026-12-01 | Demokratis.co.id | Jacksonville Bank Unveils 110-Foot Advent Calendar December 1
+937 | 2026-12-01 | Keys Weekly Newspapers | Snow and Santa: Islamorada’s Holiday Fest set for Dec. 4 at Founders Park
+938 | 2026-12-01 | keysnews.com | Islamorada Holiday Fest coming Friday in the park
+939 | 2026-12-01 | Noozhawk | Hammond Cinema Vanguard Award Goes to Actor Andrew Scott
+940 | 2026-12-01 | Telegraph and Argus | Britpop legend to play major role in festival returning to West Yorkshire
+941 | 2026-12-01 | Amarillo Globe-News | WT’s Festival of Lights to kick off holiday season in Canyon
+942 | 2026-12-01 | NewsBreak: Local News & Alerts | Heading to the Ravalli County Fair in 2027? There's a Big Change!
+943 | 2026-11-30 | DVIDS | 6MCD EMV team brings the ISMT to the Florida International Airshow 2026 [Image 5 of 5]
+944 | 2026-11-30 | Gulfshore Business | Southwest Florida’s holiday lighting boom is starting earlier
+945 | 2026-11-30 | The Cool Down | Florida's invasive pythons find clever way around freezing temperatures expected to kill them
+946 | 2026-11-30 | Sports Travel Magazine | DreamHack to Make Florida Debut With 2027 Gaming Festival in Orlando
+947 | 2026-11-30 | NBC 6 South Florida | Miami Gardens cancels Jazz in the Gardens, slashes special events budget by 91%
+948 | 2026-11-30 | WPBF | Winter Festival brings holiday fun to Commons Park in Royal Palm Beach
+949 | 2026-11-30 | The Business Journals | Global gaming festival DreamHack picks Orlando for Florida debut
+950 | 2026-11-30 | Lake Okeechobee News | Everglades Roots Festival features music and camping
+951 | 2026-11-30 | Ones To Watch | Best Concerts in Tampa This Weekend: Jan 1–3, 2027
+952 | 2026-11-30 | wtwcfox | North Florida Fair wraps 84th year after 11 days, thousands attend and youth programs grow
+953 | 2026-11-30 | Florida Today | FoodieLand Comes to Oklahoma City for the First Time in 2027 with 250+ Tastemakers, Live Music, Merch and More
+954 | 2026-11-30 | WIOD | Martin County Approves Plan For New Fairgrounds Site In Indiantown
+955 | 2026-11-30 | WFLA | AI shopping assistants promise savings. Are they worth the cost?
+956 | 2026-11-30 | Florida Today | Morocco’s Official Oscar Submission Strawberries to Premiere in New York at ADIFF 2026
+957 | 2026-11-30 | PennLive.com | Beloved country musician shot and killed at 39. Here’s the latest
+958 | 2026-11-30 | NBC 6 South Florida | Boynton Beach to kick off holiday season with tree lighting, parade, boat parade
+959 | 2026-11-30 | DVIDS | News - NAMI hosts medical exhibit at Blue Angels Airshow STEAM Day
+960 | 2026-11-30 | Tampa Bay Times | 2026 Tampa Bay holiday boat parades guide
+961 | 2026-11-30 | WorldAtlas | The Everglades Road Where Pythons Are Caught Every Night
+962 | 2026-11-30 | WorldAtlas | The Most Snake-Infested Towns In America
+963 | 2026-11-30 | MoneyPantry.com | Get Paid to Train AI: Earn $25+/Hour From Home (Beginner’s Guide)
+964 | 2026-11-30 | Spectrum News | Seminole County crews assess flood damage near Lake Harney
+965 | 2026-11-30 | WPTV | More than 2 miles of holiday lights at Okeeheelee Park help local families in need
+966 | 2026-11-30 | Southern Living | Amelia Island Might Be Florida’s Most Charming Christmas Getaway
+967 | 2026-11-30 | deeparrival.com | Citrus Tower Runs Free Holiday Lights Nightly Through Dec. 31
+968 | 2026-11-30 | Creative Loafing Tampa Bay | Tampa Bay’s best things to do, December 3-10, including Enchant St. Pete holiday lights
+969 | 2026-11-30 | AOL.com | Fiesta de Guadalupe returns to Tortugas Pueblo
+970 | 2026-11-30 | Jewish Press of Tampa | The 2026 Tampa Jewish Book Festival Comes to a Close… But Just for Now!
+971 | 2026-11-30 | Creative Loafing Tampa Bay | Tom G, DJ Chipman, Trina and more are part of ‘Jook Fest’ arena show coming to Tampa this spring
+972 | 2026-11-30 | FOX One | Watch Shopapalooza Festival draws crowds to Vinoy Park - FOX LOCAL Tampa Bay
 973 | 2026-11-30 | Hoodline | Jook Fest Jumps From Clubs to Tampa's Yuengling Center Arena for 2027
 974 | 2026-11-30 | FOX 35 Orlando | Central Florida Zoo closed due to flooding
 975 | 2026-11-30 | Bleeding Cool News | DreamHack Will Come To Orlando & Return To Anaheim in 2027
@@ -983,8 +983,8 @@
 981 | 2026-11-30 | Belleville News-Democrat | Jacksonville's giant Advent calendar to return for fifth year
 982 | 2026-11-30 | News4JAX | Bright Lights for Glowing Gardens at Jacksonville Arboretum and Botanical Gardens
 983 | 2026-11-30 | News4JAX | Jacksonville ordinance lets qualifying developers pay at least $20K to expedite permit reviews
-984 | 2026-11-30 | keysnews.com | Tree lightings kick off busy, enchanting holiday season
-985 | 2026-11-30 | City of West Chicago, Illinois | Welcome the Holiday Season at West Chicago’s Frosty Fest!
+984 | 2026-11-30 | City of West Chicago, Illinois | Welcome the Holiday Season at West Chicago’s Frosty Fest!
+985 | 2026-11-30 | keysnews.com | Tree lightings kick off busy, enchanting holiday season
 986 | 2026-11-30 | Keys Weekly Newspapers | Family-owned hospitality company celebrates 20 years in Key West
 987 | 2026-11-30 | Deadline | ‘Elsinore’ Star Andrew Scott To Receive Hammond Cinema Vanguard Award At Santa Barbara Film Festival
 988 | 2026-11-29 | Sun Sentinel | From Santa Fest to Celtic celebration: Fun South Florida festivals hitting this December
@@ -997,8 +997,8 @@
 995 | 2026-11-29 | WPEC | Martin County approves new fairgrounds as longtime Stuart location prepares for farewell
 996 | 2026-11-29 | Florida Politics | Tax cuts, new leaders and development battles loom over Southwest Florida in 2027
 997 | 2026-11-29 | Gwinnett Daily Post | Gwinnett residents have one more weekend to enjoy the county fair
-998 | 2026-11-29 | The Team Roping Journal | Who’s Winning ProRodeo Circuit Titles in 2026?
-999 | 2026-11-29 | WorldAtlas | 9 Florida Towns That Do Not Feel Like Florida
+998 | 2026-11-29 | WorldAtlas | 9 Florida Towns That Do Not Feel Like Florida
+999 | 2026-11-29 | The Team Roping Journal | Who’s Winning ProRodeo Circuit Titles in 2026?
 1000 | 2026-11-29 | Florida Weekly | Deck the hulls with lights for a dazzling boat parade show
 1001 | 2026-11-29 | yoursun.com | Florida International Air Show: 2028 determines future
 1002 | 2026-11-29 | The Times of India | Florida is deploying robot rabbits to hunt invasive Burmese pythons; the solar-powered decoys mimic real
@@ -1060,7 +1060,7 @@
 1058 | 2026-11-26 | WKMG | SeaWorld Orlando’s Seven Seas Food Festival returns with nearly 30 concerts, global food lineup
 1059 | 2026-11-26 | WIOD | Central Florida Zoo in Sanford Closes Indefinitely Due to Flooding
 1060 | 2026-11-26 | The Suncoast Post | Florida Suncoast Live Music Guide for November 27-29, 2026
-1061 | 2026-11-26 | Action News Jax | County-by-County List | 2026 Holiday parades around Northeast Florida
+1061 | 2026-11-26 | 104.5 WOKV | County-by-County List | 2026 Holiday parades around Northeast Florida
 1062 | 2026-11-26 | Observer Local News | HOLIDAY EVENTS: 'Tis the season for Christmas parades, galas and fundraisers
 1063 | 2026-11-26 | StyleBlueprint | 21 Southern Events & Happenings: December 2026
 1064 | 2026-11-26 | Interesting Engineering | US Thunderbirds wrap up 61-show season at NASA's shuttle runway
@@ -1074,7 +1074,8 @@
 1072 | 2026-11-26 | deeparrival.com | Lake Nona Holiday Parade Closes Streets at 6 P.M. Dec. 12
 1073 | 2026-11-26 | That Eric Alper | John Summit and Dom Dolla Bring Everything Always to Ultra Music Festival's Main Stage in Miami
 1074 | 2026-11-26 | That Eric Alper | Video: DJ Snake Brings “Turn Down for What” To Ultra Miami In 2014
-1075 | 2026-11-26 | News4JAX | U.S. Air Force member’s final act in Jacksonville: A Thanksgiving feast for veterans
-1076 | 2026-11-26 | Jacksonville Daily Progress | Bolivia's guinea pig festival and other top photos from Latin America and the Caribbean
-1077 | 2026-11-26 | CTV News | BreakOut West Music Festival coming to Edmonton in 2027
-1078 | 2026-11-26 | WorldAtlas | 11 Best Small Towns To Retire In Texas
+1075 | 2026-11-26 | News4JAX | Jacksonville volunteers serve Thanksgiving meal to unhoused neighbors at Moncrief Road park
+1076 | 2026-11-26 | News4JAX | U.S. Air Force member’s final act in Jacksonville: A Thanksgiving feast for veterans
+1077 | 2026-11-26 | Jacksonville Daily Progress | Bolivia's guinea pig festival and other top photos from Latin America and the Caribbean
+1078 | 2026-11-26 | CTV News | BreakOut West Music Festival coming to Edmonton in 2027
+1079 | 2026-11-26 | WorldAtlas | 11 Best Small Towns To Retire In Texas
