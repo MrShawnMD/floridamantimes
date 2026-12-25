@@ -12,6 +12,248 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'florida-cops-christmas-cash-hcso-sergeant-20-dollars-ocala-secret-santa',
+ 'title': 'Florida Cops Pull Drivers Over for Christmas, Then Hand Them Cash. One Sergeant Paid Out of His Own Pocket',
+ 'dek': 'A Brandon speeder got a warning and a $20 bill for foster-kid gifts. In Ocala, the wrong turn of the season was worth $100.',
+ 'category': 'Florida Man',
+ 'location': 'Brandon, Hillsborough County',
+ 'date': '2026-12-25',
+ 'emoji': '💵',
+ 'color': '#15803d',
+ 'image_prompt': 'Photorealistic, over-the-top pre-dawn Christmas Eve traffic stop on a wide Florida highway lined with palm trees wrapped in '
+                 "Christmas lights: a fictional sheriff's sergeant in a dark green uniform leaning toward the open window of a small sedan, holding "
+                 "out a single folded twenty-dollar bill with a grin, a fictional woman in the driver's seat with her hands over her mouth in shock, "
+                 'a shopping list and wrapping paper on the passenger seat, red and blue lights glowing behind them mixed with warm holiday light, a '
+                 'few cartoonishly large wrapped presents stacked on the roof of the patrol SUV, cinematic body-camera-meets-movie-still look, '
+                 'invented fictional people only, no logos, no readable text',
+ 'quick': "A Hillsborough County Sheriff's Office sergeant pulled over a driver doing 64 in a 50 in Brandon at 6:14 a.m. on Christmas Eve, learned "
+          'she was a volunteer Guardian ad Litem rushing to buy gifts for two foster kids, and handed her $20 of his own money with a warning. In '
+          'Ocala, police are running their yearly Operation Secret Santa, handing drivers $100 bills from an anonymous donor instead of tickets for '
+          'minor violations.',
+ 'body': ['Every Florida driver knows the feeling. Blue lights in the mirror, stomach in the floorboards, mental math on how much this is going to '
+          'cost. This week, for a lucky few, the math went the other way.',
+          'In two corners of Central Florida, a traffic stop ended with the officer reaching for his wallet instead of his ticket book.',
+          '## 64 in a 50, for a good cause',
+          "According to WFLA, a Hillsborough County Sheriff's Office sergeant stopped a driver at 6:14 a.m. on Christmas Eve near South U.S. Highway "
+          '301 and Crescent Park Drive in Brandon. She was doing 64 mph in a 50 zone, which on U.S. 301 at dawn is practically a leisurely stroll, '
+          'but still a violation.',
+          'Body camera video shows the sergeant asking whether she was headed to work or shopping. Her answer: both. She was a volunteer Guardian ad '
+          'Litem, the court volunteers who look out for kids in foster care, and she had realized two children on her list had not gotten a gift. '
+          'She had called her office to say she would be a little late so she could go buy them something.',
+          'The sergeant asked if she was paying for the gifts herself. She said yes. So he pulled out $20 of his own cash and handed it over to '
+          'help. They took a photo together, and she drove off with a warning instead of a ticket. Somewhere, a Christmas movie writer is furious '
+          'they did not think of this first.',
+          '## Operation Secret Santa rides again',
+          "Up the road in Ocala, the police department is doing the same thing on a bigger budget. FOX 35 reports the department's annual Operation "
+          'Secret Santa is back, with officers handing out $100 bills during traffic stops, usually in place of a citation.',
+          'This year an anonymous donor gave the department $2,000, all in $100 bills. Major Steve Cuppy told the station officers decide who gets '
+          'the money, aiming it at minor traffic violations and people dealing with financial or personal hardship. One woman stopped for an '
+          'improper turn admitted she was nervous, because cops make her nervous. That nervousness turned into a crisp Benjamin.',
+          '"It\'s not always enforcement, enforcement, enforcement," Cuppy said.',
+          '## Before you get ideas',
+          'A word of warning from the Florida Man Times legal department, which is one guy and a ceiling fan: do not go blow through a stop sign in '
+          'Ocala hoping for a payday. The program is aimed at minor violations, the money is limited, and the officers pick. You are far more likely '
+          'to get a regular ticket and a long, awkward silence.',
+          'Speeding is still speeding, and U.S. 301 is not a runway. But on a week when Florida headlines included a moonwalking DUI suspect and a '
+          'bagel heist by golf cart, it is nice to report a traffic stop where the only thing that got taken was a photo.',
+          'Merry Christmas from the side of the road. Please use your blinker.'],
+ 'sources': [('WFLA (via Yahoo News)', 'https://www.yahoo.com/news/articles/watch-hcso-pulls-over-speeding-222159246.html'),
+             ('FOX 35 Orlando',
+              'https://www.fox35orlando.com/news/ocala-police-surprise-drivers-100-gifts-instead-tickets-through-operation-secret-santa')],
+ 'source_name': 'WFLA (via Yahoo News)',
+ 'source_url': 'https://www.yahoo.com/news/articles/watch-hcso-pulls-over-speeding-222159246.html'},
+{'slug': 'st-cloud-porch-pirate-80-packages-11-locations-arrested-at-bank',
+ 'title': "Florida Man Accused of Swiping About 80 Packages Before Christmas. Police Chief: 'A Hobby for This Guy'",
+ 'dek': 'A witness snapped his plate moments after a FedEx drop-off. Police say they picked him up leaving a bank.',
+ 'category': 'Florida Man',
+ 'location': 'St. Cloud, Osceola County',
+ 'date': '2026-12-25',
+ 'emoji': '📦',
+ 'color': '#b45309',
+ 'image_prompt': 'Photorealistic, over-the-top late-morning scene on a sunny St. Cloud, Florida, suburban street of stucco houses with inflatable '
+                 'snowmen and palm trees: a fictional man in a hoodie tiptoeing away from a front porch with a towering, wobbling stack of cardboard '
+                 'delivery boxes piled far above his head, a small light blue pickup with its tailgate open already overflowing with more boxes, a '
+                 'fictional neighbor across the street in a bathrobe calmly photographing the license plate with a phone, a generic unmarked white '
+                 'delivery van pulling away in the background, cinematic doorbell-camera-meets-movie-still look, invented fictional people only, no '
+                 'logos, no readable text',
+ 'quick': 'St. Cloud police say a 44-year-old man stole packages from at least 11 locations around the city starting in November, about 80 in all '
+          'according to the police chief. A witness photographed his plate moments after a FedEx delivery, and officers arrested him Monday morning '
+          'as he left a bank. He faces nine counts of burglary of a dwelling, petit theft, grand theft and a probation violation, and police are now '
+          'trying to return the recovered gifts.',
+ 'body': ['Santa has one night and a sleigh. Police in St. Cloud say this guy had about six weeks, a pickup and a very flexible definition of '
+          '"special delivery."',
+          'Investigators say a 44-year-old St. Cloud man worked his way across porches in and around the city since November. By the time officers '
+          'caught up with him this week, Police Chief Doug Goerke put the count at roughly 80 packages.',
+          '## Following the FedEx truck',
+          'According to WESH, the case cracked when a witness watched him grab a package moments after a FedEx driver dropped it off, and took a '
+          'photo of his license plate. The delivery driver also told police the man had been following them, which is a bold strategy. Most people '
+          'wait for their packages. He apparently tailgated them.',
+          'WFLA reports police tied him to burglaries at 11 locations and said he drove either a light blue Hyundai Santa Cruz or a black Jeep '
+          'Compass, giving him a two-vehicle fleet, which is more than some actual delivery startups.',
+          '## Arrested at the bank',
+          'Officers arrested him Monday morning around 10:45 as he walked out of a local bank, according to WFLA. Goerke did not sound sentimental '
+          'about the timing.',
+          '"He\'s going to spend his Christmas in jail," the chief told WESH. He added that he thought the thefts had become something of a hobby '
+          'for the man. Most people pick up pickleball.',
+          'According to the arrest report cited by WESH, the man told police he took the packages to help support a loved one, who traded or sold '
+          'them. Goerke said he had no idea whether that was true.',
+          '## The charges',
+          'He faces nine counts of burglary of a dwelling, eight counts of petit theft, one count of grand theft and a probation violation, WFLA '
+          'reports, with more charges possible. Why burglary for a porch? Under Florida law, a dwelling includes the attached porch and surrounding '
+          'curtilage, and burglary of a dwelling is generally a second-degree felony that can carry up to 15 years in prison.',
+          'Police say he has a long record, with 12 felony and 11 misdemeanor arrests on his history.',
+          '## Getting the gifts home',
+          'Police recovered some of the stolen packages and invited residents who think their deliveries vanished to bring a receipt to St. Cloud '
+          'police headquarters to see if their stuff is in the pile. It is the least festive gift exchange in Osceola County, but at least some of '
+          'the presents might still make it under a tree.',
+          'Meanwhile, consider this your annual reminder: a doorbell camera is good, a nosy neighbor with a phone is better, and a FedEx driver who '
+          'notices they are being followed is the best of all.',
+          'He is presumed innocent until proven guilty. The packages, sadly, are presumed opened.'],
+ 'sources': [('WESH 2', 'https://www.wesh.com/article/st-cloud-porch-pirate-arrested-stolen-gifts/74774070'),
+             ('WFLA (via Yahoo News)', 'https://www.yahoo.com/news/articles/florida-porch-pirate-arrested-connection-200735155.html'),
+             ('Florida Statutes 810.02 (Burglary)',
+              'http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0800-0899/0810/Sections/0810.02.html')],
+ 'source_name': 'WESH 2',
+ 'source_url': 'https://www.wesh.com/article/st-cloud-porch-pirate-arrested-stolen-gifts/74774070'},
+{'slug': 'boynton-beach-woman-hammer-man-smiled-at-her-lake-ida-canal',
+ 'title': 'Florida Woman Accused of Hitting a Man With a Hammer Because He Smiled at Her',
+ 'dek': 'Police say they had already noticed a hammer sticking out of her bag. It was orange. The one in her hand was red.',
+ 'category': 'Florida Woman',
+ 'location': 'Boynton Beach, Palm Beach County',
+ 'date': '2026-12-25',
+ 'emoji': '🔨',
+ 'color': '#dc2626',
+ 'image_prompt': 'Photorealistic, over-the-top daytime scene on a quiet canal-side sidewalk in Boynton Beach, Florida, with palm trees, a seawall '
+                 'and pastel low-rise condos: a fictional woman in a sun hat and oversized tote bag striding away with a bright red hammer in one '
+                 'hand and the orange handle of a second hammer poking out of the bag, two fictional police officers in the background jogging '
+                 'toward her, a small crowd of herons and ibis on the seawall staring in disbelief, harsh Florida sun, cinematic news-photo look, no '
+                 'blood, no injuries shown, invented fictional people only, no logos, no readable text',
+ 'quick': 'Boynton Beach police say a woman hit a 56-year-old man in the back of the head with a hammer as he walked near the Lake Ida Canal and Sea '
+          'Lofts Drive on Monday, then told medical workers she did it because he smiled at her. Officers found her nearby still carrying the '
+          'hammer; police say she threatened an officer with it and was tased. The man was treated for a deep cut behind his ear.',
+ 'body': ['In most of the world, a smile is a friendly gesture. In one corner of Boynton Beach on Monday, police say it was treated like a '
+          'declaration of war.',
+          'Boynton Beach police say a woman struck a 56-year-old man in the back of the head with a hammer while he was out walking. Her '
+          'explanation, according to the arrest affidavit: he smiled at her.',
+          '## The walk',
+          'According to CBS12, the attack happened in the area of the Lake Ida Canal near 619 Sea Lofts Drive. The man told responding officers he '
+          'had been hit from behind, turned and saw a woman running north carrying a red hammer.',
+          'He was taken to a local hospital with a deep cut behind his right ear. That part is not funny, and he deserves a quiet, smile-filled '
+          'recovery.',
+          '## The hammer collection',
+          'Here is the detail that makes this a Florida story: police said officers had seen the woman earlier with an orange hammer sticking out of '
+          'her bag. The victim described a red one. The report does not explain the two colors, but either way, that is more hammers than most '
+          'people bring to a canal walk, and roughly as many as most people own in total.',
+          'Officers found her nearby, still carrying a hammer. Police say she threatened to hit an officer with it, and she was tased and taken into '
+          'custody.',
+          '## The smile',
+          'The affidavit says she told medical personnel she struck the man because he smiled at her. It does not say what kind of smile. It does '
+          'not matter. There is no smile on Earth, not even a used-car-salesman smile, that Florida law recognizes as a valid reason to swing '
+          'hardware at someone.',
+          '## The charges',
+          'She faces charges of aggravated battery with a deadly weapon, aggravated assault with a deadly weapon on a law enforcement officer, '
+          'battery on an officer and resisting an officer without violence, according to CBS12. Under Florida statutes, aggravated battery with a '
+          'deadly weapon is a second-degree felony punishable by up to 15 years in prison, and assault charges involving officers are bumped up a '
+          'level.',
+          'The report did not list a bond amount or court date.',
+          'She is presumed innocent until proven guilty. And to everyone walking the canals of Palm Beach County this week: keep smiling. Maybe just '
+          'keep an eye on the tote bags.'],
+ 'sources': [('CBS12 News',
+              'https://cbs12.com/news/crime/boynton-beach-woman-accused-of-hitting-man-with-hammer-after-he-smiled-at-her-florida-news-local-news-florida-crime-local-crime'),
+             ('Florida Statutes 784.045 (Aggravated battery)',
+              'http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0784/Sections/0784.045.html')],
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/crime/boynton-beach-woman-accused-of-hitting-man-with-hammer-after-he-smiled-at-her-florida-news-local-news-florida-crime-local-crime'},
+{'slug': 'wisconsin-man-breaks-into-waukesha-middle-school-shoots-hoops-pry-bar-ban',
+ 'title': 'Wisconsin Man Accused of Breaking Into a Middle School Over Thanksgiving to Shoot Hoops. He Never Made a Basket',
+ 'dek': 'Cameras caught him grabbing a lost-and-found hoodie and a guitar. The judge banned him from owning pry bars.',
+ 'category': 'Across America',
+ 'state': 'Wisconsin',
+ 'location': 'Waukesha, Wisconsin',
+ 'date': '2026-12-25',
+ 'emoji': '🏀',
+ 'color': '#1e40af',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene inside an empty middle school gym lit only by a few emergency lights and a glowing '
+                 'exit-sign-shaped light with no text: a fictional man in an oversized hoodie with a guitar slung across his back launching a '
+                 'basketball that is clearly about to clang off the rim, several other basketballs scattered on the polished floor, a lone pry bar '
+                 'leaning against the bleachers, a ceiling security camera in the corner pointed right at him, moody blue light and long shadows, '
+                 'grainy surveillance-camera-meets-movie-still look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Police say a man used a pry bar to get into Park View Middle School in Waukesha on the night of Nov. 26, during Thanksgiving break, and '
+          'spent hours inside: wandering the halls, taking a hoodie from the lost-and-found, shooting hoops in the gym without making a basket and '
+          'carrying off a guitar. He was charged with misdemeanor criminal damage to property, and a court commissioner set $500 bail and ordered '
+          'him not to possess pry bars.',
+ 'body': ['Every kid has dreamed of having the school gym all to themselves. Police in Waukesha say one grown man made it happen, over Thanksgiving '
+          'break, with a pry bar.',
+          'And then he could not hit a single shot.',
+          '## The break-in',
+          "According to WISN, in a report republished by Alaska's News Source, surveillance cameras recorded a man inside Park View Middle School "
+          'for hours on the night of Nov. 26, while the building was closed for the holiday. Officers said he used a pry bar on a door, causing more '
+          'than $960 in damage.',
+          'Staff and students found out the following Monday, which is a rough way to come back from turkey break.',
+          '## Shopping the lost-and-found',
+          'Once inside, the video shows him wandering the halls. He took a hoodie from the lost-and-found box, which, to be fair, is the one place '
+          'in any school where nobody will ever notice something missing. The judge also said he broke into office rooms with a pry tool.',
+          'Then he went to the gym and shot hoops. According to the report, he does not appear to make a basket. Hours alone in a gym, zero '
+          'witnesses, no defense, and still nothing but rim. That is a level of commitment to bricks usually seen only in a construction yard.',
+          'He also picked up a guitar and carried it down the hallway, presumably for the halftime show.',
+          '## The courtroom',
+          'About three weeks later, he went before Court Commissioner Daniel Rieck, representing himself. He is charged with misdemeanor criminal '
+          'damage to property and faces charges tied to other area break-ins. Rieck called the case "a head scratcher," acknowledged the man is '
+          'homeless, and set bail at $500 cash.',
+          'The commissioner also ordered him not to use or possess burglarious tools, and specifically called out pry bars. Deputy District Attorney '
+          'Randy Sitzberger said the break-in alarmed staff and parents, who were notified.',
+          '## The scouting report',
+          "Florida has seen its share of people breaking into places for strange reasons: sandwiches, naps, a quick swim in someone else's pool. "
+          'Wisconsin just added "free throw practice" to the list. We respect the hustle. We do not respect the shooting percentage.',
+          'He is presumed innocent until proven guilty. The basketball hoop, for its part, remains undefeated.'],
+ 'sources': [("WISN via Alaska's News Source",
+              'https://www.alaskasnewssource.com/2026/12/24/man-accused-breaking-into-middle-school-shooting-hoops-gym/')],
+ 'source_name': "WISN via Alaska's News Source",
+ 'source_url': 'https://www.alaskasnewssource.com/2026/12/24/man-accused-breaking-into-middle-school-shooting-hoops-gym/'},
+{'slug': 'utah-man-moms-debit-card-gas-food-45000-dirt-bikes-truck-wheels-payson',
+ 'title': "Utah Man Given Mom's Debit Card for Gas and Food Accused of Spending $45,000 on Dirt Bikes and Truck Wheels",
+ 'dek': 'Prosecutors say she asked for the card back several times. Police say he admitted he got "greedy."',
+ 'category': 'Across America',
+ 'state': 'Utah',
+ 'location': 'Payson, Utah',
+ 'date': '2026-12-25',
+ 'emoji': '🏍️',
+ 'color': '#7c2d12',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a snowy Utah driveway at golden hour: a fictional young man proudly posing beside two shiny '
+                 'new dirt bikes and a lifted pickup on giant chrome aftermarket wheels, holding a single plain debit card up like a trophy, a tiny '
+                 'lonely bag of groceries and a gas can sitting forgotten in the snow at his feet, a fictional mom standing in the front doorway in '
+                 'a robe with arms crossed and an icy glare, mountains in the background, cinematic news-photo look, invented fictional people only, '
+                 'no logos, no readable text, no brand names',
+ 'quick': "Prosecutors say a 19-year-old Payson man's mother gave him her debit card to buy gas and food, and between Oct. 28 and Dec. 7 he made "
+          'more than $45,000 in unauthorized purchases, including truck wheels, rims, dirt bikes and Airbnb stays. She asked for the card back '
+          'several times. He is charged with unlawful use of a financial card, theft and unlawful possession of a financial card.',
+ 'body': ['Every parent who has ever handed a kid their card says the same thing: just gas and food. Prosecutors in Utah say one mom said it, and '
+          'her son heard "dirt bikes and rims."',
+          "According to KSL, charges filed in 4th District Court accuse a 19-year-old Payson man of running up more than $45,000 on his mother's "
+          'debit card in about six weeks.',
+          '## Just gas and food',
+          'The mother told police on Dec. 7 that she had given her son her debit card so he could buy gas and food, according to charging documents. '
+          'The documents describe him as transient.',
+          'Between Oct. 28 and Dec. 7, prosecutors say, the card was used for more than $45,000 in purchases she did not approve. The list, '
+          'according to KSL: truck wheels, rims, dirt bikes, Airbnb payments and "numerous other items." Notably absent from the highlight reel: gas '
+          'and food.',
+          'To be fair, dirt bikes do run on gas. That is not the defense it sounds like.',
+          '## Please give the card back',
+          'Prosecutors say the mother asked for the card back several times. He refused and kept swiping, according to the charges. If you have ever '
+          'had to ask a teenager to return your phone charger, you understand her pain, times about 45,000.',
+          '## The confession',
+          'When police took him into custody, he admitted he got "greedy" and spent thousands of dollars, according to a booking affidavit cited by '
+          'KSL. As self-assessments go, it is admirably concise.',
+          '## The charges',
+          'He is charged with unlawful use of a financial card and theft, both second-degree felonies in Utah, and unlawful possession of a '
+          'financial card, a third-degree felony. KSL did not report a plea or upcoming court date.',
+          '## Meanwhile, back in Florida',
+          'Down here, our card-borrowing disasters usually top out at a suspicious number of Publix subs and one airboat ride. A pair of dirt bikes '
+          'and a set of custom wheels in six weeks is a different weight class. Utah, we see you.',
+          'He is presumed innocent until proven guilty. Mom, we assume, has changed her PIN.'],
+ 'sources': [('KSL', 'https://www.ksl.com/article/51653874/man-offered-money-for-food-gas-spends-45k-on-dirt-bikes-truck-wheels-police-say')],
+ 'source_name': 'KSL',
+ 'source_url': 'https://www.ksl.com/article/51653874/man-offered-money-for-food-gas-spends-45k-on-dirt-bikes-truck-wheels-police-say'},
 {'slug': 'fort-pierce-missing-man-found-motorcycle-theft-k9-mak-pond',
  'title': 'Florida Man Reported Missing Turns Up Mid-Motorcycle Theft, Then Dunks a K-9 in a Pond',
  'dek': 'Good news: the missing person has been found. Less good news: deputies say he was trying to steal a motorcycle at the time.',

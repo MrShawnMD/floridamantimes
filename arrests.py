@@ -7,6 +7,74 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-21',
+ 'place': 'St. Cloud',
+ 'county': 'Osceola',
+ 'emoji': '📦',
+ 'headline': 'About 80 packages swiped since November. Police say a FedEx driver noticed he was being followed.',
+ 'blurb': 'St. Cloud police say a 44-year-old man hit porches at 11 locations; a witness photographed his plate moments after a FedEx drop-off, and '
+          'officers arrested him leaving a bank Monday. The chief says he will spend Christmas in jail. He is presumed innocent.',
+ 'charge': 'Burglary of a dwelling (9 counts); petit theft (8 counts); grand theft; violation of probation',
+ 'source_name': 'WESH 2',
+ 'source_url': 'https://www.wesh.com/article/st-cloud-porch-pirate-arrested-stolen-gifts/74774070',
+ 'story': 'st-cloud-porch-pirate-80-packages-11-locations-arrested-at-bank'},
+{'date': '2026-12-21',
+ 'place': 'Boynton Beach',
+ 'county': 'Palm Beach',
+ 'emoji': '🔨',
+ 'headline': 'Police say she hit a man with a hammer on a canal walk. Her reason, per the affidavit: he smiled at her.',
+ 'blurb': 'Boynton Beach police say a woman struck a 56-year-old man in the back of the head near the Lake Ida Canal, then threatened an officer '
+          'with the hammer and was tased. The man was treated for a deep cut. She is presumed innocent.',
+ 'charge': 'Aggravated battery with a deadly weapon; aggravated assault on a law enforcement officer; battery on an officer; resisting without '
+           'violence',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/crime/boynton-beach-woman-accused-of-hitting-man-with-hammer-after-he-smiled-at-her-florida-news-local-news-florida-crime-local-crime',
+ 'story': 'boynton-beach-woman-hammer-man-smiled-at-her-lake-ida-canal'},
+{'date': '2026-12-22',
+ 'place': 'Bradenton',
+ 'county': 'Manatee',
+ 'emoji': '🏚️',
+ 'headline': 'Pulled over for window tint. Deputies say he drove off, hit a parked vehicle, and left a house visibly leaning.',
+ 'blurb': 'Manatee County deputies say a 44-year-old man stopped on Fifth Street West for dark tint drove away when told to get out, crashed into a '
+          'parked vehicle near a home and ran; he was caught a short time later. No other injuries were reported. He is presumed innocent.',
+ 'charge': 'Failure to obey an order to stop; obstruction without violence; drug charge',
+ 'source_name': 'WWSB ABC7 Sarasota',
+ 'source_url': 'https://www.mysuncoast.com/2026/12/22/two-trucks-crash-into-bradenton-home/',
+ 'image_prompt': 'Photorealistic, over-the-top afternoon scene on a Bradenton, Florida, residential street: a pickup truck with very dark tinted '
+                 'windows crumpled against a parked car that has been shoved into the front wall of a small stucco house, the house leaning '
+                 'comically to one side, a fictional deputy standing by a patrol car holding a small window-tint meter and staring at the wreck, '
+                 'palm trees and Christmas lights on the roofline, cinematic news-photo look, invented fictional people only, no logos, no readable '
+                 'text'},
+{'date': '2026-12-23',
+ 'place': 'Miami (PortMiami)',
+ 'county': 'Miami-Dade',
+ 'emoji': '⌚',
+ 'headline': "Cruise passenger, 73, accused of pocketing a $23,000 Rolex from the ship's jewelry store. He said it was to show his wife.",
+ 'blurb': 'Deputies say surveillance showed the Ontario man reach into an unsecured case aboard the Norwegian Jewel and walk out; security found the '
+          'watch in his cabin suitcase, and he was arrested when the ship docked at PortMiami. He is presumed innocent.',
+ 'charge': 'Grand theft (second degree)',
+ 'source_name': 'CBS News Miami',
+ 'source_url': 'https://www.cbsnews.com/miami/news/norwegian-cruise-line-passenger-arrested-in-miami-accused-of-stealing-23000-rolex/',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a glittering cruise ship jewelry boutique at night: a fictional older man in a Hawaiian '
+                 'shirt and boat shoes casually sliding a gleaming gold wristwatch into his shorts pocket next to an open glass display case, a '
+                 'ceiling security camera aimed right at him, the ocean visible through a porthole window, a fictional ship security officer peeking '
+                 'around a pillar, cinematic security-camera-meets-movie-still look, invented fictional people only, no logos, no brand names, no '
+                 'readable text'},
+{'date': '2026-12-22',
+ 'place': 'Doral',
+ 'county': 'Miami-Dade',
+ 'emoji': '🍣',
+ 'headline': 'Police say he fired at another driver in a road rage dispute, then came back because he still wanted his sushi burger.',
+ 'blurb': 'Police say a 44-year-old Mercedes driver shot into another car on Northwest 97th Avenue Tuesday afternoon and kept telling investigators '
+          'about his mission to pick up a sushi burger from a nearby restaurant. He is presumed innocent.',
+ 'charge': 'Attempted murder',
+ 'source_name': 'Local 10 News (WPLG)',
+ 'source_url': 'https://www.local10.com/news/local/2026/12/24/benz-driver-on-sushi-burger-mission-fires-at-man-in-doral-road-rage-incident-cops-say/',
+ 'image_prompt': 'Photorealistic, over-the-top Doral, Florida, afternoon scene on a wide palm-lined commercial road: a fictional man in sunglasses '
+                 'sitting in a sleek silver luxury sedan staring longingly across the street at a glowing sushi restaurant, a giant surreal sushi '
+                 'burger with rice buns floating like a mirage above the storefront, police cars with lights on boxing in his car, a fictional '
+                 'officer holding a notepad and looking exasperated, cinematic movie-still look, no weapons shown, invented fictional people only, '
+                 'no logos, no readable text'},
 {'date': '2026-12-24',
  'place': 'Fort Pierce',
  'county': 'St. Lucie',

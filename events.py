@@ -6,6 +6,17 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2027-03-13',
+ 'end': '2027-03-21',
+ 'name': "The Big Bounce America: World's Largest Bounce House",
+ 'city': 'Tampa (Florida State Fairgrounds)',
+ 'emoji': '🎈',
+ 'tags': ['Inflatable', 'Family', 'Adults Welcome'],
+ 'blurb': "The Guinness-certified world's largest bounce house inflates at the Florida State Fairgrounds, along with a 900-foot obstacle course and "
+          'a space-themed zone. Grown adults get sessions too, so yes, your knees will file a complaint.',
+ 'link': 'https://thebigbounceamerica.com/event/tampa',
+ 'confirmed': True,
+ 'date_note': "March 13-21, 2027 at the Florida State Fairgrounds, per That's So Tampa (Dec. 21, 2026); timed tickets on the organizer's site."},
 {'start': '2026-12-26',
  'end': '2026-12-27',
  'name': 'Miccosukee Indian Arts & Crafts Festival',
