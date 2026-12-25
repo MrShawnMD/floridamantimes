@@ -12,6 +12,54 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'palm-city-nut-haus-nearly-4000-nutcrackers-christmas-year-round',
+ 'title': 'Florida Family Has Nearly 4,000 Nutcrackers, So Christmas Simply Never Leaves Their Palm City House',
+ 'dek': 'It started with two 6-foot soldiers from Costco in 1998. Now two whole bedrooms belong to the nutcrackers.',
+ 'category': 'Florida Woman',
+ 'location': 'Palm City, Martin County',
+ 'date': '2026-12-25',
+ 'emoji': '🎄',
+ 'color': '#b91c1c',
+ 'image_prompt': 'Photorealistic, over-the-top interior of a sunny Florida ranch house in Palm City packed wall to wall with thousands of wooden '
+                 'nutcracker soldiers in red, blue and gold uniforms, lined up on shelves, staircases, the kitchen counter, the couch and the '
+                 'ceiling fan blades, two giant 6-foot nutcrackers standing guard at the front door like palace sentries, a ceiling fan spinning '
+                 'above a Christmas tree, a sliding glass door showing a palm tree and a pool outside in bright sunshine, a fictional smiling woman '
+                 'and her fictional older father in flip-flops and Santa hats squeezed between the rows, warm cinematic magazine-photo lighting, '
+                 'invented fictional people only, no logos, no readable text',
+ 'quick': 'In Palm City, Kari Vander Werf and her father, Ken, keep a collection of nearly 4,000 nutcrackers on display all year, CBS12 reports. It '
+          'began in 1998 with two 6-foot nutcrackers from a Costco and now fills every room, including two bedrooms given over entirely to the '
+          'collection. The family says taking it all down would take months, so they just leave Christmas up.',
+ 'body': ['Most Florida families take the tree down sometime around the Super Bowl. The Vander Werfs of Palm City looked at that idea, did the math, '
+          'and said no thank you.',
+          'Their house, which they call the "Nut Haus," is home to nearly 4,000 nutcrackers, and they stay out 365 days a year. July Fourth? '
+          'Nutcrackers. Hurricane season? Nutcrackers, presumably standing at attention by the shutters.',
+          '## The count',
+          'According to CBS12, the collection stood at 3,864 nutcrackers when a reporter visited. Then the family added 79 more, bringing the total '
+          'to 3,943. That is not a decoration. That is a standing army with excellent posture and very strong jaws.',
+          'Kari Vander Werf and her dad, Ken, run the operation. Nutcrackers are in every room, and two bedrooms are devoted entirely to the '
+          'collection. The station said the place looks more like a nutcracker museum than a house, which is fair, because museums also have rooms '
+          'you are not allowed to sleep in.',
+          '## How it started: Costco, of course',
+          'Every great Florida obsession begins in a warehouse store, and this one is no different. The collection started in 1998 with two 6-foot '
+          'nutcrackers bought at a Costco in Palm Beach County. Most of us go in for paper towels and leave with a rotisserie chicken and a kayak. '
+          'The Vander Werfs left with the founding fathers of a dynasty.',
+          'A few years later, the count had reached 250. A trip to Nutcracker Village in Ohio added fuel to the fire.',
+          '## Why it means more now',
+          "The collection took on a deeper meaning after Kari's mother, Ken's wife, died in 2022. CBS12 reports that she loved Christmas, and "
+          "growing the collection became the family's way of keeping her memory alive. Every new soldier on the shelf is, in a way, a little salute "
+          'to her.',
+          '## Why it never comes down',
+          'Here is the logic, and honestly it is airtight. Packing up nearly 4,000 nutcrackers would take months. By the time the last one was '
+          'wrapped in tissue paper, it would be time to start unwrapping them again. So the family made the only sensible call and decided to leave '
+          'them up all year.',
+          'The Vander Werfs believe it is the biggest nutcracker collection in South Florida, and they share photos and videos on Facebook under the '
+          'name "Captain\'s Nut Haus." We could not find anyone in Martin County willing to challenge them, possibly because nobody wants to fight a '
+          'house with 3,943 bodyguards.',
+          'So if you are dreading taking down the lights this year, think of Palm City. Somewhere out there, a family looked at the post-holiday '
+          'cleanup and simply declined. Merry Christmas, from the Nut Haus, forever.'],
+ 'sources': [('CBS12 News', 'https://cbs12.com/news/local/the-nut-haus-palm-city-family-keeps-christmas-up-year-round')],
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/local/the-nut-haus-palm-city-family-keeps-christmas-up-year-round'},
 {'slug': 'florida-cops-christmas-cash-hcso-sergeant-20-dollars-ocala-secret-santa',
  'title': 'Florida Cops Pull Drivers Over for Christmas, Then Hand Them Cash. One Sergeant Paid Out of His Own Pocket',
  'dek': 'A Brandon speeder got a warning and a $20 bill for foster-kid gifts. In Ocala, the wrong turn of the season was worth $100.',

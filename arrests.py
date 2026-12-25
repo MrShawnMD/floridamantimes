@@ -7,6 +7,50 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-24',
+ 'place': 'Fort Pierce',
+ 'county': 'St. Lucie',
+ 'emoji': '⛽',
+ 'headline': 'An off-duty deputy driving on Christmas Eve recognized a stolen fuel trailer rolling by. From a report.',
+ 'blurb': 'St. Lucie County deputies say an off-duty deputy on Midway Road spotted a vehicle towing a fuel trailer he recognized from a '
+          'stolen-property report; two men accused of hauling it across St. Lucie and Okeechobee counties trying to sell the fuel and trailer were '
+          'arrested near Citrus Avenue. Both are presumed innocent.',
+ 'charge': 'Dealing in stolen property (both); one also faces tampering with evidence and cocaine possession',
+ 'source_name': 'CBS12 News',
+ 'source_url': 'https://cbs12.com/news/crime/off-duty-st-lucie-county-sheriffs-office-deputy-christmas-eve-stolen-fuel-trailer-two-men-arrested-james-brewer-christopher-chambley-okeechobee-county-florida-news-december-25-2026',
+ 'image_prompt': 'Photorealistic, over-the-top Christmas Eve scene on a two-lane Florida road lined with palm trees and citrus groves: a dusty '
+                 'pickup truck towing a big shiny fuel tank trailer covered in a giant red bow, a fictional off-duty deputy in a Hawaiian shirt and '
+                 'Santa hat in the car behind it doing a dramatic double take and pointing, patrol cars with flashing lights closing in ahead, '
+                 'golden late-afternoon light, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-23',
+ 'place': 'Kissimmee',
+ 'county': 'Osceola',
+ 'emoji': '🟢',
+ 'headline': "A green laser met a sheriff's aircraft overhead. The aircraft had a better view of him than he had of it.",
+ 'blurb': "Kissimmee police say a sheriff's aviation crew helping officers with an investigation reported a green laser aimed at the pilot, then "
+          'guided officers to the spot; police say the man confessed. He is presumed innocent.',
+ 'charge': 'Pointing a laser at a driver or pilot (felony)',
+ 'source_name': 'News 6 WKMG',
+ 'source_url': 'https://www.clickorlando.com/news/weird-news/2026/12/24/man-arrested-after-pointing-laser-at-osceola-county-sheriffs-pilot/',
+ 'image_prompt': 'Photorealistic, over-the-top night scene in a Kissimmee, Florida, apartment parking lot: a fictional man in shorts and flip-flops '
+                 "pointing a tiny green laser beam up at a small sheriff's aircraft overhead, while a huge white spotlight from the aircraft lands "
+                 'squarely on him like a stage spotlight, his face frozen in surprise, patrol cars pulling in, palm trees silhouetted, cinematic '
+                 'movie-still look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-20',
+ 'place': 'Davenport',
+ 'county': 'Polk',
+ 'emoji': '🚪',
+ 'headline': 'Deputies say the marijuana was tucked in the car door handle. The driver works at a juvenile detention center.',
+ 'blurb': 'Polk County deputies say a 20-year-old Department of Juvenile Justice employee driving a car whose owner had a suspended license admitted '
+          'his own license was suspended too, and cannabis turned up in the passenger door handle. Sheriff Grady Judd called it a shame and a '
+          'disappointment. He is presumed innocent.',
+ 'charge': 'Possession of cannabis; possession of drug paraphernalia; driving with a suspended license',
+ 'source_name': 'Tampa Free Press',
+ 'source_url': 'https://www.tampafp.com/florida-juvenile-justice-officer-arrested-after-polk-county-deputies-spot-marijuana-in-car-door-handle/',
+ 'image_prompt': 'Photorealistic, over-the-top Sunday-morning traffic stop on a sunny Polk County, Florida, road: a gray sedan pulled over, a '
+                 'fictional deputy crouching and peering into the passenger door handle with a flashlight like an archaeologist, a comically large '
+                 'green leafy bundle poking out of the door pocket, a fictional young driver gripping the wheel with an awkward smile, palm trees '
+                 'and a bright blue sky, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-21',
  'place': 'St. Cloud',
  'county': 'Osceola',
