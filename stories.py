@@ -12,6 +12,154 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'message-in-a-bottle-1989-palm-beach-marine-institute-found-bahamas',
+ 'title': 'A Message in a Bottle Thrown by Florida Teens in 1989 Just Washed Up in the Bahamas. Now Everyone Wants to Know Who Wrote It',
+ 'dek': 'It was a science project on ocean currents. The current took 37 years to turn in its homework.',
+ 'category': 'Wild Florida',
+ 'location': 'North Palm Beach, Palm Beach County',
+ 'date': '2026-12-26',
+ 'emoji': '🍾',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a deserted turquoise Bahamas beach at golden hour: a fictional bearded beachcomber in a '
+                 'straw hat kneeling in the sand holding up a barnacle-crusted old glass bottle with a rolled yellowed paper scroll inside, sunlight '
+                 'blazing through the glass like a treasure in a movie, sea foam swirling at his knees, a faded 1980s-style classroom photo fantasy '
+                 'reflected in the glass of teenagers in big hair and neon windbreakers tossing bottles off a boat, cinematic '
+                 'news-photo-meets-movie-still look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A sealed glass bottle tossed into the ocean in 1989 by students at the Palm Beach Marine Institute, an alternative school for teens, has '
+          'turned up on a remote Bahamas beach, FOX 35 Orlando reports. Beachcomber Clint Buffington found it and posted it online, which led the '
+          'instructor who signed the note to reach out. The nonprofit AMIkids is now asking the former students to come forward.',
+ 'body': ['Some Florida school projects take a weekend. Some take a trifold poster board and one panicked trip to Publix for glue sticks. This one '
+          'took 37 years, a trip across open ocean and one very patient glass bottle.',
+          'A sealed bottle that Florida teens tossed into the sea in 1989 has washed up on a remote island in the Bahamas, FOX 35 Orlando reports. '
+          'Inside was a note from students at the Palm Beach Marine Institute, an alternative school for teens ages 14 to 18. The Tampa-based '
+          'nonprofit behind the school, AMIkids, is now trying to find out who wrote it.',
+          '## The note',
+          'The bottle was found by musician and beachcomber Clint Buffington, according to the station. The 1989 note asked whoever found it to help '
+          'with a class experiment on ocean currents.',
+          '"Please help, we are doing a science project on the current," it reads, according to FOX 35. The students asked the finder to take one of '
+          'the mailing-address stickers, send back a letter with the date and place the bottle was found, and then kindly return the bottle to the '
+          'ocean.',
+          'Buffington did not throw it back. He posted it on Instagram instead, the station reports. Respectfully, the class of 1989 did not '
+          'anticipate Instagram. Most of them did not anticipate cordless phones.',
+          '## The teacher turns up',
+          'At first AMIkids had not tracked down the instructor who signed the note, marine instructor Pablo Carvallo, FOX 35 reports. Then the post '
+          'kept getting shared until it reached him, Buffington said, and Carvallo reached out.',
+          'A July 21, 1989, Palm Beach Post article, cited by the station, says Carvallo won an Outstanding Instructor Award for his work at the '
+          'North Palm Beach institute and noted his 1,500-gallon classroom aquarium. Most of us had a class hamster. These kids had a small sea.',
+          '## Who sent it?',
+          'AMIkids still has not identified the students who wrote the note, and officials do not know how many bottles the class released, the '
+          'station reports. So somewhere out there, there may be more 1989 science projects still bobbing toward a beach, waiting for their grade.',
+          'The program dates back to 1969, when Fort Lauderdale Juvenile Court Judge Frank Orlando and Bob Rosof of the Florida Atlantic Ocean '
+          'Science Institute started letting teens work aboard a marine research vessel as an alternative to juvenile detention. It grew into '
+          'Associated Marine Institutes and later AMIkids, which says it has worked with more than 172,000 young people. AMIkids CEO Mike Thornton '
+          'told the station he would like to ask the former students how many bottles they put out and what they were thinking.',
+          '## What happens next',
+          'AMIkids is asking former Palm Beach Marine Institute students, staff, instructors and families from the late 1980s and early 1990s to '
+          'come forward with memories, photos or information about the project. The nonprofit can be reached at 813-887-3300, through its website or '
+          'on Facebook, according to FOX 35.',
+          'So if you were a teenager in North Palm Beach in 1989 and you once stuffed a note into a bottle for extra credit: your results are in. '
+          'The current says the Bahamas. Took its time, but it showed its work.'],
+ 'sources': [('FOX 35 Orlando', 'https://www.fox35orlando.com/news/florida-message-bottle-1989-amikids-science-project-found-bahamas')],
+ 'source_name': 'FOX 35 Orlando',
+ 'source_url': 'https://www.fox35orlando.com/news/florida-message-bottle-1989-amikids-science-project-found-bahamas'},
+{'slug': 'universal-orlando-patent-fire-shooting-drones-flame-effect-system',
+ 'title': 'Universal Orlando Just Got a Patent for Fire-Shooting Drones. Somebody Already Mentioned Dragons',
+ 'dek': 'The "Flame Effect System" packs a drone with powdered fuel and a liquid to set it off. The rest of us will be over by the churro cart.',
+ 'category': 'Wild Florida',
+ 'location': 'Orlando, Orange County',
+ 'date': '2026-12-26',
+ 'emoji': '🔥',
+ 'color': '#9a3412',
+ 'image_prompt': 'Photorealistic, over-the-top night scene above a glowing Florida theme park lagoon: a swarm of sleek black drones flying in '
+                 'formation and blasting huge orange fireballs into the purple sky, one drone shaped like a sleek winged dragon silhouette, the fire '
+                 'reflected in the calm water below, a crowd of fictional tourists in ponchos and sun hats watching from a far shore with jaws '
+                 'dropped and phones raised, palm trees outlined in firelight, cinematic long-exposure movie-still look, invented fictional people '
+                 'only, no logos, no readable text, no brand characters',
+ 'quick': 'Universal Orlando Resort has been granted a U.S. patent for a "Flame Effect System": drones carrying tanks of powdered fuel and a liquid '
+          'that disperses and ignites it, FOX 35 Orlando reports. A former Disney Imagineering executive says he is excited about it, and a theme '
+          'park expert says the application was filed in late 2024. A patent does not mean fire-shooting drones are coming soon, or at all.',
+ 'body': ['Florida has seen fire in the sky before. Rocket launches. Fourth of July. That one neighbor and his "professional grade" mortars. Now '
+          'Universal Orlando would like to add a new item to the list: flying robots that breathe fire on purpose.',
+          'Universal Orlando Resort has obtained a U.S. patent for a technology called the "Flame Effect System," FOX 35 Orlando reports. The filing '
+          'describes drones equipped with tanks holding powdered fuel and a liquid designed to disperse that fuel and ignite it. In plain Florida '
+          'English, it is a drone with a dragon problem, and the problem is the point.',
+          '## What the patent describes',
+          'Drones are already a regular part of theme park shows, the station notes, usually lighting up the sky in neat, polite formations. This '
+          'patent describes something louder. The drone carries its own fuel, sprays it as a fine mist and lights it up mid-air.',
+          'Loyal Pyczynski, a business consultant and former Disney Imagineering executive, told FOX 35 the effect relies on a type of fuel that is '
+          'already common in theme park productions. A fine mist ignites quickly and burns off without leaving much residue, he said. So the '
+          'fireball vanishes. Your sunburn, sadly, does not.',
+          'Pyczynski said he has spent a lot of time working with drones for themed entertainment and is "really bullish and excited about what '
+          'Universal is patenting here."',
+          '## Yes, dragons came up',
+          'Asked how the tech could be used, Pyczynski pointed to Toothless and the other dragons from "How to Train Your Dragon" flying around the '
+          'park, along with characters and experiences inspired by "Harry Potter." Somewhere in Central Florida a child just asked for a pet dragon '
+          'for next Christmas, and a parent is now legally obligated to blame Universal.',
+          'Theme park expert Len Testa of The Unofficial Guides told the station the patent application was submitted in late 2024, before Epic '
+          'Universe opened. Which means somebody at Universal was dreaming about flaming drones while the rest of us were still arguing about '
+          'parking fees.',
+          '## The fine print',
+          'Safety would be a major concern, the station reports. Testa said drone flight paths would need to steer clear of crowds, possibly flying '
+          'over backstage areas or large bodies of water instead. In a state built on lakes, retention ponds and canals, that is at least one '
+          'requirement Florida can meet without breaking a sweat.',
+          'And a granted patent is not a ride announcement. The U.S. Patent and Trademark Office signed off on the idea, but that does not mean '
+          'Universal is ready to use it. Like most patents, the concept could take years to show up in a park, or it may never show up at all.',
+          '## What happens next',
+          'For now, the fire-shooting drone lives on paper, inside a federal filing, which is the safest place for a fire-shooting drone to live. If '
+          'it ever takes off, Florida will finally have a sky that is as hot as the parking lot.'],
+ 'sources': [('FOX 35 Orlando',
+              'https://www.fox35orlando.com/news/fire-shooting-drone-universal-orlando-patent-explores-new-tech-future-theme-park-attractions')],
+ 'source_name': 'FOX 35 Orlando',
+ 'source_url': 'https://www.fox35orlando.com/news/fire-shooting-drone-universal-orlando-patent-explores-new-tech-future-theme-park-attractions'},
+{'slug': 'arizona-motorcycle-test-ride-100-mph-nevada-thermal-camera-desert',
+ 'title': "Arizona Motorcycle 'Buyer' Turns a Test Ride Into a 100-MPH Run to Nevada. A News Crew's Thermal Camera Found Him in the Desert",
+ 'dek': 'Police say the Christmas Eve "test ride" crossed a state line, ended at a high school and finished with a heat signature in the dark.',
+ 'category': 'Across America',
+ 'state': 'Arizona',
+ 'location': 'Bullhead City, Arizona',
+ 'date': '2026-12-26',
+ 'emoji': '🏍️',
+ 'color': '#7c2d12',
+ 'image_prompt': 'Photorealistic, over-the-top night scene in the open Nevada desert: a ghostly white-hot human silhouette crouched behind a '
+                 'creosote bush as seen through a thermal camera screen, glowing orange and purple heat colors, in the foreground a fictional news '
+                 'cameraman on a pickup truck bed aiming a big thermal camera rig, red and blue police lights flashing on the distant highway, a '
+                 'crashed motorcycle on its side in the background under a starry sky, cinematic movie-still look, invented fictional people only, '
+                 'no logos, no readable text',
+ 'quick': 'A man meeting a seller in Bullhead City, Arizona, around 7 p.m. on Christmas Eve took off on the motorcycle instead of buying it, police '
+          'dispatch records show, according to FOX 10 Phoenix. The chase topped 100 mph, crossed the Colorado River into Nevada and ended when the '
+          "bike crashed at Laughlin High School and a news crew's thermal camera spotted him hiding in the desert. Police have not released his name "
+          'or charges.',
+ 'body': ['Every motorcycle seller knows the moment. The buyer swings a leg over, revs it once, says "mind if I take it around the block?" And every '
+          'seller quietly prays the block is not in another state.',
+          'In Bullhead City, Arizona, on Christmas Eve, police say the block was in Nevada.',
+          '## The test ride',
+          'Around 7 p.m. on Dec. 24, a man met with someone interested in buying his motorcycle, FOX 10 Phoenix reports, citing police dispatch '
+          'records. Instead of closing the deal, the prospective buyer took off on the bike. The owner gave chase, which is the most relatable part '
+          'of this story.',
+          'The pursuit topped 100 mph, according to the station. The rider crossed the Laughlin-Bullhead City Bridge over the Colorado River into '
+          'Nevada and headed north on Needles Highway. Somewhere in there, the "test" part of the test ride was officially over.',
+          '## The landing',
+          'Nearly an hour after the bike disappeared, the suspect crashed it at Laughlin High School, FOX 10 reports. Then he did what so many '
+          'people do when a plan goes badly: he got off and ran. East. On foot. Into the dark, open desert.',
+          'Here is the thing about the desert at night, though. It is very dark. And very cold. And a warm human being stands out like a space '
+          'heater in a freezer if anyone is looking with the right gear.',
+          '## The thermal camera',
+          'Someone was. Code3News, a local news crew, deployed its NightRide 360 Plus thermal imaging system to scan the terrain, the station '
+          "reports. The camera picked up the man's heat signature, and the crew relayed his location to officers on the ground.",
+          'Officers from the Las Vegas Metropolitan Police Department and the Bullhead City Police Department moved in and arrested him near Nevada '
+          'State Route 163, according to FOX 10. A news crew helping police find a guy hiding behind desert scrub on Christmas Eve is a holiday '
+          'special nobody pitched, and yet here we are.',
+          '## What happens next',
+          "Police have not released the suspect's name or said what charges he faces, the station reports. Like anyone accused of a crime, he is "
+          'presumed innocent until proven guilty.',
+          "As for the rest of us: if you are selling a motorcycle this holiday season, keep the buyer's ID, keep your keys and keep the test ride "
+          'inside one time zone. Florida has been doing weird motorcycle chases for years. Arizona, welcome to the club. Please bring the bike '
+          'back.'],
+ 'sources': [('FOX 10 Phoenix',
+              'https://www.fox10phoenix.com/news/arizona-motorcycle-thief-flees-100-mph-christmas-eve-before-thermal-tech-spots-him-nevada-desert-cops'),
+             ('Hoodline', 'https://hoodline.com/2026/12/bullhead-city-motorcycle-theft-sparks-100-mph-chase-into-nevada-desert/')],
+ 'source_name': 'FOX 10 Phoenix',
+ 'source_url': 'https://www.fox10phoenix.com/news/arizona-motorcycle-thief-flees-100-mph-christmas-eve-before-thermal-tech-spots-him-nevada-desert-cops'},
 {'slug': 'bam-margera-ocala-circle-k-felony-dui-hulk-hogan-attorney',
  'title': "Jackass Star Bam Margera Found Passed Out in a Hummer at an Ocala Circle K. He Told Police Hulk Hogan's Lawyer Is His Lawyer",
  'dek': 'Police say there were Buzzballs, a bottle of rum and a bumper resting on a bollard. The breath tests came back at more than twice the '
