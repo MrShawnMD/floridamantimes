@@ -7,6 +7,46 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-22',
+ 'place': 'Ocala',
+ 'county': 'Marion',
+ 'emoji': '🛹',
+ 'headline': "Found passed out in a Hummer at a Circle K, he told police Hulk Hogan's attorney was his attorney. The breath tests disagreed.",
+ 'blurb': "Ocala police say 'Jackass' star Bam Margera was found asleep in the driver's seat with the keys beside him, refused field sobriety "
+          'exercises, then blew .184 and .172 at the jail. He is presumed innocent.',
+ 'charge': 'DUI, third or subsequent offense (felony)',
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/bam-margera-arrested-ocala-police-charge-actor-felony-dui',
+ 'story': 'bam-margera-ocala-circle-k-felony-dui-hulk-hogan-attorney'},
+{'date': '2026-12-15',
+ 'place': 'Miami-Dade',
+ 'county': 'Miami-Dade',
+ 'emoji': '🎧',
+ 'headline': 'She finished the driver license exam in 17 minutes. The manager noticed the earpiece, the cord and the strange shirt button.',
+ 'blurb': 'Miami-Dade deputies say a 32-year-old woman taking the written test at a state driver license office had an earpiece and a recording '
+          'device; the office manager flagged her before she could celebrate. She is presumed innocent.',
+ 'charge': 'Cheating; unlawful use of a communications device',
+ 'source_name': 'NBC 6 Miami',
+ 'source_url': 'https://www.nbcmiami.com/news/local/miami-dade-woman-arrested-after-allegedly-cheating-on-drivers-license-exam/3901455/',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a fluorescent-lit Florida DMV testing room: a fictional woman at a computer kiosk wearing an '
+                 'oversized blazer with one comically large glowing button camera, a thin black wire running from her ear down her neck, a fictional '
+                 'office manager peering over a cubicle wall with narrowed eyes and a magnifying glass, rows of bored test takers behind them, '
+                 'cinematic movie-still look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-11',
+ 'place': 'Daytona Beach',
+ 'county': 'Volusia',
+ 'emoji': '📦',
+ 'headline': 'Out delivering Amazon packages at 1:30 a.m., she was reported swerving and running red lights. Police say the packages had to be '
+             'redelivered.',
+ 'blurb': 'Daytona Beach police say a 47-year-old delivery driver failed field sobriety tests and officers found a blue straw with white residue; '
+          'packages meant for Geneva and Mims went back to Amazon. She is presumed innocent.',
+ 'charge': 'DUI; possession of cocaine; possession of drug paraphernalia',
+ 'source_name': 'FOX 35 Orlando',
+ 'source_url': 'https://www.fox35orlando.com/news/amazon-delivery-driver-arrested-dui-cocaine-charges-daytona-beach',
+ 'image_prompt': 'Photorealistic, over-the-top late-night traffic stop on a palm-lined Daytona Beach street: a small hatchback stuffed to the '
+                 'ceiling with brown cardboard delivery boxes, a few tumbling out the open hatch onto the road, a fictional woman in a reflective '
+                 'vest standing beside it doing a wobbly heel-to-toe walk, a fictional officer watching with a flashlight, red and blue lights '
+                 'washing over everything, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-24',
  'place': 'Fort Pierce',
  'county': 'St. Lucie',

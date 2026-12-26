@@ -12,6 +12,159 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'bam-margera-ocala-circle-k-felony-dui-hulk-hogan-attorney',
+ 'title': "Jackass Star Bam Margera Found Passed Out in a Hummer at an Ocala Circle K. He Told Police Hulk Hogan's Lawyer Is His Lawyer",
+ 'dek': 'Police say there were Buzzballs, a bottle of rum and a bumper resting on a bollard. The breath tests came back at more than twice the '
+        'limit.',
+ 'category': 'Florida Man',
+ 'location': 'Ocala, Marion County',
+ 'date': '2026-12-26',
+ 'emoji': '🛹',
+ 'color': '#111827',
+ 'image_prompt': 'Photorealistic, over-the-top midday scene in a sunny Florida gas station parking lot: a big black boxy SUV covered in skateboard '
+                 'stickers parked crooked with its front bumper kissing a yellow parking bollard, a fictional tattooed man in his 40s dressed all in '
+                 'black sitting slumped on the curb in the grass wearing dark sunglasses, two small round canned cocktails rolling at his feet, two '
+                 'fictional police officers standing over him with clipboards and patient expressions, palm trees and a bright blue sky, harsh noon '
+                 'light, phone-snapshot news-photo look, invented fictional people only, no logos, no readable text, no brand names',
+ 'quick': "Ocala police say they found 'Jackass' star Bam Margera passed out in the driver's seat of a black Hummer at a Circle K on West State Road "
+          '40 around 1:36 p.m. on Dec. 22, keys on the seat, after a caller reported an impaired man arguing with people. Police say he refused '
+          "field sobriety exercises, telling officers Hulk Hogan's attorney was his attorney, then blew .184 and .172 at the jail. He is charged "
+          'with felony DUI because of three prior DUI convictions; bond was set at $2,500.',
+ 'body': ['Some celebrities make a quiet entrance in Florida. A villa in Palm Beach, a table at a steakhouse, sunglasses indoors. Bam Margera made '
+          "his entrance at a Circle K in Ocala, in the driver's seat, with his mouth open.",
+          'That is according to the Ocala Police Department, which says the former "Jackass" star was arrested Tuesday afternoon, Dec. 22, on a '
+          'felony DUI charge after officers found him passed out in a black Hummer with Pennsylvania plates. It was 1:36 p.m. On a weekday. At a gas '
+          'station. The man was famous for skateboard stunts and somehow this was still the riskiest move of the week.',
+          '## The call',
+          'It started with a 911 caller, police say, who reported a man in his 40s, dressed all in black, sitting on the sidewalk at the Circle K at '
+          'West State Road 40 and SW 60th Avenue. The caller said he appeared visibly impaired and was arguing with people after arriving in a black '
+          'SUV covered in skateboard stickers. In Marion County that is a short list of suspects.',
+          "The first officer to arrive found Margera in the Hummer's driver's seat, head tilted back, mouth open, according to the report. The keys "
+          'were sitting on the seat next to him. Police say there was one empty and one half-full can of Buzzball cocktails, which he allegedly '
+          'admitted buying and drinking.',
+          'A second officer found him a bit later sitting in the grass, slurring his words, swaying and smelling strongly of alcohol, police said. A '
+          'store employee told officers he had seemed heavily impaired and needed help using the self-checkout. Nothing humbles a man like the '
+          'self-checkout. Unexpected item in the bagging area: you.',
+          '## The legal strategy',
+          "Here is where it gets very Florida. When officers asked about field sobriety exercises, police say Margera told them Hulk Hogan's "
+          'attorney was his attorney and that he did not have to do anything. CBS12 noted the claim invoked the late wrestling star. The officer '
+          'agreed that nobody could force him to do the exercises, which is true, and which is also not the same thing as winning.',
+          'He agreed to an eye check at first, police say, then changed his mind once they reached the parking lot. After the arrest, officers '
+          "noticed two more details: the Hummer's front bumper was resting against a parking bollard, and there was an open bottle of Bacardi Black "
+          'rum between the front seats, according to FOX 13.',
+          '## The numbers',
+          "At the Marion County Jail, Margera blew .184 and .172 on the breath test, police said. Florida's legal limit is .08, so this was not a "
+          'close call. It was more of a double.',
+          'Because records show three prior DUI convictions, he was charged with one felony count of DUI as a third or subsequent offense. Bond was '
+          'set at $2,500. The reports did not list a court date.',
+          '## What happens next',
+          'The case now heads into the Marion County court system, where the charge is a felony rather than the misdemeanor most first-time DUI '
+          "cases bring. Nothing in the reports suggests Hulk Hogan's attorney has entered an appearance.",
+          'Bam Margera, like everyone charged with a crime, is presumed innocent until proven guilty. But if you are going to pick a Florida gas '
+          'station to nap in, maybe pick the passenger seat. Or, better yet, the couch.'],
+ 'sources': [('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/bam-margera-arrested-ocala-police-charge-actor-felony-dui'),
+             ('CBS12 News', 'https://cbs12.com/news/crime/jackass-star-bam-margera-arrested-for-dui-after-being-found-passed-out-in-florida')],
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/bam-margera-arrested-ocala-police-charge-actor-felony-dui'},
+{'slug': 'throwback-booty-patrol-truck-desoto-county-border-patrol-lookalike',
+ 'title': "Throwback: The Florida 'Booty Patrol' Truck That Looked Just Enough Like Border Patrol to Get Its Driver Charged",
+ 'dek': 'Throwback: A white Silverado, red and blue lights, a green stripe and one very important letter swap. DeSoto County was not amused.',
+ 'category': 'Florida Man',
+ 'location': 'Arcadia, DeSoto County',
+ 'date': '2026-12-26',
+ 'emoji': '🚨',
+ 'color': '#166534',
+ 'image_prompt': 'Photorealistic, over-the-top night scene in a rural Florida arena parking lot: a white pickup truck with a diagonal green stripe '
+                 'down the cab, styled like a government patrol vehicle, flashing cartoonishly bright red and blue lights in the grille, a fictional '
+                 'teenage driver grinning behind the wheel, a fictional deputy in a tan uniform approaching with a flashlight and a deeply '
+                 'unimpressed expression, cowboy hats and cattle pens blurred in the background, cinematic dashcam-meets-movie-still look, invented '
+                 'fictional people only, no logos, no readable text, no lettering on the truck',
+ 'quick': "Throwback: On Oct. 29, 2023, DeSoto County deputies stopped a white Chevrolet Silverado with red and blue lights and 'BOOTY PATROL' "
+          'decals that they said mimicked a U.S. Border Patrol vehicle, after it flashed its lights at the Mosaic Arena parking lot and sped off. '
+          'The 18-year-old Bradenton driver paid a $113 lights ticket, then got a criminal summons that November on two misdemeanors: unlawful use '
+          'of a police badge and unlawful use of blue lights. He pleaded not guilty in January 2024 and asked for a jury trial.',
+ 'body': ['Some people put a "Baby on Board" sticker on the back window. In 2023, one young Floridian went a different direction. He made a truck '
+          'that, from 50 feet away and squinting, looked like the federal government.',
+          "This is a throwback: the stop happened on Oct. 29, 2023, in DeSoto County. According to FOX 13 and FOX 35, the DeSoto County Sheriff's "
+          'Office had already posted photos of the truck on Facebook that October, warning it was impersonating law enforcement. Its offense was '
+          'mostly a matter of spelling. Where a real vehicle would say "Border Patrol," this one said "BOOTY PATROL."',
+          '## The truck',
+          'It was a white Chevrolet Silverado with "Booty Patrol" decals on the back and side panels, a diagonal green stripe down the side of the '
+          'cab, and red and blue lights, NBC News reported. Deputies later said the decals were placed in the same spots as on a U.S. Customs and '
+          'Border Protection vehicle. It was a costume, basically. A Halloween costume for a pickup, worn year-round.',
+          "The sheriff's office said the truck had been spotted in several counties. Nothing travels faster in rural Florida than a rumor and a "
+          'lifted truck.',
+          '## The night it all came together',
+          'On Oct. 29, according to the reports, deputies at the Mosaic Arena parking lot saw the truck with its red and blue lights flashing. When '
+          'they walked toward it, the lights went off and the truck left at high speed, which is the universal sign language for "yes, it was me."',
+          'A deputy stopped the truck on Gibson Street. The driver, an 18-year-old from Bradenton, said the lights were legal where he was from, FOX '
+          '13 reported. He got a $113 traffic citation for the lights, which he paid.',
+          '## The sequel',
+          'That could have been the end. But the next day, the deputy reviewed footage, lined the truck up against a real Border Patrol vehicle and '
+          "found the decals in matching places, according to the report. He also found the driver's social media, where deputies say he used the "
+          'truck for publicity with hashtags about immigration and described the truck as "illegal." Pro tip: if your truck has its own hashtag and '
+          'a confession in the caption, the detective work does itself.',
+          'On Nov. 21, 2023, a criminal summons was filed in DeSoto County in place of an arrest. The charges, both first-degree misdemeanors, were '
+          'unlawful use of a police badge and unlawful use of blue lights. On Jan. 10, 2024, he pleaded not guilty and demanded a jury trial, FOX 13 '
+          'reported. The coverage we found did not report how the case ended.',
+          '## Why it still matters',
+          'Florida law is serious about red and blue lights, because drivers are supposed to pull over for them. A fake patrol truck is not a joke '
+          'to the person who stops on a dark road for it. The sheriff\'s office even asked anyone pulled over by the "Booty Patrol" to call them.',
+          'The driver was presumed innocent of the criminal charges. And somewhere in DeSoto County, there is still a deputy who can say, with a '
+          'straight face, that he once pulled over the Booty Patrol.'],
+ 'sources': [('FOX 13 Tampa Bay',
+              'https://www.fox13news.com/news/florida-man-behind-viral-booty-patrol-truck-hit-with-criminal-charges-records-show'),
+             ('NBC News', 'https://www.nbcnews.com/news/amp/rcna123262'),
+             ('FOX 35 Orlando', 'https://www.fox35orlando.com/news/florida-man-2023')],
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/florida-man-behind-viral-booty-patrol-truck-hit-with-criminal-charges-records-show'},
+{'slug': 'tuscaloosa-man-roof-leaf-blower-screaming-chainsaw-reports-okc-airport-penguin',
+ 'title': 'Alabama Man on His Roof With a Leaf Blower Sparks Reports of Screaming and a Chainsaw. Meanwhile, Oklahoma City Lost an Airport Penguin',
+ 'dek': 'Tuscaloosa police brought drones. Oklahoma City police brought a camera snapshot. Nobody brought the penguin back.',
+ 'category': 'Across America',
+ 'state': 'Alabama',
+ 'location': 'Tuscaloosa, Alabama',
+ 'date': '2026-12-26',
+ 'emoji': '🍂',
+ 'color': '#9a3412',
+ 'image_prompt': 'Photorealistic, over-the-top night scene in a quiet Alabama apartment neighborhood: a fictional man standing on a sloped shingled '
+                 'roof in a bathrobe, yelling joyfully while blasting a leaf blower into a swirling tornado of leaves lit by a single porch light, a '
+                 'small police drone hovering in front of him with a bright searchlight, two fictional officers on the lawn below looking up with '
+                 'flashlights and baffled faces, neighbors peeking through blinds, cinematic movie-still look, invented fictional people only, no '
+                 'logos, no readable text',
+ 'quick': 'Tuscaloosa police say they got multiple reports starting at 9:03 p.m. on Dec. 21 of screaming and a chainsaw-like noise near Ridge View '
+          'Apartments. Officers searched on foot and with drones and traced it to a 49th Street East resident on his roof, running a leaf blower and '
+          'yelling; no one was hurt and there was no sign of a violent crime. In Oklahoma City, police are looking for a man caught on camera '
+          'stealing a stuffed penguin from Will Rogers International Airport.',
+ 'body': ['There are two kinds of people in America. People who do yard work at 2 p.m. on a Saturday, and one man in Tuscaloosa who does it on a '
+          'roof, at night, while yelling.',
+          'Police say they started getting calls at 9:03 p.m. Monday, Dec. 21, from people near Ridge View Apartments reporting screaming and '
+          'something that sounded like a chainsaw, Patch reported. Put those two sounds together after dark and every horror movie you have ever '
+          'seen starts playing in your head.',
+          '## The search',
+          'The Tuscaloosa Police Department did not take it lightly. Officers searched the area on foot and with drones, according to Patch. So '
+          'picture it: a high-tech aerial sweep of a residential neighborhood, thermal cameras, flashlights, the full procedural drama.',
+          'And then they found him. A resident on 49th Street East, up on his roof, running a leaf blower and yelling.',
+          '## The verdict',
+          'Nobody was hurt, police said, and officers found no evidence of a violent crime. The report did not say what he was yelling, or what '
+          'exactly needed blowing off a roof at 9 p.m. in the dead of December. Some mysteries are bigger than law enforcement.',
+          'There was no word of any arrest. Is it illegal to be enthusiastic about gutters? Apparently not in Tuscaloosa. Loud? Absolutely. '
+          'Criminal? The police said no.',
+          '## Meanwhile, in Oklahoma',
+          'Halfway across the country, Oklahoma City police are dealing with a different kind of holiday caper. KFOR reported Dec. 23 that police '
+          'are searching for a man caught on camera stealing a stuffed penguin from Will Rogers International Airport.',
+          'A police report has been filed. The airport, KFOR reported, says it just wants its penguin back. That is the whole demand. No ransom, no '
+          'hard feelings, just the penguin. The report did not say how big the penguin is or where in the terminal it lived, which only makes it '
+          'more tragic. Somewhere out there a penguin is missing its flight.',
+          'Anyone who recognizes the man is asked to contact Oklahoma City police. No arrest has been reported, so whoever has the penguin is, for '
+          'now, only a person of considerable interest, and presumed innocent like anyone else.',
+          '## The lesson',
+          "Florida has spent years carrying the weight of the nation's weirdest nights. This week, Alabama and Oklahoma picked up a shift. A man, a "
+          'roof, a leaf blower and a stolen airport penguin. Florida is proud of you, America. Now please put the penguin back.'],
+ 'sources': [('Patch Tuscaloosa', 'https://patch.com/alabama/tuscaloosa/tpd-reports-screaming-chainsaw-traced-man-using-leaf-blower-roof'),
+             ('KFOR via Yahoo News', 'https://www.yahoo.com/news/articles/police-search-suspect-stole-stuffed-001119746.html')],
+ 'source_name': 'Patch Tuscaloosa',
+ 'source_url': 'https://patch.com/alabama/tuscaloosa/tpd-reports-screaming-chainsaw-traced-man-using-leaf-blower-roof'},
 {'slug': 'palm-city-nut-haus-nearly-4000-nutcrackers-christmas-year-round',
  'title': 'Florida Family Has Nearly 4,000 Nutcrackers, So Christmas Simply Never Leaves Their Palm City House',
  'dek': 'It started with two 6-foot soldiers from Costco in 1998. Now two whole bedrooms belong to the nutcrackers.',
