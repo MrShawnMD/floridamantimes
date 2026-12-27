@@ -12,6 +12,54 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'missouri-man-golf-club-merry-christmas-st-louis-charged',
+ 'title': "Missouri Man Accused of Answering 'Merry Christmas' With a Golf Club",
+ 'dek': 'Court documents say the season’s greeting was the whole reason. A bystander who stepped in got punched for his trouble.',
+ 'category': 'Across America',
+ 'state': 'Missouri',
+ 'location': 'St. Louis, Missouri',
+ 'date': '2026-12-27',
+ 'emoji': '🏌️',
+ 'color': '#14532d',
+ 'image_prompt': 'Photorealistic, over-the-top city sidewalk scene in St. Louis on a gray Christmas Day: a grumpy fictional man in a '
+                 'winter coat and knit cap raising a golf club like a sword in a dramatic standoff, facing a startled fictional person in '
+                 'a Santa hat and an ugly Christmas sweater who has clearly just said something cheerful, a second fictional bystander '
+                 'rushing in with arms out to break it up, wreaths on brick storefronts, light snow and tangled holiday lights overhead, '
+                 'cinematic news-photo look with dramatic lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'A St. Louis man is accused of approaching someone with a golf club in a threatening way on Friday, Christmas Day, then hitting '
+          'a second person who tried to intervene several times with his hands, according to court documents. After being read his rights, '
+          'he said the fight started because the first person wished him a Merry Christmas, the documents say. He is charged with unlawful '
+          'use of a weapon and two counts of fourth-degree assault and is being held without bond.',
+ 'body': ['Every family has one relative who gets a little prickly around the holidays. Most of them express it by sighing loudly at the '
+          'dinner table. Police in St. Louis say one man went a different direction: he brought a golf club.',
+          'According to court documents, the trouble started with two words most people hear a hundred times in late December. Somebody '
+          'wished him a Merry Christmas. He did not, it appears, wish them one back.',
+          '## Fore!',
+          'Court documents say the man approached a person with a golf club in a threatening manner on Friday. That Friday, for the '
+          'record, was Christmas Day. A physical altercation followed, the documents say.',
+          'Then a second person tried to step in and calm things down. That is the universal role of the cousin who says "OK, OK, let’s '
+          'everybody take a breath." According to the documents, the man hit that second person in the face several times with his hands.',
+          'The reports do not say whether the golf club ever made contact with anyone, or how badly anyone was hurt, so we will leave the '
+          'swing analysis to the professionals.',
+          '## The explanation',
+          'Here is the part that got this story passed around the internet. After police read him his rights, the man said he got into the '
+          'altercation because the first person wished him a Merry Christmas, according to the court documents.',
+          'There are plenty of ways to decline holiday cheer. You can say "you too." You can say "happy holidays." You can nod and keep '
+          'walking, which is how most adults handle carolers. Experts agree: a nine-iron is not on the list.',
+          '## What he is facing',
+          'He is charged with one count of unlawful use of a weapon and two counts of fourth-degree assault, and he is being held without '
+          'bond, according to the reports. In Missouri, exhibiting a weapon in an angry or threatening manner falls under the state’s '
+          'unlawful use of a weapon law, which is a felony, while fourth-degree assault is generally a misdemeanor.',
+          'Down here in Florida, where a golf club is mostly used for golf and the occasional iguana standoff, we salute St. Louis for '
+          'briefly taking the "only in Florida" crown for Christmas weekend.',
+          'He is presumed innocent until proven guilty in court. And if you are still saying Merry Christmas this week, maybe keep an eye '
+          'on what the other person is holding.'],
+ 'sources': [('WWSB / Gray News',
+              'https://www.mysuncoast.com/2026/12/26/documents-man-threatens-person-with-golf-club-after-being-wished-merry-christmas/'),
+             ('Local 12 WKRC',
+              'https://local12.com/news/nation-world/man-accused-of-threatening-person-with-golf-club-after-being-wished-a-merry-christmas')],
+ 'source_name': 'WWSB / Gray News',
+ 'source_url': 'https://www.mysuncoast.com/2026/12/26/documents-man-threatens-person-with-golf-club-after-being-wished-merry-christmas/'},
 {'slug': 'palm-coast-porch-pirate-empty-box-swap-probation-officer-identifies',
  'title': 'Florida Woman Accused of Swapping a Porch Package for an Empty Box. Her Own Probation Officer Picked Her Out of the Video',
  'dek': 'Deputies say the decoy box was itself stolen from a house down the street. The getaway Camry was missing a hubcap.',
@@ -110,6 +158,59 @@ STORIES = [
               'https://cbs12.com/news/nation-world/florida-man-sprays-chemicals-on-friends-pet-bird-tries-to-to-set-it-on-fire-authorities-aggravated-animal-cruelty-cockatoo-veterinary-clinic-treatment-recovery-burn-marks-feathers-bit-bite-taunt-investigation-lee-county-sheriffs-office-true-crime')],
  'source_name': 'FOX (KTVU)',
  'source_url': 'https://www.ktvu.com/news/florida-man-arrested-accused-setting-fire-friends-cockatoo-after-being-bitten'},
+{'slug': 'throwback-lakeland-man-2-mph-chase-stolen-walmart-scooter',
+ 'title': 'Throwback: Florida Man Led Deputies on a 2 MPH Chase on a Stolen Walmart Scooter',
+ 'dek': 'Throwback: the getaway vehicle was marked "In-Store Use Only," and it was worth about eight times the loot.',
+ 'category': 'Florida Man',
+ 'location': 'Lakeland, Polk County',
+ 'date': '2026-12-27',
+ 'emoji': '🛒',
+ 'color': '#1d4ed8',
+ 'image_prompt': 'Photorealistic, over-the-top midday scene on a busy four-lane Florida highway in Lakeland: a fictional man in a tank top '
+                 'and flip-flops riding a big blue store-style electric mobility shopping cart scooter down the shoulder at a crawl, its '
+                 'basket overflowing with jewelry boxes and handheld video game packages, two sheriff patrol SUVs with lights flashing '
+                 'creeping along right behind him at walking pace, a deputy simply jogging alongside, a donut shop and palm trees in the '
+                 'background, blazing Florida sun, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Throwback: On July 17, 2024, a 911 caller reported a suspicious person riding an electric shopping cart along U.S. 98 North in '
+          'Lakeland. Polk County deputies say a 35-year-old man had left a nearby Walmart with about $167 in jewelry and handheld game '
+          'systems plus the store’s roughly $1,300 scooter, and they caught up with him nearly a mile away, outside a Dunkin’, after he '
+          'hit about 2 mph. He was charged with grand theft, felony petit theft and unlawful possession of a shopping cart.',
+ 'body': ['Throwback time. On July 17, 2024, around noon, Polk County deputies took part in what may be the slowest pursuit in Florida '
+          'history. The suspect vehicle had a basket. It also had a sticker that said "In-Store Use Only."',
+          'Somewhere in Lakeland, a man had looked at the electric scooters Walmart keeps by the front door and thought: that is my ride '
+          'out of here. Florida has given the world a lot of getaway cars. This one topped out at about 2 mph.',
+          '## The call',
+          'It started with a 911 caller reporting a "suspicious person" riding an electronic shopping cart along U.S. 98 North, the '
+          'sheriff’s office said, according to the Charlotte Observer. On a Florida highway, that is a sentence that makes you sit up, '
+          'even by our standards.',
+          'Deputies say the 35-year-old man had walked out of a nearby Walmart without paying for several items, including jewelry and '
+          'handheld game systems worth about $167, and took one of the store’s electric scooters with him, FOX 35 Orlando reported.',
+          '## The "chase"',
+          'Deputies pursued him, which mostly meant keeping pace. The sheriff’s office said he hit speeds of about 2 mph before deputies '
+          'caught up, according to FOX 35. The agency summed it up as not exactly a high-speed chase.',
+          'For reference, 2 mph is slower than a brisk walk to the Publix deli counter when they call your number. It is slower than a '
+          'senior golf cart parade in The Villages. A determined toddler could have made the arrest.',
+          'He made it nearly a mile from the store before the ride ended in front of a Dunkin’ on U.S. 98, deputies said. Somehow that is '
+          'the most Florida finish line imaginable.',
+          '## The math problem',
+          'Here is the part that turned a petty shoplifting case into a felony. The scooter itself was worth about $1,325, according to '
+          'the affidavit cited by FOX 35, roughly eight times the value of the items in the basket. The getaway vehicle was the most '
+          'expensive thing he took.',
+          'He was charged with grand theft, felony petit theft and unlawful possession of a shopping cart, deputies said. The petit theft '
+          'charge was bumped to a felony because of prior theft convictions. In Florida, grand theft of property worth $750 to $20,000 is '
+          'a third-degree felony, punishable by up to five years in prison.',
+          'The sheriff’s office also noted, with a perfectly straight face, that it resisted the temptation to add a charge of fleeing to '
+          'elude. He was booked into the South County Jail on a $13,500 bond, according to jail records cited by FOX 35.',
+          '## The takeaway',
+          'He was presumed innocent at the time of his arrest, like everyone charged with a crime. And the lesson still holds more than '
+          'two years later: if your escape plan has a battery meter and a shopping basket, it is not an escape plan. It is a very slow '
+          'confession.'],
+ 'sources': [('FOX 35 Orlando',
+              'https://fox35orlando.com/news/florida-man-allegedly-leads-deputies-2-mph-chase-stolen-electric-walmart-scooter'),
+             ('Officer.com / Charlotte Observer',
+              'https://officer.com/on-the-street/news/55129542/felony-suspect-tries-to-flee-fla-deputies-in-stolen-motorized-shopping-car')],
+ 'source_name': 'FOX 35 Orlando',
+ 'source_url': 'https://fox35orlando.com/news/florida-man-allegedly-leads-deputies-2-mph-chase-stolen-electric-walmart-scooter'},
 {'slug': 'throwback-redland-400-pounds-avocados-2am-christmas-presents',
  'title': 'Throwback: A Florida Man Was Caught Picking 400 Pounds of Avocados at 2 A.M. in a Grove That Was Not His',
  'dek': 'Throwback: one year ago this week, a Redland grove got an unscheduled harvest and a black Mercedes got a trunk full of guac.',
