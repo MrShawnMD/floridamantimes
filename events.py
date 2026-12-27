@@ -6,6 +6,18 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2027-01-08',
+ 'end': '2027-01-09',
+ 'name': 'Pole Vault in Paradise',
+ 'city': 'Key West (Higgs Beach)',
+ 'emoji': '🤸',
+ 'tags': ['Sports', 'Beach', 'Only in Florida'],
+ 'blurb': 'Pole vaulters, elite Olympians included, launch themselves over a bar set up right on Higgs Beach, with the Atlantic as the backdrop. '
+          'There is a Friday clinic open to all skill levels, so yes, you can try it. Your landing pad is not the ocean. Probably.',
+ 'link': 'https://runsignup.com/Race/Info/FL/KeyWest/PoleVaultInParadise',
+ 'confirmed': True,
+ 'date_note': "Clinic Fri. Jan. 8 (10 a.m.-noon), competition Sat. Jan. 9, 2027 at Higgs Beach, 1000 Atlantic Blvd., per the organizer's "
+              'registration page.'},
 {'start': '2027-03-13',
  'end': '2027-03-21',
  'name': "The Big Bounce America: World's Largest Bounce House",

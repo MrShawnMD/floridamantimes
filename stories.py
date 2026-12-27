@@ -12,6 +12,236 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'palm-coast-porch-pirate-empty-box-swap-probation-officer-identifies',
+ 'title': 'Florida Woman Accused of Swapping a Porch Package for an Empty Box. Her Own Probation Officer Picked Her Out of the Video',
+ 'dek': 'Deputies say the decoy box was itself stolen from a house down the street. The getaway Camry was missing a hubcap.',
+ 'category': 'Florida Woman',
+ 'location': 'Palm Coast, Flagler County',
+ 'date': '2026-12-27',
+ 'emoji': '📦',
+ 'color': '#9a3412',
+ 'image_prompt': 'Photorealistic, over-the-top doorbell-camera-style scene on a sunny Palm Coast, Florida front porch: a fictional woman in a hoodie '
+                 'and oversized sunglasses tiptoeing away clutching a fresh sealed cardboard package while leaving behind an obviously empty, '
+                 'torn-open box sitting on the welcome mat, a faded light blue sedan with one missing hubcap and a dented passenger door idling at '
+                 'the curb, Christmas wreath on the door, palm trees and inflatable snowman in the yard, slightly fisheye security camera look with '
+                 'dramatic lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'Flagler County deputies say a 46-year-old Port Orange woman took an unopened package from a Palm Coast porch on Dec. 13 and left an '
+          'empty, opened box in its place, a box that had been stolen from a nearby home. Investigators tracked down her light blue Camry, and her '
+          'felony probation officer confirmed she was the woman on the surveillance video. She faces two counts of felony petit theft and is being '
+          'held without bond.',
+ 'body': ['There is stealing a package. And then there is stealing a package and leaving a little placeholder behind so nobody notices right away, '
+          'like a cat burglar swapping a diamond for a paperweight. Except in this version the paperweight was also stolen, and the cat burglar was '
+          'on probation.',
+          'That is the story Flagler County deputies are telling about a 46-year-old Port Orange woman, who they say worked a porch in Palm Coast on '
+          'Dec. 13 with a two-box trick that fooled exactly no doorbell cameras.',
+          '## The switcheroo',
+          "According to the sheriff's office, surveillance video shows a woman walking up to a home on Banton Lane, picking up an unopened package "
+          'and setting down an empty, already-opened box in its place, WFTV reports.',
+          'Then deputies traced the empty box. It had been stolen from a different home on nearby Bennett Lane, investigators said. So the decoy was '
+          'a stolen box, used to cover for a second stolen box. It is the porch-pirate version of paying off one credit card with another.',
+          'Experts agree: if your plan requires a prop, you have already put in too much effort to call it a crime of opportunity.',
+          '## The car that told on her',
+          'The video also caught the getaway vehicle, a light blue Toyota Camry missing a front hubcap and wearing a dent on the passenger-side '
+          "door, according to the sheriff's office. Investigators identified the car, and the woman, the next day.",
+          'Every Florida neighborhood has that one car everybody can describe from memory. That is not the car you want for a heist.',
+          '## The probation officer cameo',
+          'Here is the twist nobody needed. The woman was already on felony probation for grand theft and three counts of fraud, deputies say. So '
+          'detectives did the obvious thing: they showed the surveillance images to her probation officer, who confirmed it was her.',
+          'Imagine the meeting. "Do you recognize this person?" Yes. Yes, they did. They see her on a schedule.',
+          "Deputies obtained a warrant on Dec. 15, and she was arrested near her home with help from Port Orange police, according to the sheriff's "
+          "office. The sheriff's office says she has more than 30 prior arrests across three states, most of them theft-related, TheBlaze reported, "
+          "citing the agency's news release.",
+          '## What she is facing',
+          'She is charged with two counts of felony petit theft and was booked into the Volusia County Branch Jail, where she is being held without '
+          'bond, WFTV reports. Under Florida law, petit theft becomes a third-degree felony when someone has two or more prior theft convictions, '
+          'which carries up to five years in prison and a $5,000 fine.',
+          'She is presumed innocent until proven guilty in court. And to everyone in Palm Coast with a delivery on the way this week: if the box on '
+          'your porch feels suspiciously light, it might be time to check the camera.'],
+ 'sources': [('WFTV',
+              'https://www.wftv.com/news/local/port-orange-woman-charged-with-felony-petit-theft-after-porch-heist/75W3URCH4NBKXETGSVYOJYUUTY/'),
+             ('TheBlaze', 'https://www.theblaze.com/news/florida-woman-porch-pirate-christmas-grinch')],
+ 'source_name': 'WFTV',
+ 'source_url': 'https://www.wftv.com/news/local/port-orange-woman-charged-with-felony-petit-theft-after-porch-heist/75W3URCH4NBKXETGSVYOJYUUTY/'},
+{'slug': 'lee-county-man-cockatoo-bit-him-glass-cleaner-burned-cage-twin',
+ 'title': "Florida Man Got Bitten by a Friend's 36-Year-Old Cockatoo. Deputies Say He Answered With Glass Cleaner and Fire",
+ 'dek': 'His explanation: he was burning a rope and the ashes blew onto the bird. The good news is the bird is going to be fine.',
+ 'category': 'Florida Man',
+ 'location': 'Lee County',
+ 'date': '2026-12-27',
+ 'emoji': '🦜',
+ 'color': '#0f766e',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a cozy Southwest Florida living room at dawn: a proud white cockatoo with a big yellow crest '
+                 "perched safely on a fictional older homeowner's shoulder, the bird puffed up and glaring with enormous attitude, a fictional "
+                 'sheepish young man in the background holding a spray bottle and a singed piece of rope like evidence, a large empty birdcage with '
+                 "faint scorch marks, a sheriff's deputy silhouette in the doorway, warm cinematic morning light through plantation shutters, "
+                 'invented fictional people only, no logos, no readable text',
+ 'quick': "A 21-year-old man staying overnight at a family friend's home in Lee County taunted the owner's 36-year-old cockatoo, Twin, after the "
+          "bird bit him, then sprayed it with soap and glass cleaner and burned the inside of its cage, the Lee County Sheriff's Office says. The "
+          'owner found burn marks on the bird the next morning. He is charged with aggravated animal cruelty; Twin was treated by a vet and is '
+          'expected to fully recover.',
+ 'body': ['Every Floridian knows the rule about a cockatoo: it has been around longer than your car, your lease and possibly your marriage, and it '
+          'does not care about your feelings. Twin, for example, is 36 years old. Twin has seen things.',
+          'What Twin had apparently not seen until recently was a houseguest who got bitten and decided to take it personally. The Lee County '
+          "Sheriff's Office says a 21-year-old man is now charged with aggravated animal cruelty after an overnight stay at a family friend's home "
+          'went very sideways.',
+          '## The bite',
+          "According to the sheriff's office, the man was spending the night at the home when the cockatoo bit him. Deputies say he then taunted the "
+          'bird, FOX reports.',
+          'For the record, getting bitten by a parrot is a known risk of being near a parrot. It is the bird equivalent of a cat knocking a glass '
+          'off the counter. You do not escalate. You get a bandage and a better story.',
+          '## The glass cleaner',
+          "Deputies say he escalated anyway. He sprayed Twin with soap and glass cleaner and burned the inside of the bird's cage, leaving marks on "
+          "its feathers and chest, according to the sheriff's office.",
+          'The owner found the bird the next morning and confronted him, deputies say. He admitted spraying the chemicals, but said the burns '
+          'happened because he was burning a rope and the ashes blew onto the bird.',
+          "A rope. Indoors. Near a birdcage. Overnight at somebody else's house. Florida has produced a lot of explanations over the years, and this "
+          'one asks for a lot of trust.',
+          '## How Twin is doing',
+          "Here is the part that matters most. Twin was treated at a veterinary clinic and sent home with medication, and the sheriff's office says "
+          'the cockatoo is in good health and expected to make a full recovery.',
+          "Cockatoos can live for decades, so Twin may well outlast this entire court case, and possibly the houseguest's welcome at that home, "
+          'which we are going to guess has expired.',
+          '## What happens next',
+          'The man faces a charge of aggravated animal cruelty, a third-degree felony in Florida that carries up to five years in prison and a fine '
+          "of up to $10,000. The sheriff's office did not release the exact date or address of the incident.",
+          'He is presumed innocent until proven guilty. Twin, meanwhile, has made a full statement, and it was one bite.'],
+ 'sources': [('FOX (KTVU)', 'https://www.ktvu.com/news/florida-man-arrested-accused-setting-fire-friends-cockatoo-after-being-bitten'),
+             ('CBS12',
+              'https://cbs12.com/news/nation-world/florida-man-sprays-chemicals-on-friends-pet-bird-tries-to-to-set-it-on-fire-authorities-aggravated-animal-cruelty-cockatoo-veterinary-clinic-treatment-recovery-burn-marks-feathers-bit-bite-taunt-investigation-lee-county-sheriffs-office-true-crime')],
+ 'source_name': 'FOX (KTVU)',
+ 'source_url': 'https://www.ktvu.com/news/florida-man-arrested-accused-setting-fire-friends-cockatoo-after-being-bitten'},
+{'slug': 'throwback-redland-400-pounds-avocados-2am-christmas-presents',
+ 'title': 'Throwback: A Florida Man Was Caught Picking 400 Pounds of Avocados at 2 A.M. in a Grove That Was Not His',
+ 'dek': 'Throwback: one year ago this week, a Redland grove got an unscheduled harvest and a black Mercedes got a trunk full of guac.',
+ 'category': 'Florida Man',
+ 'location': 'Redland, Miami-Dade County',
+ 'date': '2026-12-27',
+ 'emoji': '🥑',
+ 'color': '#3f6212',
+ 'image_prompt': 'Photorealistic, over-the-top night scene in a South Florida avocado grove: a black luxury sedan parked on a dark country road with '
+                 'its trunk wide open and overflowing with hundreds of green avocados spilling onto the asphalt, a fictional man dressed all in '
+                 "black frozen mid-step with a bulging sack of avocados over each shoulder, caught in a deputy's flashlight beam, avocado trees and "
+                 'a chain-link fence with a cut hole behind him, moonlight and red-and-blue glow, cinematic news-photo look, invented fictional '
+                 'people only, no logos, no readable text',
+ 'quick': 'Throwback: On Dec. 22, 2025, Miami-Dade deputies say they found a 29-year-old Miami man in a fenced avocado grove in the rural Redland '
+          'area around 2:30 to 3 a.m. with roughly 400 pounds of avocados. Deputies say he told them he had no job, had two kids and planned to sell '
+          'the fruit to buy Christmas presents. He was charged with grand theft and trespassing on an agricultural site.',
+ 'body': ["Throwback time. One year ago this week, on the Monday before Christmas 2025, a Miami-Dade sheriff's deputy rolled down a dark road in the "
+          'Redland and spotted something that is not normally on the night shift: a man, dressed head to toe in black, picking avocados.',
+          'Not one avocado. Not a bag for the house. Roughly 400 pounds of them, deputies estimated, which is enough guacamole to cater every Super '
+          'Bowl party in Homestead.',
+          '## The 2 a.m. harvest',
+          'According to Local 10, the deputy was on patrol around 2:30 a.m. near Southwest 217th Avenue and 320th Street when he noticed a car '
+          'parked on the shoulder in front of a grove owned by Grove Services Inc. The man had gotten in through a hole cut in the fence, deputies '
+          'said.',
+          'FOX 35, citing the arrest affidavit, reported that deputies saw him walking out of the fenced grove, which had a no-trespass sign, '
+          'carrying bags of avocados. More bags were in a black Mercedes, and loose avocados filled the trunk.',
+          'Somewhere in South Florida, a produce manager felt a disturbance in the force.',
+          '## The reason he gave',
+          'Deputies say the 29-year-old Miami man admitted the fruit was not his. He told them he did not have a job, had two kids, and planned to '
+          'sell the avocados on the street to buy Christmas presents, according to the report.',
+          'It is a reason a lot of parents can understand, even if the farm that grows the avocados for a living would very much prefer you did not '
+          'help yourself through the fence at 2 a.m.',
+          '## Why avocados are a big deal down there',
+          "The Redland is the heart of South Florida's farm country, where groves grow the big, smooth Florida avocados that show up in grocery "
+          'stores every year. Growers there deal with thieves often enough that a fence, a sign and a deputy on patrol are part of the business.',
+          '## What happened next',
+          'He was booked into the Turner Guilford Knight Correctional Center on a $5,000 bond, Local 10 reported at the time, and faced two felony '
+          'charges: third-degree grand theft and trespassing on an agricultural site.',
+          'As with every arrest, he was presumed innocent until proven guilty. And the lesson from Christmas 2025 still stands: in Florida, the '
+          'avocados are guarded better than you think.'],
+ 'sources': [('Local 10 News',
+              'https://www.local10.com/news/local/2025/12/22/man-caught-stealing-400-pounds-of-avocados-from-redland-farm-deputies-say'),
+             ('FOX 35 Orlando', 'https://www.fox35orlando.com/news/deputies-miami-man-steals-400-pounds-avocados-buy-his-kids-christmas-presents')],
+ 'source_name': 'Local 10 News',
+ 'source_url': 'https://www.local10.com/news/local/2025/12/22/man-caught-stealing-400-pounds-of-avocados-from-redland-farm-deputies-say'},
+{'slug': 'idaho-man-joel-strasser-mistletoe-beard-guinness-record-caldwell',
+ 'title': 'Idaho Man Stuffs Nearly 7 Pounds of Mistletoe Into His Beard for a World Record. A Couple Kissed Under It',
+ 'dek': 'Last year his practice mistletoe died and went moldy. This year he brought fresh greenery and a camera crew.',
+ 'category': 'Across America',
+ 'state': 'Idaho',
+ 'location': 'Caldwell, Idaho',
+ 'date': '2026-12-27',
+ 'emoji': '🌿',
+ 'color': '#166534',
+ 'image_prompt': 'Photorealistic, over-the-top festive scene at a small-town Idaho holiday charity event at night: a fictional cheerful bearded man '
+                 'standing proudly with an enormous bushy beard stuffed with a huge cascade of green mistletoe sprigs and white berries, like a '
+                 'living holiday wreath on his chin, a fictional couple leaning in to kiss directly beneath the beard, twinkling string lights, a '
+                 'judge with a clipboard and a scale in the background, snow flurries, warm cinematic glow, invented fictional people only, no '
+                 'logos, no readable text',
+ 'quick': 'Serial beard record-setter Joel Strasser of Idaho put 3.16 kilograms, or about 6.96 pounds, of mistletoe into his beard at the Light the '
+          'World charity event in Caldwell to set a Guinness World Record for the most mistletoe in a beard, UPI reports. A previous attempt for '
+          'Christmas 2025 fizzled when his practice mistletoe died. He already holds beard records for toothpicks, golf tees, baubles and more.',
+ 'body': ['Florida has a lot of things. Pythons, golf carts, a man who once hid meth in a stuffed bobcat. What Florida does not have, as of this '
+          "week, is the world's most festive beard. That title belongs to Idaho.",
+          'Joel Strasser, a man who has spent years treating his chin like a storage unit, loaded about 6.96 pounds of mistletoe into his beard to '
+          "break a Guinness World Record, UPI reports. That is 3.16 kilograms, or roughly the weight of a house cat, hanging off a man's face in the "
+          'name of holiday cheer.',
+          '## The record',
+          'Strasser set the record at the Light the World charity event in Caldwell, Idaho, according to reports on the attempt. Unlike his earlier '
+          'records, which counted items, this one was measured by total mass. Guinness published video of the attempt on Dec. 22.',
+          'And yes, a couple kissed under the beard. Tradition is tradition, even when the mistletoe is attached to a guy.',
+          '## The comeback',
+          'This was not his first swing at it. Guinness World Records says Strasser planned a mistletoe record for Christmas 2025, but it failed '
+          'when the mistletoe he bought to practice with died, shedding its leaves and berries and going moldy before the attempt. He also noted '
+          'that mistletoe is expensive to use for this kind of thing, and vowed to try again for Christmas 2026.',
+          'Experts agree: there is no sadder holiday image than a man staring at a bag of rotting mistletoe and his dreams.',
+          '## The beard resume',
+          'Strasser, who works in insurance claims, is a full-time legend in the very specific field of putting things in a beard. According to '
+          'Guinness, his records include 3,500 toothpicks, 607 golf tees, 520 chopsticks, 710 Christmas baubles, 2,470 cotton swabs, 600 barbecue '
+          'skewers, 200 candy canes and 613 birthday candles.',
+          'He says it started by accident, when food kept getting stuck in his beard, and he wondered what would happen if he did it on purpose. As '
+          'a kid, he borrowed Guinness books from the library and dreamed of seeing himself in one.',
+          '## Florida, take notes',
+          'Florida, a state that hosts a frog leg festival and an interstate mullet toss, has to admit this one is clean, harmless and genuinely '
+          'impressive. Somewhere in Ocala, a guy with a very long beard and a Publix bag full of holiday decorations is already doing the math.'],
+ 'sources': [('UPI', 'https://www.upi.com/Odd_News/2026/12/24/guinness-world-records-mistletoe-beard/1331798113807/'),
+             ('Guinness World Records',
+              'https://www.guinnessworldrecords.com/news/2025/12/all-the-wild-things-one-man-has-put-in-his-beard-to-break-world-records')],
+ 'source_name': 'UPI',
+ 'source_url': 'https://www.upi.com/Odd_News/2026/12/24/guinness-world-records-mistletoe-beard/1331798113807/'},
+{'slug': 'nevada-drifter-yellow-infiniti-g35-crushed-plea-deal-north-las-vegas',
+ 'title': "Nevada Man's Yellow Drift Car Got Crushed as Part of His Plea Deal. Police Say He Painted It to Throw Them Off",
+ 'dek': 'He says the paint job was for a drift taxi at a speedway. The car did not survive the debate.',
+ 'category': 'Across America',
+ 'state': 'Nevada',
+ 'location': 'North Las Vegas, Nevada',
+ 'date': '2026-12-27',
+ 'emoji': '🚗',
+ 'color': '#ca8a04',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a desert scrapyard outside Las Vegas at sunset: a bright canary-yellow sports coupe being '
+                 'flattened by a giant hydraulic car crusher, glass popping and smoke curling, tire marks and donut circles burned into the dusty '
+                 'lot around it, a fictional young mechanic in a work shirt watching from a distance with his hands on his head, the glittering '
+                 'Strip skyline far behind, cinematic dramatic lighting, invented fictional people only, no logos, no badges, no readable text',
+ 'quick': 'A 21-year-old North Las Vegas man who says he got hooked on drifting at 16 took a plea deal after a July arrest tied to an illegal street '
+          'takeover, and gave up his Infiniti G35, which was crushed, FOX5 Las Vegas reports. Metro police said he painted the car yellow to evade '
+          'them; he says it was for a planned drift taxi at a speedway. He is now on probation and says he only drifts legally.',
+ 'body': ['In Florida, we settle car disputes in the Publix parking lot with a long stare. In Nevada, apparently, they settle them with a hydraulic '
+          'crusher.',
+          'A 21-year-old North Las Vegas man is on probation after a street-drifting arrest, and his Infiniti G35 is now roughly the thickness of a '
+          'pizza box, FOX5 Las Vegas reports.',
+          '## The drifter',
+          'He told the station he started drifting at 16 and used to drive to Los Angeles weekly for stunts. Even after a car explosion put him in '
+          "the hospital last year, he says he kept drifting about twice a week in warehouses and on streets, sometimes with security's permission.",
+          'Most people who survive a car explosion take up a calmer hobby. Gardening. Pickleball. Not this guy.',
+          '## The arrest',
+          'He was arrested in July for reckless driving, three days after video of an illegal street takeover in the northeast industrial area was '
+          'filmed, according to FOX5. He believes undercover officers had been tracking him for two years and that police used a drone. Metro '
+          'launched its street-racing crackdown, known as RAID, in 2022.',
+          '"It was RAID, they got me with three undercovers," he told the station.',
+          '## The yellow paint job',
+          'Metro said he painted his G35 yellow to evade police, FOX5 reports. His version: the new color was for a planned drift taxi at Apple '
+          'Valley Speedway.',
+          'Either way, it is a bold strategy to avoid attention by painting your car the color of a highlighter.',
+          '## The crusher',
+          'He accepted a plea deal for reckless driving, disregard for safety and destroying concealed evidence, and gave up the car as part of it, '
+          'according to FOX5. The car was crushed.',
+          'He now works as a mechanic, says he drifts only at speedways and tracks, and wants to find a legal way to host drifting events and keep '
+          'people off the streets. That is a genuinely good ending, even if the yellow Infiniti did not get one.'],
+ 'sources': [('FOX5 Las Vegas',
+              'https://www.fox5vegas.com/2026/12/22/my-drug-was-driving-north-las-vegas-man-probation-after-drifting-arrest-wants-warn-others/')],
+ 'source_name': 'FOX5 Las Vegas',
+ 'source_url': 'https://www.fox5vegas.com/2026/12/22/my-drug-was-driving-north-las-vegas-man-probation-after-drifting-arrest-wants-warn-others/'},
 {'slug': 'message-in-a-bottle-1989-palm-beach-marine-institute-found-bahamas',
  'title': 'A Message in a Bottle Thrown by Florida Teens in 1989 Just Washed Up in the Bahamas. Now Everyone Wants to Know Who Wrote It',
  'dek': 'It was a science project on ocean currents. The current took 37 years to turn in its homework.',

@@ -7,6 +7,43 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-15',
+ 'place': 'Palm Coast',
+ 'county': 'Flagler',
+ 'emoji': '📦',
+ 'headline': 'She took the package and left an empty box in its place. Deputies say the empty box was stolen too, and her probation officer '
+             'recognized her.',
+ 'blurb': 'Flagler County deputies say a 46-year-old Port Orange woman on felony probation swapped a Banton Lane porch package for an empty box '
+          'lifted from a nearby home; her probation officer confirmed it was her on video. She is presumed innocent.',
+ 'charge': 'Felony petit theft (two counts)',
+ 'source_name': 'WFTV',
+ 'source_url': 'https://www.wftv.com/news/local/port-orange-woman-charged-with-felony-petit-theft-after-porch-heist/75W3URCH4NBKXETGSVYOJYUUTY/',
+ 'story': 'palm-coast-porch-pirate-empty-box-swap-probation-officer-identifies'},
+{'date': '2026-12-23',
+ 'place': 'Lee County',
+ 'county': 'Lee',
+ 'emoji': '🦜',
+ 'headline': 'The 36-year-old cockatoo bit him. Deputies say he answered with glass cleaner and fire, then blamed a burning rope.',
+ 'blurb': "Lee County deputies say a 21-year-old overnight guest sprayed a family friend's cockatoo, Twin, with soap and glass cleaner and burned "
+          'the inside of its cage. Twin is expected to fully recover. He is presumed innocent.',
+ 'charge': 'Aggravated animal cruelty',
+ 'source_name': 'FOX (KTVU)',
+ 'source_url': 'https://www.ktvu.com/news/florida-man-arrested-accused-setting-fire-friends-cockatoo-after-being-bitten',
+ 'story': 'lee-county-man-cockatoo-bit-him-glass-cleaner-burned-cage-twin'},
+{'date': '2026-12-24',
+ 'place': 'Lake Worth Beach',
+ 'county': 'Palm Beach',
+ 'emoji': '🚪',
+ 'headline': "Deputies say he pried open the same woman's door twice in three days. The second time he left a bloodstained shirt on her bed.",
+ 'blurb': 'Palm Beach County deputies say a Miramar man first broke in while she hid in the bathroom, then came back while she was away and took a '
+          'makeup box and handbag; surveillance showed a white Lexus both times. He is presumed innocent.',
+ 'charge': 'Burglary of an occupied dwelling (two counts), criminal mischief, petit theft',
+ 'source_name': 'CBS12',
+ 'source_url': 'https://cbs12.com/news/local/miramar-man-arrested-accused-burglarizing-lake-worth-beach-woman-home-twice-three-days-upendra-ramlochan-bloodstained-shirt-palm-beach-county-florida-crime-news-december-25-2026',
+ 'image_prompt': 'Photorealistic, over-the-top night scene outside a small pastel Lake Worth Beach, Florida bungalow: a front door hanging slightly '
+                 'pried open with splintered wood on the frame, a fictional man in dark clothes hurrying down the walkway hugging a sparkly makeup '
+                 'box and a handbag, a white sedan waiting at the curb with its lights on, a porch light glowing, palm fronds overhead, '
+                 'security-camera angle with cinematic lighting, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-22',
  'place': 'Ocala',
  'county': 'Marion',
