@@ -9,6 +9,21 @@ kind: "Haunted" | "Mystery" | "Cryptid" | "Strange"
 """
 
 PLACES = [
+{'slug': 'big-betsy-islamorada-lobster',
+ 'name': 'Big Betsy, the Giant Lobster',
+ 'city': 'Islamorada',
+ 'kind': 'Strange',
+ 'emoji': '🦞',
+ 'blurb': 'A gigantic lobster statue named Big Betsy looms over Rain Barrel Village along the Overseas Highway, the kind of thing you pass '
+          'at 45 mph and then make a U-turn for. She has never been on a dinner plate, and she would not fit.',
+ 'visit': 'Rain Barrel Village on the Overseas Highway in Islamorada, Florida Keys. The statue sits outside the shops; check the village '
+          'hours if you want to browse too.',
+ 'source_name': 'FOX 35 Orlando',
+ 'source_url': 'https://www.fox35orlando.com/news/8-bizarre-must-see-roadside-attractions-in-florida',
+ 'image_prompt': 'Photorealistic, over-the-top Florida Keys roadside scene: an enormous lobster sculpture, as big as a house, rearing up '
+                 'with giant claws over a cluster of colorful tin-roofed artisan shops under palm trees, fictional tourists in flip-flops '
+                 'and sun hats looking tiny beside it as they snap photos, the turquoise Keys sky and blazing sun, vintage '
+                 'roadside-attraction mood, invented fictional people only, no logos, no readable text'},
 {'slug': 'ochopee-post-office',
   'name': 'Ochopee Post Office (smallest in the U.S.)',
   'city': 'Ochopee',

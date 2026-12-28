@@ -12,6 +12,238 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'coral-springs-man-reported-jeep-stolen-dad-had-keys-911-holding-cell',
+ 'title': 'Florida Man Reported His Jeep Stolen on Christmas Eve. Police Say It Was Parked Out Front and Dad Had the Keys',
+ 'dek': 'He kept calling 911 with officers already standing there, police say. The night ended with a flooded holding cell.',
+ 'category': 'Florida Man',
+ 'location': 'Coral Springs, Broward County',
+ 'date': '2026-12-28',
+ 'emoji': '🚙',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top Christmas Eve night scene in a Coral Springs, Florida suburb: a white Jeep Wrangler parked '
+                 'right in front of a stucco house strung with holiday lights, its hazard lights flashing and alarm clearly blaring, a '
+                 'fictional young man in a rumpled holiday sweater pointing dramatically at the Jeep while shouting into a phone, two '
+                 'patient police officers standing right next to him with arms crossed, a fictional older dad on the porch in slippers '
+                 'dangling a set of car keys, inflatable snowman and palm trees, cinematic news-photo lighting with red and blue glow, '
+                 'invented fictional people only, no logos, no readable text',
+ 'quick': 'Coral Springs police say a 31-year-old man called to report his rental Jeep stolen on Christmas Eve, but officers found it '
+          'parked in front of the home, and his father said he had taken the keys because his son was highly intoxicated. According to the '
+          'arrest report, the man kept calling 911 with officers already on scene, honked the horn and set off the alarm, then damaged a '
+          'light fixture and flooded the holding cells with urine after his arrest. He was booked into the Broward County Main Jail.',
+ 'body': ['Every family has a Christmas Eve tradition. Some read "The Night Before Christmas." Some open one present early. One Coral '
+          'Springs family, according to police, went with a stolen-vehicle report for a Jeep that was sitting right out front.',
+          'The 31-year-old man who called it in was arrested before the night was over, and by the time it all ended, the department had a '
+          'flooded holding cell to deal with, Coral Springs Talk reports, citing the police arrest report.',
+          "## The heist that wasn't",
+          'Officers went to a home in the 7600 block of Northwest 43rd Court on Dec. 24 after the man reported his rental vehicle stolen. '
+          'When they got there, they found a white Jeep Wrangler parked in front of the house, according to the report.',
+          'So the car was not stolen. It was not even lost. It was doing what cars do on Christmas Eve, which is sit in the driveway while '
+          'everybody inside argues.',
+          'The man told officers his father had taken the keys and would not give them back. The father had a different version: he said '
+          'he took the keys because his son was highly intoxicated and belligerent, police say.',
+          'Experts agree: when Dad hides the keys, that is not grand theft auto. That is parenting.',
+          '## 911, again',
+          'Here is where it goes from family drama to a police report. According to the report, the man kept calling 911 even though '
+          'officers were already standing there and there was no emergency.',
+          "He also demanded to speak with the police chief and a sergeant, repeatedly honked the Jeep's horn and set off its alarm, "
+          'threatened to spit on an officer and resisted being put in a patrol car, police say.',
+          'If you have ever been stuck behind a car alarm on I-95 at 2 a.m., you can imagine how the neighbors felt about the holiday '
+          'soundtrack.',
+          '## The holding cell',
+          'The night did not improve at the station. At the Coral Springs booking facility, police say he damaged an overhead light '
+          'fixture and flooded the holding cells with urine.',
+          'Coral Springs Talk, which reported the case, gave it the headline "Jingle Cells." We are not going to top that, so we will not '
+          'try.',
+          '## What happens next',
+          'He was taken to Broward Health Coral Springs for medical clearance and then booked into the Broward County Main Jail, according '
+          'to the report. The published report does not list the specific charges, and it does not say what happened to the Jeep.',
+          'Everything described here is alleged, and he is presumed innocent until proven guilty in court. And if your father ever takes '
+          'your keys on Christmas Eve, the move is to say thank you and go to bed. The Jeep will still be out front in the morning.'],
+ 'sources': [('Coral Springs Talk', 'https://coralspringstalk.com/coral-springs-man-911-urine-police-christmas-eve-arrest-64002')],
+ 'source_name': 'Coral Springs Talk',
+ 'source_url': 'https://coralspringstalk.com/coral-springs-man-911-urine-police-christmas-eve-arrest-64002'},
+{'slug': 'fort-myers-beach-supermoon-low-tide-boats-in-mud-christmas',
+ 'title': 'A Supermoon and a Cold Front Drained Fort Myers Beach on Christmas. Boats Spent the Holiday Sitting in Mud',
+ 'dek': 'One resident said he had not seen the water this low since Hurricane Irma. The hermit crabs took it as an invitation.',
+ 'category': 'Wild Florida',
+ 'location': 'Fort Myers Beach, Lee County',
+ 'date': '2026-12-28',
+ 'emoji': '🌕',
+ 'color': '#475569',
+ 'image_prompt': 'Photorealistic, over-the-top Christmas morning scene on the back bay of Fort Myers Beach, Florida: a row of boats '
+                 'sitting tilted on bare gray mud where the water should be, docks standing high and dry on exposed pilings, a huge pale '
+                 'supermoon still hanging low in a bright blue sky, dozens of tiny hermit crabs crawling across the mud flats, a fictional '
+                 'local in shorts, a hoodie and a Santa hat standing on a dock staring at his stranded boat with a coffee mug, palm trees '
+                 'bending in a stiff wind, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Unusually low tides on Christmas Day left boats sitting on the bottom and docks standing over mud at Fort Myers Beach, WBBH '
+          'reports. A meteorologist said strong, persistent northeast winds from a cold front pushed water out of the shallow back bay, '
+          "and the supermoon's stronger pull added to the low tide. Some boats ended up on a sandbar in Matanzas Pass, and residents said "
+          'they had not seen the water this low since Hurricanes Irma or Ian.',
+ 'body': ['Florida boaters spend all year worrying about too much water. Storm surge, king tides, the flooded parking lot at the boat '
+          'ramp. On Christmas morning at Fort Myers Beach, the problem was the opposite: somebody pulled the plug.',
+          'Low tides and strong northeast winds left boats sitting on the bottom and docks hanging over bare mud along the bayside, '
+          'canals, Matanzas Pass and San Carlos Island, WBBH reported.',
+          '## Mud for Christmas',
+          'The water was lower than usual around 8 a.m. Friday, Christmas Day, according to the station. Some boats were lying on a '
+          'sandbar in Matanzas Pass. Plenty of holiday boat rides simply did not happen.',
+          '"We had mud instead of water up at the docks," resident Alan Adler told WBBH. Boats cannot get close to a dock when the dock is '
+          'standing in a field of mud, he said, which is the kind of sentence only a Florida waterfront can produce.',
+          'A seasonal homeowner on San Carlos Island told the station she had not seen the tide this low since Hurricane Irma. Her husband '
+          'said Ian. Either way, it was a two-hurricane comparison for a sunny holiday morning.',
+          '## Blame the moon (and the wind)',
+          'Gulf Coast meteorologist Rob Duns explained what happened. The bayside is very shallow, and a strong, steady wind from the cold '
+          'front pushed the water out. He compared it to a hairdryer blowing across a baking dish.',
+          'The supermoon helped. When the Moon is closer to Earth, its stronger pull can produce lower low tides, and sometimes higher '
+          '"king tides" on the other end, the station reported.',
+          'So, to recap: a cold front, a giant moon and a hairdryer walked into a bay. The bay left.',
+          '## Meanwhile, on the mud',
+          'Not everyone minded. The San Carlos Island homeowner noticed hermit crabs coming up out of the exposed mud, enjoying a rare '
+          'beachfront property opening.',
+          'Locals were out in shorts and hoodies, because a chilly Florida Christmas still means shorts. And the water was already slowly '
+          'creeping back toward the next high tide.',
+          '## What happens next',
+          'Nothing dramatic. The tide comes back, the boats float again, and the docks go back to looking like docks. If you are planning '
+          'a boat day around a full or super moon with a cold front blowing from the northeast, it may be worth checking the tide chart '
+          'first.',
+          'Otherwise you might spend your holiday the same way a lot of Fort Myers Beach boats did: parked, upright-ish, waiting on the '
+          'Moon.'],
+ 'sources': [('WBBH / Gulf Coast News',
+              'https://www.gulfcoastnewsnow.com/article/fort-myers-beach-supermoon-low-tide-boats-in-mud/74794736')],
+ 'source_name': 'WBBH / Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/fort-myers-beach-supermoon-low-tide-boats-in-mud/74794736'},
+{'slug': 'throwback-fort-pierce-woman-called-911-three-times-mcnuggets',
+ 'title': "Throwback: The Florida Woman Who Called 911 Three Times Because McDonald's Ran Out of McNuggets",
+ 'dek': 'Throwback: The cashier offered a McDouble instead. She declined, and police got involved.',
+ 'category': 'Florida Woman',
+ 'location': 'Fort Pierce, St. Lucie County',
+ 'date': '2026-12-28',
+ 'emoji': '🍗',
+ 'color': '#b45309',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a generic fast-food counter in Fort Pierce, Florida, with no logos: a fictional '
+                 'woman holding a phone to her ear with an outraged expression, pointing at an empty fried-chicken-nugget tray, a nervous '
+                 'fictional cashier in a plain red cap offering a lonely cheeseburger on a tray, a police officer walking in through the '
+                 'glass door, harsh fluorescent lighting mixed with Florida sunshine outside, cinematic news-photo look, invented '
+                 'fictional people only, no logos, no readable text',
+ 'quick': 'This is a throwback from early 2009. A 27-year-old Fort Pierce woman paid for a 10-piece Chicken McNuggets, was told the '
+          "McDonald's had run out and that all sales were final, and called 911 three times, according to reports at the time. She was "
+          "charged with misuse of 911. McDonald's later said she should have gotten a refund and promised her a refund plus a coupon for a "
+          'free meal.',
+ 'body': ['Some emergencies are fires, crashes and heart attacks. And then there was the night in Fort Pierce when the emergency was '
+          'poultry related.',
+          'This one happened in late February 2009, and it is still one of the most famous Florida 911 calls ever placed. A 27-year-old '
+          "woman paid for a 10-piece order of Chicken McNuggets at a McDonald's. Then she found out there were no McNuggets.",
+          '## Sold out',
+          'The restaurant had run out, according to police reports quoted by news outlets at the time. When she asked for her money back, '
+          'she was told all sales were final, NBC News reported.',
+          'A cashier offered her something else for the same price: a McDouble, which was actually a larger portion of food. She did not '
+          'want the McDouble. She wanted the McNuggets she paid for.',
+          'Here is where most of us would grumble, eat the burger and leave a one-star review in our heads. She called 911.',
+          '## Three calls',
+          'She called 911 three times, police said. She told officers it was an emergency and that she would not have paid if she had '
+          'known they were out, according to the reports.',
+          'Florida dispatchers have handled a lot over the years. Gators in pools, iguanas in toilets. But a missing nugget order is the '
+          'kind of call that makes a dispatcher stare at the screen for a second.',
+          'Experts agree: 911 is for emergencies. The drive-thru window has its own speaker.',
+          '## The charge',
+          'Police cited her for misuse of 911, which is a criminal offense in Florida. The story went around the world.',
+          '## How it ended',
+          "Here is the twist. McDonald's ended up siding with her on the refund. A regional company official said she should have gotten "
+          'her money back and that she would get a refund plus a coupon card for a complimentary meal, the Washington Times reported, '
+          'citing TCPalm.',
+          'So in the end she got her money and a free meal, and the rest of us got a lesson that still holds up years later: if the '
+          'McNuggets are gone, take the McDouble. Or call the manager. Just not 911.'],
+ 'sources': [('NBC News', 'https://www.nbcnews.com/id/29498350/ns/us_news-weird_news/t/woman-has-meltdown-over-mcnuggets/'),
+             ('Washington Times',
+              'https://m.washingtontimes.com/blog/out-context/2009/mar/4/woman-who-called-911-over-mcnuggets-will-get-refun/'),
+             ('UPI', 'https://www.upi.com/Odd_News/2009/03/03/Woman-called-cops-3-times-over-McNuggets/19671236133541/')],
+ 'source_name': 'NBC News',
+ 'source_url': 'https://www.nbcnews.com/id/29498350/ns/us_news-weird_news/t/woman-has-meltdown-over-mcnuggets/'},
+{'slug': 'arizona-motorcyclist-starfish-97-mph-i-10-marana',
+ 'title': 'Arizona Man Goes Full "Starfish" on His Motorcycle at 97 MPH. The Car Behind Him Was a Trooper',
+ 'dek': 'Hands off the bars, feet off the pegs, arms and legs out wide. The unmarked car caught the whole pose.',
+ 'category': 'Across America',
+ 'state': 'Arizona',
+ 'location': 'Marana, Arizona',
+ 'date': '2026-12-28',
+ 'emoji': '🏍️',
+ 'color': '#c2410c',
+ 'image_prompt': 'Photorealistic, over-the-top highway scene on Interstate 10 in the southern Arizona desert at golden hour: a fictional '
+                 'motorcyclist in a full-face helmet riding a sport bike with both arms and both legs stretched straight out like a '
+                 'starfish, nobody touching the handlebars, saguaro cactuses and purple mountains flying past, a plain unmarked gray sedan '
+                 'right behind him with a hidden dash light just starting to flash, motion blur and dust, cinematic news-photo look, '
+                 'invented fictional people only, no logos, no readable text',
+ 'quick': 'An Arizona state trooper in an unmarked vehicle saw a motorcyclist on I-10 near Tangerine Road in Marana take his hands off the '
+          'handlebars and his feet off the pegs, stretching out in a "starfish" pose at 97 mph in a 65 mph zone on Dec. 17, AZFamily '
+          'reports. He was arrested on suspicion of reckless driving, and his motorcycle was impounded for 20 days. DPS did not release '
+          'his name.',
+ 'body': ['There are a lot of ways to enjoy a motorcycle on a sunny Arizona day. Sunglasses. A nice jacket. Maybe a scenic overlook. One '
+          'rider on Interstate 10 chose a different approach: let go of everything and become a starfish.',
+          'According to the Arizona Department of Public Safety, a rider near Tangerine Road in Marana took his hands off the handlebars '
+          'and his feet off the foot pegs while flying down the interstate, AZFamily reports.',
+          '## The pose',
+          'The "starfish" is exactly what it sounds like: arms out, legs out, nobody steering. It is a move best performed lying on a pool '
+          'float in a Florida backyard. On a motorcycle, it is a gamble with gravity.',
+          'DPS says the rider was going 97 mph in a 65 mph zone while doing it. That is 32 mph over the limit with zero hands on the bike.',
+          '## The audience',
+          'Here is the part that makes it a story. The car behind him was an unmarked DPS vehicle, and the trooper inside saw the whole '
+          'performance, according to the agency. DPS later shared a photo of the pose.',
+          'Every stunt needs an audience. This one just happened to have a badge and a radar.',
+          '## The consequences',
+          'The rider was arrested on suspicion of reckless driving, and his motorcycle was impounded for 20 days, DPS said. The agency did '
+          'not release his name or age.',
+          'DPS also offered a short review of the routine: "Keep the stunts off the public roads and watch your speed."',
+          'Down here in Florida, where we keep a long list of interstate stunts on file, we respect the commitment. But Arizona just '
+          'raised the bar on interstate gymnastics.',
+          '## What happens next',
+          'The case now goes through the courts. He is presumed innocent until proven guilty. And for the next 20 days, at least, the '
+          'starfish will be walking.'],
+ 'sources': [('AZFamily', 'https://www.azfamily.com/2026/12/27/motorcyclist-goes-full-starfish-i-10-southern-arizona-troopers-say/')],
+ 'source_name': 'AZFamily',
+ 'source_url': 'https://www.azfamily.com/2026/12/27/motorcyclist-goes-full-starfish-i-10-southern-arizona-troopers-say/'},
+{'slug': 'new-jersey-man-newark-airport-hotel-shuttle-stolen-four-passengers-christmas-eve',
+ 'title': 'New Jersey Man Accused of Driving Off in a Newark Airport Hotel Shuttle on Christmas Eve, With Four Passengers Still Aboard',
+ 'dek': 'He let the riders off about 10 minutes later, police say. He made it almost to the Holland Tunnel.',
+ 'category': 'Across America',
+ 'state': 'New Jersey',
+ 'location': 'Newark, New Jersey',
+ 'date': '2026-12-28',
+ 'emoji': '🚐',
+ 'color': '#0f766e',
+ 'image_prompt': 'Photorealistic, over-the-top night scene outside an airport terminal on Christmas Eve: a plain white hotel shuttle van '
+                 'pulling away from the curb in a hurry, four fictional travelers inside pressed against the windows with wide eyes and '
+                 'rolling suitcases, one wearing a Santa hat, a fictional airport worker in a reflective vest running after it with arms '
+                 'raised, holiday lights on the terminal, wet pavement reflecting red taillights, cinematic news-photo look, invented '
+                 'fictional people only, no logos, no readable text',
+ 'quick': 'An 18-year-old man is accused of driving off in a Courtyard Marriott shuttle from Terminal A at Newark Liberty International '
+          'Airport around 10:45 p.m. on Christmas Eve with four passengers aboard, Port Authority officials say. He let them out about 10 '
+          'minutes later, unharmed, and was arrested near the Holland Tunnel at 11:30 p.m. He faces charges including carjacking and '
+          'kidnapping.',
+ 'body': ['Hotel shuttles are supposed to be the most boring part of any trip. You stand on the curb, you wave at the van, you ride three '
+          'minutes to your hotel. On Christmas Eve at Newark Liberty International Airport, police say one shuttle took an unscheduled '
+          'detour.',
+          'An 18-year-old man is accused of driving off in a Courtyard Marriott shuttle from Terminal A around 10:45 p.m., with four '
+          'passengers still inside, according to the Port Authority, NJ.com and ABC7 New York report.',
+          '## The detour',
+          'Officials have not said how he got behind the wheel. They say he released the four passengers about 10 minutes after the '
+          'shuttle left. All four were found unharmed and taken back to the hotel, ABC7 reported.',
+          'Imagine the Yelp review. "Shuttle arrived promptly. Driver was unfamiliar. Route was creative. Returned to hotel. Two stars."',
+          '## The tunnel',
+          'Port Authority police tracked the shuttle and arrested the man outside the eastbound approach to the Holland Tunnel in Jersey '
+          'City at about 11:30 p.m., officials said. FreedomNewsTV caught the arrest on video, NJ.com reported.',
+          'So he almost made it to New York City in a hotel van on Christmas Eve, which, in fairness, is how a lot of people end up in '
+          'Manhattan.',
+          '## The charges',
+          'He is charged with carjacking, kidnapping, theft of a motor vehicle, receiving stolen property and resisting arrest, according '
+          'to the Port Authority. Authorities did not release his name.',
+          'Down here in Florida we have seen golf carts, scooters and a Walmart mobility cart all used as getaway vehicles. A hotel '
+          'shuttle with a full load of guests is a new one, even for us.',
+          '## What happens next',
+          'The case goes through the New Jersey courts. He is presumed innocent until proven guilty. As for the four passengers, they got '
+          'the most memorable shuttle ride of their lives, and hopefully a free breakfast out of it.'],
+ 'sources': [('ABC7 New York', 'https://abc7ny.com/post/man-charged-newark-airport-shuttle-stolen-4-aboard/20197472/'),
+             ('NJ.com (via Yahoo News)', 'https://www.yahoo.com/news/us/articles/18-old-charged-kidnapping-alleged-235748568.html')],
+ 'source_name': 'ABC7 New York',
+ 'source_url': 'https://abc7ny.com/post/man-charged-newark-airport-shuttle-stolen-4-aboard/20197472/'},
 {'slug': 'missouri-man-golf-club-merry-christmas-st-louis-charged',
  'title': "Missouri Man Accused of Answering 'Merry Christmas' With a Golf Club",
  'dek': 'Court documents say the season’s greeting was the whole reason. A bystander who stepped in got punched for his trouble.',

@@ -6,6 +6,29 @@ Fields: start, end (YYYY-MM-DD), name, city, emoji, tags, blurb, link, confirmed
 """
 
 EVENTS = [
+{'start': '2026-12-31',
+ 'end': '2026-12-31',
+ 'name': "Panama City Beach New Year's Eve Beach Ball Drop",
+ 'city': 'Panama City Beach (Pier Park & Aaron Bessant Park)',
+ 'emoji': '🏐',
+ 'tags': ['New Year', 'Beach', 'Only in Florida'],
+ 'blurb': 'Times Square drops a crystal ball. Panama City Beach drops about 15,000 beach balls on the crowd at the 8 p.m. family drop, '
+          'then lowers a nearly 10-foot ball down Celebration Tower at midnight. Two rounds of fireworks, zero snow shovels.',
+ 'link': 'https://www.visitpanamacitybeach.com/events/holiday-events/new-years-eve/',
+ 'confirmed': True,
+ 'date_note': "Thu. Dec. 31, 2026: kids' beach ball drop and fireworks at 8 p.m., Celebration Tower drop at midnight, per Visit Panama "
+              'City Beach.'},
+{'start': '2027-01-10',
+ 'end': '2027-01-10',
+ 'name': 'Pirate Pup Parade & Costume Contest',
+ 'city': 'Tampa (Water Street / Sparkman Wharf)',
+ 'emoji': '🐶',
+ 'tags': ['Pets', 'Pirates', 'Gasparilla'],
+ 'blurb': 'Gasparilla season starts with the dogs. Pups in pirate gear parade down Water Street at noon, then compete in a costume contest '
+          'at Sparkman Wharf. Eye patches optional; good boys mandatory.',
+ 'link': 'https://www.waterstreettampa.com/experience/pirate-pup-parade',
+ 'confirmed': True,
+ 'date_note': 'Sun. Jan. 10, 2027: check-in 10 a.m., parade at noon, costume contest at 1:30 p.m., per Water Street Tampa.'},
 {'start': '2027-01-08',
  'end': '2027-01-09',
  'name': 'Pole Vault in Paradise',

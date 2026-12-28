@@ -7,6 +7,47 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-24',
+ 'place': 'Coral Springs',
+ 'county': 'Broward',
+ 'emoji': '🚙',
+ 'headline': 'He reported his rental Jeep stolen. Police say it was parked out front and his dad had the keys because he was drunk.',
+ 'blurb': 'Coral Springs police say the 31-year-old kept calling 911 with officers already on scene, set off the Jeep alarm, then damaged '
+          'a light and flooded the holding cells with urine. He is presumed innocent.',
+ 'charge': 'Charges not listed in the published report',
+ 'source_name': 'Coral Springs Talk',
+ 'source_url': 'https://coralspringstalk.com/coral-springs-man-911-urine-police-christmas-eve-arrest-64002',
+ 'story': 'coral-springs-man-reported-jeep-stolen-dad-had-keys-911-holding-cell'},
+{'date': '2026-12-05',
+ 'place': 'Tampa',
+ 'county': 'Hillsborough',
+ 'emoji': '🏎️',
+ 'headline': '117 mph in a 35 on Bayshore Boulevard in a McLaren. Tampa police say the driver was mostly worried about his watch.',
+ 'blurb': 'Records show a 35-year-old Maryland man was clocked by radar at 2:49 a.m. and later blew .176 and .179, according to the '
+          'report; Tampa police shared the bodycam before Christmas. He is presumed innocent.',
+ 'charge': 'Dangerous excessive speeding, DUI',
+ 'source_name': 'Yahoo News (Guessing Headlights)',
+ 'source_url': 'https://www.yahoo.com/news/articles/florida-supercar-driver-caught-going-221101790.html',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a palm-lined Tampa waterfront boulevard: a gleaming white exotic supercar '
+                 'with no badges pulled over under streetlights, police lights flashing blue and red across the bay, a fictional man in a '
+                 'flashy shirt holding up his wrist and staring anxiously at a huge sparkling wristwatch while a patient officer holds a '
+                 'clipboard, long balustrade along the bay, cinematic news-photo look, invented fictional people only, no logos, no '
+                 'readable text'},
+{'date': '2026-12-27',
+ 'place': 'Miami (Dadeland Mall)',
+ 'county': 'Miami-Dade',
+ 'emoji': '🛍️',
+ 'headline': "A detective went holiday shopping on his day off. The sheriff's office says he recognized a wanted man in the mall.",
+ 'blurb': 'Miami-Dade says the off-duty detective spotted a man wanted in an armed robbery and armed burglary at Dadeland and called in '
+          'the "Operation Grinch Busters" team; a loaded handgun and suspected cocaine were recovered. He is presumed innocent.',
+ 'charge': 'Wanted in connection with armed robbery and armed burglary (new charges not yet announced)',
+ 'source_name': 'CBS12',
+ 'source_url': 'https://cbs12.com/news/off-duty-miami-dade-detective-wanted-felon-arrest-dadeland-mall-shopping-trip-estuardo-gonzalez-operation-grinch-busters-armed-robbery-burglary-south-florida-crime-news-december-27-2026',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a bright South Florida shopping mall decorated for the holidays: a fictional '
+                 'off-duty detective in a casual polo shirt holding shopping bags and a giant pretzel, eyes narrowing as he recognizes '
+                 'someone across the crowded concourse, a fictional man in a hoodie freezing mid-step, uniformed officers quietly closing '
+                 'in from both sides past a giant Christmas tree, cinematic news-photo look, invented fictional people only, no logos, no '
+                 'readable text'},
 {'date': '2026-12-15',
  'place': 'Palm Coast',
  'county': 'Flagler',

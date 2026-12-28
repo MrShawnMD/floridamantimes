@@ -7,6 +7,22 @@ Fields: slug, name, place, city, address (optional), emoji, eats (list), blurb, 
 """
 
 EATS = [
+{'name': 'Smoked Mullet at Ted Peters Famous Smoked Fish',
+ 'slug': 'ted-peters-smoked-mullet',
+ 'image_prompt': 'Ultra-realistic over-the-top food photo: a whole split smoked mullet with golden, glistening red-oak-smoked skin on a '
+                 'paper plate beside a scoop of German potato salad, coleslaw, a tub of smoked fish spread with crackers and a sweating '
+                 'glass of iced tea, on a picnic table at an old-Florida open-air fish shack, wisps of wood smoke drifting from a '
+                 'weathered smokehouse behind, palm trees and harsh sunshine, no people, no logos, no readable text.',
+ 'address': '1350 Pasadena Ave. S, South Pasadena, FL 33707',
+ 'place': 'Old-Florida smokehouse',
+ 'city': 'South Pasadena',
+ 'emoji': '🐟',
+ 'eats': ['Smoked mullet', 'Smoked fish spread', 'German potato salad'],
+ 'blurb': 'Mullet was once so plentiful in Tampa Bay that people used it as orange-grove fertilizer. At Ted Peters they smoke it over red '
+          'oak instead, and serve it with German potato salad. Bring cash, and maybe a wet wipe.',
+ 'status': 'menu',
+ 'source_name': 'Visit St. Pete/Clearwater',
+ 'source_url': 'https://visitstpeteclearwater.com/profile/ted-peters-famous-smoked-fish/138795'},
 {'name': "Joanie's Blue Crab Cafe",
   'slug': 'joanies-blue-crab-cafe',
   'image_prompt': 'Ultra-realistic over-the-top food photo: a paper-lined platter piled with golden fried gator nuggets, crispy frog legs, '

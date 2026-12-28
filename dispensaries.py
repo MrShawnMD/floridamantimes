@@ -45,6 +45,45 @@ AREAS = [
 # describes it. Stock and prices change, so say "check your local menu". Paid picks: "sponsored": True (labeled).
 # Newest week first. Never post these to Facebook/Instagram/TikTok (Meta and TikTok ban cannabis promotion).
 STRAIN_WEEKS = [
+{'week': '2026-12-28',
+ 'title': 'Strains of the Week: A Sour Amazon, a Banana Bubble Gum and an Everglade Haze Walk Into a New Year',
+ 'intro': "Three picks pulled off Florida menus this week, from three different chains, one from each team. We don't smoke-test anything "
+          "and we don't make medical promises; we just read the menus so you have something to ask about at the counter. Card holders "
+          'only. Stock and prices change daily, so check your local menu.',
+ 'picks': [{'type': 'Sativa',
+            'name': 'Sour Amazon',
+            'brand': 'Trulieve',
+            'dispensary': 'Trulieve',
+            'form': '3.5g whole flower',
+            'thc': 'Not listed on the product page; check the label',
+            'lineage': 'Jack Herer × Redneck Wedding',
+            'notes': 'Trulieve lists it at $20, down from $35, and describes bright citrus and pine with a hint of tropical sweetness, '
+                     'with beta-pinene, beta-myrcene and caryophyllene as the top terpenes. Sounds like the Amazon. Smells like a Florida '
+                     'orange grove after a cold front.',
+            'link': 'https://www.trulieve.com/product/trulieve-sour-amazon-whole-flower-88347',
+            'source': 'Trulieve product page (checked Dec. 28, 2026)'},
+           {'type': 'Indica',
+            'name': 'Banana Bubble Gum',
+            'brand': 'Sunshine State',
+            'dispensary': 'GrowHealthy (Palm Harbor)',
+            'form': '3.5g flower',
+            'thc': '24.2% THC on the listed product',
+            'lineage': 'Listed as an indica; no lineage given',
+            'notes': 'Listed at $30, down from $50, at GrowHealthy Palm Harbor, with linalool, caryophyllene, myrcene and limonene leading '
+                     "the terpene list. Banana and bubble gum: the two flavors of every Florida kid's summer, now in grown-up form.",
+            'link': 'https://dutchie.com/stores/growhealthy-palm-harbor/product/sunshine-state-flower-banana-bubble-gum',
+            'source': 'GrowHealthy Palm Harbor live menu on Dutchie (checked Dec. 28, 2026)'},
+           {'type': 'Hybrid',
+            'name': 'Everglade Haze',
+            'brand': 'Fluent',
+            'dispensary': 'Fluent (Lakeland and Gainesville)',
+            'form': 'Flower (several sizes listed)',
+            'thc': 'Not listed on the menu snapshot; check the label',
+            'lineage': 'Labeled a hybrid; no lineage given',
+            'notes': 'Fluent flower listed from $20 on menus read Dec. 26-27. The most Florida name on the board this week. If it comes '
+                     'with mosquitoes, ask for a refund.',
+            'link': 'https://www.jointcommerce.com/dispensaries/fluent-lakeland',
+            'source': 'JointCommerce live-menu tracker, Fluent Lakeland (menu read Dec. 27, 2026); type per JointCommerce strain guide'}]},
 {'week': '2026-12-21',
   'title': 'Strains of the Week: A Nine-Pound Hammer, a Silver Haze and a Cap Junky Walk Into a Dispensary',
   'intro': "Three picks pulled off Florida menus this week, one from each team. We don't smoke-test anything and we don't make medical "
