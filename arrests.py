@@ -7,6 +7,48 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-23',
+ 'place': 'Palm Springs',
+ 'county': 'Palm Beach',
+ 'emoji': '🩴',
+ 'headline': 'He ran from a three-car crash, police say. Witnesses say he left a slipper behind and his shorts were falling down.',
+ 'blurb': 'Palm Springs police say the 20-year-old jumped a median in a BMW, hit two cars and fled on foot as boxes of vape products fell '
+          'from his backpack. Officers say they found THC vapes and gummies when they caught him. He is presumed innocent.',
+ 'charge': 'Possession of a controlled substance; leaving the scene of a crash with property damage; driving with a suspended license; '
+           'driving without a valid license; resisting an officer without violence',
+ 'source_name': 'CBS12',
+ 'source_url': 'https://cbs12.com/newsletter-daily/west-palm-beach-man-arrested-hit-and-run-three-car-crash-abandoned-slipper-falling-shorts-thc-vape-products-pablo-xavier-flores-palm-springs-police-florida-crime-news-december-28-2026',
+ 'story': 'palm-springs-man-fled-crash-lost-slipper-shorts-falling-thc-vapes'},
+{'date': '2026-12-18',
+ 'place': 'Boynton Beach',
+ 'county': 'Palm Beach',
+ 'emoji': '⛳',
+ 'headline': 'Golf cart DUI stop: police say he blew .121, was "carefree, humming," and asked if that meant "half a drink."',
+ 'blurb': 'Boynton Beach police say the 73-year-old was swerving between the lane, fog line and bike lane on Federal Highway after two '
+          'beers at dinner. Asked if he had been operating a motor vehicle, his handwritten answer appears to be "golf cart." He is '
+          'presumed innocent.',
+ 'charge': 'DUI',
+ 'source_name': 'BocaNewsNow',
+ 'source_url': 'https://bocanewsnow.com/2026/12/26/delray-beach-man-charged-with-dui-on-golf-cart-in-boynton-beach/',
+ 'image_prompt': 'Photorealistic, over-the-top night scene on a palm-lined South Florida highway: a fictional cheerful retiree in a '
+                 'Hawaiian shirt behind the wheel of a white golf cart drifting across a bike lane, blue police lights glowing behind him, '
+                 'an officer standing by holding a breath-test device with a patient expression while the man smiles and hums with eyes '
+                 'half closed, string lights from a waterfront restaurant in the background, cinematic news-photo look, invented fictional '
+                 'people only, no logos, no readable text'},
+{'date': '2026-12-27',
+ 'place': 'Mulberry',
+ 'county': 'Polk',
+ 'emoji': '🛒',
+ 'headline': 'Same Walmart, 12 times in two months. Deputies say the video review found him again and again.',
+ 'blurb': 'Polk County deputies say a single theft at the Mulberry Walmart led detectives to video of the 48-year-old Lakeland man on 11 '
+          'other dates, for $524.08 in merchandise total. He is presumed innocent.',
+ 'charge': 'Defrauding to obtain property (12 counts)',
+ 'source_name': 'West Orlando News',
+ 'source_url': 'https://westorlandonews.com/central-florida-man-arrested-for-12-retail-thefts-from-same-store/',
+ 'image_prompt': 'Photorealistic, over-the-top scene of a security office at a big-box store in rural Polk County, Florida: a wall of a '
+                 'dozen surveillance monitors all showing the same fictional man in the same ball cap pushing a shopping cart on different '
+                 "days, a fictional sheriff's detective leaning in with a cup of coffee and raised eyebrows, cinematic news-photo "
+                 'lighting, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-24',
  'place': 'Coral Springs',
  'county': 'Broward',

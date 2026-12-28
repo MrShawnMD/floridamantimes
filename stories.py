@@ -12,6 +12,109 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'palm-springs-man-fled-crash-lost-slipper-shorts-falling-thc-vapes',
+ 'title': 'Florida Man Ran From a Three-Car Crash, Police Say. He Left a Slipper Behind and His Shorts Were Falling Down',
+ 'dek': 'Witnesses say boxes of vape products tumbled out as he ran. Cinderella, but make it Lake Worth Road.',
+ 'category': 'Florida Man',
+ 'location': 'Palm Springs, Palm Beach County',
+ 'date': '2026-12-28',
+ 'emoji': '🩴',
+ 'color': '#0f766e',
+ 'image_prompt': 'Photorealistic, over-the-top daytime scene at a busy Palm Beach County intersection lined with palm trees: a blue sports '
+                 'sedan sitting crooked on top of a raised grass median after a crash, a black muscle car and a silver sedan dented '
+                 'nearby, a fictional young man in a hoodie sprinting away clutching a backpack with one hand and holding up his sagging '
+                 'basketball shorts with the other, one bare foot mid-stride, small cardboard boxes flying out of the backpack behind him, '
+                 'a single lonely slide sandal lying in the middle of the road in the foreground, stunned fictional witnesses pointing, '
+                 'cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Palm Springs police say a 20-year-old West Palm Beach man lost control of a BMW turning onto Lake Worth Road, crossed a raised '
+          'median and hit two other cars, then ran off with a backpack. Witnesses said boxes of vape products fell out as he fled, he left '
+          'a slipper behind and his shorts were falling down. Police caught him nearby and say they found THC vapes and gummies; he faces '
+          'one felony and four misdemeanor charges and has posted bond.',
+ 'body': ['Every great escape needs three things: a head start, a plan and pants that stay up. According to Palm Springs police, one '
+          'getaway on Lake Worth Road had none of the three.',
+          'A 20-year-old West Palm Beach man is accused of running from a three-car crash with a backpack, leaving a trail that included '
+          'falling boxes, one abandoned slipper and, witnesses said, a pair of shorts that were losing the battle with gravity, CBS12 '
+          'reports, citing a probable cause affidavit.',
+          '## The crash',
+          'Police say the man was driving a blue BMW and turning onto Lake Worth Road from South Military Trail when he lost control. The '
+          'BMW went over a raised median and hit a black Ford Mustang and a silver Honda Accord, according to the affidavit.',
+          'That is a lot of car on one median. If you have ever tried to make that turn during rush hour, you know the median is usually '
+          'the calmest part of the trip.',
+          '## The getaway',
+          'An eyewitness told police the driver got out with a backpack and took off running east on foot. Witnesses also described the '
+          'details that make this a Florida story: boxes labeled as vape products dropped as he ran, he left a slipper behind, and his '
+          'shorts were falling down mid-sprint, CBS12 reported.',
+          'Experts agree: footwear matters in a foot chase. A slipper is built for the pool deck and the Publix parking lot, not for '
+          'outrunning a police department. Cinderella at least lost a glass slipper on purpose-ish and got a prince out of it.',
+          '## The stash',
+          'Palm Springs police caught up with him near Wisconsin Street. Officers say they found 14 vape products, nine packages of THC '
+          'gummies, a vape pen and about two grams of suspected marijuana, according to the affidavit.',
+          'There is one more strange wrinkle. The affidavit lists the crash as Nov. 23, but the arrest report puts the arrest on Dec. 23, '
+          'and CBS12 said the reason for the mismatch was not clear.',
+          '## The charges',
+          'He faces five charges: possession of a controlled substance, a felony, plus four misdemeanors: leaving the scene of a crash '
+          'with property damage, driving with a suspended license, driving without a valid license and resisting an officer without '
+          'violence.',
+          'In Florida, simple possession of a controlled substance is generally a third-degree felony, which carries up to five years in '
+          'prison and a $5,000 fine. Leaving the scene of a crash with only property damage is a second-degree misdemeanor, punishable by '
+          'up to 60 days in jail.',
+          '## What happens next',
+          'He posted bond on Dec. 24, and as of Monday afternoon no court date was listed on the docket, CBS12 reported.',
+          'All of this is alleged, and he is presumed innocent until proven guilty in court. As for the slipper, it has not filed any '
+          'statement. It is just out there somewhere near Lake Worth Road, waiting for someone to try it on.'],
+ 'sources': [('CBS12',
+              'https://cbs12.com/newsletter-daily/west-palm-beach-man-arrested-hit-and-run-three-car-crash-abandoned-slipper-falling-shorts-thc-vape-products-pablo-xavier-flores-palm-springs-police-florida-crime-news-december-28-2026'),
+             ('Florida Statutes 775.082 (penalties)', 'https://www.flsenate.gov/Laws/Statutes/2025/775.082')],
+ 'source_name': 'CBS12',
+ 'source_url': 'https://cbs12.com/newsletter-daily/west-palm-beach-man-arrested-hit-and-run-three-car-crash-abandoned-slipper-falling-shorts-thc-vape-products-pablo-xavier-flores-palm-springs-police-florida-crime-news-december-28-2026'},
+{'slug': 'utah-woman-north-logan-2300-nativity-sets-guinness-record',
+ 'title': 'Utah Woman Saw a Neighbor With 150 Nativity Sets. She Now Has About 2,300 and Is Chasing a World Record',
+ 'dek': 'The collection fills 25 themed rooms and comes from more than 130 countries and territories. Florida, take notes.',
+ 'category': 'Across America',
+ 'state': 'Utah',
+ 'location': 'North Logan, Utah',
+ 'date': '2026-12-28',
+ 'emoji': '🌟',
+ 'color': '#7c2d12',
+ 'image_prompt': 'Photorealistic, over-the-top interior of a cozy Utah home in winter where every surface is covered with hundreds of '
+                 'nativity scenes in wildly different styles and materials: carved wood, painted clay, glass, woven straw, tiny ceramic '
+                 'figures, an enormous colorful folk-art version, shelves from floor to ceiling in room after room seen through doorways, '
+                 'snowy mountains visible through a frosted window, a fictional smiling older woman in a sweater standing in the middle '
+                 'holding one small white-painted nativity set, warm golden lighting, cinematic magazine-photo look, invented fictional '
+                 'people only, no logos, no readable text',
+ 'quick': 'Anne Neville of North Logan, Utah, has collected about 2,300 nativity scenes from more than 130 countries and territories, plus '
+          'about 300 nativity-themed art pieces, KSL reports. It started about 20 years ago when she visited a neighbor with about 150 '
+          'sets and ordered five of her own. The collection fills 25 themed rooms, and she is going for the Guinness World Record for the '
+          'largest collection of nativity sets.',
+ 'body': ['Most people get a nativity set for Christmas. Some get two, one for the mantel and one the kids can knock over. Anne Neville of '
+          'North Logan, Utah, has roughly 2,300.',
+          'And she would like the people at Guinness World Records to come count them, KSL.com reports.',
+          '## How it started',
+          'About 20 years ago, Neville visited a neighbor who had about 150 nativity scenes, according to KSL. She went home and ordered '
+          'five of her own. Then the five kept multiplying, the way holiday decorations do when nobody is watching the credit card.',
+          'Today the collection includes about 2,300 nativity scenes from more than 130 countries and territories, plus about 300 more '
+          'nativity-themed art pieces. They come in all sorts of styles and materials, each reflecting the culture where it was made.',
+          '## Twenty-five rooms',
+          'The scenes fill 25 themed rooms in her Cache Valley home, KSL reported. For comparison, a lot of Florida houses have two rooms '
+          'dedicated to the holidays: the garage where the inflatables live and the closet where the tree goes in January.',
+          'Her favorite is not the fanciest. It is the first nativity she received as a young mother, which she painted white. Her family '
+          'gathered around it every Christmas to read Luke 2.',
+          '"I have been obsessed and fallen in love with the Nativities from all over the world," Neville told the station.',
+          '## The record',
+          'Neville is going after the Guinness World Record for the largest collection of nativity sets. KSL put the current mark at '
+          '2,324, which means she is close enough to see it from the stable.',
+          'She has also opened her home to visitors, welcoming more than 1,000 people, with December visits by appointment, according to '
+          'the report.',
+          '## What happens next',
+          'Neville told KSL she hopes to pass the collection on to her six children and 20 grandchildren. That is a lot of shepherds to '
+          'divide up at Thanksgiving.',
+          'Florida holds plenty of records for strange collections, but this one belongs to Utah fair and square. Somewhere in a Palm City '
+          'nutcracker museum, someone is quietly counting.'],
+ 'sources': [('KSL.com',
+              'https://www.ksl.com/article/51653878/north-logan-woman-shares-collection-of-2300-nativity-scenes-from-around-the-world'),
+             ('Guinness World Records', 'https://www.guinnessworldrecords.com/world-records/largest-collection-of-nativity-sets')],
+ 'source_name': 'KSL.com',
+ 'source_url': 'https://www.ksl.com/article/51653878/north-logan-woman-shares-collection-of-2300-nativity-scenes-from-around-the-world'},
 {'slug': 'coral-springs-man-reported-jeep-stolen-dad-had-keys-911-holding-cell',
  'title': 'Florida Man Reported His Jeep Stolen on Christmas Eve. Police Say It Was Parked Out Front and Dad Had the Keys',
  'dek': 'He kept calling 911 with officers already standing there, police say. The night ended with a flooded holding cell.',
