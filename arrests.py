@@ -8,6 +8,17 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 
 ARRESTS = [
 {'date': '2026-12-28',
+ 'place': 'Naples',
+ 'county': 'Collier',
+ 'emoji': '🔧',
+ 'headline': 'He supervised Naples stormwater, police say. The $405,776.40 in city purchases somehow became auto shop tools.',
+ 'blurb': 'Naples police say the 37-year-old former supervisor split purchase orders to dodge bidding rules and used coworkers\' city '
+          'cards, and the high-end mechanic tools ended up at his own repair business. He is presumed innocent.',
+ 'charge': 'Communications fraud, grand theft, criminal use of personal identification information (2 counts)',
+ 'source_name': 'WBBH Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/florida-man-arrest-fraud-auto-tool-work-naples/74805930',
+ 'story': 'naples-stormwater-supervisor-405k-city-money-auto-shop-tools'},
+{'date': '2026-12-28',
  'place': 'Daytona Beach',
  'county': 'Volusia',
  'emoji': '🛍️',

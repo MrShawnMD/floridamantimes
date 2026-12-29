@@ -12,6 +12,115 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'naples-stormwater-supervisor-405k-city-money-auto-shop-tools',
+ 'title': 'Florida Man Ran Naples Stormwater, Police Say. The City Ended Up Stocking His Auto Repair Shop',
+ 'dek': 'Police say $405,776.40 went to high-end mechanic tools and garage gear that never saw a storm drain.',
+ 'category': 'Florida Man',
+ 'location': 'Naples, Collier County',
+ 'date': '2026-12-29',
+ 'emoji': '🔧',
+ 'color': '#1d4ed8',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a gleaming private auto repair garage in Southwest Florida at golden hour: '
+                 'towering red rolling tool chests, wall-to-wall racks of shiny wrenches and hydraulic lifts, a sports car up on a lift, '
+                 'and right in the middle a muddy city stormwater drain grate and a coiled drainage hose sitting forlornly on the spotless '
+                 'floor, a fictional mechanic in coveralls admiring a brand-new torque wrench, palm trees visible through the open bay door, '
+                 'cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Naples police have arrested a 37-year-old former city stormwater operations supervisor accused of costing the city about '
+          '$405,776.40. Police say he split purchase orders to dodge bidding rules, used coworkers\' city credit cards and bought '
+          'high-end mechanic tools that ended up at his own auto repair business. He faces communications fraud, grand theft and two '
+          'counts of criminal use of personal identification information.',
+ 'body': ['Stormwater is supposed to go down the drain. In Naples, police say, a whole lot of city money did too, and it came out the '
+          'other side as a very nicely equipped auto repair shop.',
+          'The Naples Police Department announced Monday that it had arrested a 37-year-old former stormwater operations supervisor, '
+          'accusing him of costing the city about $405,776.40. Forty cents included. Somebody did the math very carefully.',
+          '## The job',
+          'He started with the city in March 2020 as a senior utilities technician and was promoted to stormwater operations supervisor '
+          'in May 2023, according to WBBH Gulf Coast News. The role let him approve vendor invoices, request purchase orders and '
+          'vouch that contracted work actually got done.',
+          'That is a lot of trust to hand someone. Think of it as giving a teenager the keys, the gas card and the job of grading his own '
+          'driving test.',
+          '## The tools',
+          'Police say that from his promotion until his firing in November 2024, he structured purchase orders and invoices to stay just '
+          'under the city\'s competitive bidding thresholds, according to The Florida Press. Under the city\'s purchasing manual, bigger '
+          'buys need written quotes or formal bids, and splitting purchases to dodge those limits is not allowed.',
+          'Investigators say he also coached vendors he knew through city registration, told them what amounts and descriptions to put '
+          'on invoices, and used city credit cards issued to coworkers and a subordinate for purchases that had nothing to do with the '
+          'city.',
+          'And what did Naples get for its money? Police say the vendors specialized in high-end mechanical tools and auto repair gear, '
+          'none of it related to stormwater. The city never stored or inventoried the items. Police say they ended up at his own auto '
+          'repair business. Experts agree: storm drains do not need a torque wrench set.',
+          '## How it unraveled',
+          'In September 2024, two city employees filed an ethics complaint. An anonymous letter to city leaders followed in October, '
+          'according to The Florida Press. Staff compared invoices with what was actually on the shelves, and many purchases could not '
+          'be matched. A public works letter later described them as mostly auto maintenance items.',
+          'In an October 2024 meeting, police say, he explained that missing items had been thrown out or sent back for warranty '
+          'repair, acknowledged using two employees\' cards and then declined more questions without a lawyer. He was placed on leave '
+          'the next day and fired Nov. 25, 2024. The criminal case took about two more years.',
+          '## The charges',
+          'He is charged with communications fraud, grand theft and two counts of criminal use of personal identification information. '
+          'Under Florida law, grand theft of $100,000 or more is a first-degree felony, punishable by up to 30 years in prison. Police '
+          'have not said which degree each charge will carry; the State Attorney\'s Office will make the final call.',
+          '## What happens next',
+          'No bond amount or court date was listed in the reports, and there was no word on whether the tools or money have been '
+          'recovered. If he is convicted, a judge could order restitution.',
+          'All of this is alleged, and he is presumed innocent until proven guilty. The storm drains, for their part, are still waiting '
+          'on their new wrenches.'],
+ 'sources': [('WBBH Gulf Coast News', 'https://www.gulfcoastnewsnow.com/article/florida-man-arrest-fraud-auto-tool-work-naples/74805930'),
+             ('The Florida Press',
+              'https://www.thefloridapress.com/news/naples-police-arrest-former-city-stormwater-supervisor-accused-of-defrauding-the'),
+             ('WFLA',
+              'https://www.wfla.com/news/florida/former-city-supervisor-steals-405k-uses-city-money-for-personal-tools-florida-officers-say/'),
+             ('Florida Statutes 812.014 (Theft)', 'https://www.flsenate.gov/Laws/Statutes/2025/812.014')],
+ 'source_name': 'WBBH Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/florida-man-arrest-fraud-auto-tool-work-naples/74805930'},
+{'slug': 'connecticut-man-stole-generators-holiday-light-show-came-back-third-night',
+ 'title': 'Connecticut Man Accused of Stealing 5 Generators From a Holiday Light Show, Then Coming Back for More',
+ 'dek': 'Troopers staked out the lot at 1:30 a.m. Seventeen minutes later, police say, a familiar-looking SUV rolled in.',
+ 'category': 'Across America',
+ 'state': 'Connecticut',
+ 'location': 'East Hartford, Connecticut',
+ 'date': '2026-12-29',
+ 'emoji': '🔌',
+ 'color': '#065f46',
+ 'image_prompt': 'Photorealistic, over-the-top night scene at a huge drive-through holiday light display in a stadium parking lot in '
+                 'Connecticut: tunnels of glowing Christmas lights half dark and flickering, a white older SUV with its rear seats folded '
+                 'down making a slow U-turn near the entrance, state police cruisers lighting it up with red and blue, an abandoned '
+                 'empty spot on the pavement where a generator used to sit with its extension cords dangling, light snow, a fictional man '
+                 'in a knit cap squinting into the headlights, cinematic news-photo look, invented fictional people only, no logos, no '
+                 'readable text',
+ 'quick': 'Connecticut State Police say a 49-year-old New Britain man stole five generators from a holiday light display at Rentschler '
+          'Field in East Hartford over two days, Dec. 26 and 27. Troopers staked out the lot early Dec. 28 and stopped a white Honda '
+          'Pilot that pulled in, U-turned and had what appeared to be burglary tools inside. Police say he admitted it; four generators '
+          'were recovered.',
+ 'body': ['Florida, take notes. When a Connecticut man allegedly wanted to dim somebody\'s Christmas, he did not just steal one '
+          'generator. He went back for seconds. And then, police say, he came back a third time.',
+          'Connecticut State Police arrested a 49-year-old New Britain man early Monday, Dec. 28, after five generators vanished from a '
+          'popular holiday light display at Rentschler Field in East Hartford, Patch reported.',
+          '## The first night',
+          'On Saturday afternoon, Dec. 26, an employee noticed two generators missing after watching an older white SUV leave the '
+          'property between 3:45 and 4 p.m., according to police. Police were called that evening.',
+          'Light shows run on electricity. Generators are the electricity. This is the holiday equivalent of stealing the batteries out '
+          'of the smoke detector, except a whole parking lot of reindeer goes dark.',
+          '## The second night',
+          'On Sunday, the display reported three more generators gone overnight, police say. That brought the total to five, which is '
+          'roughly the point where a reasonable person might think, "They are probably watching now."',
+          '## The third night',
+          'They were. Troopers set up surveillance around 1:30 a.m. Monday. About 17 minutes later, police say, a white 2010 Honda Pilot '
+          'drove into the lot and headed toward the attraction, then made a U-turn near the entrance. Troopers pulled it over.',
+          'Inside, police say, the rear seats were folded down, the universal sign of a man with cargo plans, and there was what appeared '
+          'to be burglary tools in view. Police say he admitted taking the generators and told investigators where they were.',
+          '## The haul',
+          'Four of the five generators were recovered, police say. He told investigators he sold the fifth, and police are still trying '
+          'to track it down, according to Daily Voice.',
+          '## The charges',
+          'He is charged with third-degree larceny, simple trespass, organized retail theft, possession of burglary tools and operating a '
+          'motor vehicle without a license. Bond was set at $100,000, and he was due for arraignment in Manchester Superior Court.',
+          'All of this is alleged, and he is presumed innocent until proven guilty. Down here, we would just like to point out that our '
+          'Florida Men usually have the decency to steal something once.'],
+ 'sources': [('Patch', 'https://patch.com/connecticut/hartford/man-accused-stealing-generators-east-hartford-holiday-light-attraction-police'),
+             ('Daily Voice', 'https://dailyvoice.com/article/andre-berube-stole-5-generators-from-rentschler-field-csp/')],
+ 'source_name': 'Patch',
+ 'source_url': 'https://patch.com/connecticut/hartford/man-accused-stealing-generators-east-hartford-holiday-light-attraction-police'},
 {'slug': 'riverview-woman-110-mph-i-4-christmas-spoon-glovebox-dui',
  'title': 'Florida Woman Clocked at 110 MPH on I-4 on Christmas Morning Told Deputies a Spoon Fell Out of Her Glovebox',
  'dek': 'She stopped in the middle of the interstate, deputies say, then kept asking if she was going to jail while handcuffed in the '
