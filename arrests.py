@@ -7,6 +7,57 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-28',
+ 'place': 'Daytona Beach',
+ 'county': 'Volusia',
+ 'emoji': '🛍️',
+ 'headline': 'The argument was about how his liquor got bagged. Police say it ended with a gun, a traffic stop and a nap on the patrol '
+             'car.',
+ 'blurb': 'Daytona Beach police say surveillance video shows the 50-year-old pointing a handgun at two clerks, and an officer later '
+          'spotted his car driving past the same store. Police say he rested his head on the cruiser and snored. He is presumed innocent.',
+ 'charge': 'DUI, refusal to submit to testing, possession of a firearm by a convicted felon, aggravated assault (2 counts)',
+ 'source_name': 'WKMG News 6',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/28/new-video-florida-driver-arrested-after-liquor-disagreement-escalates/',
+ 'story': 'daytona-beach-man-liquor-bagging-dispute-gun-snored-on-patrol-car'},
+{'date': '2026-12-26',
+ 'place': 'Cape Coral',
+ 'county': 'Lee',
+ 'emoji': '🥊',
+ 'headline': 'He nearly hit several mailboxes, police say. Then he blew .308 and shadowboxed the air in the holding cell.',
+ 'blurb': 'Cape Coral police say a tipster flashed headlights at an officer to report the swerving car, and officers found an empty '
+          'tequila bottle under the passenger seat. Breath tests came back .308 and .320, about four times the limit. He is presumed '
+          'innocent.',
+ 'charge': 'DUI with a BAC of .15 or higher',
+ 'source_name': 'Cape Coral Police Department',
+ 'source_url': 'https://capecops.com/2026/12/28/man-arrested-for-dui-after-bac-is-four-times-the-legal-limit/',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a plain Florida police holding cell under fluorescent light: a fictional man '
+                 'in a rumpled button-down shirt throwing wild punches at the empty air like a boxer, staggering off-balance, while a '
+                 'fictional police officer watches through the cell window with a deadpan expression, an empty glass bottle visible on a '
+                 'desk outside, cinematic comedic news-photo look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-25',
+ 'place': 'Wesley Chapel',
+ 'county': 'Pasco',
+ 'emoji': '🏍️',
+ 'headline': 'He revved his motorcycle twice at a passing trooper. FHP says four minutes later he was on the hood of an SUV.',
+ 'blurb': "Troopers say the 19-year-old's bike had no plate, his license was suspended, he had no motorcycle endorsement and the "
+          'registration expired in 2023. He ran two red lights before the crash, FHP says. He is presumed innocent.',
+ 'charge': 'Felony fleeing or eluding, reckless driving with damage, driving with suspended license, no motorcycle endorsement, failure to '
+           'register',
+ 'source_name': 'WTSP',
+ 'source_url': 'https://www.yahoo.com/news/articles/video-19-old-revs-motorcycle-223246265.html',
+ 'story': 'wesley-chapel-motorcyclist-revved-past-trooper-crashed-onto-suv-hood'},
+{'date': '2026-12-25',
+ 'place': 'I-4 near Bartow',
+ 'county': 'Polk',
+ 'emoji': '🥄',
+ 'headline': 'Clocked at 110 mph on Christmas morning, she stopped in the middle of I-4 and told deputies a spoon fell out of her '
+             'glovebox.',
+ 'blurb': 'Polk deputies say the 44-year-old Riverview woman was tailgating and forcing drivers to swerve, then kept asking if she was '
+          'going to jail while handcuffed in the patrol car. She is presumed innocent.',
+ 'charge': 'DUI, reckless driving, dangerous excessive speed',
+ 'source_name': 'Tampa Free Press',
+ 'source_url': 'https://www.tampafp.com/riverview-woman-clocked-at-110-mph-on-i-4-spends-christmas-in-polk-county-jail-sheriff-says/',
+ 'story': 'riverview-woman-110-mph-i-4-christmas-spoon-glovebox-dui'},
 {'date': '2026-12-23',
  'place': 'Palm Springs',
  'county': 'Palm Beach',

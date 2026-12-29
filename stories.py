@@ -12,6 +12,256 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'riverview-woman-110-mph-i-4-christmas-spoon-glovebox-dui',
+ 'title': 'Florida Woman Clocked at 110 MPH on I-4 on Christmas Morning Told Deputies a Spoon Fell Out of Her Glovebox',
+ 'dek': 'She stopped in the middle of the interstate, deputies say, then kept asking if she was going to jail while handcuffed in the '
+        'patrol car.',
+ 'category': 'Florida Woman',
+ 'location': 'Interstate 4 near Bartow, Polk County',
+ 'date': '2026-12-29',
+ 'emoji': '🥄',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top early-morning scene on a wide Florida interstate under a pink Christmas-morning sky: a gray '
+                 'compact sedan stopped dead in the middle lane with traffic swerving around it, a sheriff patrol SUV behind it with '
+                 'lights flashing, a giant shiny silver spoon dramatically tumbling out of the open glovebox in a beam of sunlight, a '
+                 'fictional woman in the driver seat looking at the spoon in confusion, motion blur on passing cars, cinematic news-photo '
+                 'look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Polk County deputies say a 44-year-old Riverview woman was clocked at 110 mph on I-4 around 7:15 a.m. on Christmas Day, '
+          'tailgating and forcing drivers to swerve. When they tried to stop her, deputies say she braked and stopped in the middle of the '
+          'interstate, told them a spoon had fallen out of her glovebox and kept asking if she was going to jail. She is charged with DUI, '
+          'reckless driving and dangerous excessive speed.',
+ 'body': ["Santa uses reindeer. One Riverview driver, according to the Polk County Sheriff's Office, used a gray Hyundai and roughly the "
+          'same top speed.',
+          'Deputies say they clocked the 44-year-old woman at 110 mph on Interstate 4 around 7:15 a.m. on Christmas Day, 40 mph over the '
+          'limit. By lunchtime she was in the Polk County Jail, and the sheriff was calling it a Christmas miracle that nobody got hurt.',
+          '## The drive',
+          "According to the sheriff's office, the Hyundai was tailgating other drivers and forcing them to take evasive action on I-4 near "
+          'Bartow, FOX 13 reported. That stretch of road is stressful enough at 70 on a normal Tuesday.',
+          'When deputies tried to pull her over, she hit the brakes and stopped in the middle of the interstate, deputies say. It took '
+          'several siren blasts to get her to move off the road. Christmas morning, middle lane of I-4, parked. Bold.',
+          '## The spoon',
+          'Deputies say she had trouble focusing and had to be asked several times for her license and registration. She also offered an '
+          'explanation that nobody saw coming: a spoon, she told them, had fallen out of her glovebox, according to the Tampa Free Press.',
+          'The report does not say what the spoon had to do with anything. It does not say whether the spoon was arrested. We can only '
+          'assume it is cooperating.',
+          '## The tests',
+          'A certified drug recognition deputy ran field sobriety exercises. Deputies say she showed all six signs on the eye test, five '
+          'of eight on the walk-and-turn and failed the one-leg stand. She gave a urine sample, which went to the Florida Department of '
+          'Law Enforcement; results are pending.',
+          'Even after she was handcuffed and sitting in the patrol car, deputies say she kept asking whether she was going to jail. They '
+          'kept telling her yes.',
+          'Sheriff Grady Judd said it was "a Christmas miracle" she did not kill herself or anyone else, and added he hoped jail would '
+          'help her sober up and make better choices.',
+          '## The charges',
+          'She is charged with DUI, reckless driving and dangerous excessive speed. That last one comes from Florida\'s newer "super '
+          'speeder" law, aimed at drivers going 100 mph or more or 50 mph over the limit. A first DUI conviction in Florida can bring up '
+          'to six months in jail.',
+          '## What happens next',
+          'The toxicology results will matter in court. No court date was listed in the reports.',
+          'All of this is alleged, and she is presumed innocent until proven guilty. The spoon remains at large.'],
+ 'sources': [('Tampa Free Press',
+              'https://www.tampafp.com/riverview-woman-clocked-at-110-mph-on-i-4-spends-christmas-in-polk-county-jail-sheriff-says/'),
+             ('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/polk-county-dui-arrest-riverview-woman-caught-going-110-mph-i-4'),
+             ('WFLA', 'https://www.wfla.com/news/polk-county/impaired-riverview-woman-spends-christmas-in-jail-after-arrest-sheriff/'),
+             ('Florida Statutes 316.193 (DUI)', 'https://www.flsenate.gov/Laws/Statutes/2025/316.193')],
+ 'source_name': 'Tampa Free Press',
+ 'source_url': 'https://www.tampafp.com/riverview-woman-clocked-at-110-mph-on-i-4-spends-christmas-in-polk-county-jail-sheriff-says/'},
+{'slug': 'daytona-beach-man-liquor-bagging-dispute-gun-snored-on-patrol-car',
+ 'title': 'Florida Man Pulled a Gun Over How His Liquor Was Bagged, Police Say. Then He Fell Asleep on the Patrol Car',
+ 'dek': 'Officers say he snored against the cruiser, then woke up to call the whole night a waste of his time.',
+ 'category': 'Florida Man',
+ 'location': 'Daytona Beach, Volusia County',
+ 'date': '2026-12-29',
+ 'emoji': '🛍️',
+ 'color': '#7c2d12',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene outside a small neon-lit Florida liquor store with palm trees: a fictional '
+                 'middle-aged man in handcuffs slumped forward with his cheek resting on the roof of a police cruiser, eyes closed and '
+                 'mouth open mid-snore, two fictional police officers standing beside him exchanging baffled looks, a single brown paper '
+                 'bag with a bottle-shaped bulge sitting on the hood, red and blue lights washing over the parking lot, cinematic '
+                 'news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Daytona Beach police say a 50-year-old man argued with liquor store clerks over how his liquor was bagged, then pointed a '
+          'handgun at two of them, which surveillance video captured. An officer spotted his car driving past the same store a short time '
+          'later and pulled him over. Police say he rested his head on the patrol car and snored; he faces DUI, refusal, '
+          'felon-in-possession and two aggravated assault charges.',
+ 'body': ['Paper or plastic is supposed to be the hardest question at the checkout. In Daytona Beach, police say one customer had much '
+          'stronger feelings about the bag.',
+          'A 50-year-old man is accused of pointing a handgun at two liquor store clerks after a disagreement over how his liquor was '
+          'bagged, according to the Daytona Beach Police Department and WKMG News 6. Then, police say, the night took a turn toward nap '
+          'time.',
+          '## The bagging dispute',
+          'Police said the man got into an argument with store employees about the way his purchase was packed. Nobody has explained what '
+          'the correct method was supposed to be. Bottle upright? Double bagged? Wrapped like a newborn?',
+          'Whatever the standard, police say the argument escalated, and surveillance footage shows the man pointing a handgun at two '
+          'clerks. That is a lot of energy to spend on a paper sack.',
+          '## The return trip',
+          'Officers put out a BOLO, police shorthand for be on the lookout. Shortly after, an officer spotted the suspect vehicle driving '
+          'past the very same store, matched it to the alert and made a traffic stop, WKMG reported.',
+          'Experts agree: if you are trying to keep a low profile, the scene of the alleged crime is not the scenic route. He was still '
+          'wearing the clothes seen in the surveillance video when he was taken into custody, police said.',
+          '## The nap',
+          'Here is where it gets sleepy. According to police, the man asked if he could rest his head on the patrol car, then began '
+          'snoring. When he heard the charges, police say he laughed at the idea of aggravated assault with no battery.',
+          'His review of the evening, per police: "What a waste of my (expletive) time." Officers might have said the same about the '
+          'paperwork.',
+          '## The charges',
+          'He faces DUI, refusal to submit to DUI testing, possession of a firearm by a convicted felon and two counts of aggravated '
+          'assault, according to WKMG. Police did not release a breath or blood alcohol result, which tracks, since one charge is for '
+          'refusing the test.',
+          'Under Florida law, aggravated assault with a deadly weapon is a third-degree felony that carries up to five years in prison. '
+          'Possession of a firearm by a convicted felon is a second-degree felony punishable by up to 15 years.',
+          '## What happens next',
+          'The case now heads into the Volusia County court system. No court date was listed in the reports.',
+          'All of this is alleged, and he is presumed innocent until proven guilty. As for the clerks, they deserve a raise, a nap of '
+          'their own and a laminated sign that says the bagging is final.'],
+ 'sources': [('WKMG News 6 (ClickOrlando)',
+              'https://www.clickorlando.com/news/local/2026/12/28/new-video-florida-driver-arrested-after-liquor-disagreement-escalates/'),
+             ('Hoodline (via NewsBreak)',
+              'https://www.newsbreak.com/news/5095834166749-daytona-beach-liquor-bagging-dispute-ends-with-gun-pointed-at-clerks-arrest'),
+             ('Florida Statutes 784.021 (aggravated assault)', 'https://www.flsenate.gov/Laws/Statutes/2025/784.021')],
+ 'source_name': 'WKMG News 6 (ClickOrlando)',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/28/new-video-florida-driver-arrested-after-liquor-disagreement-escalates/'},
+{'slug': 'wesley-chapel-motorcyclist-revved-past-trooper-crashed-onto-suv-hood',
+ 'title': 'Florida Man Revved His Motorcycle at a Passing Trooper on Christmas, FHP Says. Four Minutes Later He Was on an SUV Hood',
+ 'dek': 'No plate, suspended license, no endorsement and a registration that expired in 2023. The rev was the loudest part.',
+ 'category': 'Florida Man',
+ 'location': 'Wesley Chapel, Pasco County',
+ 'date': '2026-12-29',
+ 'emoji': '🏍️',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top daytime suburban Florida road scene in Wesley Chapel with palm trees and a strip mall: a '
+                 'sport motorcycle with no license plate lying on its side on a grassy shoulder, a fictional young rider in a hoodie '
+                 'sprawled dramatically across the hood of a stopped white compact SUV, a Florida Highway Patrol-style cruiser with lights '
+                 'flashing pulling up behind, a startled fictional driver peeking out of the SUV, Christmas wreath on a nearby light pole, '
+                 'dashcam-meets-movie-still look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A Florida Highway Patrol trooper says a 19-year-old Zephyrhills man revved his motorcycle twice while passing him on Christmas '
+          'Day in Wesley Chapel, and the bike had no tag. When the trooper turned around, FHP says the rider fled, ran two red lights and '
+          'crashed into a stopped Honda CR-V, landing on its hood. The whole thing lasted about four minutes; he faces five charges, '
+          'including felony fleeing.',
+ 'body': ['Some people announce themselves with a holiday card. One Zephyrhills motorcyclist, according to the Florida Highway Patrol, '
+          'went with two revs of the engine aimed right at a passing trooper.',
+          'It did not go the way a Christmas Day joyride is supposed to go. FHP says the chase started around 3:23 p.m. and ended around '
+          "3:27 p.m. with the 19-year-old on the hood of a stranger's SUV, WTSP reported.",
+          '## The rev',
+          'The trooper was driving on Pure Water Way, east of Lanier Road in Wesley Chapel, when the motorcycle passed going the other '
+          'direction. According to the FHP report, the rider revved the engine twice as he went by.',
+          'The trooper noticed two things: the motorcycle had no license plate, and the rider kept looking back at the patrol car. '
+          'Officers call that a clue. The rest of us call it the guilty glance.',
+          '## The chase',
+          'The trooper made a U-turn. FHP says the rider sped up and passed another vehicle. Once the lights and siren came on, he ran a '
+          'red turn arrow onto Morris Bridge Road, rode down the double yellow lines and blew past several cars.',
+          'At Chancey Road he ran another red light, swung onto the grassy shoulder and crashed into a stopped Honda CR-V. Dashcam video '
+          'shows him hitting the white SUV and ending up on its hood, according to WTSP. Merry Christmas, CR-V owner.',
+          '## The paperwork',
+          'After the crash, troopers ran his information. FHP says his license had been suspended since September, he did not have the '
+          "motorcycle endorsement Florida requires and the bike's registration had expired in July 2023.",
+          'So, to recap the rev: no plate, no valid license, no endorsement, no current registration, plenty of throttle.',
+          '## The charges',
+          'He was taken to HCA Florida Lutz Emergency for medical clearance, then booked into the Pasco County Jail. He faces felony '
+          'fleeing or eluding with disregard for safety, reckless driving with property damage, driving with a suspended license, '
+          'operating a motorcycle without an endorsement and failure to register a vehicle.',
+          'In Florida, fleeing a law enforcement officer with wanton disregard for safety is a second-degree felony, which carries up to '
+          '15 years in prison.',
+          '## What happens next',
+          "No court date was listed in the reports. FHP's Troop C shared the dashcam clip on social media.",
+          'All of this is alleged, and he is presumed innocent until proven guilty. Pro tip for 2027: if you have nothing on the bike that '
+          'is legal, maybe skip the drum solo for the trooper.'],
+ 'sources': [('WTSP 10 Tampa Bay (via Yahoo News)', 'https://www.yahoo.com/news/articles/video-19-old-revs-motorcycle-223246265.html'),
+             ('Florida Statutes 316.1935 (fleeing or eluding)', 'https://www.flsenate.gov/Laws/Statutes/2025/316.1935')],
+ 'source_name': 'WTSP 10 Tampa Bay',
+ 'source_url': 'https://www.yahoo.com/news/articles/video-19-old-revs-motorcycle-223246265.html'},
+{'slug': 'idaho-man-frees-mountain-lion-from-frozen-trap-by-peeing-on-it',
+ 'title': 'Idaho Man Found a Mountain Lion in His Bobcat Trap. The Lever Was Frozen, So He Peed on It',
+ 'dek': 'No tools, no gun, small flashlights and a snarling cat. His friend asked one very practical question.',
+ 'category': 'Across America',
+ 'state': 'Idaho',
+ 'location': "Coeur d'Alene, Idaho",
+ 'date': '2026-12-29',
+ 'emoji': '🦁',
+ 'color': '#365314',
+ 'image_prompt': 'Photorealistic, over-the-top pitch-black snowy forest scene in north Idaho lit only by two small flashlights: a young '
+                 'snarling mountain lion crouched in the snow with one paw caught in a foothold trap, a fictional man in scrubs and a '
+                 'winter jacket kneeling and turning away awkwardly as steam rises from the frozen trap lever, a second fictional man '
+                 'holding up a leafy fir bough like a shield, frosty breath, cinematic wildlife-documentary look, invented fictional '
+                 'people only, no logos, no readable text',
+ 'quick': "A Coeur d'Alene trapper and his friend found a young male mountain lion caught in a foothold trap set for bobcats near Coeur "
+          "d'Alene, Cowboy State Daily reports. With no tools and the left side of the trap frozen shut, the trapper urinated on the lever "
+          'to thaw it and freed the cat, which ran off. Idaho bans trapping mountain lions, so an accidental catch must be released or '
+          'reported to wardens.',
+ 'body': ["Every outdoorsman has a list of essentials: knife, flashlight, rope. Jeffrey Hershey of Coeur d'Alene, Idaho, has a new item on "
+          'the list, and it is not something you pack.',
+          'Hershey, a 39-year-old physician assistant, went to check his traps late one night straight from a 10-hour shift. One held a '
+          'young male mountain lion. The trap was frozen. He had no tools. What followed, according to Cowboy State Daily, was about 10 '
+          'minutes of improvisation.',
+          '## The catch',
+          "Hershey had set the foothold trap for bobcats and coyotes at a secluded spot near Coeur d'Alene in Idaho's Panhandle. His "
+          'friend Tylr Pearson came along with a rifle. It was pitch black, and they had small flashlights.',
+          'Pearson first suggested shooting the cat. Hershey said no: trapping mountain lions is illegal in Idaho, and when one is caught '
+          'by accident, the rules say to release it or call Fish and Game wardens. Waiting an hour for a warden in the dark next to an '
+          'angry lion did not appeal.',
+          '## The negotiation',
+          'So they tried diplomacy. Pearson held up a fir bough as a shield, then offered the cat a branch to chew on, which seemed to '
+          'calm it a little. They made "psst" noises, the universal language of people who are not sure what they are doing.',
+          "They got the right side of the trap open. The left side was iced shut. At one point the lion nearly got Pearson's hand.",
+          '## The solution',
+          'Then Pearson asked Hershey a question for the ages: did he have to pee? He did. Hershey aimed at the frozen lever, the ice let '
+          "go, and he worked the cat's paw free. It bolted into the dark. Both men walked away unhurt.",
+          'Pearson summed it up for the outlet: "I\'ve honestly never had so much fun in my life." Hershey\'s focus, he said, was mostly '
+          'on keeping all his body parts attached.',
+          '## What happens next',
+          'Trail camera video later showed a second young lion near the trap, possibly a littermate, and Hershey thinks the mother may '
+          'have been close by, Cowboy State Daily reported. He says he will carry tools and a firearm from now on. The video is posted on '
+          'the North Idaho Wild YouTube channel. KXLY also covered the rescue.',
+          'Florida has its own wildlife rules, of course. Down here, if a big cat shows up in your trap, call the FWC. And definitely do '
+          'not try this method on a gator.'],
+ 'sources': [('Cowboy State Daily',
+              'https://cowboystatedaily.com/2026/12/28/with-no-tools-idaho-trapper-pees-on-frozen-trap-to-free-snarling-mountain-lion/'),
+             ('KXLY',
+              'https://www.kxly.com/news/north-idaho-man-frees-cougar-trapped-in-bobcat-trap-using-unconventional-method/article_463c1f8b-a066-4d58-a7f0-9c8f4c771c5a.html')],
+ 'source_name': 'Cowboy State Daily',
+ 'source_url': 'https://cowboystatedaily.com/2026/12/28/with-no-tools-idaho-trapper-pees-on-frozen-trap-to-free-snarling-mountain-lion/'},
+{'slug': 'north-carolina-man-called-911-to-offer-detectives-cash-drop-charges',
+ 'title': 'North Carolina Man Arrested in a Drug Stop Called 911 to Offer Detectives Cash to Drop the Charges, Deputies Say',
+ 'dek': 'Now the charges include offering bribes and misuse of the 911 system. Florida is taking notes on what not to do.',
+ 'category': 'Across America',
+ 'state': 'North Carolina',
+ 'location': 'Surry County, North Carolina',
+ 'date': '2026-12-29',
+ 'emoji': '☎️',
+ 'color': '#4c1d95',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a small-town North Carolina 911 dispatch center at night: a fictional '
+                 'dispatcher in a headset frozen mid-sip of coffee with wide eyes, staring at her monitor, while a split-screen inset '
+                 'shows a fictional man in a parked SUV on a rural highway shoulder fanning a thick stack of cash next to his phone, a '
+                 "sheriff's deputy silhouette approaching in the rearview mirror, cinematic comedic news-photo look, invented fictional "
+                 'people only, no logos, no readable text',
+ 'quick': 'Surry County, North Carolina, deputies say a man stopped for speeding on U.S. Highway 52 had suspected fentanyl, marijuana and '
+          'paraphernalia in his Toyota 4Runner after a K-9 alert. Deputies say he later called 911 and offered detectives cash to drop the '
+          'charges. He now also faces felony offering bribes and misuse of the 911 system, with a $40,000 secured bond.',
+ 'body': ['There are many good reasons to call 911: fire, crash, medical emergency, a gator in the pool if you happen to live in Florida. '
+          'According to deputies in Surry County, North Carolina, "making an offer to the detectives" is not on the list.',
+          'A Surry man stopped in a drug case is accused of calling 911 to offer detectives cash to make his charges go away, WYFF '
+          'reports. The call went about as well as you would expect.',
+          '## The stop',
+          "Deputies pulled over a Toyota 4Runner for speeding on U.S. Highway 52, according to the Surry County Sheriff's Office. A K-9 "
+          'officer alerted to the odor of narcotics during a sniff around the outside of the car, and deputies searched it.',
+          'They say they found about 0.57 grams of a white powder that field-tested positive for fentanyl, plus suspected marijuana and '
+          'drug paraphernalia.',
+          '## The call',
+          'Here is the part that makes this story. Deputies say the man later called Surry County 911 and offered detectives cash to drop '
+          'the charges against him. The report did not say how much he offered.',
+          'It is worth noting that 911 calls are recorded. Every single one. Offering a bribe on the most recorded phone line in the '
+          'county is a bit like robbing a bank in a T-shirt with your name on it.',
+          '## The charges',
+          'He faces felony possession of fentanyl, felony offering bribes, possession of marijuana up to a half ounce, possession of drug '
+          'paraphernalia, misuse of the 911 system and speeding. His bond was set at $40,000 secured.',
+          'So the original problem was a speeding ticket and a drug charge. The phone call added a felony and a 911 charge. That is the '
+          'opposite of a deal.',
+          '## What happens next',
+          'The case moves through the Surry County courts. All of this is alleged, and he is presumed innocent until proven guilty.',
+          'Florida, for once, is not the state in this headline. But we would like the record to show that down here, even our worst ideas '
+          'usually involve a golf cart, not a recorded line.'],
+ 'sources': [('WYFF', 'https://www.wyff4.com/article/bribe-detectives-drug-arrest-911-call/74803961')],
+ 'source_name': 'WYFF',
+ 'source_url': 'https://www.wyff4.com/article/bribe-detectives-drug-arrest-911-call/74803961'},
 {'slug': 'palm-springs-man-fled-crash-lost-slipper-shorts-falling-thc-vapes',
  'title': 'Florida Man Ran From a Three-Car Crash, Police Say. He Left a Slipper Behind and His Shorts Were Falling Down',
  'dek': 'Witnesses say boxes of vape products tumbled out as he ran. Cinderella, but make it Lake Worth Road.',
