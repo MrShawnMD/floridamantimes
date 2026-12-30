@@ -7,6 +7,22 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-28',
+ 'place': 'Estero',
+ 'county': 'Lee',
+ 'emoji': '🏎️',
+ 'headline': 'A Corvette and a Porsche walked into a 45 mph zone. Deputies say radar caught the Corvette at 110.',
+ 'blurb': 'Lee County deputies say they watched a white Corvette Stingray and a white Porsche 911 race on Corkscrew Road near Miromar '
+          'Outlets Monday morning. The 38-year-old Corvette driver was arrested and her car impounded; the Porsche driver has not been '
+          'identified. She is presumed innocent.',
+ 'charge': 'Street racing, dangerous excessive speeding',
+ 'source_name': 'WINK News',
+ 'source_url': 'https://www.winknews.com/news/lee/corvette-driver-accused-of-racing-porsche-at-110-mph-on-corkscrew-road/article_987e79b9-3ab4-4994-a7f9-7dc66750b4f2.html',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a wide sunny Southwest Florida road lined with palms and an outlet mall in the '
+                 'background: a white mid-engine sports car and a white rear-engine sports coupe side by side in a blur of speed, heat '
+                 'shimmer and smoke behind them, while a fictional deputy on the roadside lowers a radar gun with his jaw dropped and '
+                 'sunglasses sliding down his nose, cinematic action-movie news-photo look, vivid Florida colors, invented fictional '
+                 'people only, no logos, no readable text'},
 {'date': '2026-12-29',
  'place': 'Bradenton',
  'county': 'Manatee',

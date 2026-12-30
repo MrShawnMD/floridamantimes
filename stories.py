@@ -12,6 +12,107 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'tampa-waymo-robotaxi-tboned-red-light-drove-away-florida-law',
+ 'title': 'A Tampa Robotaxi Got T-Boned at a Red Light, Then Drove Itself Away. Florida Law Says That Is Allowed',
+ 'dek': 'Police cited the human who ran the light. The rental company owner showed up to find the other car had simply left.',
+ 'category': 'Wild Florida',
+ 'location': 'Tampa, Hillsborough County',
+ 'date': '2026-12-30',
+ 'emoji': '🚕',
+ 'color': '#1d4ed8',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a sunny downtown Tampa intersection lined with palm trees: a fictional, bewildered '
+                 'rental car business owner in a polo shirt stands in the middle of the crosswalk next to a dented rental sedan with its '
+                 'hazard lights on, arms spread wide, staring down the road where a sleek white driverless robotaxi covered in roof '
+                 'sensors calmly glides away into the distance with nobody inside, a tiny puff of exhaust, onlookers on the sidewalk '
+                 'pointing, cinematic news-photo look, vivid Florida colors, invented fictional people only, no logos, no readable text',
+ 'quick': 'A driverless Waymo with no passengers was hit Monday at Henderson Boulevard and Florida Avenue in Tampa after a rental company '
+          'employee ran a red light, police said, and the employee was cited. When the rental company owner arrived, the Waymo was gone; '
+          'police later found it several blocks away. Waymo says its cars are built to find a safe spot to stop and alert headquarters, '
+          'and Florida law exempts fully autonomous cars from the stay-at-the-scene rule if the crash gets reported to police.',
+ 'body': ['In Florida, if you crash and drive off, that is a hit-and-run. If a robot crashes and drives off, apparently that is a feature.',
+          'On Monday, a driverless Waymo sedan and a rental car met in the middle of a Tampa intersection. The human in the rental car got '
+          'a ticket. The Waymo got to leave, and it did.',
+          '## The crash',
+          'According to FOX 13, the collision happened at Henderson Boulevard and Florida Avenue, just north of downtown Tampa. Nobody was '
+          'riding in the Waymo. Tampa police cited the rental car company employee driving the other car for running a red light, which '
+          'police say caused the crash.',
+          'Waymo says its car spotted the other driver about to blow the light and braked at full force, slowing down a lot before impact. '
+          'None of the reports said anyone was hurt.',
+          '## The vanishing act',
+          'Then came the part that made the internet sit up. Jackson Shembekar, who owns the rental company, rushed to the scene and found '
+          'his damaged car, his employee and no Waymo. Tampa police later tracked the robotaxi down several blocks away, FOX 13 reported.',
+          'Shembekar told the station the car being gone when he got there "is a problem." He also said he did not think fault was the '
+          'real question. Picture arriving at a fender bender and finding the other driver did not just leave, but was never a person in '
+          'the first place.',
+          '## Why it is (probably) legal',
+          'Florida Statute 316.062 says drivers in a crash have to stop, swap information and help anyone hurt. But the same law says '
+          'those duties do not apply to a fully autonomous vehicle with its self-driving system engaged, as long as the owner promptly '
+          'reports the crash to police or the car itself can alert law enforcement.',
+          'Waymo says that is exactly how its cars work. Its policy is for the car to find a safe place to stop after a collision, then '
+          'ping company headquarters, where staff call 911. The company says it follows all laws and cooperates fully with police. So in '
+          'Florida terms, the robot did not flee. It "found a safe place." Several blocks away.',
+          '## What happens next',
+          'Legal analyst Anthony Rickman told FOX 13 the law looks like it needs an update, arguing Waymo should carry the same '
+          'responsibility as a human driver. FOX 13 also reported that Tampa police have now responded to three crashes involving Waymo '
+          'cars since the service launched in the city in September, and that Florida does not require local governments to track crashes '
+          'involving self-driving cars.',
+          'For now, the scorecard reads like only Florida could write it: the human got the ticket, the robot got the parking spot, and '
+          'the rental company owner got a very long story to tell his insurance agent. Next time, maybe the Waymo leaves a note under the '
+          'wiper.'],
+ 'sources': [('FOX 13 Tampa Bay (via AOL)', 'https://www.aol.com/articles/rental-company-employee-cited-tampa-221042000.html'),
+             ('NewsRadio WFLA',
+              'https://wflanews.iheart.com/featured/florida-news/content/2026-12-29-waymo-robotaxi-left-scene-of-tampa-crash-after-rental-car-ran-red-light/'),
+             ('Florida Statutes 316.062', 'https://m.flsenate.gov/statutes/316.062')],
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.aol.com/articles/rental-company-employee-cited-tampa-221042000.html'},
+{'slug': 'new-york-woman-steals-delivery-van-outside-rochester-jail-after-release-ankle-monitor',
+ 'title': 'New York Woman Walked Out of Jail, Police Say, Then Stole a Delivery Van Parked Right Outside. She Was Wearing an Ankle Monitor',
+ 'dek': 'Less than an hour of freedom, one borrowed van and a GPS tracker that told probation exactly where to look.',
+ 'category': 'Across America',
+ 'state': 'New York',
+ 'location': 'Rochester, New York',
+ 'date': '2026-12-30',
+ 'emoji': '🚐',
+ 'color': '#7c2d12',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a gray winter street outside a big brick county jail building: a fictional woman '
+                 'in a puffy coat with a chunky ankle monitor glowing on her leg peels away behind the wheel of a boxy white delivery van, '
+                 'a fictional delivery driver in a uniform jacket clinging to the open side door with one hand and a package in the other, '
+                 'a lone parcel flying through the air, snowbanks and slush, surveillance-camera angle mixed with cinematic news-photo '
+                 'look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Rochester police say a 36-year-old woman released from the Monroe County Jail on Dec. 23 crossed the street less than an hour '
+          'later and took an unattended delivery van while its driver was dropping off a package. The driver hung onto the door and was '
+          'dragged several feet before falling off. Probation tracked her GPS ankle monitor to an address where police arrested her; she '
+          'now faces robbery and grand larceny charges and is back in the same jail.',
+ 'body': ['Most people leaving jail call a ride. Police in Rochester, New York, say one woman found hers parked across the street.',
+          'And because the universe has a sense of humor, she was wearing a GPS ankle monitor at the time.',
+          '## The getaway',
+          'According to 13WHAM, the woman, 36, was released from the Monroe County Jail on South Plymouth Avenue shortly before 11:38 a.m. '
+          'on Wednesday, Dec. 23. Police say that is when she climbed into a delivery van whose driver had stepped away to make a '
+          'delivery.',
+          'The driver tried to get back in, police say, and ended up hanging from the open door as the van pulled away. He was dragged '
+          'several feet before he fell off. The police chief said he was not injured, though 13WHAM reported that a deposition mentions '
+          'minor back pain.',
+          '## The tracker',
+          'Here is the flaw in the plan: probation could see exactly where she went. Officers followed the ankle monitor to Watkin '
+          "Terrace, where they found the driver's belongings and took her into custody, 13WHAM reported. The van turned up on North "
+          'Street.',
+          'Rochester police Capt. Greg Bello told reporters he had never seen anyone steal a vehicle "from the jail to get home from '
+          'jail." Police say she has 25 arrests since 2012, including seven felonies, and that she had been jailed on a car theft charge '
+          'before this, according to Police1.',
+          '## The charges',
+          'She is charged with second-degree robbery, first-degree reckless endangerment, third-degree grand larceny and fourth-degree '
+          'criminal possession of stolen property, according to Police1. She is also facing separate charges from Greece police tied to a '
+          'stolen-vehicle pursuit on Dec. 21, 13WHAM reported.',
+          '## What happens next',
+          'She went right back to the Monroe County Jail, this time on $25,000 bail. Her attorney had not responded to 13WHAM when it '
+          'published.',
+          'She is presumed innocent until proven guilty. But as round trips go, this one set a record: jail to van to jail, all before the '
+          'van driver could finish his route. Florida, take notes. Actually, please do not.'],
+ 'sources': [('13WHAM',
+              'https://13wham.com/news/local/woman-steals-delivery-truck-outside-monroe-county-jail-shortly-after-release-police-rochester-ny-sheriffs-office-gps-ankle-monitor-probation-new-york'),
+             ('Police1', 'https://police1.com/corrections/watch-n-y-woman-freed-on-car-theft-charge-steals-delivery-van-outside-jail')],
+ 'source_name': '13WHAM',
+ 'source_url': 'https://13wham.com/news/local/woman-steals-delivery-truck-outside-monroe-county-jail-shortly-after-release-police-rochester-ny-sheriffs-office-gps-ankle-monitor-probation-new-york'},
 {'slug': 'bradenton-uber-driver-charged-90-year-old-26k-ride-home-hair-salon',
  'title': 'Florida Uber Driver Accused of Charging a 90-Year-Old $26,522.50 for an $18 Ride Home From the Hair Salon',
  'dek': 'Police say he told her the card was declined, took her actual credit card and ran it through a payment app for $25,000.',
