@@ -12,6 +12,208 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'bradenton-uber-driver-charged-90-year-old-26k-ride-home-hair-salon',
+ 'title': 'Florida Uber Driver Accused of Charging a 90-Year-Old $26,522.50 for an $18 Ride Home From the Hair Salon',
+ 'dek': 'Police say he told her the card was declined, took her actual credit card and ran it through a payment app for $25,000.',
+ 'category': 'Florida Man',
+ 'location': 'Bradenton, Manatee County',
+ 'date': '2026-12-30',
+ 'emoji': '🚗',
+ 'color': '#0f766e',
+ 'image_prompt': 'Photorealistic, over-the-top scene in the back seat of a rideshare car at golden hour on a palm-lined Bradenton street: '
+                 'a fictional elegant elderly woman with a fresh, perfectly curled salon hairdo sits in the back seat, while up front a '
+                 'payment card reader glows with an absurdly long, impossibly huge receipt unspooling across the dashboard, out the window '
+                 'and down the street like a paper streamer, a fictional driver glancing back nervously, cinematic news-photo look, vivid '
+                 'Florida colors, invented fictional people only, no logos, no readable text',
+ 'quick': 'Bradenton police have charged a 41-year-old Uber driver with exploiting a 90-year-old woman after a ride home from a hair salon '
+          'that should have cost about $18. Police say he told her the app had declined her card, took her physical credit card and ran a '
+          '$25,000 charge through Square, which came to $26,522.50 with fees. Her son spotted it on her bank statement, and police say the '
+          'driver admitted targeting her because she lived in a retirement home.',
+ 'body': ['There is surge pricing, and then there is whatever this was.',
+          'A 90-year-old Bradenton woman got her hair done, called an Uber and settled in for a ride home that should have cost about $18. '
+          'Police say the final bill came to $26,522.50. For that money, the car should have come with a chauffeur, a string quartet and a '
+          'small island.',
+          '## The fare',
+          'According to the Bradenton Police Department, the woman first tried to pay through the Uber app, the way the app is designed to '
+          'work. The driver, a 41-year-old Bradenton man, told her the card had been declined, police say.',
+          'So she did what a polite, trusting person does. She handed him her physical credit card.',
+          'Police say he then ran a $25,000 charge through Square, the payment platform, according to FOX 13. With taxes and fees, the '
+          'total hit $26,522.50. WTSP reported the trip itself should have run $17.97. That is a markup of roughly 147,000 percent, which '
+          'is aggressive even by Florida tourist-season standards.',
+          '## How it came out',
+          'Her son spotted the charge on her bank statement and contacted police on Dec. 23, FOX 13 reported. The bank was notified, and '
+          'the woman is expected to get a full refund.',
+          'Then, police say, came the confession. According to police, the driver said he picked her on purpose because she lived in a '
+          'retirement home and older people "typically had more money." He also told officers he had been driving rideshare for six years '
+          'and had once scammed another senior out of $180 without getting caught.',
+          'Experts agree: telling the detective about the crime he never got caught for is not a winning legal strategy.',
+          '## The charge',
+          'He faces a felony charge of exploitation of an elderly person or disabled adult, according to Bradenton police. Under Florida '
+          'law, exploitation involving $10,000 or more but less than $50,000 is a second-degree felony, which can carry up to 15 years in '
+          'prison.',
+          'No bond amount or court date was listed in the reports, and there was no word in them on any response from Uber.',
+          '## What happens next',
+          "Bradenton police are asking anyone who thinks they may have been targeted to contact Officer Rosey Bautista of the department's "
+          'Crime Reduction Team. A word to anyone driving Grandma home from the salon this week: the app works fine. If a driver insists '
+          'it does not, check the receipt before the curls fall out.',
+          'All of this is alleged, and he is presumed innocent until proven guilty. The lesson for the rest of us is simple: an $18 ride '
+          'should cost $18, not a down payment on a condo.'],
+ 'sources': [('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/bradenton-uber-driver-accused-charging-90-year-old-26k-ride-police'),
+             ('WTSP 10 Tampa Bay',
+              'https://www.wtsp.com/article/news/local/manateecounty/bradenton-uber-driver-arrested-scamming-90-year-old-woman-25k/67-e2483f70-3d3e-4a86-9750-a9700df5eb77'),
+             ('ABC7 WWSB',
+              'https://www.mysuncoast.com/2026/12/29/uber-driver-admits-scamming-90-year-old-woman-out-more-than-26500-ride-home-hair-salon/'),
+             ('Florida Statutes 825.103', 'https://m.flsenate.gov/statutes/825.103')],
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/bradenton-uber-driver-accused-charging-90-year-old-26k-ride-police'},
+{'slug': 'florida-artist-giant-pear-road-trip-honda-fit-wooden-shark',
+ 'title': 'Florida Man Who Rode Toward Seattle in a Giant Pear Has Turned His Honda Fit Into a Wooden Shark',
+ 'dek': 'Four days, under $100 and a pile of old fence panels. Next up, he says, the shark becomes a watermelon slice.',
+ 'category': 'Florida Man',
+ 'location': 'North Florida',
+ 'date': '2026-12-30',
+ 'emoji': '🦈',
+ 'color': '#0369a1',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a sunny two-lane North Florida country road lined with pines and Spanish moss: a '
+                 'small hatchback completely disguised as a giant wooden shark built from weathered fence panels, enormous gaping jaws '
+                 'with wooden teeth over the hood, a tall dorsal fin on the roof, the back cut open like a pickup bed hauling firewood, a '
+                 'fictional young sculptor with a sawdust-covered T-shirt leaning out the window grinning, a giant wooden pear sculpture '
+                 'visible in a field behind him, cinematic phone-snapshot look, vivid colors, invented fictional people only, no logos, no '
+                 'readable text',
+ 'quick': 'Andrew Glubbey, a self-taught Florida sculptor best known for road-tripping toward Seattle inside a giant wooden pear, has '
+          'turned his Honda Fit into a wooden shark with gaping jaws. He told Supercar Blondie he built it in about four days for less '
+          'than $100 out of old fence panels, and that the shark is temporary: he plans to rebuild it as a watermelon slice and, with a '
+          'gas sponsor, tour the country next summer.',
+ 'body': ['Some people get a new car for the holidays. Andrew Glubbey got a new species.',
+          'The Florida sculptor, last seen puttering toward Seattle inside a giant wooden pear, has now turned his Honda Fit into a shark. '
+          'Not a shark decal. Not a fin glued to the roof. A full wooden shark with jaws wide open, as if the car itself is about to eat '
+          'the minivan in front of it at the Publix light.',
+          '## The shark',
+          'Glubbey told Supercar Blondie he built it in about four days for less than $100. The body and the jaws are made from old wood '
+          'fence panels that he cut up and screwed together.',
+          'He also cut the back off the Fit to make it more like a truck, and he now uses the open bed to haul wood. There is one design '
+          'flaw, he admits: rain pools in the back, so he needs to drill more drain holes. Florida, as it turns out, is not a dry-dock '
+          'kind of state.',
+          '## First, the pear',
+          'If the name sounds familiar, it should. The Spectator profiled Glubbey in July, describing him as a 24-year-old self-taught '
+          'sculptor from Merritt Island who works in wood and metal and has about 19,000 Instagram followers.',
+          'His plan back then was to drive a party bus from Florida to Seattle. When gas prices climbed, he needed something cheaper. So '
+          "he built a pear: a wooden shell wrapped in cut-up beer cans, complete with a driver's-side door, mounted on a moped he bought "
+          'in Houston. The moped topped out at 35 mph. He got stuck in Missoula, Montana, about 19 days in because of rain, and swapped '
+          'the base for a 650cc Kawasaki motorcycle in hopes of going faster.',
+          'Think of it as the I-4 commute, if your car were a fruit and every trucker in America wanted a photo.',
+          '## Life off the grid',
+          'These days, Supercar Blondie reports, Glubbey lives off grid on a small plot of land in North Florida and sleeps in a converted '
+          'party bus. He also spent about three months building a giant wooden pear-shaped structure, which he may leave standing as a '
+          'sculpture. The Spectator reported he had floated a "Pear-B&B" rental on a lot in Mississippi and wants to build a new vehicle '
+          'every summer.',
+          '## What happens next',
+          'The shark is not forever. Glubbey said he plans to rebuild it as a watermelon slice, with the tip at the front and the rind at '
+          'the back. He first considered a tomato, but a round car would be as wide as it is long, which is a problem in any lane, let '
+          'alone a Florida parking garage.',
+          'If a sponsor will cover the gas, he wants to tour the country next summer: the Florida Keys to Maine, across to Washington, '
+          'down to San Diego and back home.',
+          'So if you see a watermelon doing 55 on U.S. 1 next summer, wave. Last year it was a pear. This year it is a shark. In Florida, '
+          'that counts as a normal growth cycle.'],
+ 'sources': [('Supercar Blondie', 'https://supercarblondie.com/florida-man-honda-fit-shark-transformation/'),
+             ('The Spectator', 'https://spectator.com/article/meet-man-road-tripping-across-america-giant-pear-andrew-glubbey/')],
+ 'source_name': 'Supercar Blondie',
+ 'source_url': 'https://supercarblondie.com/florida-man-honda-fit-shark-transformation/'},
+{'slug': 'indiana-capybara-found-swimming-ohio-river-new-home-santa-barbara-zoo',
+ 'title': 'Indiana Capybara Found Paddling in the Ohio River Now Has a New Home: A California Zoo',
+ 'dek': 'Nobody knows how a two-year-old South American rodent ended up in Indiana. Fresh fruit and vegetables got her out.',
+ 'category': 'Across America',
+ 'state': 'Indiana',
+ 'location': 'Ohio River, Indiana',
+ 'date': '2026-12-30',
+ 'emoji': '🦫',
+ 'color': '#a16207',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a wide brown Midwestern river at sunrise in autumn: a calm, chubby capybara '
+                 'swimming serenely down the middle of the river with only its head above water, a flotilla of floating apples, carrots '
+                 'and lettuce drifting toward it, fictional wildlife officers in waders on the riverbank holding out a slice of melon, '
+                 'orange and red fall trees, a barge in the distance, cinematic news-photo look, invented fictional people only, no logos, '
+                 'no readable text',
+ 'quick': 'A young female capybara spotted swimming in the Ohio River in Indiana in October has a permanent home at the Santa Barbara Zoo '
+          'in California. Indiana wildlife officials, the USDA and the Louisville Zoo caught her using fresh fruit and vegetables, and '
+          'nobody knows how she got there. The zoo named her Flow and says she will join its up-close animal encounters program.',
+ 'body': ['Indiana has plenty of wildlife. Deer. Raccoons. The occasional confused wild turkey. It does not, as a rule, have capybaras.',
+          'And yet in October, someone spotted one swimming in the Ohio River on the Indiana side, calm as a retiree floating in a pool '
+          'noodle in Boca. Now that capybara has a permanent new address: the Santa Barbara Zoo in California.',
+          '## The rescue',
+          'According to the Santa Barbara Zoo, as reported by Edhat, the Indiana Department of Natural Resources, the U.S. Department of '
+          'Agriculture and the Louisville Zoo worked together to catch her. The bait was fresh fruit and vegetables, which is also how '
+          'most of us get lured into a farmers market.',
+          'The USDA supplied equipment and help, and the Louisville Zoo brought the capybara know-how. She went to the Louisville Zoo for '
+          'a veterinary checkup and temporary care while officials looked for a permanent home.',
+          "How she ended up in the river in the first place is still a mystery. Capybaras are the world's largest rodents and come from "
+          'South America, which is a very long swim from southern Indiana.',
+          '## The mystery guest',
+          'The zoo\'s vice president of animal care and health, Dr. Julie Barnes, summed it up: "A capybara turning up in a river in '
+          'Indiana is certainly not what you would expect."',
+          'That may be the most diplomatic sentence of the year.',
+          'She is about two years old, KSBY reported, and Louisville staff described her as exceptionally friendly and used to people. '
+          'Which raises the obvious question every Florida reader is already asking: whose was she?',
+          '## A new name, a new coast',
+          "The Santa Barbara Zoo was picked as her permanent home through the Association of Zoos and Aquariums' Species Survival Plan for "
+          'capybaras. The zoo named her Flow, after the 2025 Oscar-winning animated film of the same name, a fitting choice for an animal '
+          'found going with the current.',
+          'The zoo lost its two other capybaras, Poppy and Antonio, earlier this year, so Flow arrives at a place that knows the species '
+          'well.',
+          '## What happens next',
+          'The zoo says Flow will join its Wildlife Experiences program, which offers guests up-close encounters with animals. Her '
+          'placement was sponsored by Nora McNeely Hurley and Michael Hurley.',
+          'So the river rodent of the Midwest is now a California girl with ocean views. Florida, you may want to check your canals. If a '
+          'capybara can turn up in Indiana, we are clearly not the only state with surprise guests anymore.'],
+ 'sources': [('Edhat', 'https://www.edhat.com/news/santa-barbara-zoo-capybara-flow-rescued-ohio-river/'),
+             ('KSBY', 'https://www.ksby.com/santa-barbara-south-coast/meet-flow-santa-barbara-zoo-welcomes-rescued-capybara')],
+ 'source_name': 'Edhat',
+ 'source_url': 'https://www.edhat.com/news/santa-barbara-zoo-capybara-flow-rescued-ohio-river/'},
+{'slug': 'louisiana-man-dressed-as-santa-crashed-into-daiquiri-bar-fled-in-handcuffs',
+ 'title': 'Louisiana Man Dressed as Santa Crashed Into a Daiquiri Bar, Police Say. Then He Ran in Handcuffs',
+ 'dek': 'Police say that after the crash on Christmas Eve, he went inside and had a few drinks before officers arrived.',
+ 'category': 'Across America',
+ 'state': 'Louisiana',
+ 'location': 'Pineville, Louisiana',
+ 'date': '2026-12-30',
+ 'emoji': '🎅',
+ 'color': '#b91c1c',
+ 'image_prompt': 'Photorealistic, over-the-top night scene outside a small roadside drive-through daiquiri bar in central Louisiana on '
+                 'Christmas Eve: a car nosed into the corner of the building with a little minor damage, string lights and a plastic '
+                 'reindeer on the roof, a fictional man in a full red Santa suit and fluffy white beard running across the parking lot '
+                 'with his hands cuffed behind his back, his Santa hat flying off, two fictional police officers jogging after him under '
+                 'blue and red lights, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Pineville, Louisiana, police say a man dressed as Santa Claus crashed a vehicle into East Side Daiquiris around 10 p.m. on '
+          'Christmas Eve, then went inside and had a few drinks. Officers handcuffed him while they investigated, and police say body '
+          'camera video shows him trying to run. He was caught after a brief chase and booked on one count of resisting an officer.',
+ 'body': ['Santa is supposed to come down the chimney. Police in Pineville, Louisiana, say this one came in through the parking lot.',
+          'Around 10 p.m. on Christmas Eve, a man dressed as Santa Claus crashed a vehicle into East Side Daiquiris on Highway 28 East, '
+          'causing minor damage, according to the Pineville Police Department as reported by WAFB and KALB.',
+          '## The crash, then the bar',
+          'Here is where most people would call a tow truck, an insurance agent or their mother. Police say this Santa went inside and had '
+          'a few drinks.',
+          'In fairness to Santa, it had been a long night, and he still had a lot of chimneys to go. In fairness to the bar, nobody puts '
+          '"vehicle entrance" on the menu.',
+          "Police have not said what caused the crash, according to MassLive's report on Yahoo News.",
+          '## The getaway',
+          'Officers arrived and put him in handcuffs while they investigated, police say. Body camera footage posted by the department '
+          'appears to show him trying to flee anyway.',
+          'Running in handcuffs is hard. Running in handcuffs in a Santa suit, presumably with a belly pillow and a beard, is an Olympic '
+          'event nobody has trained for. Police say officers caught him after a brief chase.',
+          'Experts agree: the reindeer are the ones who are supposed to do the running.',
+          '## The charge',
+          'He was booked on one count of resisting an officer, police say. Authorities have not said whether more charges will follow. '
+          'Under Louisiana law, resisting an officer carries a fine of up to $500, up to six months in jail, or both.',
+          'Police also said Immigration and Customs Enforcement has placed a hold on him.',
+          '## What happens next',
+          'No court date was listed in the reports. Somewhere in Pineville, a daiquiri bar is patching a wall and a costume shop may be '
+          'waiting on a returned suit.',
+          'All of this is alleged, and he is presumed innocent until proven guilty. Florida, take note: when a Santa crashes into a '
+          'daiquiri bar and then orders a drink, it is not happening here for once.'],
+ 'sources': [('WAFB', 'https://www.wafb.com/2026/12/25/handcuffed-santa-claus-allegedly-fled-pineville-police-christmas-eve/'),
+             ('MassLive via Yahoo News', 'https://www.yahoo.com/news/articles/man-dressed-santa-crashes-bar-160101750.html'),
+             ('Louisiana R.S. 14:108', 'https://www.legis.la.gov/legis/law.aspx?d=78264')],
+ 'source_name': 'WAFB',
+ 'source_url': 'https://www.wafb.com/2026/12/25/handcuffed-santa-claus-allegedly-fled-pineville-police-christmas-eve/'},
 {'slug': 'naples-stormwater-supervisor-405k-city-money-auto-shop-tools',
  'title': 'Florida Man Ran Naples Stormwater, Police Say. The City Ended Up Stocking His Auto Repair Shop',
  'dek': 'Police say $405,776.40 went to high-end mechanic tools and garage gear that never saw a storm drain.',

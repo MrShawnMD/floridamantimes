@@ -7,6 +7,32 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-29',
+ 'place': 'Bradenton',
+ 'county': 'Manatee',
+ 'emoji': '🚗',
+ 'headline': 'The ride home from the hair salon should have cost about $18. Police say the Uber driver charged her $26,522.50.',
+ 'blurb': 'Bradenton police say the 41-year-old told the 90-year-old rider her card was declined, took her credit card and ran $25,000 '
+          'through Square, then admitted he targeted her because she lived in a retirement home. He is presumed innocent.',
+ 'charge': 'Exploitation of an elderly person or disabled adult',
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/bradenton-uber-driver-accused-charging-90-year-old-26k-ride-police',
+ 'story': 'bradenton-uber-driver-charged-90-year-old-26k-ride-home-hair-salon'},
+{'date': '2026-12-28',
+ 'place': 'Dania Beach',
+ 'county': 'Broward',
+ 'emoji': '🃏',
+ 'headline': 'His co-workers were hunting for missing headphones. The deputies say the cameras turned up $9,400 in missing trading cards.',
+ 'blurb': "The Broward Sheriff's Office says the 48-year-old warehouse worker took cases of baseball and Marvel cards from the Dania Beach "
+          'card-breaking business where he worked and sold them. He is presumed innocent.',
+ 'charge': 'Grand theft ($5,000 to $10,000)',
+ 'source_name': 'Local 10 News',
+ 'source_url': 'https://www.local10.com/news/local/2026/12/29/delray-beach-man-accused-of-stealing-over-9k-in-trading-cards-from-dania-beach-business/',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a cluttered South Florida trading card warehouse lit by ring lights and '
+                 'livestream cameras: towering shelves of sealed card boxes with a glaring empty gap, fictional employees on hands and '
+                 'knees searching under desks for a pair of headphones, while on a security monitor a fictional man tiptoes away hugging a '
+                 'stack of sealed card cases, cinematic comedic news-photo look, invented fictional people only, no logos, no readable '
+                 'text'},
 {'date': '2026-12-28',
  'place': 'Naples',
  'county': 'Collier',
