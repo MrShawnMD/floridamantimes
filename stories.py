@@ -21,11 +21,12 @@ STORIES = [
  'date': '2026-12-31',
  'emoji': '🫏',
  'color': '#9a3412',
- 'image_prompt': 'Photorealistic, over-the-top security-camera-meets-news-photo scene in the early morning outside a small gray industrial '
-                 'business on a busy Orlando highway lined with palm trees and utility poles: a fictional woman in a bright orange wig and '
-                 'sweatpants mid-air, delivering a dramatic backward mule kick with both feet into a heavily dented steel front door, a '
-                 'security camera above the door knocked sideways, papers fluttering out of the doorway, a puzzled stray cat watching from '
-                 'the curb, cinematic morning light, vivid Florida colors, invented fictional people only, no logos, no readable text',
+ 'image_prompt': 'Photorealistic, over-the-top comedic news-photo scene in the early morning outside a small gray industrial business on a '
+                 'palm-lined Orlando highway: a fictional woman in a bright orange wig peeks sheepishly out from behind a comically dented, '
+                 'bowed-in steel front door, one sneaker wedged in the gap, papers drifting out around her, a security camera above the door '
+                 'tilted sideways, two fictional police officers standing on the sidewalk with arms crossed and eyebrows raised, a stray cat '
+                 'watching from the curb, soft morning light, vivid Florida colors, lighthearted mood, invented fictional people only, no '
+                 'logos, no readable text',
  'quick': "Orlando police say a 36-year-old Titusville woman repeatedly 'donkey-kicked' the steel front door of Electro Chromium Co. on "
           'North Orange Blossom Trail Tuesday morning until it gave way, turned a security camera away from the entrance and pulled down a '
           "filing cabinet. When officers arrived and ordered anyone inside to come out, she told them she was 'stuck.' She said she broke "
