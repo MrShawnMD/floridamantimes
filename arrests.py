@@ -7,6 +7,17 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-30',
+ 'place': 'Fort Lauderdale',
+ 'county': 'Broward',
+ 'emoji': '🐕',
+ 'headline': "He kept asking for a stranger's Chihuahua. The owner kept saying no. Police say he took the dog anyway.",
+ 'blurb': 'Fort Lauderdale police say the 31-year-old took Fresca the Chihuahua out of a shopping cart in a Home Depot parking lot. The '
+          'owner, who has a prosthetic leg, followed him by car until officers found him carrying the dog. He is presumed innocent.',
+ 'charge': 'Larceny (under $10,000) from a person 65 or older',
+ 'source_name': 'WPLG Local 10',
+ 'source_url': 'https://www.local10.com/news/local/2026/12/31/fort-lauderdale-man-accused-of-stealing-chihuahua-from-owner-at-home-depot-parking-lot/',
+ 'story': 'fort-lauderdale-man-stole-chihuahua-fresca-home-depot-cart'},
 {'date': '2026-12-29',
  'place': 'Orlando',
  'county': 'Orange',

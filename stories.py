@@ -12,6 +12,116 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'fort-lauderdale-man-stole-chihuahua-fresca-home-depot-cart',
+ 'title': "Florida Man Kept Asking If He Could Have a Stranger's Chihuahua. Police Say He Took 'No' as a Maybe",
+ 'dek': 'The dog, named Fresca, was riding in a Home Depot shopping cart. Her owner, who has a prosthetic leg, followed in his car until '
+        'police caught up.',
+ 'category': 'Florida Man',
+ 'location': 'Fort Lauderdale, Broward County',
+ 'date': '2026-12-31',
+ 'emoji': '🐕',
+ 'color': '#0f766e',
+ 'image_prompt': 'Photorealistic, over-the-top comedic news-photo scene at dusk on a palm-lined Fort Lauderdale street near a big-box '
+                 'hardware store parking lot: a fictional man in a hoodie strolls down the sidewalk cradling a tiny, wide-eyed black '
+                 'Chihuahua like a football, while two fictional police officers walk up behind him with eyebrows raised, an empty '
+                 'orange-free generic red shopping cart abandoned in the background, a slow-rolling sedan with headlights on trailing '
+                 'behind like a getaway escort, the Chihuahua staring straight at the camera with an expression of total disbelief, warm '
+                 'streetlights and a pink Florida sky, cinematic lighting, invented fictional people only, no logos, no readable text',
+ 'quick': 'Fort Lauderdale police say a 31-year-old man walked up to an older man in a Home Depot parking lot Wednesday evening and kept '
+          'asking if he could have his Chihuahua, Fresca, who was sitting in a shopping cart. The owner said no, again and again, and '
+          'police say the man took the dog anyway and walked off. The owner, who has a prosthetic leg, followed in his car, officers found '
+          'the man carrying the dog on Northeast Fourth Avenue, and he now faces a charge of theft from a person 65 or older.',
+ 'body': ["There's a time-tested way to get a Chihuahua in Florida. You go to a shelter, fill out a form and maybe hand over an adoption "
+          'fee. Police say one Fort Lauderdale man tried a different method: ask a stranger for his dog over and over, and then just take '
+          'it.',
+          "The dog's name is Fresca. She's small, she's black, and Wednesday evening she was riding in a shopping cart at a Home Depot "
+          'like the queen of the garden center. Then, according to police, she got dognapped in about the time it takes to find a parking '
+          'spot.',
+          '## The ask',
+          'Fort Lauderdale officers were called to the 1000 block of Northeast Fourth Avenue around 6:30 p.m. Wednesday for a report of a '
+          'stolen dog, WPLG Local 10 reported, citing the arrest report.',
+          'The owner told police he was in the Home Depot parking lot with Fresca sitting in a cart next to him when a 31-year-old Fort '
+          'Lauderdale man walked up and asked if he could have the dog. The owner said no. According to the report, the man kept asking, '
+          'and the owner kept refusing.',
+          'Most people hear "no" once and move on. Twice, tops. This man apparently treated it like a Black Friday doorbuster: keep '
+          'pushing and eventually somebody gives up. Police say nobody gave up. He just reached into the cart, took the Chihuahua and '
+          'walked away.',
+          '## The slow-speed pursuit',
+          "Here's the part that makes this a Florida story. The owner told police he has a prosthetic leg and couldn't physically chase "
+          'the man down. So he did the next best thing. He got in his vehicle and followed.',
+          'Picture it: a man strolling up a Fort Lauderdale avenue with a tiny dog tucked under his arm, and a car creeping along behind '
+          "him like the world's most determined escort. The owner kept the man in sight until officers arrived, according to the report.",
+          'Police say they found the man walking along Northeast Fourth Avenue, carrying a small black Chihuahua. He complied with '
+          'officers and handed Fresca over. The owner confirmed it was his dog and told police he wanted to press charges.',
+          'Fresca, for the record, had a better evening than the man who took her. She went home. He went to jail.',
+          '## The charge',
+          'Jail records show the man faces one count of larceny involving property valued at less than $10,000 from a person 65 or older, '
+          'Local 10 reported. As of Thursday he was being held in the Broward Main Jail, and bond had not been set.',
+          'Florida takes theft from older residents seriously. Under state law, when someone steals from a person 65 or older and knows or '
+          'has reason to believe the victim is that age, the charge can be bumped up. Property worth $300 to just under $10,000 makes it a '
+          'third-degree felony, which carries up to five years in prison. Police did not say what value was placed on Fresca. Her owner '
+          "would probably say she's priceless.",
+          '## What happens next',
+          'The case heads to court in Broward County. He has been charged, not convicted, and is presumed innocent.',
+          'Lesson for anyone in a Home Depot parking lot: you can ask a stranger about mulch, paint colors or where they found that '
+          'ladder. If you ask for their dog and they say no, the conversation is over. Fresca has already found her person, and he has a '
+          'car.'],
+ 'sources': [('WPLG Local 10',
+              'https://www.local10.com/news/local/2026/12/31/fort-lauderdale-man-accused-of-stealing-chihuahua-from-owner-at-home-depot-parking-lot/'),
+             ('Florida Statutes 812.0145 (theft from persons 65 or older)', 'https://www.flsenate.gov/Laws/Statutes/2025/812.0145')],
+ 'source_name': 'WPLG Local 10',
+ 'source_url': 'https://www.local10.com/news/local/2026/12/31/fort-lauderdale-man-accused-of-stealing-chihuahua-from-owner-at-home-depot-parking-lot/'},
+{'slug': 'north-carolina-man-probation-take-mother-to-outback-steakhouse-cafe-break-in',
+ 'title': "North Carolina Man's Probation Includes an Unusual Condition: Take His Mom to Outback Steakhouse",
+ 'dek': "He broke into a Greenville café and trashed it, police said. Now the court has ordered a Bloomin' apology dinner, plus a lot of "
+        'other things.',
+ 'category': 'Across America',
+ 'state': 'North Carolina',
+ 'location': 'Greenville, North Carolina',
+ 'date': '2026-12-31',
+ 'emoji': '🥩',
+ 'color': '#7c2d12',
+ 'image_prompt': 'Photorealistic, over-the-top comedic scene inside a dim, cozy Australian-themed steakhouse booth with dark wood and warm '
+                 'amber lights: a fictional sheepish young man in a too-big button-down shirt and clip-on tie sits across from his '
+                 'fictional mother, who beams proudly while holding a giant deep-fried flower-shaped onion appetizer like a trophy, a '
+                 'thick legal-looking folder of court papers resting beside the bread basket, a fictional courtroom bailiff in uniform '
+                 'standing awkwardly by the booth with a clipboard as if supervising dinner, cinematic lighting, vivid colors, invented '
+                 'fictional people only, no logos, no readable text',
+ 'quick': 'A 19-year-old man who pleaded guilty to breaking into and vandalizing Coastal Fog, a café in Greenville, North Carolina, was '
+          'ordered to take his mother to dinner at Outback Steakhouse as a special condition of his probation, WITN reported. He got two '
+          'years of supervised probation after the Sept. 2 plea. Other conditions include 100 hours of community service, no alcohol, '
+          "staying off the café owners' property, and reaching out to a high school principal to talk about his experience with alcohol.",
+ 'body': ["Most probation conditions sound like a list of chores: check in, stay out of trouble, don't drink. A North Carolina court added "
+          "one that sounds like Mother's Day came early. The young man has to take his mom to Outback Steakhouse.",
+          "Florida, you might want to sit down for this one. Somebody else's judge got creative first.",
+          '## The break-in',
+          'Police said a 19-year-old broke into Coastal Fog, a café in Greenville, North Carolina, on Jan. 11 and vandalized it '
+          'extensively overnight, WITN reported. Nothing was taken. That made it less a heist and more an expensive tantrum.',
+          'The café said on social media it would stay closed to clean up, make repairs and figure out next steps. According to WITN, it '
+          'has stayed closed ever since.',
+          'Greenville police charged him with breaking and entering, injury to real property and injury to personal property. As part of a '
+          'guilty plea on Sept. 2, he pleaded guilty to the break-in, and the two property-damage charges were dismissed.',
+          '## The sentence',
+          'Court documents show he was sentenced to two years of supervised probation. Then came the special conditions in a conditional '
+          'discharge agreement. A Pitt County court official confirmed to WITN that one of them orders him to take his mother out to '
+          'Outback Steakhouse.',
+          'No word on whether the court specified an appetizer. Legal experts agree: the onion is implied.',
+          '## The fine print',
+          'The steak dinner is the headline, but the rest of the list is no joke. According to WITN, he must:',
+          'Stay off any property owned by the Wainwright family, including Coastal Fog. Complete 100 hours of community service at a '
+          'nonprofit. Contact the principal of Jacksonville High School to talk about his experience with alcohol. And not possess or '
+          'drink alcohol.',
+          "That last one means the mom gets the bloomin' onion and he gets a soda. Very on-brand for probation.",
+          '## What happens next',
+          'He is due back in court in August 2028, when a judge will decide whether he held up his end of the deal, WITN reported. Under a '
+          'conditional discharge, meeting the conditions can affect how the case is finally handled.',
+          'So the to-do list is set: community service, no booze, stay away from the café, call the principal, and treat Mom to dinner. '
+          'Honestly, the dinner might be the only part he enjoys. Somewhere in Greenville, a mother has never been prouder of a court '
+          'order.'],
+ 'sources': [('WITN via WWSB ABC7 Sarasota (Gray News)',
+              'https://www.mysuncoast.com/2026/12/31/judge-orders-man-take-his-mother-dinner-outback-steakhouse-probation-condition/')],
+ 'source_name': 'WITN / Gray News',
+ 'source_url': 'https://www.mysuncoast.com/2026/12/31/judge-orders-man-take-his-mother-dinner-outback-steakhouse-probation-condition/'},
 {'slug': 'orlando-woman-donkey-kicks-steel-door-business-says-she-was-stuck',
  'title': "Florida Woman 'Donkey-Kicked' Her Way Into an Orlando Business, Police Say. Then She Told Officers She Was Stuck",
  'dek': 'She said she was taking cover from a shootout across the street. The only casualties police found were a steel door, a camera and '
