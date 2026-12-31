@@ -12,6 +12,266 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'orlando-woman-donkey-kicks-steel-door-business-says-she-was-stuck',
+ 'title': "Florida Woman 'Donkey-Kicked' Her Way Into an Orlando Business, Police Say. Then She Told Officers She Was Stuck",
+ 'dek': 'She said she was taking cover from a shootout across the street. The only casualties police found were a steel door, a camera and '
+        'a filing cabinet.',
+ 'category': 'Florida Woman',
+ 'location': 'Orlando, Orange County',
+ 'date': '2026-12-31',
+ 'emoji': '🫏',
+ 'color': '#9a3412',
+ 'image_prompt': 'Photorealistic, over-the-top security-camera-meets-news-photo scene in the early morning outside a small gray industrial '
+                 'business on a busy Orlando highway lined with palm trees and utility poles: a fictional woman in a bright orange wig and '
+                 'sweatpants mid-air, delivering a dramatic backward mule kick with both feet into a heavily dented steel front door, a '
+                 'security camera above the door knocked sideways, papers fluttering out of the doorway, a puzzled stray cat watching from '
+                 'the curb, cinematic morning light, vivid Florida colors, invented fictional people only, no logos, no readable text',
+ 'quick': "Orlando police say a 36-year-old Titusville woman repeatedly 'donkey-kicked' the steel front door of Electro Chromium Co. on "
+          'North Orange Blossom Trail Tuesday morning until it gave way, turned a security camera away from the entrance and pulled down a '
+          "filing cabinet. When officers arrived and ordered anyone inside to come out, she told them she was 'stuck.' She said she broke "
+          'in to take cover because she thought a shooting was about to start across the street, and she now faces three felony charges.',
+ 'body': ['Most people who think trouble is brewing across the street duck into a gas station. Police say this woman picked a locked '
+          'business with a steel door, and then she kicked her way through it.',
+          'According to Orlando police, it happened Tuesday morning on North Orange Blossom Trail, and security cameras caught it all. The '
+          "owner wasn't even there. He watched the break-in live on his phone.",
+          '## The mule kick',
+          'Officers were called to Electro Chromium Co. around 8:43 a.m., WKMG News 6 reported. Police say surveillance video shows a '
+          '36-year-old Titusville woman facing away from the steel front door and kicking backward into it, again and again, until it gave '
+          'way. The arrest report calls the move a "donkey-kick." Somewhere, a CrossFit coach just felt a disturbance in the force.',
+          'When officers got there, they found a dented door and an alarm going off. They heard noises inside and ordered whoever was in '
+          'there to come out. A woman\'s voice answered that she was "stuck."',
+          '## What police found inside',
+          'Police say the security camera system had been rotated away from the entrance. The front mailbox had been pulled off, and a '
+          'filing cabinet was tipped over with papers scattered across the floor. It was less a break-in and more a one-woman hurricane, '
+          'minus the cone of uncertainty.',
+          "The owner estimated about $2,000 to fix the door and about $500 to fix the camera, police said. He told officers she didn't "
+          'have permission to be there and said he wants charges pursued.',
+          'Then she asked officers to grab her belongings, which were inside the building. According to the report, that included an ID '
+          "card, an EBT card, a medical marijuana card, lip gloss, $11 in cash and an orange wig. Florida's most specific go-bag.",
+          '## Her side of the story',
+          'She told a detective she believed something was about to "pop off" across the street, meaning people were about to start '
+          'shooting, so she broke in to take cover, according to the arrest affidavit. Police did not report any shooting in the area.',
+          'Experts agree: when bullets might fly, a steel door is excellent cover. It works even better when you stay on the outside of '
+          'it.',
+          '## The charges',
+          'She was booked into the Orange County Jail on charges of burglary of a structure with damage, criminal mischief causing $1,000 '
+          'or more in damage, and destruction of a computer or electronic device. No bond was set on the burglary count, and bond was '
+          '$1,000 on each of the other two, WKMG reported.',
+          'Under Florida law, criminal mischief with damage of $1,000 or more is a third-degree felony, which carries up to five years in '
+          'prison. Burglary that causes damage to a building is treated as a more serious felony.',
+          '## What happens next',
+          'The case now heads to court in Orange County. She has been charged, not convicted, and is presumed innocent. The door, '
+          'meanwhile, is presumed dented.',
+          'Lesson of the day for anyone in Orlando: if you think trouble is coming, find a lobby that is already open. Your knees and the '
+          'steel door will both thank you.'],
+ 'sources': [('WKMG News 6 ClickOrlando',
+              'https://www.clickorlando.com/news/local/2026/12/30/woman-donkey-kicks-her-way-into-orlando-business-and-becomes-stuck-inside-police-say/'),
+             ('Local 12 WKRC',
+              'https://local12.com/news/nation-world/teaira-mckenzie-business-breakin-donkey-kicks-cincinnati-door-damage-security-camera-burglary-criminal-mischief-electronic-device-charges-police-say-suspect-claims-feared-violence'),
+             ('Florida Statutes 806.13 (criminal mischief)', 'https://m.flsenate.gov/statutes/806.13')],
+ 'source_name': 'WKMG News 6 ClickOrlando',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/30/woman-donkey-kicks-her-way-into-orlando-business-and-becomes-stuck-inside-police-say/'},
+{'slug': 'st-petersburg-man-meth-prosthetic-leg-again-pinellas-jail',
+ 'title': "Florida Man Booked With Meth in His Prosthetic Leg. Records Say It's at Least the Fourth Time Jailers Found Drugs in There",
+ 'dek': 'Booking officers in two counties now know exactly where to look first.',
+ 'category': 'Florida Man',
+ 'location': 'St. Petersburg, Pinellas County',
+ 'date': '2026-12-31',
+ 'emoji': '🦿',
+ 'color': '#475569',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a brightly lit Florida county jail booking room with cinder block walls painted '
+                 'pale green: a fictional, weary jail officer in latex gloves holds up a detached modern prosthetic lower leg like a '
+                 'trophy and peers into its hollow socket with a flashlight, a small clear baggie dangling from his tweezers, while two '
+                 'other fictional officers lean in with exaggerated knowing expressions, a big stainless steel booking counter, '
+                 'fluorescent light, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'A 60-year-old Florida man found during a welfare check on the side of a road in St. Petersburg was arrested on a warrant last '
+          'week. Police found meth in his pocket, and jailers at the Pinellas County jail then found 8.4 grams of meth inside his '
+          'prosthetic right leg, The Smoking Gun reported. Records cited by the outlet show drugs turned up in the same leg after arrests '
+          'in October 2020, April 2025 and October 2025. He now faces a smuggling charge again and was held on $17,000 bond.',
+ 'body': ['Some people hide a spare key under the doormat. Some people keep cash in the freezer. And according to booking records, one '
+          "Florida man keeps going back to the exact same spot. It's attached at the knee.",
+          "Last week, jailers in Pinellas County found 8.4 grams of methamphetamine tucked inside a 60-year-old man's prosthetic right "
+          "leg, The Smoking Gun reported. If that sounds familiar to the booking staff, there's a good reason. Records cited by the outlet "
+          'show this is at least the fourth time.',
+          '## How it started',
+          'It began with a welfare check. St. Petersburg police found the man on the side of a roadway, according to The Smoking Gun, then '
+          'learned he had a warrant for failing to appear in court on a misdemeanor charge.',
+          'After his arrest, police say they found a bag of meth in his pants pocket. Then came booking at the Pinellas County jail, where '
+          'officers check everything. And everything, in this case, included the leg.',
+          'Inside, jailers found a clear bag holding 8.4 grams of meth, the outlet reported. That added a charge for introducing a '
+          'controlled substance into a jail on top of a second possession count and other felony and misdemeanor charges. He was held on '
+          '$17,000 bond.',
+          '## The rerun',
+          'Here is where the story turns into a franchise. According to records cited by The Smoking Gun:',
+          'In October 2020, he was arrested on a warrant in Pasco County, and booking deputies found meth in his prosthetic leg. He was '
+          'charged with smuggling.',
+          'In April 2025, a traffic stop led to an arrest, and a strip search at the Pasco County jail turned up fentanyl in the leg.',
+          'In October 2025, he was arrested during a raid on the run-down RV where he lived. Deputies say they found crack cocaine in his '
+          'shoe and fentanyl in, yes, the leg.',
+          "By now, the leg has a longer booking history than most people's cars have oil changes. Jailers in two counties could probably "
+          'check it blindfolded.',
+          '## What the law says',
+          'Florida takes contraband in a jail seriously. Bringing a controlled substance into a county detention facility is a '
+          'third-degree felony under state law, which carries up to five years in prison. Every time someone tries it, jailers get a '
+          'little better at finding it, which is a problem when you only have one hiding spot.',
+          'His record also includes DUI, battery and drug charges, according to The Smoking Gun.',
+          '## What happens next',
+          'He remained jailed in Pinellas County after the latest arrest. He has been charged, not convicted, and is presumed innocent.',
+          "If there's a lesson here, it's for the hiding spot, not the man: once booking staff learn where something lives, it stops being "
+          'a secret. This one has been searched more times than a Publix parking lot on a Saturday.'],
+ 'sources': [('The Smoking Gun', 'https://www.thesmokinggun.com/documents/bizarre/prosthetic-smuggle-185932'),
+             ('Florida Statutes 951.22 (county jail contraband)', 'https://m.flsenate.gov/statutes/951.22')],
+ 'source_name': 'The Smoking Gun',
+ 'source_url': 'https://www.thesmokinggun.com/documents/bizarre/prosthetic-smuggle-185932'},
+{'slug': 'orlando-man-ps5-fight-brother-burning-bedding-cooler-arson',
+ 'title': "Florida Man's Fight Over Who Got to Play the PS5 Ended With Burning Bedding in a Cooler, Police Say",
+ 'dek': "Police say there was also a broken stove, broken windows and grandma's damaged car. Then came the shoeless getaway.",
+ 'category': 'Florida Man',
+ 'location': 'Orlando, Orange County',
+ 'date': '2026-12-31',
+ 'emoji': '🎮',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top scene behind a small Central Florida home at dusk: a fictional young man in a hoodie and '
+                 'socks, no shoes, hurrying across the backyard carrying a smoking, half-burning bedsheet and comforter toward a big white '
+                 'picnic cooler with its lid flipped open, smoke curling into the purple sky, a glowing video game controller lying in the '
+                 'grass, a fictional grandmother on the back porch with her hands on her hips, palm trees and a chain-link fence, '
+                 'cinematic news-photo look, vivid Florida colors, invented fictional people only, no logos, no readable text',
+ 'quick': 'An 18-year-old Orlando man was arrested Sunday after police say an argument with his brother over using a PlayStation 5 turned '
+          'into smashed stove glass, broken windows and a bedroom fire. Police say he carried his burning bedding outside, dropped it in a '
+          "cooler, damaged his grandmother's car and ran off shoeless before officers caught him. He is charged with arson of an occupied "
+          'structure and resisting an officer, and was held without bond on the arson count.',
+ 'body': ['Every family with one game console and two players has had this fight. Most of them end with somebody storming off to their '
+          'room. According to Orlando police, this one ended with the room on fire.',
+          'An 18-year-old Orlando man is now facing an arson charge after an argument over who got to use the PlayStation 5, WKMG News 6 '
+          'reported. Nobody was hurt. The bedding did not survive.',
+          '## Player one, player two',
+          "It happened Sunday morning in Orlando's Richmond Estates neighborhood, according to the arrest affidavit. Police say the young "
+          'man and his brother were fighting over the PS5. His brother told officers that during the dispute, he broke things around the '
+          'house, including the glass front of the stove and some windows.',
+          'Then, police say, he went to his bedroom and shut the door. That is a classic rage-quit. What happened next was not.',
+          '## Game over for the comforter',
+          'His brother told police he saw smoke, opened the bedroom door and found the bedding on fire. Police say the young man then '
+          'carried the burning bedding out of the house and put it in a cooler at the rear of the home.',
+          'Coolers are built to keep things cold. They are not built for this. In Florida we use them for Pub Subs, Capri Suns and the '
+          'occasional bait shrimp. Flaming comforters are not on the label.',
+          "His grandmother also told police he damaged her car before leaving, including the driver's side mirror and the windshield.",
+          '## The getaway',
+          'Officers found him walking quickly down Tom Skinner Way, shoeless and visibly upset, according to the affidavit. When they '
+          'ordered him to stop, police say he ran. The chase was short. Running in socks on Florida pavement is its own punishment.',
+          'Back at the house, officers found a second fire still burning at the rear of the home and put it out, WKMG reported.',
+          '## The charges',
+          'He was charged with arson of a structure known to be occupied and resisting an officer without violence, and he was held '
+          "without bond on the arson charge. Under Florida law, arson of a building when the person has reason to believe it's occupied is "
+          'a first-degree felony, punishable by up to 30 years in prison. Resisting without violence is a first-degree misdemeanor.',
+          'He has been charged, not convicted, and is presumed innocent.',
+          '## The real lesson',
+          'Somewhere in Orlando, a PlayStation 5 sits waiting, possibly unharmed, possibly still paused. A family is short one comforter '
+          "and one stove window. And the question that started it all, whose turn is it, has a clear answer now. It is the brother's."],
+ 'sources': [('WKMG News 6 ClickOrlando',
+              'https://www.clickorlando.com/news/local/2026/12/29/ps5-argument-leads-to-arson-charges-for-orlando-teen/'),
+             ('Dexerto',
+              'https://www.dexerto.com/gaming/florida-man-arrested-after-fight-over-who-gets-to-play-ps5-ends-with-fire-at-grandmas-house-3440400/'),
+             ('Florida Statutes 806.01 (arson)', 'https://m.flsenate.gov/statutes/806.01')],
+ 'source_name': 'WKMG News 6 ClickOrlando',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/29/ps5-argument-leads-to-arson-charges-for-orlando-teen/'},
+{'slug': 'mississippi-man-90-mile-alabama-chase-bucees-cooler-leeds',
+ 'title': "Mississippi Man Accused of Leading Alabama Police on a 90-Mile, 110 MPH Chase That Started With a Buc-ee's Cooler",
+ 'dek': 'The cooler was worth less than $500. The chase crossed three counties and needed spike strips to end.',
+ 'category': 'Across America',
+ 'state': 'Alabama',
+ 'location': 'Leeds, Alabama',
+ 'date': '2026-12-31',
+ 'emoji': '🧊',
+ 'color': '#b45309',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime highway scene in rural Alabama: a dusty pickup truck towing an empty, bouncing '
+                 'utility trailer races down an interstate with sparks flying from shredded tires over a spike strip, a big shiny cooler '
+                 'rattling in the truck bed, a long line of police cars with flashing blue lights stretching back over the hills, pine '
+                 'trees on both sides, a giant glowing roadside travel-center sign in the distance with no readable text, cinematic '
+                 'action-movie news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': "Police say a 51-year-old Mississippi man left the Buc-ee's in Leeds, Alabama, Monday night without paying for a cooler worth "
+          'less than $500, then refused to stop for officers. The chase ran about 90 miles across three counties at speeds up to 110 mph '
+          'before spike strips stopped his pickup in Marion County, AL.com reported. He was charged with fourth-degree theft, reckless '
+          'endangerment, resisting arrest and attempting to elude, and was held without bond.',
+ 'body': ["Buc-ee's sells everything a road trip could possibly need: brisket, beaver nuggets, a wall of jerky and coolers big enough to "
+          'hold a small deer. According to Alabama police, one shopper picked out a cooler, skipped the register and then drove like the '
+          'beaver was chasing him personally.',
+          'Florida, take notes. Alabama just did a Florida Man move, and they did it at 110 mph.',
+          '## The cooler',
+          "Leeds police got a report Monday night that a man had left the Buc-ee's in Leeds without paying for a cooler valued under $500, "
+          'AL.com reported. Officers spotted the suspect, a 51-year-old Mississippi man, driving a GMC pickup towing an empty utility '
+          'trailer. He did not pull over.',
+          'An empty trailer on a cooler run is the most optimistic thing in this story. He clearly planned to fill something.',
+          '## The 90 miles',
+          'What followed was a chase of about 90 miles across three Alabama counties, according to AL.com. Police radio traffic put speeds '
+          'between 80 and 110 mph. The route ran along I-59/20 and I-65, through surface roads in northern Jefferson County, and then out '
+          'I-22. Alabama State Troopers joined in along the way.',
+          'For perspective, 90 miles is roughly Tampa to Orlando. Imagine driving that far, at that speed, with a trailer flapping behind '
+          'you, all to avoid paying for something you put ice in.',
+          '## The end of the road',
+          'Spike strips finally stopped the truck at mile marker 32 in Marion County, AL.com reported. Police say he then ran on foot and '
+          'was quickly caught.',
+          'Court records released Wednesday show charges of fourth-degree theft, reckless endangerment, resisting arrest and attempting to '
+          'elude. He was being held without bond in the Jefferson County Jail.',
+          '## The sequel nobody wanted',
+          "AL.com reported this wasn't his first long drive. He was on probation from a February incident in Scottsboro that, according to "
+          "the outlet, involved a Walmart theft, a 25-mile chase, damage at a Zaxby's drive-thru and a truck that caught fire and was "
+          'totaled. In October he pleaded guilty to first-degree criminal mischief and got a 10-year suspended sentence.',
+          'So the chase got 65 miles longer, and the merchandise got colder. Growth, in a way.',
+          'He has been charged, not convicted, and is presumed innocent. Next time, the cooler is cheaper than the gas.'],
+ 'sources': [('AL.com (via Yahoo News)', 'https://www.yahoo.com/news/articles/mississippi-man-charged-90-mile-000225667.html')],
+ 'source_name': 'AL.com',
+ 'source_url': 'https://www.yahoo.com/news/articles/mississippi-man-charged-90-mile-000225667.html'},
+{'slug': 'new-york-man-accused-stealing-lamborghini-porsche-three-bmws-hit-police-car',
+ 'title': 'New York Man Accused of Stealing a Lamborghini, a Porsche and Three BMWs in Three Weeks. The Last One Hit a Police Car',
+ 'dek': 'Police say the Long Island spree also included a Hyundai, an iPhone 14 and a closed business. It ended with a short foot chase.',
+ 'category': 'Across America',
+ 'state': 'New York',
+ 'location': 'East Meadow, New York',
+ 'date': '2026-12-31',
+ 'emoji': '🏎️',
+ 'color': '#111827',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a gray winter Long Island suburban street: a sleek dark luxury sedan has crunched '
+                 'nose-first into the side of a marked police cruiser with no readable lettering at an intersection, steam rising from '
+                 'both hoods, while in the background a fictional young man in a puffy jacket sprints away across a snowy lawn chased by '
+                 'two fictional officers, and a parade of exotic sports cars in bright orange, silver and white is lined up along the curb '
+                 'like a car show, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': 'Nassau County police say a 20-year-old Hicksville man stole or possessed a Hyundai, three BMWs, a Porsche and a Lamborghini '
+          'taken from Long Island towns between Dec. 7 and Dec. 27. The spree ended Sunday in East Meadow, police say, when he refused to '
+          'stop a stolen 2026 BMW, hit a parked car and then a marked police car, and was caught after a short foot chase. He faces '
+          'charges including assault, grand larceny and fleeing police.',
+ 'body': ['Most 20-year-olds dream about owning one nice car. According to police on Long Island, one 20-year-old skipped the dreaming, '
+          'skipped the dealership and allegedly went through six in three weeks.',
+          'The haul, police say, included a Lamborghini, a Porsche and three BMWs. Down here, we call that a Miami valet line on a '
+          'Saturday night.',
+          '## The garage, allegedly',
+          'According to police reports compiled by LongIsland.com, the alleged spree went like this:',
+          'Dec. 7: possession of a 2027 Hyundai reported stolen from Hicksville. Dec. 9: a 2022 BMW stolen from Old Bethpage. Dec. 13: a '
+          '2026 Porsche from Levittown. Dec. 15: a 2021 BMW from Seaford. Dec. 21: items stolen from a closed business in Rockville '
+          'Centre. Dec. 23: a 2019 Lamborghini from Levittown.',
+          'Driving.ca, which wrote up the case, compared the run to a real-life game of GTA 6. Police did not make that comparison. But '
+          'the shopping list does read like a cheat code.',
+          '## The final lap',
+          'Sunday afternoon, police say, officers were called to Bellmore and Merrick avenues in East Meadow about a vehicle creating a '
+          'traffic hazard. It turned out to be a 2026 BMW reported stolen from Bellmore. Officers tried to pull it over. The driver '
+          'refused.',
+          'Police say the BMW hit an unoccupied vehicle and then struck a marked police car at North Jerusalem Avenue and Little Whaleneck '
+          'Road, disabling the BMW. The driver bailed out, and after a brief foot chase, officers arrested the 20-year-old. He and an '
+          'injured officer were both taken to a hospital to be checked out, police said.',
+          "Police also accuse him of taking someone's iPhone 14 in East Meadow. Apparently even a guy with a Lamborghini needs a phone.",
+          '## The charges',
+          'He faces second-degree assault, three counts of second-degree grand larceny, two counts of third-degree grand larceny, '
+          'third-degree burglary, criminal possession of stolen property, unlawful fleeing a police officer in a motor vehicle, reckless '
+          'endangerment, aggravated unlicensed operation and leaving the scene of an incident. He was due for arraignment Monday in '
+          'Hempstead.',
+          'Driving.ca noted that, if convicted, the charges together could add up to about two decades in prison.',
+          "## Florida's take",
+          'Florida has seen its share of luxury car mischief, from G-Wagon valet grabs to Waymo drama. But six cars in three weeks, ending '
+          'in a police cruiser, is a pace even I-95 would respect.',
+          'He has been charged, not convicted, and is presumed innocent. The cars, at least, are presumed back home.'],
+ 'sources': [('LongIsland.com (police report)', 'https://www.longisland.com/news/12-28-26/570038234546601.html'),
+             ('Driving.ca (via Yahoo)', 'https://ca.style.yahoo.com/york-man-cosplays-gta-6-193211003.html')],
+ 'source_name': 'LongIsland.com',
+ 'source_url': 'https://www.longisland.com/news/12-28-26/570038234546601.html'},
 {'slug': 'tampa-waymo-robotaxi-tboned-red-light-drove-away-florida-law',
  'title': 'A Tampa Robotaxi Got T-Boned at a Red Light, Then Drove Itself Away. Florida Law Says That Is Allowed',
  'dek': 'Police cited the human who ran the light. The rental company owner showed up to find the other car had simply left.',

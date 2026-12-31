@@ -7,6 +7,42 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-29',
+ 'place': 'Orlando',
+ 'county': 'Orange',
+ 'emoji': '🫏',
+ 'headline': "She 'donkey-kicked' a steel door until it gave, police say. Then she told officers she was stuck inside.",
+ 'blurb': 'Orlando police say the 36-year-old Titusville woman kicked her way into Electro Chromium Co. on North Orange Blossom Trail, '
+          'turned a camera away and tipped over a filing cabinet. She told a detective she was taking cover from a shooting she thought '
+          'was about to start. She is presumed innocent.',
+ 'charge': 'Burglary of a structure with damage; criminal mischief ($1,000+); destruction of an electronic device',
+ 'source_name': 'WKMG News 6',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/30/woman-donkey-kicks-her-way-into-orlando-business-and-becomes-stuck-inside-police-say/',
+ 'story': 'orlando-woman-donkey-kicks-steel-door-business-says-she-was-stuck'},
+{'date': '2026-12-29',
+ 'place': 'St. Petersburg',
+ 'county': 'Pinellas',
+ 'emoji': '🦿',
+ 'headline': 'Jailers checked his prosthetic leg. Again. Records say it is at least the fourth time drugs turned up in it.',
+ 'blurb': 'Police say a 60-year-old man found during a roadside welfare check had a warrant, and Pinellas jailers found 8.4 grams of meth '
+          'inside his prosthetic right leg, The Smoking Gun reported. Earlier arrests in 2020 and 2025 turned up drugs in the same leg. He '
+          'is presumed innocent.',
+ 'charge': 'Drug possession; introducing a controlled substance into a jail',
+ 'source_name': 'The Smoking Gun',
+ 'source_url': 'https://www.thesmokinggun.com/documents/bizarre/prosthetic-smuggle-185932',
+ 'story': 'st-petersburg-man-meth-prosthetic-leg-again-pinellas-jail'},
+{'date': '2026-12-27',
+ 'place': 'Orlando',
+ 'county': 'Orange',
+ 'emoji': '🎮',
+ 'headline': 'The fight was over whose turn it was on the PS5. Police say it ended with his bedding on fire in a cooler.',
+ 'blurb': 'Orlando police say the 18-year-old broke stove glass and windows during the argument with his brother, set his bedding on fire, '
+          "carried it to a cooler out back and damaged his grandmother's car, then ran off shoeless. No one was hurt. He is presumed "
+          'innocent.',
+ 'charge': 'Arson of an occupied structure; resisting an officer without violence',
+ 'source_name': 'WKMG News 6',
+ 'source_url': 'https://www.clickorlando.com/news/local/2026/12/29/ps5-argument-leads-to-arson-charges-for-orlando-teen/',
+ 'story': 'orlando-man-ps5-fight-brother-burning-bedding-cooler-arson'},
 {'date': '2026-12-28',
  'place': 'Estero',
  'county': 'Lee',
