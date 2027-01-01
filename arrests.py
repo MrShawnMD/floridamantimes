@@ -7,6 +7,47 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-27',
+ 'place': 'Orange City',
+ 'county': 'Volusia',
+ 'emoji': '🚙',
+ 'headline': "They argued at a Denny's. Police say she drove off with five kids inside while her boyfriend clung to the roof.",
+ 'blurb': 'Orange City police say the 31-year-old New Jersey woman, who met the man online and flew down for the holidays, drove more than '
+          'a mile at over 45 mph with him holding onto the SUV roof. The kids were not hurt. She is presumed innocent.',
+ 'charge': 'Grand theft, child neglect, reckless driving, interference with custody (eight charges total)',
+ 'source_name': 'WKMG News 6',
+ 'source_url': 'https://www.clickorlando.com/news/local/2027/01/01/police-woman-drove-off-with-5-kids-as-man-clung-to-suv-roof-in-orange-city/',
+ 'story': 'orange-city-woman-drove-off-five-kids-man-clung-suv-roof-dennys'},
+{'date': '2026-12-30',
+ 'place': 'Pompano Beach',
+ 'county': 'Broward',
+ 'emoji': '☕',
+ 'headline': 'Deputies say he hit a pedestrian at a gas station, then went inside to make coffee and buy cigarettes before driving off.',
+ 'blurb': "The Broward Sheriff's Office says surveillance video showed the 72-year-old driver park his pickup at a Pompano Beach RaceTrac "
+          'around 3 a.m. with the injured man pinned underneath, look back, and walk in to shop. An employee found the victim, who was '
+          'hospitalized in critical condition. The driver is presumed innocent.',
+ 'charge': 'Leaving the scene of a crash involving serious bodily injury',
+ 'source_name': 'CBS News Miami',
+ 'source_url': 'https://www.cbsnews.com/miami/news/florida-man-hits-pedestrian-stops-for-coffee-cigarettes-pompano-beach/',
+ 'image_prompt': 'Photorealistic, moody pre-dawn scene inside a bright, generic Florida gas station convenience store with no logos: a '
+                 'fictional older man in a flannel shirt calmly pouring himself a cup of coffee at the self-serve counter, a pack of '
+                 'cigarettes in his other hand, seen from a high surveillance-camera angle, while through the front windows red and blue '
+                 'police lights are just starting to glow in the dark parking lot, harsh fluorescent light, cinematic news-photo look, '
+                 'invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-31',
+ 'place': 'Largo',
+ 'county': 'Pinellas',
+ 'emoji': '💣',
+ 'headline': 'A bomb threat at a Largo bank brought out a bomb squad and a bomb dog. Police say there was no bomb, just an arrest.',
+ 'blurb': "Largo police say a call at 12:49 p.m. Thursday reported a bomb at a Wells Fargo on Walsingham Road, drawing Tampa police's bomb "
+          "squad and a Pinellas sheriff's bomb dog. No threat was found, and a man was taken into custody. He is presumed innocent.",
+ 'charge': 'False report of a bomb; battery on a law enforcement officer',
+ 'source_name': 'FOX 13 Tampa Bay',
+ 'source_url': 'https://www.fox13news.com/news/one-person-custody-following-bomb-threat-largo-wells-fargo-bank-police-say',
+ 'image_prompt': 'Photorealistic, over-the-top scene outside a generic suburban Florida bank branch with palm trees on a sunny afternoon: '
+                 'a fictional bomb-squad officer in a huge padded suit waddles toward the door beside an eager, tail-wagging bomb-sniffing '
+                 'dog, while a line of fictional customers waits across the parking lot behind yellow tape holding deposit slips, police '
+                 'cars with lights flashing, cinematic news-photo look, invented fictional people only, no logos, no readable text'},
 {'date': '2026-12-30',
  'place': 'Fort Lauderdale',
  'county': 'Broward',

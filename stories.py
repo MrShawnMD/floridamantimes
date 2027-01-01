@@ -12,6 +12,235 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'orange-city-woman-drove-off-five-kids-man-clung-suv-roof-dennys',
+ 'title': 'Florida Woman Drove Off With Five Kids in the SUV, Police Say. Her Boyfriend Rode Along on the Roof',
+ 'dek': 'They met online. She flew down from New Jersey for the holidays. By Dec. 27 he was holding onto the roof at 45 mph.',
+ 'category': 'Florida Woman',
+ 'location': 'Orange City, Volusia County',
+ 'date': '2027-01-01',
+ 'emoji': '🚙',
+ 'color': '#9a3412',
+ 'image_prompt': 'Photorealistic, over-the-top phone-snapshot style scene on a sunny suburban Central Florida highway lined with palms and '
+                 'strip-mall signs with no readable text: a fictional man in a T-shirt and cargo shorts lies flat on the roof of a silver '
+                 'family SUV, gripping the roof rails with both hands, mouth wide open mid-yell, his flip-flop flying off behind him, '
+                 'while the SUV cruises down the road and stunned fictional drivers in the next lane stare with phones raised, a generic '
+                 'diner sign pole in the background, bright midday Florida light, cinematic news-photo look, invented fictional people '
+                 'only, no logos, no readable text',
+ 'quick': 'Orange City police say a 31-year-old New Jersey woman who met a man online and flew down to spend the holidays with him drove '
+          "off in his SUV after an argument outside a Denny's on Dec. 27, with her three children and two of his inside. The man climbed "
+          'onto the roof and held on for more than a mile at speeds over 45 mph, police said. She was arrested near a Chick-fil-A, the '
+          'kids were not hurt, and she faces eight charges, including five child-related counts.',
+ 'body': ['Some holiday visits end with a long hug at the airport. Police say this one ended with a man spread-eagle on the roof of his '
+          'own SUV, rolling through Orange City like a very unhappy hood ornament.',
+          "It started at a Denny's. It ended near a Chick-fil-A. In between, according to police, was about a mile of highway that nobody "
+          'in that car will ever forget.',
+          '## The holiday romance',
+          'According to an arrest affidavit cited by WESH 2, the woman, a 31-year-old from New Jersey, met the man on social media. She '
+          'decided to fly to Florida to stay with him for the holidays and brought her three children along. He has two kids of his own.',
+          'Five kids, two adults, one SUV and a relationship that began in the comments section. What could go wrong?',
+          '## The argument',
+          "On Sunday, Dec. 27, two days after Christmas, the couple pulled into the Denny's on Saxon Boulevard in Orange City and started "
+          "arguing, police said. A witness told WKMG News 6 he saw them arguing earlier that day near a Kohl's not far away, loud enough "
+          'that shoppers stopped and watched.',
+          'According to the affidavit, the man parked and asked her to get out. She refused. When he got out and walked around to the '
+          "passenger side, she slid into the driver's seat, locked the doors and drove off, police said. All five children were inside.",
+          '## The roof ride',
+          'The man did what a lot of us would do if our car, our kids and our weekend were pulling away at the same time. He jumped on. '
+          'Police say he climbed onto the roof and screamed at her to stop.',
+          'She did not stop. Investigators told News 6 she topped 45 mph and drove for more than a mile with him clinging up there. Video '
+          'shared with the station shows the SUV moving down the road with a man holding on to the top, and it also appears to show her '
+          'holding a phone while she drove. An Orange City officer saw the man on top of the vehicle, according to WESH.',
+          'Experts agree: the roof of an SUV is for kayaks and Christmas trees. It is not a seat.',
+          'One of her children told officers the man was screaming for her mother to stop, according to the report cited by News 6. The '
+          'kids were scared but not hurt, police said.',
+          '## Her side, and the arrest',
+          'She told officers she feared for her life, according to WESH. Police noted she had a phone and could have called 911. The '
+          'arrest report, News 6 reported, says the officer found no evidence to support her account.',
+          'Officers caught up with her after she left a nearby Chick-fil-A, police said. Body camera video released by Orange City police '
+          'shows her crying as she is handcuffed. She was booked into the Volusia County Jail.',
+          'WESH listed the charges as grand theft, neglect of a child, reckless driving and interference with custody. News 6 reported she '
+          'faces eight charges in all, including five counts tied to the children, one for each kid in the SUV. Her children were released '
+          'to a family member in Florida.',
+          '## What happens next',
+          'The case now moves through the Volusia County courts. No court date was listed in the reports.',
+          'A witness summed up the afternoon for News 6 in a way only a Floridian could: "It\'s Florida, you know."',
+          'She is presumed innocent until proven guilty. As for the man, he has learned something about long-distance relationships that '
+          'no dating app warns you about: sometimes the ride home is on the roof.'],
+ 'sources': [('WKMG News 6 (ClickOrlando)',
+              'https://www.clickorlando.com/news/local/2027/01/01/police-woman-drove-off-with-5-kids-as-man-clung-to-suv-roof-in-orange-city/'),
+             ('WESH 2', 'https://www.wesh.com/article/man-clings-suv-woman-drove-off-his-kids-central-florida/74823570')],
+ 'source_name': 'WKMG News 6 (ClickOrlando)',
+ 'source_url': 'https://www.clickorlando.com/news/local/2027/01/01/police-woman-drove-off-with-5-kids-as-man-clung-to-suv-roof-in-orange-city/'},
+{'slug': 'florida-new-years-eve-drops-2027-shrimp-shark-pineapple-high-heel',
+ 'title': 'Florida Rang In 2027 by Dropping a Shrimp, a Shark, a Pineapple, a Surfboard and a Giant High Heel',
+ 'dek': 'New York gets one ball. Florida gets a seafood counter, a tiki bar and a shoe closet, lowered from cranes at midnight.',
+ 'category': 'Wild Florida',
+ 'location': 'Statewide, Florida',
+ 'date': '2027-01-01',
+ 'emoji': '🍤',
+ 'color': '#7e22ce',
+ 'image_prompt': "Photorealistic, over-the-top New Year's Eve scene on a crowded palm-lined Florida waterfront at midnight: a giant "
+                 'glowing LED shrimp, a sparkling light-up hammerhead shark, a huge golden pineapple and an enormous red high-heel shoe '
+                 'all being lowered from cranes at the same time against a sky full of fireworks, thousands of fictional revelers in '
+                 'flip-flops, shorts and party hats cheering below, confetti and beach balls raining down, cinematic wide-angle news-photo '
+                 'look, vivid neon and tropical colors, invented fictional people only, no logos, no readable text',
+ 'quick': 'While Times Square dropped its ball, Florida towns lowered a seven-foot LED shrimp in Fernandina Beach, a light-up hammerhead '
+          'shark in Cocoa Beach, a pineapple in Sarasota, a surfboard in Flagler Beach, a giant orange in Orlando and a high heel in Key '
+          'West to welcome 2027. Miami sent its giant neon orange up the side of a hotel instead, and Fort Lauderdale dropped an anchor.',
+ 'body': ['Somewhere in New York, a crystal ball slid down a pole and everyone agreed that was the way to do it. Florida looked at that, '
+          'shrugged and lowered a shrimp.',
+          'On Thursday night, cities up and down the state said goodbye to 2026 the only way Florida knows how: by dangling local symbols '
+          'from cranes and counting backward. Here is the official roll call of things that fell from the sky.',
+          '## The shrimp (Fernandina Beach)',
+          "The Amelia Island New Year's Eve Shrimp Drop lowered a seven-foot, LED-lit shrimp from a crane over the downtown Fernandina "
+          'Beach waterfront, News4Jax reported. It dropped at exactly 7 p.m., which lines up with midnight Greenwich Mean Time, so '
+          'families with small kids can celebrate and still be in bed by 8.',
+          'The city has been dropping a shrimp since 2015 to honor its shrimping history, and the free event draws more than 5,000 people, '
+          'according to the station. USA Today has even ranked it ahead of Times Square, the station noted. Sorry, Manhattan. You got '
+          'out-shrimped.',
+          '## The shark (Cocoa Beach)',
+          'In Cocoa Beach, a hammerhead shark covered in lights lowered over the outdoor stage at Tropics at midnight, WESH 2 reported. '
+          'Three bars teamed up on five themed party zones. Only in Florida does a shark coming down over a crowd count as good news.',
+          '## The pineapple (Sarasota)',
+          'Downtown Sarasota brought back its annual Pineapple Drop at Main Street and Lemon Avenue at midnight, with fireworks over the '
+          'Bayfront, ABC7 Sarasota reported. Police asked people to leave backpacks, coolers and alcohol at home. The pineapple, '
+          'presumably, was allowed.',
+          '## The surfboard, the orange and the beach balls (Central Florida)',
+          'Flagler Beach threw a Surfboard Drop party at Veterans Park, with music, games and fireworks, according to WESH. In Orlando, '
+          'the Orange Ball Drop returned to Thornton Park with a block party and a countdown at midnight, with part of the proceeds going '
+          'to Second Harvest Food Bank. And at ICON Park, thousands of beach balls rained down on the crowd.',
+          "It is the only place on Earth where the forecast for New Year's Eve calls for a 100 percent chance of inflatables.",
+          '## The high heel (Key West)',
+          'Down on Duval Street, Key West held its 29th annual High Heel Shoe Drop, WPLG Local 10 reported, with crowds growing all day '
+          "long. WESH describes the red shoe drop at Bourbon St. Pub as one of the island's most famous New Year's traditions.",
+          '## The rule-breakers: an orange goes up, an anchor comes down',
+          'Miami does things backward, as usual. Its giant neon orange does not drop. It climbs up the side of the InterContinental Hotel '
+          'at midnight during the free Countdown Miami party at Bayfront Park, Local 10 reported.',
+          "Up the road, Fort Lauderdale lowered an anchor for its Downtown Countdown, with a kids' anchor drop at 7 p.m. and fireworks "
+          'over the river at midnight, CBS News Miami reported. City officials expected 5,000 to 10,000 people.',
+          '## The bottom line',
+          'Count it up: one shrimp, one shark, one pineapple, one surfboard, one shoe, an orange going down, an orange going up and an '
+          'anchor. The rest of the country welcomed 2027. Florida welcomed it with a full inventory.',
+          'Happy New Year from the state where the ball drop comes with cocktail sauce.'],
+ 'sources': [('News4Jax',
+              'https://www.news4jax.com/news/local/2026/12/31/fernandina-beach-counts-down-to-2027-with-its-one-of-a-kind-shrimp-drop/'),
+             ('WESH 2', 'https://www.wesh.com/article/orange-beach-ball-shark-florida-new-year-ball-drops/74823104'),
+             ('ABC7 Sarasota (mysuncoast.com)',
+              'https://www.mysuncoast.com/2026/12/31/pineapple-drop-returns-downtown-sarasota-new-years-eve/'),
+             ('WPLG Local 10',
+              'https://www.local10.com/news/florida/2026/12/31/key-west-prepares-for-high-heel-to-drop-at-midnight-ringing-in-new-year/'),
+             ('WPLG Local 10',
+              'https://www.local10.com/news/local/2026/12/31/downtown-miami-set-to-ring-in-new-year-with-ascension-of-giant-neon-orange/'),
+             ('CBS News Miami', 'https://www.cbsnews.com/miami/news/fort-lauderdale-new-years-eve-downtown-countdown-2026/')],
+ 'source_name': 'News4Jax',
+ 'source_url': 'https://www.news4jax.com/news/local/2026/12/31/fernandina-beach-counts-down-to-2027-with-its-one-of-a-kind-shrimp-drop/'},
+{'slug': 'throwback-marathon-charter-captain-cocaine-found-at-sea-boat-outlaw',
+ 'title': "Throwback: The Keys Charter Captain Accused of Selling 'Square Grouper' From a Boat Named Outlaw",
+ 'dek': 'Throwback: Detectives say the cocaine was found floating offshore. The buyer, it turned out, was an undercover agent.',
+ 'category': 'Florida Man',
+ 'location': 'Marathon, Monroe County',
+ 'date': '2027-01-01',
+ 'emoji': '🎣',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a sunny Florida Keys marina with turquoise water and mangroves: a fictional '
+                 'sunburned charter boat captain in a faded fishing shirt and cap proudly hauls a huge, dripping bale wrapped in plastic '
+                 'out of the water with a gaff like a trophy fish, while in the background a fictional man in a too-obvious tourist outfit '
+                 'with dark sunglasses and a hidden earpiece raises an eyebrow, a white sport-fishing boat with no readable name at the '
+                 'dock, pelicans watching, cinematic news-photo look, vivid Keys colors, invented fictional people only, no logos, no '
+                 'readable text',
+ 'quick': 'This is a throwback from January 2026. Monroe County deputies said a 65-year-old Marathon charter captain sold a kilogram of '
+          'cocaine for $10,000 to an undercover agent at Burdines Marina, where his 38-foot boat, the Outlaw, was docked. Detectives later '
+          'seized about 23 kilos in all, which authorities believed had been found floating at sea, and the case was expected to go to '
+          'federal court.',
+ 'body': ['In the Florida Keys, they have a name for bales of drugs that wash up or bob past in the Gulf Stream: square grouper. It is the '
+          'one catch no charter captain is supposed to bring back to the dock.',
+          "This one dates to January 2026, and it made the Keys Weekly's year-end list of the strangest Keys stories of the year. It is "
+          'easy to see why.',
+          '## The tip',
+          "The Monroe County Sheriff's Office said it got a tip that a 65-year-old Marathon charter captain had about 20 kilos of cocaine, "
+          'Keys Weekly reported. Investigators believed the drugs had been found floating offshore, according to the paper.',
+          'So detectives did what detectives do. They went shopping.',
+          '## The sale',
+          'On Jan. 19, 2026, an undercover agent met the captain at Burdines Marina in Marathon, where his 38-foot charter boat is docked, '
+          "according to the sheriff's office. The agent bought one kilogram of cocaine for $10,000 in cash, deputies said, and the captain "
+          'was arrested after the sale.',
+          'The name of the boat, according to Keys Weekly: the Outlaw. Experts agree: if you are going to be accused of this, maybe do not '
+          'name your boat after it.',
+          '## The rest of the haul',
+          'After getting consent to search another property, detectives seized another 19.5 kilos, Keys Weekly reported. They also seized '
+          'the boat, where they said they found 3.7 ounces of cocaine, $8,000 in cash and a .40-caliber handgun.',
+          "The sheriff's office put the total at about 23 kilograms, WPLG Local 10 reported. That is a lot of fish that never had gills.",
+          "The case involved the sheriff's office, the federal High Intensity Drug Trafficking Area program, U.S. Customs and Border "
+          'Protection, the Border Patrol, the DEA and CBP Air and Marine Operations, according to the reports.',
+          '## The charges',
+          'He was charged with trafficking, selling and possessing cocaine and taken to the Stock Island jail on a $65,000 bond, Keys '
+          "Weekly reported. The sheriff's office said the case was expected to be prosecuted federally. The reports we found did not say "
+          'how the case ended.',
+          'Sheriff Rick Ramsay thanked the agencies involved and said they "continue to work to keep dangerous drugs out of our '
+          'community."',
+          '## The lesson',
+          'Keys captains find all kinds of things out on the water: lost coolers, tangled crab traps, the occasional confused manatee. The '
+          'law on square grouper is simple. You call it in. You do not put it on the menu.',
+          'He is presumed innocent unless proven guilty. And the Outlaw, for now, is the one boat in Marathon with a name that really did '
+          'tell you everything.'],
+ 'sources': [('Keys Weekly', 'https://keysweekly.com/42/more-than-20-kilos-of-cocaine-seized-from-marathon-charter-captain/'),
+             ('WPLG Local 10',
+              'https://www.local10.com/news/local/2026/01/20/mcso-charter-boat-captain-accused-of-selling-10k-worth-of-cocaine-to-undercover-detectives'),
+             ('FOX 13 Tampa Bay', 'https://www.fox13news.com/news/florida-boat-captain-accused-selling-cocaine-found-sea'),
+             ('Keys Weekly (year in review)', 'https://keysweekly.com/42/what-the-florida-head-scratching-stories-from-the-year/')],
+ 'source_name': 'Keys Weekly',
+ 'source_url': 'https://keysweekly.com/42/more-than-20-kilos-of-cocaine-seized-from-marathon-charter-captain/'},
+{'slug': 'massachusetts-houseboat-washed-up-next-to-logan-airport-runway-noreaster',
+ 'title': "Massachusetts Houseboat Breaks Loose in a Nor'easter and Parks Itself Next to a Logan Airport Runway",
+ 'dek': 'Nobody was aboard. It took a dock with it, landed remarkably level and gave departing flights something new to look at.',
+ 'category': 'Across America',
+ 'state': 'Massachusetts',
+ 'location': 'Boston, Massachusetts',
+ 'date': '2027-01-01',
+ 'emoji': '🛥️',
+ 'color': '#1e3a8a',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a big-city airport on a gray, windy winter day: a boxy, cheerful-looking houseboat '
+                 'with little windows and a deck railing sits perfectly level on rocks and a mudflat right next to a runway, a passenger '
+                 'jet with no livery or logos roaring into the sky just behind it, choppy gray harbor water, a stunned fictional airport '
+                 'worker in a reflective vest and earmuffs staring at it with a clipboard, a small dock section still attached to the '
+                 'boat, cinematic news-photo look, invented fictional people only, no logos, no readable text',
+ 'quick': "A houseboat broke loose from Atlantis Marina in Winthrop, Massachusetts, during Monday's Dec. 28 nor'easter and drifted across "
+          'the inlet until it came to rest on rocks and a mudflat next to a runway at Boston Logan International Airport. Nobody was '
+          'aboard and Massport said airport operations were not affected. Officials were still working out how to move it, possibly with a '
+          'crane.',
+ 'body': ['Florida has seen boats in pools, boats on highways and boats in the Publix parking lot after a hurricane. But Massachusetts '
+          'just raised the bar: a houseboat that tried to catch a flight.',
+          "During Monday's nor'easter, a houseboat broke free in Winthrop, floated across the water and parked itself beside a runway at "
+          'Boston Logan International Airport. No ticket. No boarding pass. Just vibes and 70 mph wind.',
+          '## The escape',
+          'The houseboat had been docked at Atlantis Marina in Winthrop, a short hop across a Boston Harbor inlet from several Logan '
+          'runways, CBS News Boston reported. When the storm hit Monday afternoon, it broke loose and took a dock and another unoccupied '
+          'boat with it, according to NBC Boston.',
+          'Wind gusts at Logan topped 70 mph during the storm, Boston 25 News reported. The houseboat went where the wind told it to go.',
+          '## The landing',
+          'It came to rest on rocks and an exposed mudflat right next to one of the runways, according to the reports. Video showed planes '
+          'taking off not far behind it.',
+          'A Winthrop deputy harbormaster told NBC Boston nobody was aboard. One boater who went to look told the station he was impressed '
+          'by how level it was sitting. Honestly, most of us cannot park that straight in a Target lot on a clear day.',
+          "A Winthrop resident described the scene to NBC Boston as a fairytale, Wizard of Oz kind of moment. Fair. Dorothy's house flew, "
+          'too.',
+          "## The airport's reaction",
+          'Massport said the houseboat did not affect flights or airport operations, according to CBS News Boston and Boston 25. The storm '
+          'itself was another matter: about 100 flights were canceled Monday, CBS reported, and a jet bridge collapsed onto a JetBlue '
+          'plane after it arrived, with no injuries, according to Boston 25.',
+          '## What happens next',
+          "Massport said it was working with the Winthrop harbormaster to move the boat. As of NBC Boston's latest report, there was still "
+          'no timeline, and a crane might be needed. The owner was reached through the marina but did not want to talk, according to the '
+          'station.',
+          'Here in Florida, we have a word for a boat that ends up somewhere it should not be after a storm. We call it Tuesday. But a '
+          'houseboat that picks a runway-side lot at one of the busiest airports in New England? Massachusetts, that one is all yours.'],
+ 'sources': [('CBS News Boston', 'https://www.cbsnews.com/boston/news/logan-airport-boston-houseboat-noreaster/'),
+             ('NBC Boston',
+              'https://www.nbcboston.com/news/local/whats-next-for-the-houseboat-that-washed-ashore-at-logan-airport/4069848/'),
+             ('Boston 25 News',
+              'https://www.boston25news.com/news/local/houseboat-breaks-free-washes-up-near-logan-airport-runway-during-noreaster/TPPULMTO6VEMRDNYJFDZEDXSMQ/')],
+ 'source_name': 'CBS News Boston',
+ 'source_url': 'https://www.cbsnews.com/boston/news/logan-airport-boston-houseboat-noreaster/'},
 {'slug': 'fort-lauderdale-man-stole-chihuahua-fresca-home-depot-cart',
  'title': "Florida Man Kept Asking If He Could Have a Stranger's Chihuahua. Police Say He Took 'No' as a Maybe",
  'dek': 'The dog, named Fresca, was riding in a Home Depot shopping cart. Her owner, who has a prosthetic leg, followed in his car until '
