@@ -7,6 +7,36 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-26',
+ 'place': 'Pensacola',
+ 'county': 'Escambia',
+ 'emoji': '📱',
+ 'headline': 'He texted 911 about shots and screaming in Illinois. Dispatchers say his phone was in Pensacola, and so was the shotgun.',
+ 'blurb': "The Escambia County Sheriff's Office says the 48-year-old's text mapped to his own address. When a deputy knocked, he allegedly "
+          'opened the door pointing a shotgun, and SWAT was called in. He was released on $15,000 bond and is presumed innocent.',
+ 'charge': 'Aggravated assault with a deadly weapon on a law enforcement officer',
+ 'source_name': 'NorthEscambia.com',
+ 'source_url': 'http://www.northescambia.com/2026/12/suspect-charged-after-allegedly-pointing-shotgun-at-deputy-during-welfare-check',
+ 'image_prompt': 'Photorealistic, moody late-night scene on a quiet suburban Florida Panhandle street lined with pines: a fictional '
+                 'sheriff deputy crouched behind a patrol car with blue lights glowing, looking at a glowing phone screen with a giant map '
+                 'pin hovering over a modest ranch house right in front of him, a huge comic-scale arrow in the sky pointing north toward '
+                 'a distant faraway horizon, rusty shotgun shells scattered on the driveway, cinematic news-photo look, invented fictional '
+                 'people only, no logos, no readable text'},
+{'date': '2026-12-23',
+ 'place': 'Immokalee',
+ 'county': 'Collier',
+ 'emoji': '🪙',
+ 'headline': 'Deputies say he climbed in a window with a knife for an armed burglary. The haul: 22 quarters.',
+ 'blurb': "The Collier County Sheriff's Office says the 45-year-old ran from deputies, was stopped with a Taser and still had the knife in "
+          'his hand. A search turned up $5.50 in quarters. He is presumed innocent.',
+ 'charge': 'Armed burglary, larceny, resisting without violence',
+ 'source_name': 'Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/florida-man-arrest-armed-burglary-home-immokalee/74826953',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene in a small rural Southwest Florida town: a fictional man in a hoodie '
+                 'sprinting down a sandy street under a flickering streetlight while a dramatic shower of silver quarters sprays out of '
+                 'his pockets and bounces across the pavement, a patrol car with flashing lights closing in behind him, palm trees and '
+                 'tomato-field farmland in the background, cinematic news-photo look, invented fictional people only, no logos, no '
+                 'readable text'},
 {'date': '2026-12-27',
  'place': 'Orange City',
  'county': 'Volusia',

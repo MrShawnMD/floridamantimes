@@ -12,6 +12,131 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'melbourne-squid-lips-servers-pay-per-table-hospitality-hosts',
+ 'title': 'Florida Restaurant Wants Its Servers to Pay for the Tables. About 50 Cents Each',
+ 'dek': 'Squid Lips in Melbourne is testing "Hospitality Hosts": independent contractors who keep every tip and get no hourly wage.',
+ 'category': 'Wild Florida',
+ 'location': 'Melbourne, Brevard County',
+ 'date': '2027-01-01',
+ 'emoji': '🦑',
+ 'color': '#0e7490',
+ 'image_prompt': 'Photorealistic, over-the-top scene at a breezy waterfront Florida seafood grill on stilts over the Indian River at '
+                 'golden hour: a fictional server in a bright tropical shirt stands beside a wooden table like a landlord, holding a tiny '
+                 'clipboard and a shiny coin-operated parking meter bolted to the table, while a fictional sunburned family of tourists '
+                 'stares at the meter in confusion over baskets of fried shrimp and hush puppies, palm trees, pelicans on the pilings, '
+                 'string lights, cinematic news-photo look, vivid Florida color, invented fictional people only, no logos, no readable '
+                 'text',
+ 'quick': 'Squid Lips, the waterfront grill on Pineapple Avenue in Melbourne, plans a pilot starting in mid-January that swaps traditional '
+          'servers for independent-contractor "Hospitality Hosts," according to Sebastian Daily and WKMG News 6. Owner Buz Underill says '
+          'hosts would pay the restaurant a nominal fee of about 40 to 50 cents per table, keep all of their tips and set their own hours, '
+          'with no hourly wage. The company says an Orlando law firm reviewed the setup; only the Melbourne location is affected for now.',
+ 'body': ['In most Florida restaurants, the table is where you sit. At one Melbourne waterfront grill, it may soon be something your '
+          'server rents.',
+          'Squid Lips is about to test a staffing model that treats the person bringing your grouper sandwich less like an employee and '
+          'more like a tiny small business with a very short commute: from the kitchen window to table 12.',
+          '## The pitch',
+          'According to Sebastian Daily, the restaurant at 1477 Pineapple Ave. plans to start a pilot in mid-January using independent '
+          'contractors it calls "Hospitality Hosts." They would greet guests, explain the menu, take orders and process payments. Squid '
+          'Lips would supply the building, the kitchen, the food and drink prep and the point-of-sale system, WKMG News 6 reported.',
+          "The restaurant's own job listing, as quoted by News 6, spells it out in capital letters: this is an independent business "
+          'opportunity, not a traditional job. It pitches the role to people with an entrepreneurial spirit. Prior serving experience is '
+          'described as helpful but not required.',
+          '## The rent',
+          'Here is the part that lit up the internet. Owner Buz Underill told Sebastian Daily that hosts would pay Squid Lips a nominal '
+          'fee in the range of 40 to 50 cents per table. In return, they keep every tip. He said the company has no plans to withhold any '
+          'of it. Hosts would also set their own schedules.',
+          'What they would not get, according to Complex, which cited Florida Today, is an hourly wage. It is tips or nothing.',
+          'Fifty cents a table. That is cheaper than a Publix bag in some places, and far less than a parking spot on Miami Beach. Still, '
+          "it is the first time many diners have heard of a server paying for the privilege of refilling someone's sweet tea.",
+          '## Why he says it works',
+          'Underill compared the idea to hair salons and barbershops, where stylists often rent a chair and run their own business inside '
+          "someone else's shop, Complex reported. He pointed to rising operating costs that make it hard to keep menu prices steady, and "
+          'said he thinks hosts could make $30 to $60 an hour with tips.',
+          'He told Sebastian Daily that the company consulted an Orlando law firm about whether the contractor setup complies with federal '
+          'law, and Complex reported he is confident it will hold up. The U.S. Department of Labor, as Complex noted, says whether someone '
+          'is an employee depends on the actual working relationship, not on the job title a business picks.',
+          '## What the servers think',
+          'Reaction was mixed. Sebastian Daily reported some current Melbourne servers are interested, some are weighing other jobs and '
+          'others are waiting to see how busy the place gets. Without an hourly wage, a slow Tuesday in August could look very different '
+          'from a packed Saturday in March.',
+          'One Brevard County server put the worry plainly to Florida Today, as quoted by Complex: "We rely on the hourly, especially '
+          'during slow season."',
+          'Online, commenters asked the practical questions. Who rolls the silverware? Who works Christmas? Can you sublet table 7 if you '
+          'want the night off? Nobody has answered the sublet question yet.',
+          '## What happens next',
+          'The pilot is limited to the Melbourne restaurant. Squid Lips also has locations in Cocoa Beach and Sebastian, and there is no '
+          'word on whether the model will spread there, Sebastian Daily reported. News 6 said it is still trying to reach ownership for '
+          'more detail on how it will work day to day.',
+          'So if you are on the Eau Gallie causeway this month and your server hands you a menu with a little extra swagger, be kind. They '
+          'are not just your server anymore. They are the landlord of your table.'],
+ 'sources': [('Sebastian Daily',
+              'https://www.sebastiandaily.com/business/squid-lips-in-melbourne-to-test-independent-contractor-servers-in-january-97914/'),
+             ('WKMG News 6 (ClickOrlando)',
+              'https://www.clickorlando.com/news/local/2027/01/01/melbourne-restaurant-is-replacing-servers-with-hospitality-hosts-calling-it-a-business-opportunity/'),
+             ('Complex', 'https://www.complex.com/life/a/maggie-ekberg/florida-restaurant-squid-lips-servers-pay-rent')],
+ 'source_name': 'Sebastian Daily',
+ 'source_url': 'https://www.sebastiandaily.com/business/squid-lips-in-melbourne-to-test-independent-contractor-servers-in-january-97914/'},
+{'slug': 'florida-man-bank-deposited-49500-loan-twice-spent-both-judge-rules',
+ 'title': "Florida Man's Bank Sent His $49,500 Loan Twice. He Spent Both. A Judge Says He Owes It Back",
+ 'dek': 'He called the extra money "a blessing in disguise." A federal bankruptcy judge called it conversion, then added a twist.',
+ 'category': 'Florida Man',
+ 'location': 'South Florida (U.S. Bankruptcy Court, Southern District of Florida)',
+ 'date': '2027-01-01',
+ 'emoji': '💸',
+ 'color': '#15803d',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a sunny South Florida home office: a fictional middle-aged man in a golf polo '
+                 'stares at a laptop showing a glowing bank balance graphic with no readable numbers, while an absurd waterfall of cash '
+                 'pours out of the screen onto the floor around his flip-flops, a second identical waterfall spilling from a second laptop '
+                 'beside it, palm trees and a pool visible through the window, his jaw dropped in delight, cinematic lighting, vivid '
+                 'Florida color, invented fictional people only, no logos, no readable text',
+ 'quick': 'A South Florida man who borrowed $50,000 from Axos Bank to buy a franchise got the $49,500 in net proceeds deposited twice in '
+          'November 2023 because of a bank error, according to a federal bankruptcy court opinion. He admitted he spent all of the extra '
+          'money and never returned it. On Nov. 13, 2026, Judge Peter D. Russin ruled he owes the bank $49,500 plus interest for '
+          'conversion, but found the debt can still be wiped out in his bankruptcy.',
+ 'body': ['Everyone has had the dream: you check your bank account and there is way more money in it than there should be. One South '
+          'Florida franchise buyer lived that dream in 2023. Then, according to a federal judge, he spent it.',
+          'All $49,500 of it. Twice the loan, twice the fun, and eventually one very long court opinion.',
+          '## The loan',
+          'According to a Nov. 13, 2026 opinion from the U.S. Bankruptcy Court for the Southern District of Florida, the man took out a '
+          '$50,000 loan from Axos Bank on Nov. 1, 2023. After a $500 origination fee, the net proceeds were $49,500. He was financing the '
+          'purchase of a franchise he estimated would cost about $205,000 in total, and he was lining up money from several lenders.',
+          'That same day, because of an internal error at Axos, two identical $49,500 deposits landed in his checking account, the court '
+          'found.',
+          '## The blessing',
+          'He testified that he realized within about a week that the second deposit was a mistake and that he was not entitled to it, '
+          'according to the opinion. He said he expected the bank to reverse it on its own, and he described the extra cash as "a blessing '
+          'in disguise."',
+          'The bank did not reverse it. Axos did not catch the duplicate until a quarterly reconciliation roughly 105 days later, the '
+          'court said, and by then the window to pull back the electronic transfer had closed.',
+          '## Where it went',
+          'Meanwhile, the franchise deal rolled on. The opinion walks through the wires: $30,000 toward a franchise transfer fee in '
+          'November, more loans arriving from other lenders, and a $165,100 wire for the closing in late January 2024. On Jan. 30, 2024, '
+          'another wire and a transfer to his own account pushed the balance below $49,500 for good, the court found.',
+          'He stipulated that he spent the entire duplicate deposit and never returned any of it. He testified that losing more than '
+          '$90,000 in retirement savings to a cryptocurrency scheme, plus the collapse of the franchise, left him unable to repay, though '
+          'he said he intended to.',
+          'Experts agree: when the bank hands you a second helping, it is not a buffet.',
+          '## The ruling',
+          'Axos sued on four counts. Judge Peter D. Russin sided with the borrower on breach of contract, finding the loan agreement did '
+          'not cover a mistaken deposit. He dismissed the unjust enrichment claim as moot.',
+          'But on conversion, the bank won. Because the man knew within days that the money was not his, the judge ruled he owes Axos '
+          '$49,500 plus interest from Jan. 30, 2024, the date the court found the money was first spent.',
+          '## The twist',
+          'Here is where it gets very Florida. Axos also asked the court to declare the debt nondischargeable, meaning bankruptcy could '
+          'not erase it. To win that, the bank had to prove a willful and malicious injury. The judge ruled it had not.',
+          'The court found that knowing the money was not his was not the same as intending to harm the bank, and it found his testimony '
+          'on that point credible. So the judgment stands, but the debt can still be discharged in his Chapter 7 case. Axos was also '
+          "denied attorneys' fees.",
+          'The case was a civil matter, and no criminal charges were mentioned in the opinion.',
+          '## The lesson',
+          'If your bank ever pays you twice, call the bank. It is free, it takes ten minutes, and it is considerably shorter than a '
+          'federal memorandum opinion. A blessing in disguise, it turns out, still has to be returned. Eventually. Maybe.'],
+ 'sources': [('U.S. Bankruptcy Court, S.D. Fla.: Axos Bank v. Lathers, Adv. No. 25-01147 (via Midpage)',
+              'https://app.midpage.ai/document/axos-bank-v-lathers--14456539-7d7b-4768-96b3-4c3f3728bf82'),
+             ('CourtListener', 'https://www.courtlistener.com/opinion/11061750/axos-bank-v-lathers/'),
+             ('Leagle', 'https://www.leagle.com/decision/inbco20261116684')],
+ 'source_name': 'U.S. Bankruptcy Court, Southern District of Florida (via Midpage)',
+ 'source_url': 'https://app.midpage.ai/document/axos-bank-v-lathers--14456539-7d7b-4768-96b3-4c3f3728bf82'},
 {'slug': 'orange-city-woman-drove-off-five-kids-man-clung-suv-roof-dennys',
  'title': 'Florida Woman Drove Off With Five Kids in the SUV, Police Say. Her Boyfriend Rode Along on the Roof',
  'dek': 'They met online. She flew down from New Jersey for the holidays. By Dec. 27 he was holding onto the roof at 45 mph.',
