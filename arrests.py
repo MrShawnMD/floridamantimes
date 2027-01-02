@@ -7,6 +7,64 @@ Images: images/arrests/<date>-<place-slug>.jpg (illustration, invented people on
 """
 
 ARRESTS = [
+{'date': '2026-12-30',
+ 'place': 'Winter Haven',
+ 'county': 'Polk',
+ 'emoji': '🚑',
+ 'headline': 'The ambulance was taking him to the hospital. Deputies say he unbuckled, raided the shelves and threw his phone through the '
+             'back window.',
+ 'blurb': "The Polk County Sheriff's Office says the 44-year-old Auburndale man was found on the ground complaining of chest and back "
+          'pain, then got combative with the crew during the ride. After he was released from the hospital, deputies booked him. He is '
+          'presumed innocent.',
+ 'charge': 'Felony criminal mischief; failure to register a change of address',
+ 'source_name': 'Tampa Free Press',
+ 'source_url': 'https://www.tampafp.com/florida-man-throws-cellphone-through-ambulance-window-on-way-to-hospital-polk-county-deputies-say/',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene on a Central Florida road lined with palms: a speeding ambulance with red '
+                 'lights glowing, its rear window bursting outward in a spray of glass as a smartphone flies out into the night air, '
+                 'bandage rolls and gauze packs fluttering out behind it, a patrol car following, cinematic news-photo look, no people '
+                 'visible, no logos, no readable text'},
+{'date': '2026-12-30',
+ 'place': 'Marathon',
+ 'county': 'Monroe',
+ 'emoji': '🌿',
+ 'headline': 'He told deputies he was not carrying any pot. Deputies say the three bags in his Subaru weighed about three pounds.',
+ 'blurb': "The Monroe County Sheriff's Office says deputies stopped the speeding Subaru on U.S. 1 in Marathon and smelled marijuana. The "
+          '35-year-old Ramrod Key driver said he had no medical marijuana card and no pot. He is presumed innocent.',
+ 'charge': 'Drug possession',
+ 'source_name': 'NBC 6 South Florida',
+ 'source_url': 'https://www.nbcmiami.com/news/local/speeding-subaru-leads-to-discovery-of-3-pounds-of-pot-in-florida-keys-sheriff-says/3905988/',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene on the Overseas Highway in the Florida Keys: a small hatchback car pulled '
+                 'over under a streetlight with a fictional deputy shining a flashlight into the open hatch, where three bulging bags of '
+                 'green leafy plant material sit next to a beach towel and snorkel gear, a fictional driver in a Hawaiian shirt shrugging '
+                 'with both palms up, palm trees and dark water, cinematic news-photo look, invented fictional people only, no logos, no '
+                 'readable text'},
+{'date': '2026-12-27',
+ 'place': 'Cape Coral',
+ 'county': 'Lee',
+ 'emoji': '☎️',
+ 'headline': 'She called 911 to report someone knocking on her door. Police say the someone was them.',
+ 'blurb': 'Cape Coral police say officers were still outside after a disturbance call when the 57-year-old woman dialed 911 just after '
+          'midnight. They say she later opened the door and yelled threats at someone. She is presumed innocent.',
+ 'charge': 'Misuse of 911; breach of the peace',
+ 'source_name': 'Gulf Coast News',
+ 'source_url': 'https://www.gulfcoastnewsnow.com/article/florida-woman-arrest-911-misuse-cape-coral/74827499',
+ 'image_prompt': 'Photorealistic, over-the-top late-night scene at a Cape Coral canal-front ranch house: two fictional police officers '
+                 'stand at the front door mid-knock, glancing at each other in disbelief as one of their own radios lights up, while '
+                 'inside a glowing window a fictional woman in a bathrobe holds a phone to her ear, palm trees, porch light, cinematic '
+                 'news-photo look, invented fictional people only, no logos, no readable text'},
+{'date': '2026-12-23',
+ 'place': 'Doral',
+ 'county': 'Miami-Dade',
+ 'emoji': '🍔',
+ 'headline': 'Police say he fired a shot over a lane change, went home, then drove right back past the scene. He still wanted a sushi '
+             'burger.',
+ 'blurb': 'Doral police say the 44-year-old told detectives the revolver went off by accident. No one was hurt. He faces five felonies, '
+          'including attempted felony murder, and is presumed innocent.',
+ 'charge': 'Attempted felony murder, discharging a firearm from a vehicle, aggravated assault with a deadly weapon and more',
+ 'source_name': 'WPLG Local 10',
+ 'source_url': 'https://www.local10.com/news/local/2026/12/24/benz-driver-on-sushi-burger-mission-fires-at-man-in-doral-road-rage-incident-cops-say/',
+ 'story': 'doral-mercedes-driver-road-rage-shot-then-went-back-for-sushi-burger'},
+
 {'date': '2026-12-26',
  'place': 'Pensacola',
  'county': 'Escambia',

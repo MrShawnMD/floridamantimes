@@ -12,6 +12,271 @@ Fields:
 """
 
 STORIES = [
+{'slug': 'brevard-deputy-of-the-year-111-mph-ticket-for-74-fhp-super-speeder-review',
+ 'title': "A Florida 'Deputy of the Year' Was Clocked at 111 MPH. He Got a Ticket for 74, and FHP Says That's Fine",
+ 'dek': 'The trooper wrote "clocked at 111" right on the citation. The fine was $155. The state\'s own review says no Super Speeder law '
+        'was broken.',
+ 'category': 'Florida Man',
+ 'location': 'Melbourne, Brevard County',
+ 'date': '2027-01-02',
+ 'emoji': '🏍️',
+ 'color': '#b91c1c',
+ 'image_prompt': 'Photorealistic, over-the-top scene on a long straight rural Florida highway at dusk lined with palmettos and pine trees: '
+                 'a fictional motorcyclist in a black leather jacket and helmet blasting past two slower motorcycles, a blurred streak of '
+                 'speed trailing behind him, while a fictional state trooper stands beside a patrol car with blue lights flashing, holding '
+                 'up a radar gun with a comically huge glowing display and, in his other hand, a tiny paper ticket fluttering in the wind, '
+                 'dramatic orange sky, cinematic news-photo look, vivid Florida color, invented fictional people only, no logos, no '
+                 'readable text',
+ 'quick': "A Florida Highway Patrol trooper clocked an off-duty Brevard County deputy, who had been named the county's Deputy of the Year, "
+          'at 111 mph on a motorcycle on U.S. 192 near Melbourne on Feb. 9, 2026, but wrote him a ticket for 74 in a 65 zone, according to '
+          "WKMG News 6 and News4Jax. He paid the $155 fine. FHP's internal review, reported Dec. 31, concluded the stop did not meet the "
+          "state's Super Speeder law, even though the sheriff's office found that it did.",
+ 'body': ['In Florida, 111 mph is a jailable offense. Unless, apparently, it is also 74.',
+          'That is the math behind a traffic stop that has been bouncing around Brevard County since February, and it got a new chapter on '
+          "New Year's Eve when the Florida Highway Patrol said, in effect, that nothing was wrong with it.",
+          '## The stop',
+          'According to WKMG News 6, a trooper stopped an off-duty Brevard County deputy riding a motorcycle on U.S. 192 near Melbourne on '
+          "Feb. 9, 2026. The deputy had been named the county's Deputy of the Year in March. The trooper said radar showed the bike at 111 "
+          'mph and still speeding up as it passed two other motorcycles that were doing 80-plus.',
+          'The ticket he wrote said 74 mph in a 65 zone. A note on the citation, News4Jax reported, says the rider was "clocked at 111." '
+          'The deputy paid the $155 fine, plus late fees.',
+          'Patrol car video, as described by News 6, shows the trooper telling the rider he was not going to take him to jail, and saying '
+          'that if he had not been doing 111, he would not be writing the ticket at all. That is the traffic-stop version of "this hurts '
+          'me more than it hurts you."',
+          '## The law that did not get used',
+          "Florida's Dangerous Excessive Speeding Act, better known as the Super Speeder law, lets officers arrest drivers who go 50 mph "
+          'or more over the limit, or 100 mph or more in a way that threatens other people or property. A first offense is a misdemeanor '
+          'that can bring up to 30 days in jail and a $500 fine, News4Jax reported.',
+          "The rider also did not have a motorcycle endorsement on his license, according to the reports. The state's motor vehicle agency "
+          'told News4Jax the trooper should have cited that, too, and said it was handled through supervision.',
+          '## The review',
+          'Here is where it gets very Florida. News4Jax reported that FHP first said no formal review of the stop existed. After News 6 '
+          'started asking questions in August, a three-page review surfaced, dated Aug. 21.',
+          'In it, an FHP sergeant found the stop lawful and said enforcement is up to the trooper. He concluded the ride did not meet the '
+          'Super Speeder standard because it did not endanger anyone: a rural stretch, one lane of traffic, no weaving. The report also '
+          'noted the same trooper had stopped four vehicles going over 100 mph in five weeks and used the Super Speeder law on just one.',
+          "The Brevard County Sheriff's Office did its own review and reached the opposite conclusion. Its investigators wrote that the "
+          'speed and traffic made the riding dangerous, and that the deputy admitted his speed broke the law, according to News4Jax. He '
+          'resigned in May in lieu of termination over unrelated misconduct, the station reported.',
+          '## What it means for you',
+          'If you are reading this from the left lane of I-95 at 100-something, please do not take this as a green light. Troopers have '
+          'been arresting civilian super speeders all over the state, and most of them do not get a ticket that knocks 37 mph off the top.',
+          'For everyone else, the lesson is simple: in Florida, the radar gun tells the truth. The ticket, it turns out, is more of a '
+          'suggestion.'],
+ 'sources': [('News4Jax',
+              'https://www.news4jax.com/news/local/2026/12/31/fhp-says-deputy-driving-111-mph-did-not-violate-super-speeder-law/'),
+             ('WKMG News 6 (ClickOrlando)',
+              'https://www.clickorlando.com/news/investigators/2026/08/20/brevard-deputy-of-the-year-caught-speeding-111-mph-not-arrested-under-super-speeder-law/'),
+             ('WKMG News 6 (ClickOrlando)',
+              'https://www.clickorlando.com/news/investigators/2026/08/21/fhp-reviewing-traffic-stop-of-florida-deputy-caught-speeding-111-mph/')],
+ 'source_name': 'News4Jax',
+ 'source_url': 'https://www.news4jax.com/news/local/2026/12/31/fhp-says-deputy-driving-111-mph-did-not-violate-super-speeder-law/'},
+{'slug': 'doral-mercedes-driver-road-rage-shot-then-went-back-for-sushi-burger',
+ 'title': 'Florida Man Fired a Shot in a Road Rage Fight, Police Say. Then He Went Back Out for a Sushi Burger',
+ 'dek': 'He told detectives the revolver "accidentally" went off. He also told them he was still craving the sushi burger.',
+ 'category': 'Florida Man',
+ 'location': 'Doral, Miami-Dade County',
+ 'date': '2027-01-02',
+ 'emoji': '🍔',
+ 'color': '#7c2d12',
+ 'image_prompt': "Photorealistic, over-the-top scene on a busy Miami-area boulevard at golden hour: a fictional man in a plumber's work "
+                 'shirt sits in a shiny black luxury sedan at a traffic light, gazing lovingly at a giant glowing burger made with '
+                 'sushi-rice buns, salmon and seaweed, held up like a trophy, while in the rearview mirror a cluster of police cars with '
+                 'flashing blue lights surrounds a gas station in the distance, palm trees, warehouses and hazy pink sky, cinematic '
+                 'news-photo look, vivid Florida color, invented fictional people only, no logos, no readable text',
+ 'quick': 'A 44-year-old Miami-area plumber is accused of firing a revolver at another driver after a lane dispute in Doral on Dec. 22, '
+          "putting a bullet hole in the victim's car, according to an arrest affidavit reported by WPLG Local 10 and Guessing Headlights. "
+          'Police say he drove home, swapped vehicles, then drove back to Doral past the police activity because he still wanted a sushi '
+          'burger. Nobody was hurt; he faces five felonies, including attempted felony murder, and is presumed innocent.',
+ 'body': ['Some people get hungry after a long day. Some people get hungry after a long day, a lane change and, police say, a gunshot.',
+          'In Doral, detectives say one driver managed all three in about an hour, and the craving won.',
+          '## The merge',
+          'According to an arrest affidavit described by Guessing Headlights and WPLG Local 10, it started around 3:10 p.m. on Dec. 22, '
+          'where traffic merges off a bridge near NW 97th Avenue. Another driver merged in front of a black Mercedes-Benz sedan.',
+          'Police say the Mercedes driver sped past, cut back in front and hit the brakes again and again. The other driver slowed down, '
+          'then pulled alongside and tried to apologize through an open window. As he pulled away near NW 17th Street, he heard a single '
+          'gunshot.',
+          'He stopped at a gas station on NW 25th Street and found a hole in the rear passenger-side panel of his car. Damage was '
+          'estimated at more than $1,000. Nobody was hurt, according to the report.',
+          '## The detour',
+          'This is the part that made the affidavit famous. Police say the suspect drove home, put the revolver in his Dodge Ram pickup '
+          'and then drove right back to Doral.',
+          'The reason, as written in the affidavit and reported by Guessing Headlights: he was "still craving the sushi burger." He was '
+          'headed for a restaurant near NW 87th Avenue and NW 36th Street. He told detectives he saw police activity near the shooting '
+          'scene and kept going.',
+          'Experts agree: no burger, not even one with rice for a bun, is worth driving past your own crime scene. The report does not say '
+          'whether he ever got it.',
+          '## His side',
+          'According to the affidavit, the 44-year-old plumber told detectives the other driver had cut him off. He acknowledged grabbing '
+          'a revolver that was on his lap, but said it went off by accident and that he never meant to shoot.',
+          'He was arrested the next evening and booked at 1:49 a.m. on Christmas Eve.',
+          '## The charges',
+          'He faces five felonies: attempted felony murder, discharging a firearm from a vehicle, shooting or throwing a deadly missile, '
+          'aggravated assault with a deadly weapon and criminal mischief of $1,000 or more. He was held without bond on the attempted '
+          'felony murder count, with a pretrial detention hearing set for Dec. 28, the report said.',
+          'Under Florida law, firing a gun from a vehicle within 1,000 feet of someone is a second-degree felony on its own, punishable by '
+          'up to 15 years in prison.',
+          '## The lesson',
+          'Road rage in South Florida is practically a season, right between hurricane season and snowbird season. But most people who get '
+          'cut off on the way to lunch just mutter something and turn up the radio.',
+          'If someone merges in front of you, let them. The sushi burger will still be there. As always, he is presumed innocent until '
+          'proven guilty in court.'],
+ 'sources': [('WPLG Local 10',
+              'https://www.local10.com/news/local/2026/12/24/benz-driver-on-sushi-burger-mission-fires-at-man-in-doral-road-rage-incident-cops-say/'),
+             ('Guessing Headlights via AOL', 'https://www.aol.com/articles/florida-man-returns-scene-road-141437000.html')],
+ 'source_name': 'WPLG Local 10',
+ 'source_url': 'https://www.local10.com/news/local/2026/12/24/benz-driver-on-sushi-burger-mission-fires-at-man-in-doral-road-rage-incident-cops-say/'},
+{'slug': 'jacksonville-crustacean-crook-motorized-cart-900-crab-meat-tequila',
+ 'title': 'Florida Woman Rode a Store Scooter Out With $900 in Crab Meat and Two Bottles of Tequila, JSO Says',
+ 'dek': 'The sheriff\'s office calls her the "Crustacean Crook." She was last seen in a Froot Loops T-shirt, talking on the phone.',
+ 'category': 'Florida Woman',
+ 'location': 'Jacksonville, Duval County',
+ 'date': '2027-01-02',
+ 'emoji': '🦀',
+ 'color': '#c2410c',
+ 'image_prompt': 'Photorealistic, over-the-top scene inside a bright Florida supermarket: a fictional woman in a plain bright red T-shirt, '
+                 'gray sweatpants and a satin sleep cap cruises slowly down the seafood aisle on an electric shopping scooter, chatting on '
+                 'a cellphone, the scooter basket overflowing with a teetering tower of plastic tubs of crab meat and two bottles of '
+                 'golden tequila, a few crab claws bouncing off the top, shocked fictional shoppers staring, fluorescent lights and '
+                 'glittering ice in the seafood case, cinematic news-photo look, vivid color, invented fictional people only, no logos, no '
+                 'readable text',
+ 'quick': "The Jacksonville Sheriff's Office is looking for a woman it says loaded a store's motorized cart with more than $900 worth of "
+          'lump crab meat, nearly 30 pounds, plus two bottles of tequila, then rolled out of a grocery store on City Center Boulevard '
+          'without paying on Dec. 7. JSO shared surveillance images on Dec. 30 and nicknamed her the "Crustacean Crook." Tips go to JSO at '
+          '904-630-0500 or First Coast Crime Stoppers at 1-866-845-TIPS.',
+ 'body': ['Some people go to the grocery store for milk and bread. One Jacksonville shopper, deputies say, went for a seafood feast and '
+          "brought her own getaway vehicle. It was the store's.",
+          'She did it at roughly the speed of a golf cart in a retirement community.',
+          '## The haul',
+          "According to the Jacksonville Sheriff's Office, as reported by Action News Jax and Wide Open Country, a woman at a grocery "
+          "store on City Center Boulevard on the Northside climbed onto one of the store's motorized shopping carts on Dec. 7.",
+          "JSO says she loaded the basket with more than $900 worth of lump crab meat. The sheriff's office put it at nearly 30 pounds. "
+          'Then, in the agency\'s words, she grabbed two bottles of tequila "to pair with the crab" and rolled out the door without '
+          'paying.',
+          'Thirty pounds of lump crab. That is not dinner. That is a crab cake catering business.',
+          '## The outfit',
+          'Surveillance photos show a woman in a red Froot Loops T-shirt, gray sweatpants and a satin cap, chatting on her cellphone as '
+          'she drove the cart through the store, according to the reports.',
+          'She was talking on the phone. During the heist. On a scooter with a top speed of "brisk walk."',
+          'JSO posted the photos on Dec. 30 as part of its "Wanted Wednesday" series and dubbed her the "Crustacean Crook." The sheriff\'s '
+          'office also noted that paying would probably have thrown her for a loop. Somebody at JSO has been waiting years to use that '
+          'one.',
+          '## What the law says',
+          'No charge has been announced. Under Florida law, stealing property worth $750 or more is grand theft, a third-degree felony '
+          'punishable by up to five years in prison and a $5,000 fine.',
+          'It is not even the first seafood caper in the state. Florida shoplifting cases involving lobster and crab meat have made '
+          'national news before, because of course they have.',
+          '## How to help',
+          "Anyone who recognizes her can call the Jacksonville Sheriff's Office at 904-630-0500, or stay anonymous with First Coast Crime "
+          'Stoppers at 1-866-845-TIPS.',
+          'Until then, somewhere in Duval County, there may be a very large crab boil and a very small amount of guilt. She has not been '
+          'charged and is presumed innocent, but she did bring the tequila.'],
+ 'sources': [('Action News Jax via 104.5 WOKV',
+              'https://www.wokv.com/news/local/jso-woman-steals-900-worth-crab-meat-tequila-northside-grocery-store/FFZB65AWC5FRPDYIJX4JKTNAIA/'),
+             ('Wide Open Country',
+              'https://www.wideopencountry.com/woman-on-a-scooter-allegedly-steals-900-in-crab-meat-and-2-bottles-of-tequila-from-florida-store/')],
+ 'source_name': 'Action News Jax via 104.5 WOKV',
+ 'source_url': 'https://www.wokv.com/news/local/jso-woman-steals-900-worth-crab-meat-tequila-northside-grocery-store/FFZB65AWC5FRPDYIJX4JKTNAIA/'},
+{'slug': 'maryland-pair-ghost-hunting-abandoned-house-broomes-island-burglary-charges',
+ 'title': 'Maryland Pair Caught Leaving a House Told Deputies They Were Ghost Hunting. The Sign Said No Trespassing',
+ 'dek': 'They thought the house was abandoned. One of them told deputies they had already talked about not being allowed inside.',
+ 'category': 'Across America',
+ 'state': 'Maryland',
+ 'location': 'Broomes Island, Maryland',
+ 'date': '2027-01-02',
+ 'emoji': '👻',
+ 'color': '#4c1d95',
+ 'image_prompt': 'Photorealistic, over-the-top nighttime scene at a weathered, shuttered wooden house on a foggy Chesapeake Bay shoreline: '
+                 'two fictional middle-aged ghost hunters in headlamps and puffy jackets freeze on the sagging front porch, one clutching '
+                 "a beeping gadget with glowing lights and the other a handheld camcorder, as a sheriff deputy's flashlight beam hits "
+                 'them, a crooked blank sign on a stake in the overgrown yard, eerie mist, bare trees, cinematic news-photo look, invented '
+                 'fictional people only, no logos, no readable text',
+ 'quick': 'Calvert County, Maryland, deputies answering a possible burglary call on Oyster House Road in Broomes Island saw a man and a '
+          "woman walking out of a house, according to the Calvert County Sheriff's Office as reported by Daily Voice. The pair said they "
+          'thought it was abandoned and had gone in briefly to go ghost hunting, despite a posted No Trespassing sign. Both were charged '
+          'with fourth-degree burglary and trespassing, and are presumed innocent.',
+ 'body': ['Ghosts, as far as anyone knows, do not file police reports. Homeowners do.',
+          'That is the lesson from a Chesapeake Bay community, where a paranormal investigation last month ended with a much more earthly '
+          "visitor: a sheriff's deputy.",
+          '## The call',
+          "According to the Calvert County Sheriff's Office, as reported by Daily Voice, deputies were sent to a home on Oyster House Road "
+          'in Broomes Island for a possible burglary earlier in December. When they arrived, they saw a 51-year-old woman and a '
+          '43-year-old man coming out of the house.',
+          'Their explanation, deputies say: they believed the house was abandoned, and they had gone in briefly to go "ghost hunting."',
+          '## The sign',
+          "There was one problem. A No Trespassing sign was posted in the front yard, the sheriff's office said.",
+          'And according to the report, the woman told deputies the two had actually discussed that they were not allowed to go inside. So '
+          'they did the research. They just did not like the findings.',
+          'That is a very specific kind of confidence. You read the sign. You talk about the sign. You go in anyway, because the ghosts '
+          'surely would not mind.',
+          '## The rest of the search',
+          "Deputies say they also found two cut straws and several loose pills in a wallet in the woman's purse. The man first said the "
+          'items were not his, then admitted they were and said he had no prescriptions for the pills, according to the report.',
+          'No paranormal activity was documented in the report.',
+          '## The charges',
+          'Both were taken to the Calvert County Detention Center and charged with fourth-degree burglary and trespassing on private '
+          'property, Daily Voice reported. The man also faces charges of possessing a controlled dangerous substance and drug '
+          'paraphernalia. The report did not say whether anything was taken from the house.',
+          '## The Florida angle',
+          'Florida has its share of haunted houses, ghost tours and people who want to poke around old buildings after dark. The ones who '
+          'stay out of trouble tend to book a tour, buy a ticket and let the guide hold the flashlight.',
+          'If you want to meet a ghost, pick a place that sells admission. As always, both are presumed innocent until proven guilty in '
+          'court.'],
+ 'sources': [('Daily Voice', 'https://dailyvoice.com/article/maryland-ghost-hunters-busted-for-burglary-trespassing/?__dv_ext=1'),
+             ('Coast to Coast AM (iHeart)',
+              'https://95wxtk.iheart.com/featured/coast-to-coast-am/content/2026-12-31-purported-ghost-hunters-arrested-in-maryland/')],
+ 'source_name': 'Daily Voice',
+ 'source_url': 'https://dailyvoice.com/article/maryland-ghost-hunters-busted-for-burglary-trespassing/?__dv_ext=1'},
+{'slug': 'michigan-man-rubber-band-ball-11578-pounds-breaks-florida-record',
+ 'title': "Michigan Man's 11,578-Pound Rubber Band Ball Just Took the World Record From Florida",
+ 'dek': 'It started with two rubber bands in 2015. It needed a crane to be weighed. The old record had been sitting in Florida since 2008.',
+ 'category': 'Across America',
+ 'state': 'Michigan',
+ 'location': 'Detroit, Michigan',
+ 'date': '2027-01-02',
+ 'emoji': '🔴',
+ 'color': '#be123c',
+ 'image_prompt': 'Photorealistic, over-the-top scene in a sunny city park on an island with a river and skyline in the background: a '
+                 'gigantic multicolored rubber band ball the size of a small car dangles from a big yellow crane hook, swaying gently, '
+                 'while a crowd of fictional volunteers in matching T-shirts cheers below and a fictional official in a blazer peers up '
+                 'from a clipboard, a tiny rubber band ball sitting on a picnic table in the foreground for scale, cinematic news-photo '
+                 'look, vivid color, invented fictional people only, no logos, no readable text',
+ 'quick': 'Detroit resident Claude P. Moore now holds the Guinness World Record for the largest rubber band ball, at 11,578 pounds, '
+          'Guinness World Records announced. He started it in 2015 with two rubber bands, and it had to be lifted by crane at Belle Isle '
+          'to be weighed. The previous record, 9,032 pounds, was set in Florida in 2008.',
+ 'body': ['Florida has lost a lot of things over the years: orange groves, beach parking, the patience of anyone on I-4. Now add one more. '
+          "The world's biggest rubber band ball is no longer ours.",
+          'It belongs to Detroit now, and it weighs about as much as an elephant.',
+          '## The ball',
+          "According to Guinness World Records, Detroit resident Claude P. Moore's rubber band ball came in at 11,578 pounds when it was "
+          'officially measured on Belle Isle in Detroit in August. Guinness announced the record in November, and the story spread widely '
+          'over the holidays.',
+          'Guinness called it car-sized and said it nearly touched the walls of the storage container where it was kept.',
+          '## How it started',
+          'Moore began in 2015 with two tiny rubber bands, Guinness said, after coworkers encouraged him to build a giant version of the '
+          'childhood toy. He had already made a chair-sized one back in middle school. A classmate stole it. Some wounds take decades to '
+          'heal, and some take 11,578 pounds.',
+          'The ball grew in his garage for more than 11 years before moving to the storage container, according to Guinness.',
+          '## The weigh-in',
+          'You cannot exactly put this thing on a bathroom scale. Volunteers rolled the ball out, hooked it to a crane and hauled it to '
+          'Belle Isle, where a Guinness adjudicator climbed into the crane cab to confirm the weight, the record-keeper said.',
+          'Moore told Guinness his word "is everything," and said he sees the record as a first step toward a bigger cause: ending world '
+          'hunger.',
+          '## The Florida part',
+          'Here is where it stings. The record Moore broke was 9,032 pounds, set by Joel Waul in Florida in 2008, according to Guinness. '
+          'For nearly two decades, the heaviest ball of rubber bands on Earth had a Florida address.',
+          'Michigan beat it by more than 2,500 pounds. That is not a win. That is a second ball.',
+          '## What happens next',
+          'Guinness did not say where the ball will live now. Florida, meanwhile, has a choice: accept this gracefully, or start '
+          'stockpiling every rubber band from every Sunday newspaper and produce bag in the state.',
+          'We know which one sounds more like us.'],
+ 'sources': [('Guinness World Records',
+              'https://www.guinnessworldrecords.com/news/commercial/2026/11/elephant-sized-rubber-band-ball-built-over-11-years-breaks-record-as-largest-ever'),
+             ('Oddity Central',
+              'https://www.odditycentral.com/news/adding-rubber-bands-for-11-years-how-a-small-hobby-outgrew-a-garage-ia82.html')],
+ 'source_name': 'Guinness World Records',
+ 'source_url': 'https://www.guinnessworldrecords.com/news/commercial/2026/11/elephant-sized-rubber-band-ball-built-over-11-years-breaks-record-as-largest-ever'},
+
 {'slug': 'melbourne-squid-lips-servers-pay-per-table-hospitality-hosts',
  'title': 'Florida Restaurant Wants Its Servers to Pay for the Tables. About 50 Cents Each',
  'dek': 'Squid Lips in Melbourne is testing "Hospitality Hosts": independent contractors who keep every tip and get no hourly wage.',
